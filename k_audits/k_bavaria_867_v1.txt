@@ -1,0 +1,2032 @@
+	k_bavaria = {
+		color = { 70 80 80 }
+
+		capital = c_regensburg
+
+		d_bavaria = {
+			color = { 135 205 185 }
+			capital = c_regensburg
+
+			c_regensburg = {
+				color = { 80 90 90 }
+				b_regensburg = {
+					province = 2964
+
+					color = { 80 90 90 }
+				}
+				b_lindhart = {
+					province = 17122
+
+					color = { 80 90 90 }
+				}
+				b_worthdonau = {
+					province = 17123
+
+					color = { 80 90 90 }
+				}
+			}
+			c_donaugau = {
+				color = { 80 90 90 }
+				b_straubing = {
+					province = 17124
+
+					color = { 80 90 90 }
+				}
+				b_dingolfing = {
+					province = 2963
+
+					color = { 80 90 90 }
+				}
+				b_natternberg = {
+					province = 17125
+
+					color = { 80 90 90 }
+				}
+				b_plattling = {
+					province = 17126
+
+					color = { 80 90 90 }
+				}
+			}
+			c_bogen = {
+				color = { 80 90 90 }
+				b_bogen = {
+					province = 17127
+
+					color = { 80 90 90 }
+				}
+				b_falkenstein_bogen = {
+					province = 2965
+
+					color = { 80 90 90 }
+				}
+				b_obernaltach = {
+					province = 17128
+
+					color = { 80 90 90 }
+				}
+				b_tegernheim = {
+					province = 17129
+
+					color = { 120 105 70 }
+				}
+				b_metten = {
+					province = 17130
+
+					color = { 120 105 70 }
+				}
+			}
+			c_leonsberg = {
+				color = { 80 90 90 }
+				b_leonsberg = {
+					province = 17131
+
+					color = { 90 90 90 }
+				}
+				b_eichendorf = {
+					province = 17132
+
+					color = { 90 90 90 }
+				}
+				b_zulling = {
+					province = 17133
+
+					color = { 90 90 90 }
+				}
+			}
+			c_rothenburg = {
+				color = { 80 90 100 }
+				b_landshut = {
+					province = 17147
+
+					color = { 80 90 100 }
+				}
+				b_moosburg = {
+					province = 2942
+
+					color = { 80 90 100 }
+				}
+				b_rothenburg = {
+					province = 17148
+
+					color = { 80 90 100 }
+				}
+				b_ergoldsbach = {
+					province = 17149
+
+					color = { 80 90 100 }
+				}
+			}
+			c_freising = {
+				color = { 80 90 100 }
+				b_freising = {
+					province = 17150
+
+					color = { 80 90 100 }
+				}
+				b_haimhausen = {
+					province = 2943
+
+					color = { 80 90 100 }
+				}
+				b_langenbach = {
+					province = 17151
+
+					color = { 80 90 100 }
+				}
+				b_vehring = {
+					province = 17152
+
+					color = { 80 90 100 }
+				}
+			}
+			c_scheyern = {
+				color = { 80 90 100 }
+				b_wittelsbach = {
+					province = 17153
+
+					color = { 80 90 100 }
+				}
+				b_scheyern = {
+					province = 17154
+
+					color = { 80 90 100 }
+				}
+				b_ilmunster = {
+					province = 2939
+
+					color = { 80 90 100 }
+				}
+				b_dachau = {
+					province = 17155
+
+					color = { 80 90 100 }
+				}
+				b_aichach = {
+					province = 17156
+
+					color = { 80 90 100 }
+				}
+				b_kranzberg = {
+					province = 17157
+
+					color = { 80 90 100 }
+				}
+			}
+			c_geisenhausen = {
+				color = { 75 100 100 }
+				b_geisenhausen = {
+					province = 2957
+
+					color = { 75 100 100 }
+				}
+				b_erding = {
+					province = 2958
+
+					color = { 75 100 100 }
+				}
+				b_erding2 = {
+					province = 17158
+
+					color = { 75 100 100 }
+				}
+				b_wartenberg = {
+					province = 17159
+
+					color = { 75 100 100 }
+				}
+				b_velden = {
+					province = 17160
+
+					color = { 75 100 100 }
+				}
+				b_isen = {
+					province = 17161
+
+					color = { 75 100 100 }
+				}
+			}
+			c_ortenburg = {
+				color = { 80 90 100 }
+				b_ortenburg = {
+					province = 2962
+
+					color = { 90 90 90 }
+				}
+				b_vilshofen = {
+					province = 17162
+
+					color = { 90 90 90 }
+				}
+				b_haarbach = {
+					province = 17163
+
+					color = { 90 90 90 }
+				}
+				b_aldersbach = {
+					province = 17164
+
+					color = { 90 90 90 }
+				}
+				b_osterhofen = {
+					province = 17165
+
+					color = { 90 90 90 }
+				}
+			}
+			c_frontenhausen = {
+				color = { 90 90 90 }
+				b_vilsbiburg = {
+					province = 2959
+
+					color = { 90 90 90 }
+				}
+				b_frontenhausen = {
+					province = 17166
+
+					color = { 90 90 90 }
+				}
+				b_dornberg = {
+					province = 2961
+
+					color = { 90 90 90 }
+				}
+				b_gars = {
+					province = 17167
+
+					color = { 90 90 90 }
+				}
+				b_julbach = {
+					province = 17168
+
+					color = { 90 90 90 }
+				}
+				b_eggenfelden = {
+					province = 17169
+
+					color = { 90 90 90 }
+				}
+				b_holzheim = {
+					province = 17170
+
+					color = { 90 90 90 }
+				}
+			}
+			c_abensberg = {
+				color = { 80 80 95 }
+				b_abensberg = {
+					province = 17183
+
+					color = { 80 90 90 }
+				}
+				b_weltenburg = {
+					province = 2941
+
+					color = { 80 90 90 }
+				}
+				b_altmannstein = {
+					province = 2883
+
+					color = { 80 80 95 }
+				}
+				b_kipfenberg = {
+					province = 17184
+
+					color = { 80 80 95 }
+				}
+			}
+			c_ingolstadt = {
+				color = { 80 80 95 }
+				b_ingolstadt = {
+					province = 17185
+
+					color = { 80 80 95 }
+				}
+				b_rain = {
+					province = 17186
+
+					color = { 80 80 95 }
+				}
+				b_niederschonenfeld = {
+					province = 2938
+
+					color = { 80 80 95 }
+				}
+				b_neuburgdonau = {
+					province = 17187
+
+					color = { 80 80 95 }
+				}
+				b_munchsmunster = {
+					province = 2940
+
+					color = { 80 80 95 }
+				}
+			}
+			c_deggendorf = {
+				color = { 80 90 100 }
+				b_deggendorf = {
+					province = 17195
+
+					color = { 80 80 80 }
+				}
+				b_hengersberg = {
+					province = 2968
+
+					color = { 80 80 80 }
+				}
+				b_rezna = {
+					province = 17196
+
+					color = { 120 105 70 }
+				}
+				b_niederaltaich = {
+					province = 17197
+
+					color = { 120 105 70 }
+				}
+			}
+		}
+		d_bavaria_alpin = {
+			color = { 110 185 165 }
+			capital = c_isengau
+
+			c_munchen = {
+				color = { 75 75 75 }
+				b_munchen = {
+					province = 2945
+
+					color = { 75 75 75 }
+				}
+				b_holzkirchen = {
+					province = 17134
+
+					color = { 75 75 75 }
+				}
+				b_taufkirchen = {
+					province = 17135
+
+					color = { 75 75 75 }
+				}
+				b_ebersberg = {
+					province = 17136
+
+					color = { 75 75 75 }
+				}
+				b_germering = {
+					province = 17137
+
+					color = { 75 75 75 }
+				}
+			}
+			c_andechs = {
+				color = { 80 90 100 }
+				b_andechs = {
+					province = 17138
+
+					color = { 90 90 90 }
+				}
+				b_eresing = {
+					province = 17139
+
+					color = { 50 50 50 }
+				}
+				b_polling = {
+					province = 17140
+
+					color = { 60 70 70 }
+				}
+			}
+			c_sundergau = {
+				color = { 80 90 100 }
+				b_wolfratshausen = {
+					province = 17141
+
+					color = { 75 75 75 }
+				}
+				b_tolz = {
+					province = 2947
+
+					color = { 75 75 75 }
+				}
+				b_aheim = {
+					province = 2946
+
+					color = { 75 75 75 }
+				}
+				b_tegernsee = {
+					province = 2948
+
+					color = { 60 70 70 }
+				}
+			}
+			c_eschenlohe = {
+				color = { 60 70 70 }
+				b_eschenlohe = {
+					province = 2949
+
+					color = { 60 70 70 }
+				}
+				b_benediktbeuern = {
+					province = 17142
+
+					color = { 60 70 70 }
+				}
+				b_partenkirchen = {
+					province = 17143
+
+					color = { 60 70 70 }
+				}
+				b_werdenfels = {
+					province = 17144
+
+					color = { 60 70 70 }
+				}
+			}
+			c_pinzgau = {
+				color = { 105 105 115 }
+				b_itter = {
+					province = 17145
+
+					color = { 115 105 115 }
+				}
+				b_laukental = {
+					province = 2985
+
+					color = { 115 105 115 }
+				}
+				b_kitzbuhel = {
+					province = 2976
+
+					color = { 115 105 115 }
+				}
+				b_pinzgau = {
+					province = 17146
+
+					color = { 115 105 115 }
+				}
+				b_habach = {
+					province = 26926
+
+					color = { 115 105 115 }
+				}
+			}
+			c_isengau = {
+				color = { 70 80 80 }
+				b_kraiburg = {
+					province = 17171
+
+					color = { 90 90 90 }
+				}
+				b_muhldorf = {
+					province = 2981
+
+					color = { 90 90 90 }
+				}
+				b_trostberg = {
+					province = 2982
+
+					color = { 110 110 110 }
+				}
+				b_oetting = {
+					province = 17172
+
+					color = { 110 110 110 }
+				}
+				b_tittmoning = {
+					province = 17173
+
+					color = { 110 110 110 }
+				}
+			}
+			c_falkenstein = {
+				color = { 70 80 80 }
+				b_falkenstein = {
+					province = 2956
+
+					color = { 70 80 80 }
+				}
+				b_rosenheim = {
+					province = 17174
+
+					color = { 70 80 80 }
+				}
+				b_aschau = {
+					province = 17175
+
+					color = { 70 80 80 }
+				}
+				b_miesbach = {
+					province = 17176
+
+					color = { 70 80 80 }
+				}
+				b_kufstein = {
+					province = 17177
+
+					color = { 70 80 80 }
+				}
+			}
+			c_chiemgau = {
+				color = { 70 80 80 }
+				b_marquardstein = {
+					province = 17178
+
+					color = { 70 80 80 }
+				}
+				b_chiemsee = {
+					province = 2984
+
+					color = { 70 80 80 }
+				}
+				b_traunstein = {
+					province = 2983
+
+					color = { 110 110 110 }
+				}
+				b_hirnsberg = {
+					province = 17179
+
+					color = { 110 110 110 }
+				}
+			}
+			c_wasserburg = {
+				color = { 75 80 70 }
+				b_wasserburg = {
+					province = 17180
+
+					color = { 75 80 70 }
+				}
+				b_rott_am_inn = {
+					province = 17181
+
+					color = { 75 80 70 }
+				}
+				b_haag = {
+					province = 17182
+
+					color = { 75 80 70 }
+				}
+			}
+			c_passau = {
+				color = { 80 80 80 }
+				b_passau = {
+					province = 2960
+
+					color = { 80 80 80 }
+				}
+				b_waldkirchen = {
+					province = 2969
+
+					color = { 80 80 80 }
+				}
+				b_hals = {
+					province = 17188
+
+					color = { 80 80 80 }
+				}
+				b_diessenstein = {
+					province = 17189
+
+					color = { 80 80 80 }
+				}
+			}
+			c_formbach = {
+				color = { 80 70 90 }
+				b_formbach = {
+					province = 17190
+
+					color = { 80 80 80 }
+				}
+				b_pocking = {
+					province = 17191
+
+					color = { 80 80 80 }
+				}
+				b_rotthal = {
+					province = 17192
+
+					color = { 80 80 80 }
+				}
+			}
+			c_scharding = {
+				color = { 80 75 95 }
+				b_scharding = {
+					province = 2970
+
+					color = { 80 80 80 }
+				}
+				b_sigharting = {
+					province = 17193
+
+					color = { 80 80 80 }
+				}
+				b_ried = {
+					province = 2972
+
+					color = { 120 120 120 }
+				}
+				b_reichersberg = {
+					province = 17194
+
+					color = { 80 80 80 }
+				}
+			}
+		}
+		d_nordgau = {
+			color = { 170 215 145 }
+			capital = c_hohenburg
+
+			c_hohenburg = {
+				color = { 120 105 70 }
+				b_nabburg = {
+					province = 2989
+
+					color = { 120 105 70 }
+				}
+				b_hohenburg = {
+					province = 17198
+
+					color = { 120 105 70 }
+				}
+				b_dagestein = {
+					province = 17199
+
+					color = { 120 105 70 }
+				}
+				b_sulzbach = {
+					province = 2988
+
+					color = { 100 90 70 }
+				}
+				b_amberg = {
+					province = 17200
+
+					color = { 100 90 70 }
+				}
+				b_kastl = {
+					province = 17201
+
+					color = { 100 90 70 }
+				}
+				b_hersbruck = {
+					province = 17202
+
+					color = { 100 90 70 }
+				}
+			}
+			c_eichstadt = {
+				color = { 110 100 85 }
+				b_ruppmannsburg = {
+					province = 17203
+
+					color = { 110 100 85 }
+				}
+				b_eichtstad = {
+					province = 2878
+
+					color = { 110 100 85 }
+				}
+				b_pappenheim = {
+					province = 17204
+
+					color = { 110 100 85 }
+				}
+			}
+			c_greiffenst = {
+				color = { 240 240 250 }
+				b_egloffstein = {
+					province = 17205
+					
+					color = { 240 240 250 }
+				}
+				b_greiffenst = {
+					province = 2992
+					
+					color = { 240 240 250 }
+				}
+				b_rabenstein = {
+					province = 17206
+					
+					color = { 240 240 255 }
+				}
+			}
+			c_nurnberg = {
+				color = { 240 240 255 }
+				b_nurnberg = {
+					province = 2877
+					
+					color = { 240 240 255 }
+				}
+				b_rotenbach = {
+					province = 17207
+					
+					color = { 240 240 255 }
+				}
+				b_henfenfeld = {
+					province = 17208
+
+					color = { 100 90 70 }
+				}
+				b_furth_nuremberg = {
+					province = 17209
+
+					color = { 100 90 70 }
+				}
+			}
+			c_hirschberg = {
+				color = { 110 100 85 }
+				b_hirschberg = {
+					province = 2879
+
+					color = { 110 100 85 }
+				}
+				b_heideck = {
+					province = 17210
+
+					color = { 110 100 85 }
+				}
+				b_neumarkt = {
+					province = 2991
+
+					color = { 100 90 70 }
+				}
+				b_velburg = {
+					province = 17211
+
+					color = { 100 90 70 }
+				}
+			}
+			c_lechsgemund = {
+				color = { 110 100 85 }
+				b_lechsgemund = {
+					province = 17212
+
+					color = { 110 100 85 }
+				}
+				b_donauworth = {
+					province = 2882
+
+					color = { 110 100 85 }
+				}
+				b_mowenheim = {
+					province = 17213
+
+					color = { 110 100 85 }
+				}
+			}
+			c_leuchtenburg = {
+				color = { 130 120 105 }
+				b_weiden = {
+					province = 2990
+
+					color = { 130 120 105 }
+				}
+				b_leuchtenburg = {
+					province = 17214
+
+					color = { 130 120 105 }
+				}
+				b_waldeck_kemnath = {
+					province = 17215
+
+					color = { 130 120 105 }
+				}
+				b_falkenburg = {
+					province = 17216
+
+					color = { 130 120 105 }
+				}
+				b_flossenburg = {
+					province = 17217
+
+					color = { 130 120 105 }
+				}
+			}
+			c_bayreuth = {
+				color = { 100 90 70 }
+				b_kulmbach = {
+					province = 17218
+					
+					color = { 255 240 255 }
+				}
+				b_bayreuth = {
+					province = 2993
+
+					color = { 130 120 105 }
+				}
+				b_auerbach = {
+					province = 17219
+
+					color = { 130 120 105 }
+				}
+			}
+			c_parsberg = {
+				color = { 100 90 70 }
+				b_hohenfels = {
+					province = 2987
+
+					color = { 100 90 70 }
+				}
+				b_parsberg = {
+					province = 17220
+
+					color = { 100 90 70 }
+				}
+				b_kelheim = {
+					province = 17221
+
+					color = { 100 90 70 }
+				}
+				b_lengenfeld = {
+					province = 2986
+
+					color = { 100 90 70 }
+				}
+				b_schwandorf = {
+					province = 17222
+
+					color = { 100 90 70 }
+				}
+				b_regenstauf = {
+					province = 17223
+
+					color = { 100 90 70 }
+				}
+				b_laaber = {
+					province = 17224
+
+					color = { 100 90 70 }
+				}
+			}
+			c_cham = {
+				color = { 120 105 70 }
+				b_cham = {
+					province = 17225
+
+					color = { 120 105 70 }
+				}
+				b_vurte = {
+					province = 2967
+
+					color = { 120 105 70 }
+				}
+				b_wenzenbach = {
+					province = 2966
+
+					color = { 120 105 70 }
+				}
+				b_neunburg = {
+					province = 17226
+
+					color = { 120 105 70 }
+				}
+			}
+			c_cheb = {
+				color = { 215 185 125 }
+				b_cheb = {
+					province = 2997
+					
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_franconian = cn_eger
+						name_list_saxon = cn_eger
+						name_list_swabian = cn_eger
+						name_list_bavarian = cn_eger
+					}
+				}
+				b_graslitz = {
+					province = 3001
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_franconian = cn_graslitz
+						name_list_saxon = cn_graslitz
+						name_list_swabian = cn_graslitz
+						name_list_bavarian = cn_graslitz
+					}
+				}
+				b_asch = {
+					province = 17227
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_franconian = cn_asch
+						name_list_saxon = cn_asch
+						name_list_swabian = cn_asch
+						name_list_bavarian = cn_asch
+					}
+				}
+				b_falkenau = {
+					province = 17228
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_franconian = cn_falkenau
+						name_list_saxon = cn_falkenau
+						name_list_swabian = cn_falkenau
+						name_list_bavarian = cn_falkenau
+					}
+				}
+				b_bernov = {
+					province = 17229
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_franconian = cn_barnau
+						name_list_saxon = cn_barnau
+						name_list_swabian = cn_barnau
+						name_list_bavarian = cn_barnau
+					}
+				}
+			}
+			c_mainwenden = {
+				color = { 100 90 70 }
+				b_hof = {
+					province = 3000
+
+					color = { 200 145 155 }
+				}
+				b_wunsiedel = {
+					province = 2994
+
+					color = { 130 120 105 }
+				}
+				b_sparneck = {
+					province = 17230
+
+					color = { 200 145 155 }
+				}
+				b_rehau = {
+					province = 3004
+
+					color = { 215 185 125 }
+				}
+				b_wirsberg = {
+					province = 17231
+
+					color = { 215 185 125 }
+				}
+				b_wiedersberg = {
+					province = 17232
+
+					color = { 215 185 125 }
+				}
+			}
+		}
+		d_salzburg = {
+			color = { 235 205 130 }
+			capital = c_salzburg
+
+			c_salzburg = {
+				color = { 110 110 110 }
+				b_salzburg = {
+					province = 2975
+
+					color = { 110 110 110 }
+				}
+				b_hallein = {
+					province = 2978
+
+					color = { 110 110 110 }
+				}
+				b_halla = {
+					province = 17233
+
+					color = { 110 110 110 }
+				}
+				b_laufen = {
+					province = 17234
+
+					color = { 110 110 110 }
+				}
+			}
+			c_mattiggau = {
+				color = { 120 120 120 }
+				b_burghausen = {
+					province = 2973
+
+					color = { 110 110 110 }
+				}
+				b_mattighofen = {
+					province = 17235
+
+					color = { 110 110 110 }
+				}
+				b_braunau = {
+					province = 17236
+
+					color = { 110 110 110 }
+				}
+				b_mattsee = {
+					province = 17237
+
+					color = { 110 110 110 }
+				}
+				b_altheim = {
+					province = 17238
+
+					color = { 120 120 120 }
+				}
+				b_wildshut = {
+					province = 17239
+
+					color = { 120 120 120 }
+				}
+			}
+			c_berchtesgaden = {
+				color = { 115 105 115 }
+				b_berchtesgaden = {
+					province = 2977
+
+					color = { 115 105 115 }
+				}
+				b_gastein = {
+					province = 17240
+
+					color = { 115 105 115 }
+				}
+				b_goldeck = {
+					province = 17241
+
+					color = { 115 105 115 }
+				}
+			}
+			c_hallstatt = {
+				color = { 105 105 115 }
+				b_hallstatt = {
+					province = 3135
+
+					color = { 105 105 115 }
+				}
+				b_selva = {
+					province = 17242
+
+					color = { 105 105 115 }
+				}
+				b_werfen = {
+					province = 17243
+
+					color = { 110 110 110 }
+				}
+				b_pongau = {
+					province = 17244
+
+					color = { 110 110 110 }
+				}
+				b_radstadt = {
+					province = 17245
+
+					color = { 90 95 100 }
+				}
+				b_irdning = {
+					province = 3129
+
+					color = { 90 95 100 }
+				}
+			}
+			c_attergau = {
+				color = { 120 120 120 }
+				b_attersee = {
+					province = 17246
+
+					color = { 120 120 120 }
+				}
+				b_atzbach = {
+					province = 17247
+
+					color = { 120 120 120 }
+				}
+				b_strasswalchen = {
+					province = 2979
+
+					color = { 120 120 120 }
+				}
+				b_mondsee = {
+					province = 17248
+
+					color = { 110 110 110 }
+				}
+				b_frankenburg = {
+					province = 17249
+
+					color = { 110 110 110 }
+				}
+			}
+		}
+		d_traungau = {
+			color = { 150 185 225 }
+			capital = c_traungau
+
+			c_steyr = {
+				color = { 115 105 105 }
+				b_steyr = {
+					province = 3132
+
+					color = { 115 105 105 }
+				}
+				b_enns = {
+					province = 17250
+
+					color = { 115 105 105 }
+				}
+				b_losenstein = {
+					province = 17251
+
+					color = { 115 105 105 }
+				}
+			}
+			c_traungau = {
+				color = { 125 115 105 }
+				b_gmunden = {
+					province = 17252
+
+					color = { 105 105 115 }
+				}
+				b_ischl = {
+					province = 17253
+
+					color = { 105 105 115 }
+				}
+				b_kremsmunster = {
+					province = 17254
+
+					color = { 105 105 115 }
+				}
+				b_schlierbach = {
+					province = 17255
+
+					color = { 115 105 105 }
+				}
+				b_wels = {
+					province = 3133
+
+					color = { 120 120 120 }
+				}
+				b_lambach = {
+					province = 17256
+
+					color = { 120 120 120 }
+				}
+			}
+			c_linz = {
+				color = { 115 105 105 }
+				b_linz = {
+					province = 3131
+
+					color = { 115 105 105 }
+				}
+				b_leonfelden = {
+					province = 3072
+
+					color = { 115 105 105 }
+				}
+				b_wildberg = {
+					province = 17257
+
+					color = { 115 105 105 }
+				}
+				b_rohrbach = {
+					province = 17258
+
+					color = { 115 105 105 }
+				}
+				b_tannberg = {
+					province = 17259
+
+					color = { 115 105 105 }
+				}
+				b_ottensheim = {
+					province = 17260
+
+					color = { 115 105 105 }
+				}
+			}
+			c_schaumberg = {
+				color = { 120 120 120 }
+				b_schaumberg = {
+					province = 2971
+
+					color = { 120 120 120 }
+				}
+				b_eferding = {
+					province = 17261
+
+					color = { 120 120 120 }
+				}
+				b_schlusslberg = {
+					province = 17262
+
+					color = { 120 120 120 }
+				}
+				b_weidenholz = {
+					province = 17263
+
+					color = { 120 120 120 }
+				}
+			}
+		}
+		d_augsburg = {
+			color = { 220 155 195 }
+			capital = c_augsburg
+
+			c_augsburg = {
+				color = { 50 50 50 }
+				b_augsburg = {
+					province = 2778
+
+					color = { 50 50 50 }
+				}
+				b_zusmarshausen = {
+					province = 17264
+
+					color = { 50 50 50 }
+				}
+				b_schwabegg = {
+					province = 17265
+
+					color = { 50 50 50 }
+				}
+				b_haltenberg = {
+					province = 17266
+
+					color = { 50 50 50 }
+				}
+				b_turkheim = {
+					province = 17267
+
+					color = { 50 50 50 }
+				}
+			}
+			c_lechrain = {
+				color = { 45 40 45 }
+				b_lechrain = {
+					province = 17268
+
+					color = { 50 50 50 }
+				}
+				b_friedberg = {
+					province = 2779
+
+					color = { 50 50 50 }
+				}
+				b_diessen = {
+					province = 2780
+
+					color = { 50 50 50 }
+				}
+				b_moringen = {
+					province = 17269
+
+					color = { 50 50 50 }
+				}
+			}
+			c_alpsee = {
+				color = { 45 40 45 }
+				b_breitenwang = {
+					province = 17270
+
+					color = { 45 40 45 }
+				}
+				b_lechtal = {
+					province = 2790
+
+					color = { 45 40 45 }
+				}
+				b_tannheim = {
+					province = 17271
+
+					color = { 45 40 45 }
+				}
+			}
+			c_keltinstein = {
+				color = { 45 40 45 }
+				b_keltinstein = {
+					province = 2782
+
+					color = { 45 40 45 }
+				}
+				b_kaufbeuren = {
+					province = 2784
+
+					color = { 50 50 50 }
+				}
+				b_schongau = {
+					province = 17272
+
+					color = { 45 40 45 }
+				}
+				b_fussen = {
+					province = 17273
+
+					color = { 45 40 45 }
+				}
+				b_bernbeuren = {
+					province = 17274
+
+					color = { 45 40 45 }
+				}
+			}
+			c_ammergau = {
+				color = { 25 25 25 }
+				b_ammergau = {
+					province = 17275
+
+					color = { 45 40 45 }
+				}
+				b_peiting = {
+					province = 17276
+
+					color = { 45 40 45 }
+				}
+				b_hohenschwangau = {
+					province = 2781
+
+					color = { 45 40 45 }
+				}
+			}
+			c_kempten = {
+				color = { 25 25 25 }
+				b_ottobeuren = {
+					province = 2783
+
+					color = { 25 25 25 }
+				}
+				b_mindelheim = {
+					province = 2776
+
+					color = { 25 25 25 }
+				}
+				b_memmingen = {
+					province = 17277
+
+					color = { 25 25 25 }
+				}
+				b_kempten = {
+					province = 17278
+
+					color = { 25 25 25 }
+				}
+				b_obergunzburg = {
+					province = 17279
+
+					color = { 25 25 25 }
+				}
+				b_trauchburg = {
+					province = 17280
+
+					color = { 25 25 25 }
+				}
+				b_leutkirch = {
+					province = 27110
+
+					color = { 25 25 25 }
+				}
+			}
+			c_burgau = {
+				color = { 40 40 40 }
+				b_burgau = {
+					province = 2777
+
+					color = { 40 40 40 }
+				}
+				b_gunzburg = {
+					province = 17281
+
+					color = { 40 40 40 }
+				}
+				b_krumbach = {
+					province = 17282
+
+					color = { 40 40 40 }
+				}
+				b_druisheim = {
+					province = 17283
+
+					color = { 40 40 40 }
+				}
+				b_weissenhorn = {
+					province = 17284
+
+					color = { 40 40 40 }
+				}
+				b_biberbach = {
+					province = 17285
+
+					color = { 40 40 40 }
+				}
+				b_wertingen = {
+					province = 17286
+
+					color = { 40 40 40 }
+				}
+				b_ursberg = {
+					province = 17287
+
+					color = { 40 40 40 }
+				}
+			}
+		}
+		d_tyrol = {
+			color = { 220 190 125 }
+			capital = c_tyrol
+
+			c_tyrol = {
+				color = { 55 55 70 }
+				b_bozen = { #Tirol
+					province = 17350
+
+					color = { 75 65 75 }
+				}
+				b_sterzing = { 
+					province = 2954
+
+					color = { 75 65 75 }
+					
+					cultural_names = {
+						name_list_frankish = cn_sterzing
+						name_list_franconian = cn_sterzing
+						name_list_saxon = cn_sterzing
+						name_list_swabian = cn_sterzing
+						name_list_bavarian = cn_sterzing
+					}
+				}
+				b_meran = { 
+					province = 17351
+
+					color = { 75 65 75 }
+					
+					cultural_names = {
+						name_list_italian = cn_merano
+						name_list_cisalpine = cn_merano
+						name_list_sicilian = cn_merano
+						name_list_sardinian = cn_merano
+					}
+				}
+				b_lana = {
+					province = 17352
+
+					color = { 75 65 75 }
+				}
+				b_katzenstein = {
+					province = 17353
+
+					color = { 75 65 75 }
+				}
+				b_silandro = {
+					province = 17354
+
+					color = { 75 65 75 }
+					
+					cultural_names = {
+						name_list_frankish = cn_schlanders
+						name_list_franconian = cn_schlanders
+						name_list_saxon = cn_schlanders
+						name_list_swabian = cn_schlanders
+						name_list_bavarian = cn_schlanders
+					}
+				}
+				b_mals = {
+					province = 17355
+
+					color = { 75 65 75 }
+				}
+			}
+			c_innstal = {
+				color = { 65 75 75 }
+				b_landeck = {
+					province = 17356
+
+					color = { 75 65 75 }
+				}
+				b_imst = {
+					province = 17357
+
+					color = { 75 65 75 }
+				}
+				b_berneck = {
+					province = 17358
+
+					color = { 75 65 75 }
+				}
+				b_arlberg = {
+					province = 17359
+
+					color = { 75 65 75 }
+				}
+				b_nauders = {
+					province = 26998
+
+					color = { 75 65 75 }
+					
+					cultural_names = {
+						name_list_cisalpine = cn_nodrio
+						name_list_italian = cn_nodrio
+						name_list_roman = cn_inutrium
+					}
+				}
+			}
+			c_innsbruck = {
+				color = { 75 65 75 }
+				b_innsbruck = {
+					province = 2950
+
+					color = { 75 65 75 }
+				}
+				b_schwaz = {
+					province = 17360
+
+					color = { 75 65 75 }
+				}
+				b_rattenberg = {
+					province = 2953
+
+					color = { 75 65 75 }
+				}
+				b_telfs = { 
+					province = 17361
+
+					color = { 75 65 75 }
+				}
+				b_amras = { 
+					province = 17362
+
+					color = { 75 65 75 }
+				}
+			}
+			c_brixen = {
+				color = { 60 50 60 }
+				b_brixen = {
+					province = 2955
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_brixen
+						name_list_franconian = cn_brixen
+						name_list_saxon = cn_brixen
+						name_list_swabian = cn_brixen
+						name_list_bavarian = cn_brixen
+					}
+				}
+				b_sabiona = {
+					province = 17363
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_saben
+						name_list_franconian = cn_saben
+						name_list_saxon = cn_saben
+						name_list_swabian = cn_saben
+						name_list_bavarian = cn_saben
+					}
+				}
+				b_runkelstein = {
+					province = 17364
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_runkelstein
+						name_list_franconian = cn_runkelstein
+						name_list_saxon = cn_runkelstein
+						name_list_swabian = cn_runkelstein
+						name_list_bavarian = cn_runkelstein
+					}
+				}
+				b_rodengo = {
+					province = 17365
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_rodeneck
+						name_list_franconian = cn_rodeneck
+						name_list_saxon = cn_rodeneck
+						name_list_swabian = cn_rodeneck
+						name_list_bavarian = cn_rodeneck
+					}
+				}
+			}
+			c_pustertal = {
+				color = { 65 55 79 }
+				b_uttenheim = {
+					province = 17366
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_uttenheim
+						name_list_franconian = cn_uttenheim
+						name_list_saxon = cn_uttenheim
+						name_list_swabian = cn_uttenheim
+						name_list_bavarian = cn_uttenheim
+					}
+				}
+				b_bruneck = {
+					province = 2952
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_bruneck
+						name_list_franconian = cn_bruneck
+						name_list_saxon = cn_bruneck
+						name_list_swabian = cn_bruneck
+						name_list_bavarian = cn_bruneck
+					}
+				}
+				b_welsperg = {
+					province = 17367
+
+					color = { 60 50 60 }
+				}
+				b_castelbadia = {
+					province = 26922
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_sonnenburg
+						name_list_franconian = cn_sonnenburg
+						name_list_saxon = cn_sonnenburg
+						name_list_swabian = cn_sonnenburg
+						name_list_bavarian = cn_sonnenburg
+					}
+				}
+				b_innichen = {
+					province = 26923
+
+					color = { 60 50 60 }
+					
+					cultural_names = {
+						name_list_frankish = cn_innichen
+						name_list_franconian = cn_innichen
+						name_list_saxon = cn_innichen
+						name_list_swabian = cn_innichen
+						name_list_bavarian = cn_innichen
+					}
+				}
+			}
+		}
+		d_osterreich = {
+			color = { 235 165 135 }
+			capital = c_vienna
+
+			c_vienna = {
+				color = { 211 202 202 }
+				b_vienna = {
+					province = 3086
+
+					color = { 211 202 202 }
+				}
+				b_tulln = {
+					province = 17314
+
+					color = { 211 202 202 }
+				}
+				b_liechtenstein = {
+					province = 3091
+
+					color = { 211 202 202 }
+				}
+				b_padun = {
+					province = 17315
+
+					color = { 211 202 202 }
+				}
+				b_schwechat = {
+					province = 17316
+
+					color = { 211 202 202 }
+				}
+				b_eggendorf = {
+					province = 17317
+
+					color = { 211 202 202 }
+				}
+				b_modling = {
+					province = 17318
+
+					color = { 211 202 202 }
+				}
+				b_klosterneuburg = {
+					province = 17319
+
+					color = { 211 202 202 }
+				}
+			}
+			c_hohenau = {
+				color = { 191 182 182 }
+				b_hohenau = {
+					province = 3081
+
+					color = { 191 182 182 }
+				}
+				b_laa = {
+					province = 3079
+
+					color = { 191 182 182 }
+				}
+				b_mistelbach = {
+					province = 3082
+
+					color = { 191 182 182 }
+				}
+				b_angern = {
+					province = 17320
+
+					color = { 191 182 182 }
+				}
+				b_mailberg = {
+					province = 17321
+
+					color = { 191 182 182 }
+				}
+				b_hollabrunn = {
+					province = 3078
+
+					color = { 190 180 165 }
+				}
+				b_haugsdorf = {
+					province = 17322
+
+					color = { 190 180 165 }
+				}
+			}
+			c_neumark = {
+				color = { 190 180 165 }
+				b_marchegg = {
+					province = 17323
+
+					color = { 211 202 202 }
+					
+					cultural_names = {
+						name_list_franconian = cn_marchegg
+						name_list_saxon = cn_marchegg
+						name_list_swabian = cn_marchegg
+						name_list_bavarian = cn_marchegg
+					}
+				}
+				b_hainburg = {
+					province = 17324
+
+					color = { 211 202 202 }
+				}
+				b_floridsdorf = {
+					province = 3084
+
+					color = { 211 202 202 }
+				}
+				b_bruck = {
+					province = 3087
+
+					color = { 211 202 202 }
+				}
+				b_wagram = {
+					province = 17325
+
+					color = { 191 182 182 }
+				}
+			}
+			c_sankt_polten = {
+				color = { 200 180 180 }
+				b_sankt_polten = {
+					province = 3089
+
+					color = { 200 180 180 }
+				}
+				b_rudinica = {
+					province = 17326
+
+					color = { 200 180 180 }
+					
+					cultural_names = {
+						name_list_franconian = cn_reidling
+						name_list_saxon = cn_reidling
+						name_list_swabian = cn_reidling
+						name_list_bavarian = cn_reidling
+					}
+				}
+				b_totzenbach = {
+					province = 17327
+
+					color = { 200 180 180 }
+				}
+				b_gottweig = {
+					province = 17328
+
+					color = { 200 180 180 }
+				}
+				b_aggsbach = {
+					province = 17329
+
+					color = { 200 180 180 }
+				}
+			}
+			c_melk = {
+				color = { 200 180 180 }
+				b_melk = {
+					province = 17330
+
+					color = { 200 180 180 }
+				}
+				b_lilienfeld = {
+					province = 17331
+
+					color = { 200 180 180 }
+				}
+				b_mariazell = {
+					province = 3122
+
+					color = { 200 180 180 }
+				}
+				b_wieselburg = {
+					province = 3094
+
+					color = { 200 180 180 }
+				}
+				b_ybbs = {
+					province = 17332
+
+					color = { 200 180 180 }
+				}
+			}
+			c_freistadt = {
+				color = { 200 195 160 }
+				b_freistadt = {
+					province = 3073
+
+					color = { 200 195 160 }
+				}
+				b_spitz = {
+					province = 3090
+
+					color = { 200 195 160 }
+				}
+				b_leiben = {
+					province = 17333
+
+					color = { 200 195 160 }
+				}
+				b_grein = {
+					province = 17334
+
+					color = { 200 195 160 }
+				}
+				b_perg = {
+					province = 17335
+
+					color = { 200 195 160 }
+				}
+				b_ruttenstein = {
+					province = 17336
+
+					color = { 200 195 160 }
+				}
+			}
+			c_amstetten = {
+				color = { 170 160 160 }
+				b_amstetten = {
+					province = 3093
+
+					color = { 170 160 160 }
+				}
+				b_waidhofen = {
+					province = 3124
+
+					color = { 170 160 160 }
+				}
+				b_seitenstetten = {
+					province = 17337
+
+					color = { 170 160 160 }
+				}
+				b_achleiten = {
+					province = 17338
+
+					color = { 170 160 160 }
+				}
+				b_erzberg = {
+					province = 17339
+
+					color = { 170 160 160 }
+				}
+				b_eisenwurzen = {
+					province = 17340
+
+					color = { 170 160 160 }
+				}
+			}
+			c_krems = {
+				color = { 190 180 165 }
+				b_krems = {
+					province = 3088
+
+					color = { 190 180 165 }
+				}
+				b_stockerau = {
+					province = 17341
+
+					color = { 190 180 165 }
+				}
+				b_ernstbrunn = {
+					province = 3085
+
+					color = { 191 182 182 }
+				}
+				b_kamp = {
+					province = 17342
+
+					color = { 190 180 165 }
+				}
+				b_durnstein = {
+					province = 17343
+
+					color = { 190 180 165 }
+				}
+			}
+			c_raabs = {
+				color = { 190 180 165 }
+				b_wild = {
+					province = 3075
+
+					color = { 190 180 165 }
+				}
+				b_hardegg = {
+					province = 3077
+
+					color = { 190 180 165 }
+					
+					cultural_names = {
+						name_list_franconian = cn_hardegg
+						name_list_saxon = cn_hardegg
+						name_list_swabian = cn_hardegg
+						name_list_bavarian = cn_hardegg
+					}
+				}
+				b_horn = {
+					province = 17344
+
+					color = { 190 180 165 }
+				}
+				b_eggenburg = {
+					province = 17345
+
+					color = { 190 180 165 }
+				}
+				b_zwettl = {
+					province = 3076
+
+					color = { 200 195 160 }
+					
+					cultural_names = {
+						name_list_franconian = cn_zwettl
+						name_list_saxon = cn_zwettl
+						name_list_swabian = cn_zwettl
+						name_list_bavarian = cn_zwettl
+					}
+				}
+				b_rastenberg = {
+					province = 17346
+
+					color = { 200 195 160 }
+				}
+				b_bites = {
+					province = 17347
+
+					color = { 200 195 160 }
+					
+					cultural_names = {
+						name_list_franconian = cn_vitis
+						name_list_saxon = cn_vitis
+						name_list_swabian = cn_vitis
+						name_list_bavarian = cn_vitis
+					}
+				}
+				b_rappottenstein = {
+					province = 17348
+
+					color = { 200 195 160 }
+				}
+				b_thaya = {
+					province = 17349
+
+					color = { 200 195 160 }
+					
+					cultural_names = {
+						name_list_franconian = cn_thaya
+						name_list_saxon = cn_thaya
+						name_list_swabian = cn_thaya
+						name_list_bavarian = cn_thaya
+					}
+				}
+			}
+		}
+	}

@@ -1,0 +1,7491 @@
+﻿# MPE 867: Province History (867.1.1) — africa
+
+6110 = { # c_aydhab
+	culture = beja
+	rite = shafii
+	rite = hanafi
+	holding = tribal_holding
+}
+6111 = { # c_derahib
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6112 = { # c_haimur
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6113 = { # c_allaqi
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6329 = { # c_qurta
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6330 = { # c_ikhmindi
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6331 = { # c_sayala
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6332 = { # c_korosko
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6333 = { # c_sheikh_dawud
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6334 = { # c_qasr_ibrim
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6335 = { # c_serra
+	culture = nubian
+	rite = coptic_rite
+	holding = church_holding
+}
+6336 = { # c_faras
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6337 = { # c_mirgissah
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6338 = { # c_kumma
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6339 = { # c_sai
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6340 = { # c_delgo
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6341 = { # c_tumbus
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6342 = { # c_kemna
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6343 = { # c_maragha_nubia
+	culture = nubian
+	rite = coptic_rite
+	holding = church_holding
+}
+6344 = { # c_old_dongola
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6345 = { # c_debba
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6346 = { # c_grnetti
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6347 = { # c_tankasi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6348 = { # c_kareima
+	culture = nubian
+	rite = coptic_rite
+	holding = church_holding
+}
+6349 = { # c_nuri
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6350 = { # c_al-ghazali
+	culture = nubian
+	rite = coptic_rite
+	holding = church_holding
+}
+6351 = { # c_kurgus
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6352 = { # c_abu_hammad
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6353 = { # c_tarfaya
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6354 = { # c_korosko_road
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6355 = { # c_berber
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6356 = { # c_atbara
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6357 = { # c_al-bawga
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6358 = { # c_ed-damer
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6359 = { # c_kassi-markol
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6360 = { # c_diffar
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6361 = { # c_sabagura
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6362 = { # c_kalabsha
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6363 = { # c_al-abwab
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6364 = { # c_shendi
+	culture = nubian
+	rite = coptic_rite
+	holding = city_holding
+}
+6365 = { # c_keli
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6366 = { # c_wad_hamid
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6367 = { # c_shemkhiya
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6368 = { # c_redab
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6369 = { # c_elkab
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+6370 = { # c_al-hajar_nubia
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6371 = { # c_dungunab
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+6372 = { # c_wadi_odib
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6373 = { # c_salala
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6374 = { # c_naqis-north
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6375 = { # c_khawr_nubt
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6376 = { # c_sinkat
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6377 = { # c_suakin
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = castle_holding
+}
+6378 = { # c_tokar
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6379 = { # c_akik
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6380 = { # c_badi
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6381 = { # c_bazin
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6382 = { # c_wadi_amur
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6383 = { # c_upper_amur
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6384 = { # c_naqis-south
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6385 = { # c_baqlin-north
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6386 = { # c_baqlin-west
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6387 = { # c_baqlin-east
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6388 = { # c_lower_odib
+	culture = beja
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+6389 = { # c_shunqayr
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6390 = { # c_shaheinab
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6391 = { # c_geili
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6392 = { # c_kadero
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6393 = { # c_ushara
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6394 = { # c_soba
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6395 = { # c_alti
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6396 = { # c_manaqil
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6397 = { # c_kamlin
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6398 = { # c_arbaji
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6399 = { # c_um_sunt
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6400 = { # c_sennar
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6401 = { # c_saqadi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6402 = { # c_jebel_moya
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6403 = { # c_singa
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6404 = { # c_abu_geili
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6405 = { # c_el-eleila
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6406 = { # c_basharga
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6407 = { # c_naga
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6408 = { # c_basa
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6409 = { # c_umm_usuda
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6410 = { # c_jebel_geili
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6411 = { # c_middle_atbara
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6412 = { # c_kassala
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6413 = { # c_khawr_baraka
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6414 = { # c_djarin
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6415 = { # c_wadi_el-milk
+	culture = nubian
+	rite = kushitism_pagan
+	holding = castle_holding
+}
+6427 = { # c_jebel_abu_negila
+	culture = nubian
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6428 = { # c_bir_el-kai
+	culture = nubian
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6429 = { # c_kosti
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6430 = { # c_tagali
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6431 = { # c_tagali_south
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6432 = { # c_renk
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6433 = { # c_fazughli
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6434 = { # c_al-rusayrisi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6435 = { # c_fazughli_east
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+6436 = { # c_wolqayt
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6437 = { # c_showak
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6438 = { # c_qataa
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6439 = { # c_marya
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6440 = { # c_dherbe
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6441 = { # c_ka'abir
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6442 = { # c_agordat
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6443 = { # c_gash
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6444 = { # c_showak_south
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6445 = { # c_wad_abu_nahl
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6483 = { # c_garumele
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6484 = { # c_nguigmi
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6485 = { # c_manan
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6486 = { # c_kanem
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6487 = { # c_mao_jimi
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6488 = { # c_tie
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6489 = { # c_tarazki
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6490 = { # c_kagusti
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6491 = { # c_madan
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6492 = { # c_auno
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6493 = { # c_koro_toro
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6494 = { # c_borkou
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6495 = { # c_faya
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6496 = { # c_ain_galakka
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6497 = { # c_tibesti-south
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6498 = { # c_tibesti-central
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6499 = { # c_bardai
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6500 = { # c_ajere
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6501 = { # c_balbelec
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6502 = { # c_gaskeru
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6503 = { # c_diffa
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6504 = { # c_yau
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6505 = { # c_kukawa
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6506 = { # c_garu_kime
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6507 = { # c_dikwa
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6508 = { # c_mege
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6509 = { # c_yerwa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6510 = { # c_galaga
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6511 = { # c_gazargamo
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6512 = { # c_gambaru
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6513 = { # c_gumsa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6514 = { # c_zamtam
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6515 = { # c_munio
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6516 = { # c_nguru
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6517 = { # c_biram
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6518 = { # c_kufan_kanawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6519 = { # c_kano
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6520 = { # c_kudu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6521 = { # c_bauchi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6522 = { # c_gombe
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6523 = { # c_wukari
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6524 = { # c_wapha
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6525 = { # c_muri
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6526 = { # c_misau
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6527 = { # c_katagum
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6528 = { # c_jamaare
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6529 = { # c_rano
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6530 = { # c_burra
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6531 = { # c_jos
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6532 = { # c_gongola
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6533 = { # c_kwararafa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6534 = { # c_fika
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6535 = { # c_gabas
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6536 = { # c_daura
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6537 = { # c_katsina
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6538 = { # c_marandi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6539 = { # c_alkalawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6540 = { # c_dutsi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6541 = { # c_sokoto
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6542 = { # c_talata_mafara
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6543 = { # c_gusau
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6544 = { # c_gozaki
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6545 = { # c_turunku
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6546 = { # c_keffi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6547 = { # c_kagarko
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6548 = { # c_nupeko
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6549 = { # c_kaduna
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6550 = { # c_birnin_kogo
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6551 = { # c_zuru
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6552 = { # c_kubashi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6553 = { # c_yauri
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6554 = { # c_jega
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6555 = { # c_kebbi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6556 = { # c_leka
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6557 = { # c_tahoua
+	culture = mossi
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6558 = { # c_gobir-east
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6559 = { # c_zinder
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6568 = { # c_dosso
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6569 = { # c_gaya2
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6570 = { # c_rozi
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6571 = { # c_kollo
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6572 = { # c_ayorou
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6573 = { # c_tando_husubiya
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6574 = { # c_kamgala
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6575 = { # c_ansongo
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6576 = { # c_gadei
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6577 = { # c_gao
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6578 = { # c_sarnah
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6579 = { # c_ntillit
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6580 = { # c_bourem
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6581 = { # c_tirakka
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6582 = { # c_gurma-rharous
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6608 = { # c_kabara
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6609 = { # c_timbuktu
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6610 = { # c_arawan
+	culture = butr
+	rite = ibadi
+	holding = tribal_holding
+}
+6611 = { # c_ras_el-ma
+	culture = bozo
+	rite = ibadi
+	holding = unsettled_holding
+}
+6612 = { # c_killi
+	culture = gaw
+	rite = ibadi
+	holding = unsettled_holding
+}
+6613 = { # c_kouga
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6614 = { # c_tondiaru
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6615 = { # c_akumbu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6616 = { # c_kolima
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6617 = { # c_toladie
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6618 = { # c_boulel
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6619 = { # c_dia
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6620 = { # c_mara
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6621 = { # c_massina
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6622 = { # c_west_mema
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6623 = { # c_niara
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6624 = { # c_bou_khzama
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6625 = { # c_walata
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6626 = { # c_timbedra
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6627 = { # c_kumbi
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6628 = { # c_al-ghaba
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6629 = { # c_gumbu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6630 = { # c_biru_walata
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6631 = { # c_awgham
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6632 = { # c_kri
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6633 = { # c_banamba
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6634 = { # c_niamina
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6635 = { # c_koulikoro
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6636 = { # c_kolokani
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6637 = { # c_sibi_mali
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6638 = { # c_kirina
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6639 = { # c_kangaba
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6640 = { # c_tabon
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6641 = { # c_bangasi
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6642 = { # c_lanba
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6643 = { # c_tamani
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6644 = { # c_sanado
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6645 = { # c_segou
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6646 = { # c_soum
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6647 = { # c_kaniana
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6648 = { # c_taba
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6649 = { # c_san
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6656 = { # c_arawan_road
+	culture = butr
+	rite = ibadi
+	holding = unsettled_holding
+}
+6665 = { # c_bahr_el-ghazzal_route
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6666 = { # c_tibesti_route
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6670 = { # c_bangu
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6671 = { # c_safare
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6672 = { # c_nguma
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6673 = { # c_korienza
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6674 = { # c_zampia
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6675 = { # c_douentza
+	culture = marka
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6676 = { # c_samyere
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6677 = { # c_hombori
+	culture = sorko
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6678 = { # c_dinde
+	culture = sorko
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6679 = { # c_oursi
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6680 = { # c_kissi
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6681 = { # c_saouga
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6682 = { # c_dori
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6683 = { # c_gabou_bura
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6684 = { # c_bura
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6685 = { # c_aribinda
+	culture = marka
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6686 = { # c_sirba
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6687 = { # c_tondikwarey
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6688 = { # c_say
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6689 = { # c_bilanga
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6690 = { # c_gurma-west
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6691 = { # c_nungu
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6692 = { # c_tenkudugo
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6693 = { # c_burzanga
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6694 = { # c_giti
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6695 = { # c_mergao
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6696 = { # c_walguyo
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6697 = { # c_zondoma
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6698 = { # c_gursi
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6699 = { # c_guilongu
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6700 = { # c_wagadugu
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6701 = { # c_douna
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6702 = { # c_rim
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6703 = { # c_sanga
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6704 = { # c_ounjougou
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6705 = { # c_bandiagara
+	culture = marka
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6706 = { # c_bankass
+	culture = marka
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6707 = { # c_seno-south
+	culture = marka
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6708 = { # c_bena
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6709 = { # c_dourola
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6710 = { # c_mopti
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6711 = { # c_jenne-jeno
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6712 = { # c_kiri-bara
+	culture = bozo
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6713 = { # c_burunfongo
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6714 = { # c_pekinga
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6715 = { # c_birnin_lafiya
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6716 = { # c_sota
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6717 = { # c_madekali
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6718 = { # c_busa
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6719 = { # c_gobnangou
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6720 = { # c_pentenga
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6721 = { # c_biun
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6722 = { # c_sikasso
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6723 = { # c_kumya
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6724 = { # c_baninko
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6725 = { # c_mani
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6726 = { # c_moribugu
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6727 = { # c_dakajalan
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6728 = { # c_figuira
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6729 = { # c_niani
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6730 = { # c_wasulu
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6731 = { # c_yanfolila
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6732 = { # c_kamaro
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6733 = { # c_kankan
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6734 = { # c_jelibakoro
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6735 = { # c_fadama
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6736 = { # c_amana
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6737 = { # c_koroussa
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6738 = { # c_balato
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6739 = { # c_siguiri
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6740 = { # c_tinkisso
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6741 = { # c_konfara
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6742 = { # c_diakha
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6743 = { # c_nyeningo
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6744 = { # c_goundafa
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6745 = { # c_diouboye
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6746 = { # c_arondo
+	culture = soninke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6747 = { # c_yaresna
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6748 = { # c_ghiyaru
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6749 = { # c_bafulabe
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6750 = { # c_kunjan
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6751 = { # c_badumbe
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6752 = { # c_kita
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6753 = { # c_birgo
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6754 = { # c_gemukura
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6755 = { # c_farabugu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6756 = { # c_sorma
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6757 = { # c_bakunu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6758 = { # c_diara
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6759 = { # c_nioro
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6760 = { # c_kedama
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6761 = { # c_masin
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6762 = { # c_akrijit
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6763 = { # c_tichitt
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6764 = { # c_awdaghost
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6765 = { # c_hodh_south
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6766 = { # c_hodh_west
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6767 = { # c_tagant
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6768 = { # c_tagant_west
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6769 = { # c_kaniaga
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6770 = { # c_yelimane
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6771 = { # c_sero
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6772 = { # c_guidimaka
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6773 = { # c_diafunu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6774 = { # c_karakoro
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6775 = { # c_wompu
+	culture = soninke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6776 = { # c_jowol
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6777 = { # c_ngoppugu
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6778 = { # c_silla
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6779 = { # c_bakel
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6780 = { # c_ogo
+	culture = soninke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6781 = { # c_podor
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+6782 = { # c_takrur
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+6783 = { # c_waalo
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+6784 = { # c_ronk
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+6785 = { # c_awlil
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+6786 = { # c_cubalel
+	culture = soninke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6787 = { # c_dagana
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+6797 = { # c_dhraina
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+6798 = { # c_anate
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+6799 = { # c_kingui
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6800 = { # c_galam
+	culture = soninke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6801 = { # c_konko
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+6802 = { # c_sangalan
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6803 = { # c_upper_gambia
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+6804 = { # c_mandague
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6805 = { # c_baguirmi-west
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6806 = { # c_massenya
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6807 = { # c_biddiri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6808 = { # c_dam_barma
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6809 = { # c_barma2
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6810 = { # c_migri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6811 = { # c_banre
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6812 = { # c_logone-birni
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6813 = { # c_makari
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6814 = { # c_ngala
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6815 = { # c_bama
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6816 = { # c_kousseri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6817 = { # c_duolo
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6818 = { # c_bogo
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6819 = { # c_mindif
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6820 = { # c_kalfou
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6821 = { # c_dagwamba
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6822 = { # c_biu
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6823 = { # c_garoua
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6824 = { # c_bibemi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6825 = { # c_bindir
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6826 = { # c_margi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6827 = { # c_babur
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6828 = { # c_kera
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6829 = { # c_gizey
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6830 = { # c_marba
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6831 = { # c_ngambay
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6832 = { # c_kim
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6833 = { # c_miltou
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6834 = { # c_kwang
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6835 = { # c_masa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6836 = { # c_mbara
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6837 = { # c_lafana
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6838 = { # c_bousso
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6839 = { # c_tumak
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6840 = { # c_sumray
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6841 = { # c_niellim
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6842 = { # c_boa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6843 = { # c_sarwa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6844 = { # c_melfi_sao
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6845 = { # c_ngama
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6846 = { # c_fellata
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6847 = { # c_lairi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6848 = { # c_fitri
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6849 = { # c_ngizim
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6850 = { # c_ghazzal
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6851 = { # c_manga
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6852 = { # c_yao_fitri
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6853 = { # c_gasga
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6854 = { # c_kadam
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6855 = { # c_kadam-west
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6856 = { # c_kadam-south
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6857 = { # c_dar_rashid
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6858 = { # c_iro
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6859 = { # c_salamat
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6860 = { # c_goz_beida
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6861 = { # c_dar_sila
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6862 = { # c_abeche
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6863 = { # c_wara
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6864 = { # c_wadai
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6865 = { # c_masalit
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6866 = { # c_wadi_azwa
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6867 = { # c_kabkabiya
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6868 = { # c_kubayh
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6869 = { # c_el_fasher
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6870 = { # c_turra
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6871 = { # c_dar_wona
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6872 = { # c_kundi
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6873 = { # c_masa_fasher
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6874 = { # c_uri
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6875 = { # c_ain_farah
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6876 = { # c_mao_darfur
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6877 = { # c_hileila
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6878 = { # c_hurayz
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6879 = { # c_umm_gafala
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6880 = { # c_ghubaysh
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6881 = { # c_en-nahud
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6882 = { # c_west_kordofan
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6883 = { # c_el-obeid
+	culture = daju
+	rite = coptic_rite
+	holding = tribal_holding
+}
+6884 = { # c_east_kordofan
+	culture = daju
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6885 = { # c_malha
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6886 = { # c_kerker
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6887 = { # c_umm_kedada
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6888 = { # c_tagabo
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6889 = { # c_teiga
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6890 = { # c_simiat
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6891 = { # c_tureiq
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6892 = { # c_qimr
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6893 = { # c_tama
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6894 = { # c_east_sila
+	culture = zaghawa
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6895 = { # c_east_darfur
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6896 = { # c_upper_milk
+	culture = nubian
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6897 = { # c_lagowa
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6898 = { # c_shatt
+	culture = daju
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+6899 = { # c_liguri
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6900 = { # c_central_kordofan
+	culture = daju
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+6901 = { # c_sidrah
+	culture = daju
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+6905 = { # c_ulaira
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6906 = { # c_kulfo
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6907 = { # c_kutigi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6908 = { # c_mokwa
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+6909 = { # c_gbajigbo
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+6910 = { # c_tada
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6911 = { # c_ilorin
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6912 = { # c_oyo-ile
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6913 = { # c_jebba
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6914 = { # c_kaiama
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6915 = { # c_kaoje
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6916 = { # c_ilo
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6917 = { # c_kandi
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6918 = { # c_segbana
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6919 = { # c_nikki
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6920 = { # c_okuta
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6921 = { # c_kenu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6922 = { # c_ilesa
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6923 = { # c_igboho
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6924 = { # c_parakou
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6925 = { # c_odo-akaba
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6926 = { # c_borgu
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6927 = { # c_moshi
+	culture = sorko
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6928 = { # c_nikki_west
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6929 = { # c_alibori
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6930 = { # c_mekrou
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6931 = { # c_kouande
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6932 = { # c_yohongou
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6933 = { # c_sansane_mango
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6934 = { # c_pusuga
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6935 = { # c_bawku
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6936 = { # c_dikutateni
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6937 = { # c_kuisugu
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6938 = { # c_perma
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+6939 = { # c_djugu
+	culture = gur
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+6940 = { # c_jimbale
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6941 = { # c_sakogu
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6942 = { # c_yendi
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6943 = { # c_salaga
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6944 = { # c_mole_south
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6945 = { # c_mawli
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6946 = { # c_daboya
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6947 = { # c_nakanbe
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6948 = { # c_po
+	culture = gur
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6949 = { # c_gurunsi
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6950 = { # c_leo
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6951 = { # c_lobi
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6952 = { # c_pura
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6953 = { # c_kirikongo
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6954 = { # c_boromo
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6955 = { # c_mouhoun
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6956 = { # c_wa
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6957 = { # c_upper_mole
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6958 = { # c_bole2
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6959 = { # c_bouna
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6960 = { # c_loropeni
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6961 = { # c_banda
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6962 = { # c_bonduku
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6963 = { # c_sampa
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6964 = { # c_begho
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6965 = { # c_wenchi
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6966 = { # c_buipe
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6967 = { # c_ahwene_koko
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6968 = { # c_upper_tano
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6969 = { # c_tekyiman
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6970 = { # c_bono_manso
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+6971 = { # c_kintampo
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+6972 = { # c_buguriba
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6973 = { # c_bobo_dyulasso
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6974 = { # c_iringu
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6975 = { # c_komoe
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6976 = { # c_leraba
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6977 = { # c_kong-north
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6978 = { # c_upper_nzi
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6979 = { # c_korhogo
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6980 = { # c_folona
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6981 = { # c_bandama_springs
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6982 = { # c_upper_nyene
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6983 = { # c_lower_nyene
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6984 = { # c_banifing
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6985 = { # c_baoule
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6986 = { # c_degou
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6987 = { # c_tudugu
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6988 = { # c_odienne
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6989 = { # c_tyeme
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6990 = { # c_samatigila
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6991 = { # c_sanafula
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6992 = { # c_bisandugu
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6993 = { # c_basando
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6994 = { # c_kuliya
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6995 = { # c_nyada
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+6996 = { # c_fwala-konyan
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+6997 = { # c_kayao
+	culture = gur
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8000 = { # c_ganeboafo
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8001 = { # c_atebubu
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8002 = { # c_donkoro_nkwanta
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8003 = { # c_mampon
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8004 = { # c_bassa-afram
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8005 = { # c_afram
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8006 = { # c_kwahu-south
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8007 = { # c_prang
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8008 = { # c_asante_manso
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8009 = { # c_kumasi
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8010 = { # c_bekwai
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8011 = { # c_manso_nkwanta
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8012 = { # c_adaboye
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8013 = { # c_adanse_manso
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8014 = { # c_bukuruwa
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8015 = { # c_shai
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8016 = { # c_accra
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8017 = { # c_mankessim
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8018 = { # c_elmina
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8019 = { # c_shama
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8020 = { # c_beyin
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8021 = { # c_wassa
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8022 = { # c_tarkwa
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8023 = { # c_assin
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8024 = { # c_sanwi
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8025 = { # c_aowin
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8026 = { # c_sehwi
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8027 = { # c_ndenye
+	culture = akan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8028 = { # c_middle_tano
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8029 = { # c_diabe
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8030 = { # c_akpafu
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8031 = { # c_wusuta
+	culture = guan
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8032 = { # c_amezdofe
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8033 = { # c_notse
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8034 = { # c_todo
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8035 = { # c_lome
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8036 = { # c_keta
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8037 = { # c_nanumba
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8038 = { # c_kete-karachi
+	culture = guan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8039 = { # c_atakpame
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8040 = { # c_ardra
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8041 = { # c_whyidah
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8042 = { # c_sokode
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8043 = { # c_kotokol
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8044 = { # c_upper_mono
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8045 = { # c_kpessi
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8046 = { # c_savalu
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8047 = { # c_weme
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8048 = { # c_shabe
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8049 = { # c_save
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8050 = { # c_ketu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8051 = { # c_ifonyin
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8052 = { # c_badagry
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8053 = { # c_ilaro
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8054 = { # c_ibarapa
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8055 = { # c_igana
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8056 = { # c_iseyin
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8057 = { # c_igbodo-saki
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8058 = { # c_otefan
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8059 = { # c_ede
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8060 = { # c_oyo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8061 = { # c_ijaye
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8062 = { # c_ibadan
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8063 = { # c_abeokuta
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8064 = { # c_onim
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8065 = { # c_ikorodu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8066 = { # c_ijebu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8067 = { # c_oshun
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8068 = { # c_ile-ife
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8069 = { # c_ijesha
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8070 = { # c_ilaje
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8071 = { # c_arogbo
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8072 = { # c_benin-city
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8073 = { # c_edo
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8074 = { # c_owo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8075 = { # c_ile_oluji
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8076 = { # c_osse
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8077 = { # c_makeke
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8078 = { # c_kakanda
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8079 = { # c_ikare
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8080 = { # c_ekiti
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8081 = { # c_ajase_ipo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8082 = { # c_idofian
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8083 = { # c_giragi
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8084 = { # c_yagba
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8085 = { # c_kyadya
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+8086 = { # c_ukwuani
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8087 = { # c_brass
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8088 = { # c_agbon
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8100 = { # c_lower_guara
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8101 = { # c_koton_karifi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+8102 = { # c_opanda
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8103 = { # c_guwari
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+8104 = { # c_moda
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8105 = { # c_kurgwi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+8106 = { # c_gbagye
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+8107 = { # c_igala
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8108 = { # c_ibah
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8109 = { # c_uburu_real
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8110 = { # c_igbo-ukwu
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8111 = { # c_onitsha
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8112 = { # c_enugu
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8113 = { # c_east_igala
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8114 = { # c_south_igbo
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8115 = { # c_okrika
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8116 = { # c_ijaw
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8117 = { # c_calabar
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8118 = { # c_chukwu
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8119 = { # c_abakaliki
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8120 = { # c_otukpo_real
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8121 = { # c_idoma
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+8122 = { # c_ikom
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+8123 = { # c_bohi
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8124 = { # c_zanzan
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8125 = { # c_nassian
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8126 = { # c_kulango
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8127 = { # c_kong
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8128 = { # c_dabakala
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8129 = { # c_gyimini
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8130 = { # c_senufo
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8131 = { # c_bouake
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8132 = { # c_middle_nzi
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8133 = { # c_satama-sokoro
+	culture = akan
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8134 = { # c_eastern_nzi
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8135 = { # c_east_attie
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8136 = { # c_north_attie
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8137 = { # c_attie
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8138 = { # c_west_attie
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8139 = { # c_boron
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8140 = { # c_boron-north
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8141 = { # c_bandama
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8142 = { # c_kweni-east
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8143 = { # c_bou
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8144 = { # c_dabou
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8145 = { # c_tiagba
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8146 = { # c_kweni
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8147 = { # c_worodugu
+	culture = bobo
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8148 = { # c_seguela
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8149 = { # c_koro
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8150 = { # c_barala
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8151 = { # c_mau
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8152 = { # c_bafinko
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8153 = { # c_tura
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8154 = { # c_touba
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8155 = { # c_worodugu_east
+	culture = bobo
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8156 = { # c_karagawa
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8157 = { # c_beyta
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8158 = { # c_musadugu
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8159 = { # c_macenta
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8160 = { # c_toma_toro
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8161 = { # c_buzye
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8162 = { # c_guerze
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8163 = { # c_falanko
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8164 = { # c_kisi
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8165 = { # c_mara_kisi
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8166 = { # c_lele
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8167 = { # c_da
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8168 = { # c_man
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8169 = { # c_seradu
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8170 = { # c_mafindi-kabaya
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8171 = { # c_firiya
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8172 = { # c_musala
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8173 = { # c_solimana
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8174 = { # c_limba
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8175 = { # c_kuranka
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8176 = { # c_kuniki
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8177 = { # c_kokunya
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8178 = { # c_tamiso
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8179 = { # c_tonko
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8180 = { # c_kamabai-sanda
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8181 = { # c_bombali
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8182 = { # c_upper_bafing
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8183 = { # c_timbo
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8184 = { # c_labe
+	culture = malinke
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8185 = { # c_kula
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8186 = { # c_timbi_tunni
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8187 = { # c_bilima
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8188 = { # c_gomba
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8189 = { # c_benna
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8190 = { # c_kaneya
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8191 = { # c_konkure
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8192 = { # c_kompela
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8193 = { # c_bambaya
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8194 = { # c_waasu
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8195 = { # c_geme
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8196 = { # c_kaade
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8197 = { # c_busura
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8198 = { # c_ndama
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8199 = { # c_tombo
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8200 = { # c_boulom
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8201 = { # c_kuramora
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8202 = { # c_zilm
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8203 = { # c_kokasu
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8204 = { # c_kono
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8205 = { # c_bolm
+	culture = mel
+	rite = west_african_pagan
+	holding = tribal_holding
+}
+8206 = { # c_bandama-west
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8207 = { # c_boubo
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8208 = { # c_gagnoa
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8209 = { # c_davo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8210 = { # c_upper_lobo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8211 = { # c_lower_lobo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8212 = { # c_kondo
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8213 = { # c_folgue_karu
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8214 = { # c_kpelle
+	culture = mel
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+8215 = { # c_gbanshay
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8216 = { # c_gebba
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8217 = { # c_bassa
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8218 = { # c_nuon
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8219 = { # c_manon
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8220 = { # c_krawi
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8221 = { # c_grebo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8222 = { # c_wenyon
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8223 = { # c_putu
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8224 = { # c_tabu
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8225 = { # c_lower_grebo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8226 = { # c_west_kru
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8227 = { # c_sassandra
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8228 = { # c_nzo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8229 = { # c_east_kru
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8230 = { # c_neyo
+	culture = kru
+	rite = akom_pagan
+	holding = unsettled_holding
+}
+8231 = { # c_dibri
+	culture = kru
+	rite = akom_pagan
+	holding = tribal_holding
+}
+8232 = { # c_bundu
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+8233 = { # c_tenda
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8234 = { # c_niokolo
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8235 = { # c_damantan
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8236 = { # c_woora_saabe
+	culture = malinke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8237 = { # c_bajar
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8238 = { # c_kensala
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8239 = { # c_kantor
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8240 = { # c_naani
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8241 = { # c_mboune
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8242 = { # c_wuli
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8243 = { # c_badibu
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8244 = { # c_saalum
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8245 = { # c_niumi
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8246 = { # c_sine
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8247 = { # c_kahone
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8248 = { # c_namandirou
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8249 = { # c_danki
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8250 = { # c_linguere
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8251 = { # c_tyeng
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8252 = { # c_laa_baol
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8253 = { # c_diakhao
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8254 = { # c_yoff
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8255 = { # c_mbul
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8256 = { # c_pakala
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8257 = { # c_ouarak
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8258 = { # c_mboynane
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8259 = { # c_kombo
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8260 = { # c_fogny
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8261 = { # c_bainuk
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8262 = { # c_kiang
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8263 = { # c_niamina_jara
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8264 = { # c_toumana
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8265 = { # c_gabou
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8266 = { # c_pakao
+	culture = wolof
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8267 = { # c_pakane
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8268 = { # c_birasu
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8269 = { # c_achum
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8270 = { # c_mansoa
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8271 = { # c_bijagos
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8272 = { # c_pepel
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8273 = { # c_bake
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8274 = { # c_guinala
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8275 = { # c_nalu
+	culture = mel
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8276 = { # c_jagara
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+8277 = { # c_kasa
+	culture = mel
+	religion = west_african_roog_pagan
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+8278 = { # c_massawa
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+8279 = { # c_adulis
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+8280 = { # c_dahlak_kebir
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = castle_holding
+}
+8281 = { # c_gimhile
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8282 = { # c_hamasen
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8283 = { # c_seraye
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8284 = { # c_qohaito
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = city_holding
+}
+8285 = { # c_shimazana
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = church_holding
+}
+8286 = { # c_buri
+	culture = afar
+	rite = shafii
+	rite = hanafi
+	holding = tribal_holding
+}
+8287 = { # c_bur
+	culture = afar
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8288 = { # c_adigrat
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = city_holding
+}
+8289 = { # c_aksum
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8290 = { # c_south_seraye
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = city_holding
+}
+8291 = { # c_tigre
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = church_holding
+}
+8292 = { # c_waldabba
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = castle_holding
+}
+8293 = { # c_joha
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8294 = { # c_wiqro
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8295 = { # c_wag
+	culture = ethiopian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8296 = { # c_qiha
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = church_holding
+}
+8297 = { # c_tekeze
+	culture = ethiopian
+	rite = coptic_rite
+	holding = city_holding
+}
+8298 = { # c_lalibela
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = church_holding
+}
+8299 = { # c_adafa
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = unsettled_holding
+}
+8300 = { # c_doba
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = unsettled_holding
+}
+8301 = { # c_weldiya
+	culture = ethiopian
+	rite = ethiopian_rite
+	holding = city_holding
+}
+8302 = { # c_metemma
+	culture = ethiopian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8303 = { # c_kosoge
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding
+}
+8304 = { # c_semien
+	culture = ethiopian
+	rite = haymanot
+	holding = city_holding
+}
+8305 = { # c_falasha
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8306 = { # c_belasa
+	culture = ethiopian
+	rite = haymanot
+	holding = city_holding
+}
+8307 = { # c_dembiya
+	culture = ethiopian
+	rite = haymanot
+	holding = city_holding
+}
+8308 = { # c_angot
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8309 = { # c_begemdir
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8310 = { # c_sana
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = church_holding
+}
+8311 = { # c_gouzara
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8312 = { # c_gondar
+	culture = ethiopian
+	rite = haymanot
+	holding = castle_holding
+}
+8313 = { # c_galila
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8314 = { # c_upper_dinder
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8315 = { # c_dinder
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8316 = { # c_bad
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8317 = { # c_kibran
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8318 = { # c_bashila
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = city_holding
+}
+8319 = { # c_gishe
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = church_holding
+}
+8320 = { # c_bahir_giyorgis
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8321 = { # c_gojjam
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = tribal_holding
+}
+8322 = { # c_warq
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8323 = { # c_dima
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8324 = { # c_amhara
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8325 = { # c_wasal
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8326 = { # c_hayq
+	culture = afar
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8327 = { # c_gidim
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8328 = { # c_wagda
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = city_holding
+}
+8329 = { # c_walaqa
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = church_holding
+}
+8330 = { # c_saho
+	culture = afar
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8331 = { # c_edd-north
+	culture = afar
+	rite = shafii
+	holding = unsettled_holding
+}
+8332 = { # c_edd
+	culture = afar
+	rite = shafii
+	holding = tribal_holding
+}
+8333 = { # c_ragali
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8334 = { # c_amarta
+	culture = afar
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8335 = { # c_afera
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8336 = { # c_dabahu
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8337 = { # c_south_danakil
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8338 = { # c_north_afar
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8339 = { # c_afar
+	culture = afar
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8340 = { # c_rahayta
+	culture = afar
+	rite = shafii
+	holding = unsettled_holding
+}
+8341 = { # c_awbuk
+	culture = afar
+	rite = shafii
+	holding = unsettled_holding
+}
+8342 = { # c_tadjoura
+	culture = afar
+	rite = shafii
+	holding = tribal_holding
+}
+8343 = { # c_mora-awssa
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8344 = { # c_awssa
+	culture = afar
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8345 = { # c_awash
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8346 = { # c_middle_awash
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8347 = { # c_ifat
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = castle_holding
+}
+8348 = { # c_warjih
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8349 = { # c_silalish
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8350 = { # c_warab
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8351 = { # c_sarmat
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8352 = { # c_katata
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8353 = { # c_debre_libanos
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8354 = { # c_karayu
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8355 = { # c_sharka
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8356 = { # c_hadya
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8357 = { # c_munesa
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8358 = { # c_welamo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8359 = { # c_abaya
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8360 = { # c_gamo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8361 = { # c_gojeb
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8362 = { # c_innarya
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8363 = { # c_gurage
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8364 = { # c_waj
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = castle_holding
+}
+8365 = { # c_bizamo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8366 = { # c_gafat
+	culture = ethiopian
+	rite = haymanot
+	holding = tribal_holding
+}
+8367 = { # c_mugar
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8368 = { # c_awasa
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8369 = { # c_jibat
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8370 = { # c_damot-west
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8371 = { # c_agaw_meder
+	culture = ethiopian
+	rite = haymanot
+	holding = tribal_holding
+}
+8372 = { # c_west_gojjam
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+8373 = { # c_janjero
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8374 = { # c_ganz
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8375 = { # c_abbay-agaw
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8376 = { # c_berta
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8377 = { # c_didesa
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8378 = { # c_fatagar
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = castle_holding
+}
+8379 = { # c_burji
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8380 = { # c_borama
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8381 = { # c_jam-jam
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8382 = { # c_bali-west
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8383 = { # c_dumali
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8384 = { # c_boke
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8385 = { # c_geberge
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8386 = { # c_indegabtan
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8387 = { # c_gambo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8388 = { # c_bosha
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8389 = { # c_gibe_innarya
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8390 = { # c_omo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8391 = { # c_abbe
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8392 = { # c_sitti
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8393 = { # c_adal
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8394 = { # c_west_adal
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8395 = { # c_bate
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8396 = { # c_gendebelo
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8397 = { # c_gabal
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8398 = { # c_abasa
+	culture = somali
+	rite = shafii
+	holding = city_holding
+}
+8399 = { # c_ghoubet
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8400 = { # c_zaila
+	culture = somali
+	rite = shafii
+	holding = castle_holding
+}
+8401 = { # c_amud
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8402 = { # c_aw_barre
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8403 = { # c_gogesa
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8404 = { # c_berbera
+	culture = somali
+	rite = shafii
+	holding = tribal_holding
+}
+8405 = { # c_hargeisa
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8406 = { # c_dakkar
+	culture = somali
+	rite = shafii
+	holding = castle_holding
+}
+8407 = { # c_harar
+	culture = somali
+	rite = shafii
+	holding = castle_holding
+}
+8408 = { # c_hargaya
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding
+}
+8409 = { # c_gabal_south
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8410 = { # c_jebel_ahmar
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8411 = { # c_hargaya-west
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8412 = { # c_arusi-north
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8413 = { # c_arusi
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8414 = { # c_dawaro
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8415 = { # c_dawaro-west
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8416 = { # c_hargaya-south
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8417 = { # c_shabelle
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8418 = { # c_bali-east
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8419 = { # c_bali
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8420 = { # c_fafan
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8421 = { # c_gidaya
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8422 = { # c_gidaya-north
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8423 = { # c_gidaya-east
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8424 = { # c_makhir
+	culture = somali
+	rite = shafii
+	holding = tribal_holding
+}
+8425 = { # c_heis
+	culture = somali
+	rite = shafii
+	holding = tribal_holding
+}
+8426 = { # c_laas_qoray
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8427 = { # c_haylan
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8428 = { # c_qumbucul
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8429 = { # c_el-ayo
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8430 = { # c_qandala
+	culture = somali
+	rite = shafii
+	holding = tribal_holding
+}
+8431 = { # c_gardafuul
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8432 = { # c_beyla
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = tribal_holding
+}
+8433 = { # c_gomma
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8434 = { # c_welamo-west
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8435 = { # c_bonga
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8436 = { # c_kaffa
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8437 = { # c_wellega-south
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8438 = { # c_wellega-north
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8450 = { # c_yabelo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8451 = { # c_fudalhi
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8452 = { # c_west_sidamo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8453 = { # c_east_sidamo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8454 = { # c_lower_dawa
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8455 = { # c_luuq
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8456 = { # c_sidamo-south
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8457 = { # c_jubba-ajuraan
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8458 = { # c_baydhabo
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8459 = { # c_bardhere
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8460 = { # c_baraawe
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8461 = { # c_marka
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8462 = { # c_afgooye
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8463 = { # c_mogadishu
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = castle_holding
+}
+8464 = { # c_warsheikh
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8465 = { # c_el_dere
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8466 = { # c_hobyo
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8467 = { # c_beletweyne
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8468 = { # c_qalaafe
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8469 = { # c_hiraab
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8470 = { # c_mareeg
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8471 = { # c_el_buur
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8472 = { # c_dhusamareb
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8473 = { # c_jilib
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8474 = { # c_hudur
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8475 = { # c_jowhaar
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8476 = { # c_buur_heybe
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8477 = { # c_bug
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8478 = { # c_marehan-north
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8479 = { # c_marehan-south
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8480 = { # c_el_waak
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8481 = { # c_lag_dera
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8482 = { # c_lower_jubba
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8483 = { # c_dawa_south
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8484 = { # c_upper_kutulo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8485 = { # c_kutulo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8486 = { # c_lower_kutulo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8487 = { # c_lak_bor
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8488 = { # c_lagh_bogal
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8489 = { # c_marsabit
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8490 = { # c_gestro
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8491 = { # c_jubba-north
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8492 = { # c_ganale
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8493 = { # c_audo
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8494 = { # c_middle_shebelle
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8495 = { # c_reewin
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8496 = { # c_wajid
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8497 = { # c_shabelle-hiran
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8498 = { # c_mustahil
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8499 = { # c_gode
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8500 = { # c_fafan-south
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8501 = { # c_hanan
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8502 = { # c_sheikh
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8503 = { # c_togdheer
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+8504 = { # c_lower_togdheer
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8505 = { # c_upper_nugaal
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8506 = { # c_lower_nugaal
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8507 = { # c_dhuudo
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8508 = { # c_jaceyl_bid
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+8509 = { # c_barbacadle
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8510 = { # c_galkayo
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8511 = { # c_hobyo-north
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8512 = { # c_mudug-south
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8513 = { # c_mudug-north
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8514 = { # c_gumuz_north
+	culture = nubian
+	rite = coptic_rite
+	holding = tribal_holding
+}
+8515 = { # c_gumuz_west
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8516 = { # c_gumuz_south
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+8517 = { # c_dara-sharka
+	culture = welayta
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+8518 = { # c_lower_omo
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+8993 = { # c_zarmatarey
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8994 = { # c_zarmaganda
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+8995 = { # c_sargan
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8996 = { # c_sokoto-north
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+8997 = { # c_ader
+	culture = mossi
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+8998 = { # c_matankari
+	culture = mossi
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+12771 = { # c_kismayo
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12772 = { # c_hoosingo
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+12773 = { # c_pate_island
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12774 = { # c_kiunga
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12775 = { # c_kiangwe
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12776 = { # c_lamu
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12777 = { # c_ewaso_ngiro
+	culture = somali
+	rite = waaqism_pagan
+	holding = tribal_holding
+}
+12778 = { # c_kipini
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12779 = { # c_mto_tana
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12780 = { # c_girijama_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12781 = { # c_gede
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12782 = { # c_mto_athi
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12783 = { # c_mto_tsavo
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12784 = { # c_jibana_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12785 = { # c_saghasa
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12786 = { # c_digo_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12787 = { # c_kwa_mgogo
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12788 = { # c_tanga
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12789 = { # c_useguha_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12790 = { # c_pangani
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12791 = { # c_pemba_island_tumbe
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12792 = { # c_unguja_ukuu
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12793 = { # c_tumbatu
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12794 = { # c_kaole
+	culture = swahili
+	rite = ibadi
+	holding = castle_holding
+}
+12795 = { # c_takaungu_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12796 = { # c_mto_galana
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12797 = { # c_witu
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12798 = { # c_pemba_island_ras_mkumbuu
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+12802 = { # c_kilimanjaro
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12803 = { # c_usambara_swahili
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12804 = { # c_meru
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12805 = { # c_kirinyaga
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+12806 = { # c_kambu
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12807 = { # c_empusel
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12808 = { # c_garissa
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+12809 = { # c_taveta
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+21768 = { # c_ras_hafun
+	culture = somali
+	rite = shafii
+	holding = tribal_holding
+}
+21769 = { # c_pano
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21770 = { # c_alula
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21771 = { # c_iskushuban
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21772 = { # c_cadale
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21773 = { # c_harardhere
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21774 = { # c_hubat
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21775 = { # c_jijiga
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21776 = { # c_toon
+	culture = somali
+	rite = waaqism_pagan
+	holding = castle_holding
+}
+21777 = { # c_mandera
+	culture = somali
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21778 = { # c_avalites
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21779 = { # c_assab
+	culture = afar
+	rite = shafii
+	holding = unsettled_holding
+}
+21780 = { # c_malao
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21781 = { # c_mait
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21782 = { # c_mundus
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21783 = { # c_ruguda
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21784 = { # c_busaso
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21785 = { # c_mosylon
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21786 = { # c_murcanyo
+	culture = somali
+	rite = shafii
+	holding = unsettled_holding
+}
+21787 = { # c_damot
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21788 = { # c_asosa
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21789 = { # c_east_kaffa
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21790 = { # c_kambata
+	culture = welayta
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21791 = { # c_mendebo
+	culture = ethiopian
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21792 = { # c_adwa
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21793 = { # c_mereb
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21794 = { # c_asgede
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = unsettled_holding
+}
+21795 = { # c_debarwa
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21796 = { # c_matara
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21797 = { # c_intarta
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21798 = { # c_dahlak
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21799 = { # c_dehono
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21800 = { # c_lasta
+	culture = ethiopian
+	rite = coptic_rite
+	rite = ethiopian_rite
+	holding = castle_holding
+}
+21801 = { # c_sekota
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21802 = { # c_mille
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21803 = { # c_istifanos
+	culture = afar
+	rite = waaqism_pagan
+	holding = unsettled_holding
+}
+21804 = { # c_magdala
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21805 = { # c_kubar
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21806 = { # c_east_amhara
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21807 = { # c_bugna
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+21808 = { # c_kanfat
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21809 = { # c_wegera
+	culture = ethiopian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21810 = { # c_manqwarar
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21811 = { # c_dangila
+	culture = ethiopian
+	rite = haymanot
+	holding = unsettled_holding
+}
+21812 = { # c_showa
+	culture = ethiopian
+	rite = ethiopian_rite
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21813 = { # c_ketetiya
+	culture = somali
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21814 = { # c_anibah
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21815 = { # c_qabqabah
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21816 = { # c_qustul
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21817 = { # c_gebel_adda
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21818 = { # c_toshka
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21819 = { # c_semna
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21820 = { # c_akasha
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21821 = { # c_buhen
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21822 = { # c_dibirah
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21823 = { # c_dendur
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21824 = { # c_dakka
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21825 = { # c_bilaq
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21826 = { # c_dabod
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21827 = { # c_tafis
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21828 = { # c_abkur
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21829 = { # c_kawa
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21830 = { # c_argi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21831 = { # c_patinga
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21832 = { # c_dongola
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21833 = { # c_hannek
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21834 = { # c_dal
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21835 = { # c_sedeinga
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21836 = { # c_soleb
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21837 = { # c_nauri
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21838 = { # c_wahaba
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21839 = { # c_sesebi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21840 = { # c_napata
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21841 = { # c_sanam
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21842 = { # c_merowe
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21843 = { # c_bakhit
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21844 = { # c_deiga
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21845 = { # c_bayuda
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21846 = { # c_wad_ben_naqa
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21847 = { # c_aborepi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21848 = { # c_meroe
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21849 = { # c_mutmir
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21850 = { # c_zaydab
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21851 = { # c_hosh_el_kafir
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21852 = { # c_adarama
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21853 = { # c_nakhara
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21854 = { # c_umbukole
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21855 = { # c_sakole
+	culture = nubian
+	rite = coptic_rite
+	holding = castle_holding
+}
+21856 = { # c_dangeil
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21857 = { # c_naqa
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21858 = { # c_suegi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21859 = { # c_kuweib
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21860 = { # c_elar
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21861 = { # c_birti
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21862 = { # c_gurayf
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21863 = { # c_mikeisir
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21864 = { # c_gandeisi
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21865 = { # c_hartum
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21866 = { # c_geteina
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21867 = { # c_qerri
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21868 = { # c_karkoj
+	culture = nubian
+	rite = coptic_rite
+	holding = unsettled_holding
+}
+21869 = { # c_jabal_ilbah
+	culture = beja
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21870 = { # c_shalatayn
+	culture = beja
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21871 = { # c_maadin_al_tibr
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21872 = { # c_gabet_al_maadin
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21873 = { # c_eigat
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21874 = { # c_gebeit
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21875 = { # c_tabot
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21876 = { # c_rawai
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21877 = { # c_salum
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21878 = { # c_arbat
+	culture = bedouin
+	rite = shafii
+	rite = hanafi
+	holding = unsettled_holding
+}
+21879 = { # c_nakfa
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21880 = { # c_afabet
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21881 = { # c_musmar
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21882 = { # c_sanhit
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21883 = { # c_to_lus
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21884 = { # c_hadendowa
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21885 = { # c_barentu
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+21886 = { # c_taflien
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+21887 = { # c_goz_regeb
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21888 = { # c_butana
+	culture = beja
+	rite = kushitism_pagan
+	holding = tribal_holding
+}
+21889 = { # c_baaluk
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21890 = { # c_south_butana
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21891 = { # c_golluj
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+21892 = { # c_metekel
+	culture = beja
+	rite = kushitism_pagan
+	holding = unsettled_holding
+}
+26076 = { # c_ghana
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26077 = { # c_shoma
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26078 = { # c_kaarta
+	culture = soninke
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26079 = { # c_keita
+	culture = malinke
+	rite = west_african_pagan
+	holding = unsettled_holding
+}
+26080 = { # c_naghira
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26081 = { # c_rosso
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+26082 = { # c_trarza
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26083 = { # c_waram
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+26084 = { # c_mbane
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26085 = { # c_mederdra
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26086 = { # c_nteret
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26087 = { # c_guede
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26088 = { # c_ndioum
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26089 = { # c_aleg
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+26090 = { # c_brakna
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26091 = { # c_bogue
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26092 = { # c_diander
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26093 = { # c_ndiambour
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26094 = { # c_nder
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+26095 = { # c_gandiol
+	culture = pulaar
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26096 = { # c_lambaye
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = tribal_holding
+}
+26097 = { # c_baol
+	culture = wolof
+	rite = west_african_roog_pagan
+	holding = unsettled_holding
+}
+26104 = { # c_sankore
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26105 = { # c_toya_mali
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26106 = { # c_bamba
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26107 = { # c_koima
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+26108 = { # c_tessit
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26109 = { # c_kukiya
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = tribal_holding
+}
+26110 = { # c_kalle
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26111 = { # c_tillaberi
+	culture = gaw
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26112 = { # c_kaga
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26113 = { # c_yatakala
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26114 = { # c_dargol
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26115 = { # c_beri
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26116 = { # c_duguwa
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26117 = { # c_ririkmi
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26118 = { # c_siki
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26119 = { # c_kasuda
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26120 = { # c_jimi
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26121 = { # c_ago
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26122 = { # c_yitukurma
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26123 = { # c_kawal
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26124 = { # c_ikima
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26125 = { # c_bari_kanem
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26126 = { # c_kiyayaka
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26127 = { # c_kulu
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26128 = { # c_bornu
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26129 = { # c_garingada
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26130 = { # c_dagambi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26131 = { # c_diakam
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26132 = { # c_lada
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26133 = { # c_kadzell
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26134 = { # c_damasak
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26135 = { # c_mongonu
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26136 = { # c_musune
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26137 = { # c_marte
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26138 = { # c_yamia
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26139 = { # c_birni_ngafata
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26140 = { # c_mangari
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26141 = { # c_ruwaya
+	culture = kanuri
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26142 = { # c_kagha
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26143 = { # c_kogu
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26144 = { # c_burmi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26145 = { # c_anumma
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26146 = { # c_damaturu
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26147 = { # c_kerri_kerri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26148 = { # c_jiri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26149 = { # c_pindiga
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26150 = { # c_tera_gombe
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26151 = { # c_bolewa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26152 = { # c_waja
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26153 = { # c_azare
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26154 = { # c_bedde
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26155 = { # c_potiskum
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26156 = { # c_jahun
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26157 = { # c_baguirmi
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26158 = { # c_amsaka
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26159 = { # c_kirawa
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26160 = { # c_kawuri
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26161 = { # c_ndufu
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26162 = { # c_afade
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26163 = { # c_mser
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26164 = { # c_lagwan
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26165 = { # c_sao
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26166 = { # c_giziga
+	culture = sao
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26167 = { # c_kiru
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26168 = { # c_bichu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26169 = { # c_kazaure
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26170 = { # c_hadejia
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26171 = { # c_matsena
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26172 = { # c_tessawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26173 = { # c_tsohon_birni
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26174 = { # c_magaria
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26175 = { # c_goure
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26176 = { # c_damagaram
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26177 = { # c_mirriah
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26178 = { # c_jigawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26179 = { # c_kura
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26180 = { # c_kanwa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26181 = { # c_kornaka
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26182 = { # c_igawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26183 = { # c_doro
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26184 = { # c_rubu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26185 = { # c_ruma_hausa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26186 = { # c_zazzau
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26187 = { # c_zurmi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26188 = { # c_yandoto
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26189 = { # c_fatika
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26190 = { # c_argungu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26191 = { # c_gwandu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26192 = { # c_gummi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26193 = { # c_sabon_birmi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26194 = { # c_rabah
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26195 = { # c_anka
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26196 = { # c_wasagu
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26197 = { # c_kwiambana
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26198 = { # c_kiawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26199 = { # c_kontokoro
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26200 = { # c_koko
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26201 = { # c_donko
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26202 = { # c_gobir
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26203 = { # c_konni
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26204 = { # c_kouki
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26205 = { # c_kalo
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26206 = { # c_nguri
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26207 = { # c_wagna
+	culture = zaghawa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26208 = { # c_abomey
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26209 = { # c_oueme
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26210 = { # c_popo
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26211 = { # c_ekpe
+	culture = ewe
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26212 = { # c_osi
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26213 = { # c_kisi_oyo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26214 = { # c_ogbomoso
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26215 = { # c_iwo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26216 = { # c_apomu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26217 = { # c_efon
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26218 = { # c_ondo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26219 = { # c_akure
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26220 = { # c_ado_ewi
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26221 = { # c_ota
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26222 = { # c_ogere
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26223 = { # c_epe
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26224 = { # c_owu
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26225 = { # c_odigbo
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26226 = { # c_siluko
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26227 = { # c_sapele
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26228 = { # c_ughoton
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26229 = { # c_benin
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26230 = { # c_benin_marshes
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26231 = { # c_udo
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26232 = { # c_sapoba
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26233 = { # c_mahin
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26234 = { # c_ode_itseriki
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26235 = { # c_warri
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26236 = { # c_urhobo
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26237 = { # c_isoko
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26238 = { # c_ughelli
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26239 = { # c_uromi
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26240 = { # c_ebu
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26241 = { # c_igodomigodo
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26242 = { # c_auchi
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26243 = { # c_obiariku
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26244 = { # c_agbor
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26245 = { # c_aboh
+	culture = yoruba
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26246 = { # c_owerri
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26247 = { # c_ajalli
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26248 = { # c_nri
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26249 = { # c_awka
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26250 = { # c_aguleri
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26251 = { # c_nsukka
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26252 = { # c_afikpo
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26253 = { # c_otukpo
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26254 = { # c_adoka
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26255 = { # c_igumale
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26256 = { # c_akpa
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26257 = { # c_iga_igala
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26258 = { # c_dekina
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26259 = { # c_ankpa
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26260 = { # c_bonny
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26261 = { # c_aba_ukwu
+	culture = edo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26262 = { # c_nembe
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26263 = { # c_akassa
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26264 = { # c_ogbia
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26265 = { # c_ibibo
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26266 = { # c_ibom
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26267 = { # c_uburu
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26268 = { # c_ekoi
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26269 = { # c_ogoja
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26270 = { # c_obudu
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26271 = { # c_aro
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26272 = { # c_bende
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26273 = { # c_unwana
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26274 = { # c_oron
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = tribal_holding
+}
+26275 = { # c_uyo
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26276 = { # c_abak
+	culture = igbo
+	rite = west_african_orisha_pagan
+	holding = unsettled_holding
+}
+26277 = { # c_raba
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26278 = { # c_mariga
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26279 = { # c_akere
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26280 = { # c_zugurma
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26281 = { # c_kusheriki
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26282 = { # c_tegina
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26283 = { # c_minna
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26284 = { # c_bida
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26285 = { # c_agaie
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26286 = { # c_lapai
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26287 = { # c_umaisha
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26288 = { # c_nasarawa
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26289 = { # c_taruga
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26290 = { # c_abuja
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26291 = { # c_lokoja
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26292 = { # c_jalingo
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26293 = { # c_bakundi
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26294 = { # c_yola
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26295 = { # c_gassol
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26296 = { # c_yankari
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26297 = { # c_kaltungo
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26298 = { # c_kanam
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26299 = { # c_ibi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26300 = { # c_takum
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26301 = { # c_katsina_ala
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26302 = { # c_tvi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26303 = { # c_wase
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26304 = { # c_lafia
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26305 = { # c_akwanga
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26306 = { # c_tarok
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26307 = { # c_ajawa
+	culture = hausa
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26308 = { # c_ningi
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = tribal_holding
+}
+26309 = { # c_warji
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26310 = { # c_durum
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26311 = { # c_nok
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26312 = { # c_lere
+	culture = nupe
+	rite = west_african_bori_pagan
+	holding = unsettled_holding
+}
+26313 = { # c_dakingari
+	culture = sorko
+	rite = west_african_bidu_pagan
+	holding = unsettled_holding
+}
+26314 = { # c_zanzibar_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26315 = { # c_kizimkazi_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26316 = { # c_bagamoyo_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26317 = { # c_kunduchi_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26318 = { # c_saadani_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26319 = { # c_mkwaja
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26320 = { # c_muhembo_swahili
+	culture = swahili
+	rite = ibadi
+	holding = unsettled_holding
+}
+26321 = { # c_tongoni_swahili
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26322 = { # c_manza_swahili
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26323 = { # c_vumba_kuu
+	culture = east_bantu
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26324 = { # c_ungwana
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26325 = { # c_malindi
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = castle_holding
+}
+26326 = { # c_kilifi_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = tribal_holding
+}
+26327 = { # c_mtwapa
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26328 = { # c_rabai_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26329 = { # c_mvita_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}
+26330 = { # c_mombasa
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = castle_holding
+}
+26331 = { # c_kilindini_swahili
+	culture = swahili
+	rite = ngaiism_pagan
+	holding = unsettled_holding
+}

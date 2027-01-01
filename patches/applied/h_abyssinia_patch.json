@@ -1,0 +1,549 @@
+{
+  "target_file": "africa/h_abyssinia.json",
+  "summary": "Bottom-up 867 CE audit of h_abyssinia: resolved all 10 discontiguous counties (Nubian Nile bank splits and Blue Nile Fazughli split) and both discontiguous duchies (k_qataa via d_gash, k_upper_alodia via Blue Nile bank realignment), split oversized d_damot (into d_damot and d_bizamo) and d_shamir (into d_shamir and d_elkab), resolved the duplicate Mosylon sibling name in d_busaso, removed anachronistic non-Christian church_holdings in Harla and post-867 monastic city_holding at Debre Libanos, and replaced post-867/early-modern/modern toponyms with pre-867 settlements, landforms, and hydronyms.",
+  "create_titles": {
+    "d_serra": {
+      "tier": "d",
+      "parent": "k_nobatia",
+      "capital": "c_serra",
+      "english_name": "Serra",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_serra",
+          "b_qustul",
+          "b_toshka"
+        ],
+        "historical_entity": "Serra East (Ashkeit) Nobatian east-bank district",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "Welsby, The Medieval Kingdoms of Nubia (2002)",
+          "h_abyssinia_spatial.json"
+        ],
+        "notes": "Split from discontiguous d_faras to separate the contiguous east-bank Nubian Nile corridor (Serra, Qustul, Toshka) from west-bank Pakhoras."
+      }
+    },
+    "d_elkab": {
+      "tier": "d",
+      "parent": "k_shamir",
+      "capital": "c_elkab",
+      "english_name": "Al-Kab",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_elkab",
+          "b_kuweib",
+          "b_redab",
+          "b_suegi"
+        ],
+        "historical_entity": "Al-Kab Fourth Cataract right-bank district",
+        "historical_type": "fortress_seat",
+        "continuity_parent": null,
+        "sources": [
+          "Welsby, The Medieval Kingdoms of Nubia (2002)",
+          "h_abyssinia_spatial.json"
+        ],
+        "notes": "Split from oversized, discontiguous d_shamir to form a contiguous right-bank Fourth Cataract county anchored on the medieval Makurian fortress of Al-Kab."
+      }
+    },
+    "d_hosh_el_kafir": {
+      "tier": "d",
+      "parent": "k_abwab",
+      "capital": "c_hosh_el_kafir",
+      "english_name": "Al-Hobagi",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_hosh_el_kafir",
+          "b_zaydab",
+          "b_keli",
+          "b_wad_hamid"
+        ],
+        "historical_entity": "Al-Hobagi / Hosh el-Kafir west-bank Nile district",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "Lenoble, El-Hobagi archaeological surveys",
+          "h_abyssinia_spatial.json"
+        ],
+        "notes": "Created from the disconnected west-bank components of d_abwab and d_meroe2 to make both east-bank counties and the west-bank Al-Hobagi corridor 100% contiguous."
+      }
+    },
+    "d_bizamo": {
+      "tier": "d",
+      "parent": "k_innarya",
+      "capital": "c_bizamo",
+      "english_name": "Bizamo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_bizamo",
+          "b_bosha",
+          "b_damot-west"
+        ],
+        "historical_entity": "Bizamo Gonga-Omotic highland territory",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Taddesse Tamrat, Church and State in Ethiopia (1972)",
+          "h_abyssinia_spatial.json"
+        ],
+        "notes": "Split from oversized 7-barony d_damot to represent the distinct pre-Oromo Bizamo territory along the southern Abbay-Didessa watershed."
+      }
+    }
+  },
+  "reparent": {
+    "c_serra": "d_serra",
+    "c_qustul": "d_serra",
+    "c_toshka": "d_serra",
+    "c_dibirah": "d_faras",
+    "c_sedeinga": "d_delgo",
+    "c_sesebi": "d_sai",
+    "c_kassi-markol": "d_sai",
+    "c_diffar": "d_dongola",
+    "c_bakhit": "d_dongola",
+    "c_kawa": "d_makuria",
+    "c_debba": "d_makuria",
+    "c_dongola": "d_makuria",
+    "c_argi": "d_makuria",
+    "c_tankasi": "d_meroe",
+    "c_elkab": "d_elkab",
+    "c_kuweib": "d_elkab",
+    "c_redab": "d_elkab",
+    "c_suegi": "d_elkab",
+    "c_hosh_el_kafir": "d_hosh_el_kafir",
+    "c_zaydab": "d_hosh_el_kafir",
+    "c_keli": "d_hosh_el_kafir",
+    "c_wad_hamid": "d_hosh_el_kafir",
+    "c_karkoj": "d_eleila",
+    "c_al-rusayrisi": "d_eleila",
+    "c_fazughli_east": "d_agaw_meder",
+    "c_singa": "d_fazughli",
+    "d_gash": "k_qataa",
+    "c_bizamo": "d_bizamo",
+    "c_bosha": "d_bizamo",
+    "c_damot-west": "d_bizamo"
+  },
+  "set_capital": {},
+  "update_titles": {
+    "c_elkab": {
+      "english_name": "Al-Kab",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Al-Kab (Kasse el-Kab) Makurian Fourth Cataract fortress",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital of new right-bank Fourth Cataract county d_elkab."
+      }
+    },
+    "c_hosh_el_kafir": {
+      "english_name": "Al-Hobagi",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Al-Hobagi (Hosh el-Kafir) fortified enclosure",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital of new west-bank county d_hosh_el_kafir; uses pre-modern archaeological/regional name Al-Hobagi."
+      }
+    },
+    "c_bizamo": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Bizamo Gonga-Omotic chiefdom",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to settled tribal_holding capital of new county d_bizamo split from oversized d_damot."
+      }
+    },
+    "d_qasr_ibrim": {
+      "english_name": "Primis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Primis (Ibrim) Nobatian fortress district",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned county english_name with 867 capital Primis (c_qasr_ibrim)."
+      }
+    },
+    "d_faras": {
+      "english_name": "Pakhoras",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pakhoras (Faras) Nobatian eparchal seat",
+        "historical_type": "city",
+        "notes": "Aligned county english_name with 867 capital Pakhoras (c_faras); restricted to contiguous west bank."
+      }
+    },
+    "d_kalabsha": {
+      "english_name": "Talmis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Talmis (Kalabsha) northern Nobatian district",
+        "historical_type": "county",
+        "notes": "Aligned county english_name with 867 capital Talmis (c_kalabsha)."
+      }
+    },
+    "d_abu_hammad": {
+      "english_name": "Muqrat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Muqrat (Mograt Island) Nile bend district",
+        "historical_type": "topographic",
+        "notes": "Aligned county english_name with 867 capital Muqrat (c_abu_hammad)."
+      }
+    },
+    "d_sennar": {
+      "english_name": "Upper Alwa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Alwa Blue Nile plain",
+        "historical_type": "county",
+        "notes": "Replaced post-867 Funj capital name Sennar (founded 1504) with Upper Alwa to match 867 capital c_sennar (Alwa)."
+      }
+    },
+    "d_lasta": {
+      "english_name": "Roha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Roha highland district (pre-Zagwe Bugna)",
+        "historical_type": "county",
+        "notes": "Aligned county english_name with 867 capital Roha (c_lasta); Lasta/Zagwe dynasty is post-867."
+      }
+    },
+    "d_ifat": {
+      "english_name": "Argobba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Argobba eastern Showa escarpment",
+        "historical_type": "continuity_subdivision",
+        "notes": "Aligned county english_name with 867 capital Argobba (c_ifat); Ifat Sultanate is post-867 (1285)."
+      }
+    },
+    "d_arusi": {
+      "english_name": "Webi Highlands",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Webi Shebelle highland pastoral zone",
+        "historical_type": "topographic",
+        "notes": "Aligned county english_name with 867 capital Webi Highlands (c_arusi); Arusi/Arsi Oromo is post-867 (16th c.)."
+      }
+    },
+    "d_dakkar": {
+      "english_name": "Harla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Harla highland territory",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county english_name with 867 capital Harla (c_dakkar); Dakkar was a 15th-c. Adal seat."
+      }
+    },
+    "d_hargeisa": {
+      "english_name": "Toon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toon inland Somali plateau",
+        "historical_type": "dirah",
+        "notes": "Aligned county english_name with 867 capital Toon (c_toon); Hargeisa was founded in the 19th c."
+      }
+    },
+    "d_busaso": {
+      "english_name": "Mosylon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mosylon (Periplus northern Somali coastal emporium)",
+        "historical_type": "qabila",
+        "notes": "Replaced post-867 Bosaso (14th c.) with classical/pre-867 Mosylon."
+      }
+    },
+    "d_kassala": {
+      "english_name": "Taka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taka (Jebel Taka / Gash delta Beja territory)",
+        "historical_type": "dirah",
+        "notes": "Replaced modern Kassala (founded 1840) with historical Beja regional name Taka."
+      }
+    },
+    "c_mosylon": {
+      "english_name": "Al-Madow",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Madow (Cal Madow) coastal mountain range",
+        "historical_type": "topographic",
+        "notes": "Resolved duplicate sibling english_name 'Mosylon' inside d_busaso (retained on c_busaso) using the local Al-Madow escarpment landform."
+      }
+    },
+    "c_qandala": {
+      "english_name": "Elephas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cape Elephas (Ras Filuk) Periplus promontory",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 attestation Qandala (c. 1100) with pre-867 Periplus promontory name Elephas."
+      }
+    },
+    "c_aw_barre": {
+      "english_name": "Marar Plateau",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Marar Plateau between Harar and Toon",
+        "historical_type": "topographic",
+        "notes": "Removed anachronistic church_holding in non-Christian Harla territory and replaced 13th-c. Sufi eponym Aw Barre with local landform Marar Plateau."
+      }
+    },
+    "c_jebel_ahmar": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ahmar Mountains highland ridge",
+        "historical_type": "topographic",
+        "notes": "Removed anachronistic church_holding in non-Christian Harla territory; set to unsettled_holding."
+      }
+    },
+    "c_debre_libanos": {
+      "english_name": "Jemma",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jemma River valley (northern Showa)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 monastery Debre Libanos (founded c. 1284 by Tekle Haymanot) with local hydronym Jemma and demoted from city_holding to unsettled_holding."
+      }
+    },
+    "c_adigrat": {
+      "english_name": "Agame",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Agame Aksumite highland district",
+        "historical_type": "settlement",
+        "notes": "Replaced 19th-c. town name Adigrat with pre-867 Aksumite district name Agame (attested in Monumentum Adulitanum)."
+      }
+    },
+    "c_weldiya": {
+      "english_name": "Alewuha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alewuha River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced late 18th-c. town name Weldiya (founded by Ras Ali I) with local hydronym Alewuha."
+      }
+    },
+    "c_magdala": {
+      "english_name": "Upper Bashilo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Bashilo River gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. fortress name Magdala with local hydronym Upper Bashilo."
+      }
+    },
+    "c_metemma": {
+      "english_name": "Guang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Guang (Upper Atbara) river valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-19th c. frontier market name Metemma with local hydronym Guang."
+      }
+    },
+    "c_falasha": {
+      "english_name": "Tselemt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tselemt northern Semien highland district",
+        "historical_type": "topographic",
+        "notes": "Replaced late-medieval exonym Falasha (15th c.) with historic Semien highland district Tselemt."
+      }
+    },
+    "c_bahir_giyorgis": {
+      "english_name": "Tana Outlet",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Tana Blue Nile outlet",
+        "historical_type": "hydronym",
+        "notes": "Replaced later Christian church toponym Bahir Giyorgis in 867 non-Christian Agaw Gojjam with landform Tana Outlet."
+      }
+    },
+    "c_dangila": {
+      "english_name": "Upper Beles",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Beles River headwaters",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern town name Dangila with local hydronym Upper Beles."
+      }
+    },
+    "c_istifanos": {
+      "english_name": "Borkena",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Borkena River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 monastic eponym Istifanos (Hayq Istifanos) with local hydronym Borkena."
+      }
+    },
+    "c_sheikh_dawud": {
+      "english_name": "Tumas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tumas (Tomas) Nobatian fortified river settlement",
+        "historical_type": "settlement",
+        "notes": "Replaced post-Islamic Arabic eponym Sheikh Dawud for the 6th-c. Nobatian fort with indigenous Nubian toponym Tumas."
+      }
+    },
+    "c_hartum": {
+      "english_name": "Nile Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Confluence of the White and Blue Niles",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Khartoum (founded 1821) with geographic landform Nile Confluence."
+      }
+    },
+    "c_arbaji": {
+      "english_name": "Gezira Plain",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Central Gezira alluvial plain",
+        "historical_type": "topographic",
+        "notes": "Replaced late-medieval settlement Arbaji (founded c. 1474) with topographic landform Gezira Plain."
+      }
+    },
+    "c_kosti": {
+      "english_name": "Aba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aba Island and White Nile river crossing",
+        "historical_type": "topographic",
+        "notes": "Replaced 20th-c. Greek merchant eponym Kosti with historic White Nile landform Aba."
+      }
+    },
+    "c_ed-damer": {
+      "english_name": "Atbara Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Confluence of the Nile and Atbara rivers",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Sufi foundation Ed-Damer (15th-17th c.) with hydronym Atbara Confluence."
+      }
+    },
+    "c_wad_hamid": {
+      "english_name": "Sabaloka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sabaloka Gorge (Sixth Cataract of the Nile)",
+        "historical_type": "topographic",
+        "notes": "Replaced post-16th c. Arabic patronymic Wad Hamid with ancient Sixth Cataract landform Sabaloka."
+      }
+    },
+    "c_wad_ben_naqa": {
+      "english_name": "Wadi Awatib",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi Awatib Meroitic-Alodian river outlet",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-16th c. Arabic patronymic Wad Ben Naqa with local hydronym Wadi Awatib."
+      }
+    },
+    "c_kassala": {
+      "english_name": "Taka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jebel Taka Beja regional seat",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Kassala (founded 1840) with historic Beja regional name Taka."
+      }
+    },
+    "c_hadendowa": {
+      "english_name": "Gash Delta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gash River inland delta",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Beja sub-tribe eponym Hadendowa with local hydronym Gash Delta."
+      }
+    },
+    "c_wad_abu_nahl": {
+      "english_name": "Upper Rahad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Rahad River corridor",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Arabic patronymic Wad Abu Nahl with local hydronym Upper Rahad."
+      }
+    },
+    "c_arusi-north": {
+      "english_name": "Upper Webi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Webi Shebelle river reach",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Oromo clan name Arusi-north with local hydronym Upper Webi."
+      }
+    },
+    "c_sheikh": {
+      "english_name": "Golis Pass",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Golis mountain pass",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 Sufi eponym Sheikh with topographic landform Golis Pass."
+      }
+    },
+    "c_adal": {
+      "english_name": "East Harla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Harla plateau",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-867 sultanate name Adal with 867 Harla directional territory East Harla."
+      }
+    },
+    "c_west_adal": {
+      "english_name": "Chercher",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chercher Mountains",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 West Adal with local mountain range landform Chercher."
+      }
+    },
+    "c_jijiga": {
+      "english_name": "Upper Fafan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Fafan River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced late 19th-c. town Jijiga with local hydronym Upper Fafan."
+      }
+    },
+    "c_hargeisa": {
+      "english_name": "Maroodi Jeex",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maroodi Jeex seasonal river valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. town Hargeisa with local hydronym Maroodi Jeex."
+      }
+    },
+    "c_awasa": {
+      "english_name": "Lake Awasa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Awasa Rift Valley basin",
+        "historical_type": "hydronym",
+        "notes": "Clarified 1959 city name Awasa as the pre-867 Rift Valley landform Lake Awasa."
+      }
+    },
+    "c_yabelo": {
+      "english_name": "Sagan Valley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sagan River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Borana town name Yabelo with local hydronym Sagan Valley."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

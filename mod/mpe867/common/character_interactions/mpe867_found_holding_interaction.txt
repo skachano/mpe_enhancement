@@ -1,0 +1,94 @@
+﻿# MPE 867: Found Holding Interaction (Converts unsettled_holding c_ to settled holding)
+
+mpe867_found_holding_interaction = {
+	category = interaction_category_uncategorized
+	interface_priority = 40
+	use_diplomatic_range = no
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = scope:recipient
+		scope:actor = {
+			any_held_title = {
+				tier = tier_county
+				exists = title_province
+				title_province = { has_holding_type = unsettled_holding }
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		scope:actor = {
+			is_at_war = no
+			gold >= 200
+		}
+	}
+
+	send_option = {
+		flag = found_castle
+		localization = mpe867_found_castle_opt
+		is_valid = { scope:actor = { gold >= 350 } }
+	}
+	send_option = {
+		flag = found_city
+		localization = mpe867_found_city_opt
+		is_valid = { scope:actor = { gold >= 250 } }
+	}
+	send_option = {
+		flag = found_church
+		localization = mpe867_found_church_opt
+		is_valid = { scope:actor = { gold >= 250 } }
+	}
+	send_option = {
+		flag = found_tribal
+		localization = mpe867_found_tribal_opt
+		is_shown = { scope:actor = { government_has_flag = government_is_tribal } }
+		is_valid = { scope:actor = { gold >= 150 } }
+	}
+
+	on_accept = {
+		scope:actor = {
+			random_held_title = {
+				limit = {
+					tier = tier_county
+					exists = title_province
+					title_province = { has_holding_type = unsettled_holding }
+				}
+				save_scope_as = target_barony_county
+			}
+			if = {
+				limit = { exists = scope:target_barony_county }
+				if = {
+					limit = { scope:found_castle = yes }
+					remove_short_term_gold = 350
+					scope:target_barony_county.title_province = { set_holding_type = castle_holding }
+				}
+				else_if = {
+					limit = { scope:found_city = yes }
+					remove_short_term_gold = 250
+					scope:target_barony_county.title_province = { set_holding_type = city_holding }
+				}
+				else_if = {
+					limit = { scope:found_church = yes }
+					remove_short_term_gold = 250
+					scope:target_barony_county.title_province = { set_holding_type = church_holding }
+				}
+				else_if = {
+					limit = { scope:found_tribal = yes }
+					remove_short_term_gold = 150
+					scope:target_barony_county.title_province = { set_holding_type = tribal_holding }
+				}
+			}
+		}
+	}
+
+	ai_targets = {
+		ai_recipients = self
+	}
+	ai_frequency = 60
+	ai_potential = {
+		is_at_war = no
+		gold >= 700
+	}
+	ai_will_do = { base = 25 }
+}

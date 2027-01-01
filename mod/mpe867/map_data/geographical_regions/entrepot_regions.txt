@@ -1,0 +1,22 @@
+﻿# MPE 867: Tier-Shifted Geographical Regions (from entrepot_regions.txt)
+
+entrepot_counties_region = {
+	duchies = {
+		d_JAV_mataram d_SUM_palembang d_aleppo d_baghdad d_byzantion d_cairo
+		d_chikuzen d_dali d_danzig d_dengzhou d_hangzhou d_herat
+		d_hormuz d_jenne d_jingzhao d_kanem d_khetaka d_kiev
+		d_lahur d_lhasa d_mandab d_novgorod d_palermo d_pegu
+		d_quanzhou d_quanzhou_2 d_regensburg d_reims d_samarkand d_samatata
+		d_sevilla d_shazhou d_sijilmasa d_sjaelland d_tabriz d_thang_long
+		d_tunis d_valencia d_venadu d_venezia d_vengipura d_vyadhapura
+	}
+}
+
+entrepot_provinces_region = {
+	provinces = {
+		63 496 547 828 1221 1362 1855 1981 2390 2517 2635 2830
+		2964 3375 4185 4215 4404 4537 4582 4737 4828 5137 5934 6042 6290 6485
+		6711 7803 8802 8841 8851 8957 9238 9476 9596 10430 10529 10809 10861 10869 11296
+		11343
+	}
+}

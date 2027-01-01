@@ -1,0 +1,8 @@
+﻿# MPE 867: Tier-Shifted Geographical Regions (from MNR_geographical_region.txt)
+
+sea_caspian_sea = {
+	provinces = {
+		1062 952 1064
+		13643 13644 13645 13646 13647 13648
+	}
+}

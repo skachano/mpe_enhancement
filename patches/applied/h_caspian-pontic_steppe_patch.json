@@ -1,0 +1,1011 @@
+{
+  "target_file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+  "summary": "Bottom-up 1 January 867 CE audit of h_caspian-pontic_steppe (Khazaria): fixed duplicate sibling barony names in d_astrakhan and d_atamansku and duplicate county names in k_aqtobe; split oversized d_samar into d_samar and Saltovo-Mayaki d_saltiv (capital c_verkhnii_saltiv) and split d_tmutarakan into d_tmutarakan and d_sindike; rebalanced d_samiran and d_anket; moved Khazar core k_khazaria from e_caucasus to e_caspian_steppe (updating e_caucasus capital to c_samander); demoted anachronistic holdings (c_olbia_ETEL, c_kumukh, c_saray, c_papagia, c_akhtuba); replaced post-867/Golden Horde/Cossack/Russian/Ottoman/Soviet toponyms across c_, d_, and k_ tiers with pre-867 settlements and hydronyms; and filed cross_file_requests for Byzantine-orbit d_theodoro and Shirvan-border d_maskut.",
+  "create_titles": {
+    "d_saltiv": {
+      "tier": "d",
+      "parent": "k_levedia",
+      "capital": "c_verkhnii_saltiv",
+      "english_name": "Saltiv",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_verkhnii_saltiv",
+          "c_chuguev",
+          "c_kharka",
+          "c_bohodukhiv"
+        ],
+        "historical_entity": "Upper Siverskyi Donets Saltovo-Mayaki Alanic-Khazar fortress district (8th-10th c.)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Pletneva, Saltovo-Mayaki Culture; archaeological corpus of Verkhnii Saltiv"
+        ],
+        "notes": "Split from oversized 7-barony d_samar to separate the fortified Saltovo-Mayaki Upper Donets watershed from the Samara-Oril steppe."
+      }
+    },
+    "d_sindike": {
+      "tier": "d",
+      "parent": "k_tmutarakan",
+      "capital": "c_anapa",
+      "english_name": "Sindike",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_anapa",
+          "c_khegayk"
+        ],
+        "historical_entity": "Sindike / Gorgippia coastal district",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Strabo, Geographica; Constantine Porphyrogenitus, De Administrando Imperio ch. 42"
+        ],
+        "notes": "Split from oversized 6-barony d_tmutarakan to separate the Taman Peninsula from the eastern Sindian coast."
+      }
+    }
+  },
+  "reparent": {
+    "c_verkhnii_saltiv": "d_saltiv",
+    "c_chuguev": "d_saltiv",
+    "c_kharka": "d_saltiv",
+    "c_bohodukhiv": "d_saltiv",
+    "c_anapa": "d_sindike",
+    "c_khegayk": "d_sindike",
+    "c_cabartei": "d_anket",
+    "c_cisterki": "d_anket",
+    "k_khazaria": "e_caspian_steppe"
+  },
+  "set_capital": {
+    "e_caucasus": "c_samander"
+  },
+  "update_titles": {
+    "d_cherkassy": {
+      "english_name": "Lower Ros",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ros-Dnieper steppe march",
+        "historical_type": "ulus",
+        "notes": "Renamed from Roden to avoid collision with c_roden in h_russia.json."
+      }
+    },
+    "c_cherkassy": {
+      "english_name": "Lower Ros",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ros River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Roden (duplicates c_roden in h_russia.json) with local pre-867 hydronym."
+      }
+    },
+    "c_zhabotin": {
+      "english_name": "Irdyn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Irdyn marsh and stream",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 village Zhabotin with ancient local hydronym."
+      }
+    },
+    "d_ladyzyn": {
+      "english_name": "Upper Boh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Southern Bug (Boh) corridor",
+        "historical_type": "ulus",
+        "notes": "Replaced post-867 town Ladyzyn with pre-867 river corridor name."
+      }
+    },
+    "c_ladyzyn": {
+      "english_name": "Sob",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sob River",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 town Ladyzyn with Southern Bug tributary hydronym."
+      }
+    },
+    "c_yampil": {
+      "english_name": "Rusava",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rusava River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Polish-Lithuanian town Yampil with local Dniester tributary."
+      }
+    },
+    "c_birzula": {
+      "english_name": "Tylihul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Tylihul River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. village Birzula with local steppe hydronym."
+      }
+    },
+    "c_liubashivka": {
+      "english_name": "Chychyklia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chychyklia River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Cossack village Liubashivka with local Southern Bug tributary."
+      }
+    },
+    "c_rybnitsa": {
+      "english_name": "Yahorlyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yahorlyk River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. town Rybnitsa with local Dniester tributary."
+      }
+    },
+    "d_uman": {
+      "english_name": "Yatran",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yatran steppe district",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with settled capital c_yary (Yatran), replacing post-867 Uman."
+      }
+    },
+    "c_uman": {
+      "english_name": "Umanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Umanka River",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 town Uman with local hydronym."
+      }
+    },
+    "c_zvenigorodka": {
+      "english_name": "Tikych",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hnylyi Tikych River",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Zvenigorodka with local hydronym."
+      }
+    },
+    "c_buky": {
+      "english_name": "Hirskyi Tikych",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hirskyi Tikych River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. town Buky with local hydronym."
+      }
+    },
+    "c_pervomaisk": {
+      "english_name": "Syniukha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Syniukha River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1919 Soviet name Pervomaisk with major Southern Bug tributary."
+      }
+    },
+    "d_chigirin": {
+      "english_name": "Lower Tiasmyn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tiasmyn-Dnieper corridor",
+        "historical_type": "ulus",
+        "notes": "Replaced 16th-c. Cossack town Chigirin with local hydronym."
+      }
+    },
+    "c_chigirin": {
+      "english_name": "Lower Tiasmyn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tiasmyn River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Cossack town Chigirin with local hydronym."
+      }
+    },
+    "c_kremenchuk": {
+      "english_name": "Psel Mouth",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Psel-Dnieper confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. town Kremenchuk with local river confluence."
+      }
+    },
+    "c_nikopol": {
+      "english_name": "Chortomlyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chortomlyk River and steppe",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1782 Russian Imperial name Nikopol with ancient Scythian/steppe hydronym."
+      }
+    },
+    "c_kodak": {
+      "english_name": "Nenasytec",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nenasytec (Neasit) Dnieper rapid",
+        "historical_type": "topographic",
+        "notes": "Replaced 1635 Polish fortress Kodak with Dnieper rapid attested in De Administrando Imperio ch. 9."
+      }
+    },
+    "d_odessa": {
+      "english_name": "Nikonion",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Dniester / Nikonion littoral",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with capital c_okachiv (Nikonion), replacing 15th-c. Ottoman/Tatar Kara-Kerman."
+      }
+    },
+    "c_odessa": {
+      "english_name": "Kuyalnyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kuyalnyk Liman",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Khadjibey with ancient coastal liman hydronym."
+      }
+    },
+    "d_ister": {
+      "english_name": "Middle Tyras",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Dniester (Tyras) steppe",
+        "historical_type": "ulus",
+        "notes": "Corrected misapplied Danube name (Ister) to Tyras (Dniester)."
+      }
+    },
+    "c_tiraspol": {
+      "english_name": "Middle Tyras",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tyras (Dniester) River",
+        "historical_type": "hydronym",
+        "notes": "Corrected misapplied Danube name (Ister) to Tyras (Dniester)."
+      }
+    },
+    "c_berezovka": {
+      "english_name": "Lower Tylihul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tylihul River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. village Berezovka with local hydronym."
+      }
+    },
+    "c_dubasari": {
+      "english_name": "Bik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bîc-Dniester confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. town Dubasari with local Dniester tributary."
+      }
+    },
+    "c_olbia_ETEL": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ruined ancient Olbia site on Bug Liman",
+        "historical_type": "unsettled_slot",
+        "notes": "Demoted anachronistic pagan-era church_holding in 867 Magyar Etelkoz; ancient Olbia was abandoned in the 4th c."
+      }
+    },
+    "c_kazanka": {
+      "english_name": "Vysun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vysun River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1800 Russian settlement Kazanka with local Inhulets tributary."
+      }
+    },
+    "c_voznessensk": {
+      "english_name": "Mertvovod",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mertvovod River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1795 Russian Imperial town Voznesensk with local Southern Bug tributary."
+      }
+    },
+    "c_kyzy_kermen": {
+      "english_name": "Inhulets Mouth",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Inhulets-Dnieper confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Ottoman/Tatar fortress Kyzy-Kermen with local hydronym."
+      }
+    },
+    "c_beryslav": {
+      "english_name": "Tavan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tavan Dnieper ford",
+        "historical_type": "topographic",
+        "notes": "Replaced 1784 Russian Imperial name Beryslav with medieval Dnieper crossing Tavan."
+      }
+    },
+    "c_karlivka": {
+      "english_name": "Orchyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Orchyk River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. estate Karlivka with local Oril tributary."
+      }
+    },
+    "c_verkhnii_saltiv": {
+      "english_name": "Saltiv",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Saltovo-Mayaki fortified Alanic-Khazar hillfort (8th-10th c.)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted major 867 Saltovo-Mayaki fortress to tribal_holding capital of new d_saltiv; trimmed modern Russian 'Verkhnii'."
+      }
+    },
+    "c_chuguev": {
+      "english_name": "Upper Donets",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Siverskyi Donets River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Russian fortress Chuguev with local hydronym."
+      }
+    },
+    "c_bohodukhiv": {
+      "english_name": "Merla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Merla River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Sloboda Ukraine town Bohodukhiv with local Vorskla tributary."
+      }
+    },
+    "c_kharka": {
+      "english_name": "Udy",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Udy River and Donetske hillfort valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Kharka with local Saltovo-era river hydronym."
+      }
+    },
+    "c_izyum": {
+      "english_name": "Oskil",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oskil-Donets confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th/17th-c. ford name Izyum with major Donets tributary."
+      }
+    },
+    "c_pokrovsk": {
+      "english_name": "Byk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Byk River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern name Pokrovsk with local Samara tributary."
+      }
+    },
+    "c_kutur-ogly": {
+      "english_name": "Molochna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Molochna River",
+        "historical_type": "hydronym",
+        "notes": "Replaced late Nogai/Tatar village name Kutur-Ogly with local steppe hydronym."
+      }
+    },
+    "c_donetsk": {
+      "english_name": "Upper Kalmius",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kalmius River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1961 Soviet name Donetsk with local steppe hydronym."
+      }
+    },
+    "c_kilburun": {
+      "english_name": "Hylaea",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hylaea (Kinburn wooded peninsula)",
+        "historical_type": "topographic",
+        "notes": "Replaced 15th-c. Ottoman name Kilburun with classical/early-medieval peninsula name."
+      }
+    },
+    "c_eski_tavan": {
+      "english_name": "Konka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Konka (Kinska) River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Ottoman/Tatar Eski-Tavan with local Dnieper tributary."
+      }
+    },
+    "c_aslan_kermen": {
+      "english_name": "Bilozerka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bilozerka Lake and stream",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Ottoman/Tatar fortress Aslan-Kermen with local hydronym."
+      }
+    },
+    "c_kakovka": {
+      "english_name": "Rohachyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rohachyk steppe valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1791 Russian Imperial town Kakhovka with local steppe hydronym."
+      }
+    },
+    "c_kamyshin": {
+      "english_name": "Ilovlya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ilovlya River portage",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1668 Russian fortress Kamyshin with historic Volga-Don portage river."
+      }
+    },
+    "c_ust-donvokhi": {
+      "english_name": "Lower Donets",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Siverskyi Donets confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian-prefixed Ust-Donvokhi with clean river hydronym."
+      }
+    },
+    "d_kazanskaya": {
+      "english_name": "Middle Don",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Don steppe corridor",
+        "historical_type": "ulus",
+        "notes": "Replaced 1647 Don Cossack stanitsa Kazanskaya with river reach name."
+      }
+    },
+    "c_kazanskaya": {
+      "english_name": "Middle Don",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Don River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1647 Don Cossack stanitsa Kazanskaya with river reach name."
+      }
+    },
+    "d_millerovo": {
+      "english_name": "Kalitva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kalitva steppe corridor",
+        "historical_type": "ulus",
+        "notes": "Replaced 1786 Millerovo / Cossack 'South Kazanskaya' with local Donets tributary."
+      }
+    },
+    "c_millerovo": {
+      "english_name": "Kalitva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kalitva River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Cossack 'South Kazanskaya' with local Donets tributary."
+      }
+    },
+    "c_podgornye": {
+      "english_name": "Derkul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Derkul River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Russian name Podgornye with local Donets tributary."
+      }
+    },
+    "c_veshki": {
+      "english_name": "Upper Chir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Chir River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1672 Don Cossack stanitsa Veshki with local Don tributary."
+      }
+    },
+    "c_frolovo": {
+      "english_name": "Archeda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Archeda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1859 Cossack khutor Frolovo with local Medveditsa tributary."
+      }
+    },
+    "d_taganrog": {
+      "english_name": "Mius",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mius Liman steppe",
+        "historical_type": "ulus",
+        "notes": "Replaced 1698 Petrine fortress Taganrog with local river/liman hydronym."
+      }
+    },
+    "c_taganrog": {
+      "english_name": "Mius",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mius River and Liman",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1698 Petrine fortress Taganrog with local river/liman hydronym."
+      }
+    },
+    "d_kuzeytorg": {
+      "english_name": "Kuzeytorg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kuzeytorg steppe",
+        "historical_type": "ulus",
+        "notes": "Fixed spelling typo 'Kuzeyrtorg' to match c_kuzeytorg."
+      }
+    },
+    "c_ivanovskoye": {
+      "english_name": "Krynka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Krynka River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Russian village Ivanovskoye with local Mius tributary."
+      }
+    },
+    "d_crimea": {
+      "english_name": "Indol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Tauric steppe (Indol basin)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 13th-c. Golden Horde name Crimea (Qirim) with pre-867 local river hydronym."
+      }
+    },
+    "c_kirim": {
+      "english_name": "Indol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Indol River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Golden Horde Kirim (Solkhat) with local river hydronym."
+      }
+    },
+    "c_aq_kaya": {
+      "english_name": "Upper Indol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Indol foothills",
+        "historical_type": "hydronym",
+        "notes": "Replaced Crimean Tatar Aq Qaya with local hydronym."
+      }
+    },
+    "d_theodoro": {
+      "english_name": "Doros",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Doros / Crimean Gothia",
+        "historical_type": "continuity_subdivision",
+        "notes": "Updated 867 name from later Mangup to Doros (Byzantine-Gothic capital of Crimean Gothia)."
+      }
+    },
+    "c_theodoro": {
+      "english_name": "Doros",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Doros (Dory) fortress",
+        "historical_type": "fortress_seat",
+        "notes": "Updated 867 name from later Mangup to attested Byzantine-Gothic fortress Doros."
+      }
+    },
+    "c_phoullai": {
+      "english_name": "Phoullai",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phoullai (attested 861 in Vita Constantini)",
+        "historical_type": "settlement",
+        "notes": "Replaced late Crimean Tatar Cufut Qale with attested 861 settlement name Phoullai."
+      }
+    },
+    "c_aqseyh_crimea": {
+      "english_name": "Karkinitis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karkinitis Bay coast",
+        "historical_type": "hydronym",
+        "notes": "Replaced Crimean Tatar village Aqseyh with ancient/early-medieval bay name."
+      }
+    },
+    "d_guzliev": {
+      "english_name": "Kerkinitis",
+      "cultural_names": {
+        "name_list_greek": "cn_kerkinitis"
+      },
+      "based_on": {
+        "historical_entity": "Kerkinitis coastal district",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 15th-c. Tatar/Ottoman Guzliev with pre-867 Kerkinitis; cleared stale Russian Kozlov cultural name."
+      }
+    },
+    "c_kerkinitis": {
+      "english_name": "Kerkinitis",
+      "cultural_names": {
+        "name_list_greek": "cn_kerkinitis"
+      },
+      "based_on": {
+        "historical_entity": "Kerkinitis",
+        "historical_type": "settlement",
+        "notes": "Replaced 15th-c. Tatar/Ottoman Guzliev with pre-867 Kerkinitis; cleared stale Russian Kozlov cultural name."
+      }
+    },
+    "c_qurman_crimea": {
+      "english_name": "Salhyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Salhyr River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Crimean Tatar Qurman with Crimea's primary river hydronym."
+      }
+    },
+    "c_aqmescit": {
+      "english_name": "Neapolis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Scythian Neapolis / Salhyr valley",
+        "historical_type": "settlement",
+        "notes": "Replaced 16th-c. Crimean Tatar Aqmescit ('White Mosque') with pre-867 settlement name."
+      }
+    },
+    "c_karasubazar": {
+      "english_name": "Upper Salhyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Salhyr basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Tatar market name Karasubazar with local river reach."
+      }
+    },
+    "c_dzhankoi": {
+      "english_name": "West Syvash",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Syvash littoral",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Crimean Tatar village Cankoy with local lagoon reach."
+      }
+    },
+    "c_seyitler": {
+      "english_name": "Lower Salhyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Salhyr basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced Crimean Tatar village Seyitler with local river reach."
+      }
+    },
+    "c_khazaran": {
+      "english_name": "Bakhtemir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bakhtemir Volga delta channel",
+        "historical_type": "hydronym",
+        "notes": "Resolved duplicate sibling english_name 'Khazaran' in d_astrakhan (kept on capital c_astrakhan)."
+      }
+    },
+    "c_sarepta": {
+      "english_name": "Sarpa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sarpa River and lakes",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1765 German Moravian colony Sarepta with local steppe hydronym."
+      }
+    },
+    "c_yenotayevka": {
+      "english_name": "Lower Sarpa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Sarpa-Volga steppe",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1742 Russian fortress Yenotayevka with local steppe hydronym."
+      }
+    },
+    "c_phanagoria": {
+      "english_name": "Phanagoria",
+      "cultural_names": {
+        "name_list_greek": "cn_phanagoria"
+      },
+      "based_on": {
+        "historical_entity": "Phanagoria",
+        "historical_type": "settlement",
+        "notes": "Replaced 14th-c. Genoese name Matrega with attested pre-867 town Phanagoria."
+      }
+    },
+    "c_anapa": {
+      "english_name": "Gorgippia",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Gorgippia / Sindian coastal settlement",
+        "historical_type": "settlement",
+        "notes": "Replaced modern Anapa with pre-867 Gorgippia and promoted to tribal_holding capital of new d_sindike."
+      }
+    },
+    "c_papagia": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Papagia (Kuban steppe borderland, DAI ch. 42)",
+        "historical_type": "unsettled_slot",
+        "notes": "Demoted anachronistic city_holding in 867 Kuban steppe to unsettled_holding."
+      }
+    },
+    "c_tikhon": {
+      "english_name": "Yeya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yeya River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Russian name Tikhon with local Azov steppe river."
+      }
+    },
+    "c_beslan": {
+      "english_name": "Zilgi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zilginskoye Alanic fortified town (1st millennium CE)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1847 foundation Beslan with attested pre-867 Alanic settlement Zilgi."
+      }
+    },
+    "c_nazran": {
+      "english_name": "Upper Sunzha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Sunzha River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. settlement Nazran with local river hydronym."
+      }
+    },
+    "c_alagir": {
+      "english_name": "Ardon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ardon River gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1850 Russian silver-mining town Alagir with local river hydronym."
+      }
+    },
+    "c_tatartopa": {
+      "english_name": "Urukh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Urukh River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Mongol name Tataropa (Tatar-Tup) with local Digorian river hydronym."
+      }
+    },
+    "c_mozdok": {
+      "english_name": "Mezdegu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mezdegu (Terek riverine forest)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1763 Russian fortress Mozdok with pre-Russian indigenous Circassian toponym."
+      }
+    },
+    "c_kizlyar": {
+      "english_name": "Lower Terek",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Terek delta",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1735 Russian fortress Kizlyar with local river delta hydronym."
+      }
+    },
+    "c_kumukh": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kumukh highland valley (Sarir/Gumik)",
+        "historical_type": "unsettled_slot",
+        "notes": "Demoted anachronistic church_holding in 867 Highland Dagestan; c_gumik remains the settled capital of d_gumik."
+      }
+    },
+    "c_saray": {
+      "english_name": "Lower Akhtuba",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Akhtuba Volga channel",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1242 Golden Horde capital Sarai Batu and demoted anachronistic city_holding to unsettled_holding."
+      }
+    },
+    "c_kharabali": {
+      "english_name": "Ashuluk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ashuluk Volga-Akhtuba channel",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. village Kharabali with local river channel hydronym."
+      }
+    },
+    "c_chyorny_yar": {
+      "english_name": "Middle Akhtuba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Akhtuba Volga channel",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1627 Russian fortress Chyorny Yar with local river reach."
+      }
+    },
+    "c_akhtuba": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Akhtuba Lower Volga nomadic pasture",
+        "historical_type": "hydronym",
+        "notes": "Converted anachronistic feudal castle_holding on the nomadic Lower Volga steppe to nomad_holding."
+      }
+    },
+    "c_gulistan": {
+      "english_name": "Upper Akhtuba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Akhtuba channel",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Golden Horde suburb Gulistan with local river reach."
+      }
+    },
+    "d_saraychiq": {
+      "english_name": "Lower Yaik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Yaik (Ural) delta corridor",
+        "historical_type": "ulus",
+        "notes": "Replaced 13th-c. Golden Horde city Saraychiq with pre-867 river reach."
+      }
+    },
+    "c_saraychiq": {
+      "english_name": "Lower Yaik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Yaik (Ural) River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Golden Horde city Saraychiq with pre-867 river reach."
+      }
+    },
+    "c_verchina_uzen": {
+      "english_name": "Upper Uzen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Uzen River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian-prefixed Verchina Uzen with clean English river reach."
+      }
+    },
+    "d_ukek": {
+      "english_name": "Irgiz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Irgiz-Volga steppe corridor",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with settled capital c_irgiz, replacing 13th-c. Golden Horde Ukek."
+      }
+    },
+    "c_ukek": {
+      "english_name": "Karaman",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karaman River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Golden Horde town Ukek with local Volga tributary."
+      }
+    },
+    "c_ilekskoi_gorodok": {
+      "english_name": "Kindelya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kindelya River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1737 Russian Cossack fortress Ilekskoi Gorodok with local Yaik tributary."
+      }
+    },
+    "c_maloi_irghiz": {
+      "english_name": "Lesser Irgiz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lesser Irgiz River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian 'Maloi Irghiz' with clean English hydronym."
+      }
+    },
+    "d_qyzylyaitsk": {
+      "english_name": "Zhaltyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zhaltyr steppe corridor",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with settled capital c_zhaltyr, removing Russian '-sk' suffix."
+      }
+    },
+    "k_aqtobe": {
+      "english_name": "Upper Yaik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Yaik and Ilek steppe",
+        "historical_type": "ulus",
+        "notes": "Replaced 1869 Russian fortress name Aqtobe with pre-867 regional river name."
+      }
+    },
+    "d_aqtobe": {
+      "english_name": "Upper Ilek",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ilek steppe corridor",
+        "historical_type": "ulus",
+        "notes": "Disambiguated from sibling d_ilek ('Ilek') inside k_aqtobe."
+      }
+    },
+    "c_aqtobe": {
+      "english_name": "Upper Ilek",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ilek River",
+        "historical_type": "hydronym",
+        "notes": "Aligned capital name with d_aqtobe ('Upper Ilek')."
+      }
+    },
+    "c_orskaya": {
+      "english_name": "Or",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Or River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1735 Russian fortress Orskaya with local Yaik tributary."
+      }
+    },
+    "c_iletsk": {
+      "english_name": "Lower Ilek",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ilek River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1754 Russian salt-mine town Iletsk with local river reach."
+      }
+    },
+    "c_suvunduk": {
+      "english_name": "Kumak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kumak River",
+        "historical_type": "hydronym",
+        "notes": "Resolved duplicate sibling english_name 'Suvunduk' in d_atamansku (kept on capital c_atamansku)."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_theodoro",
+      "target_file": "mediterranean_mena/h_byzantium.json",
+      "target_parent": "k_cherson",
+      "rationale": "In 867 CE, Doros (Mangup), Kalamita, and Phoullai (Crimean Gothia / Klimata) sat directly adjacent to Byzantine Chersonesus and lay within the Byzantine Theme of Cherson established c. 841."
+    },
+    {
+      "title_key": "d_maskut",
+      "target_file": "mediterranean_mena/h_persia.json",
+      "target_parent": "k_shirvan",
+      "rationale": "In 867 CE, Shabran and southern Maskat (Mushkur) lay within the newly independent Shirvanshah realm (est. 861) bordering h_persia.json (c_gilazi, c_khizi)."
+    }
+  ]
+}

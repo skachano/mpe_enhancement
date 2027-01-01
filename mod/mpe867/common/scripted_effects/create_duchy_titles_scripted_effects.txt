@@ -1,0 +1,973 @@
+﻿found_duchy_of_siena_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_siena = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_siena = { set_de_jure_liege_title = title:e_italy }
+	title:d_siena = { set_de_jure_liege_title = title:d_siena }
+	title:d_montalcino = { set_de_jure_liege_title = title:d_siena }
+	title:d_chiusi = { set_de_jure_liege_title = title:d_siena }
+	title:d_grosseto = { set_de_jure_liege_title = title:d_siena }
+	title:d_orbetello = { set_de_jure_liege_title = title:d_siena }
+	title:d_soana = { set_de_jure_liege_title = title:d_siena }
+	title:d_castro = { set_de_jure_liege_title = title:k_latium }
+	title:d_aquapendente = { set_de_jure_liege_title = title:k_perugia }
+}
+found_duchy_of_krk_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_krk = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_krk = { set_de_jure_liege_title = title:e_croatia }
+	title:d_krk = { set_de_jure_liege_title = title:d_krk }
+	title:d_cherso = { set_de_jure_liege_title = title:d_krk }
+	title:d_rab = { set_de_jure_liege_title = title:d_krk }
+}
+found_duchy_of_hainaut_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_hainaut = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_hainaut = { set_de_jure_liege_title = title:e_lotharingia }
+	title:d_hainaut = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_avesnes = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_cambray = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_valenciennes = { set_de_jure_liege_title = title:d_hainaut }
+}
+found_duchy_of_nevers_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_nevers = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_nevers = { set_de_jure_liege_title = title:e_france }
+	title:d_nevers = { set_de_jure_liege_title = title:k_nevers }
+	title:d_auxerre = { set_de_jure_liege_title = title:k_nevers }
+	title:c_joigny = { set_de_jure_liege_title = title:k_nevers }
+	title:d_donzy = { set_de_jure_liege_title = title:k_nevers }
+}
+found_duchy_of_provence_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_provence_march = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_provence_march = { set_de_jure_liege_title = title:e_provence }
+	title:d_venaissin = { set_de_jure_liege_title = title:k_provence_march }
+	title:d_diois = { set_de_jure_liege_title = title:k_provence_march }
+	title:d_montalbon = { set_de_jure_liege_title = title:k_provence_march }
+	title:d_valentinois = { set_de_jure_liege_title = title:k_provence_march }
+	title:d_monteil = { set_de_jure_liege_title = title:k_provence_march }
+	title:d_tricastin = { set_de_jure_liege_title = title:k_provence_march }
+}
+found_duchy_of_forcalquier_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_forcalquier = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_forcalquier = { set_de_jure_liege_title = title:e_provence }
+	title:d_forcalquier = { set_de_jure_liege_title = title:k_forcalquier }
+	title:d_gap = { set_de_jure_liege_title = title:k_forcalquier }
+	title:d_embrun = { set_de_jure_liege_title = title:k_forcalquier }
+	title:d_briancon = { set_de_jure_liege_title = title:k_forcalquier }
+}
+found_duchy_of_savona_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_savona = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_savona = { set_de_jure_liege_title = title:e_italy }
+	title:d_savona = { set_de_jure_liege_title = title:d_savona }
+	title:d_ventimiglia = { set_de_jure_liege_title = title:d_savona }
+	title:d_noli = { set_de_jure_liege_title = title:d_savona }
+	title:d_albenga = { set_de_jure_liege_title = title:d_savona }
+	title:d_nice = { set_de_jure_liege_title = title:k_provence }
+}
+found_duchy_of_lucca_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_lucca = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_lucca = { set_de_jure_liege_title = title:e_italy }
+	title:d_lucca = { set_de_jure_liege_title = title:d_lucca }
+	title:d_luni = { set_de_jure_liege_title = title:d_lucca }
+	title:d_nievole = { set_de_jure_liege_title = title:d_lucca }
+	title:d_lucca = { set_de_jure_liege_title = title:d_lucca }
+}
+found_duchy_of_mantua_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_mantua = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_mantua = { set_de_jure_liege_title = title:e_italy }
+	title:d_mantua = { set_de_jure_liege_title = title:d_mantua }
+	title:d_gonzaga = { set_de_jure_liege_title = title:d_mantua }
+	title:d_reggio = { set_de_jure_liege_title = title:d_mantua }
+}
+found_duchy_of_urbino_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_urbino = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_urbino = { set_de_jure_liege_title = title:e_romagna }
+	title:d_urbino = { set_de_jure_liege_title = title:d_urbino }
+	title:d_montefeltro = { set_de_jure_liege_title = title:d_urbino }
+	title:d_carpegna = { set_de_jure_liege_title = title:d_urbino }
+	title:d_tiferno = { set_de_jure_liege_title = title:d_urbino }
+}
+found_duchy_of_ferrara_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_ferrara = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_ferrara = { set_de_jure_liege_title = title:e_romagna }
+	title:d_ferrara = { set_de_jure_liege_title = title:d_ferrara }
+	title:d_este = { set_de_jure_liege_title = title:d_ferrara }
+	title:d_polesine = { set_de_jure_liege_title = title:d_ferrara }
+	title:d_adria = { set_de_jure_liege_title = title:d_ferrara }
+}
+
+found_duchy_of_parma_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_parma = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_parma = { set_de_jure_liege_title = title:e_italy }
+	title:d_parma = { set_de_jure_liege_title = title:d_parma }
+	title:d_fidentia = { set_de_jure_liege_title = title:d_parma }
+	title:d_piacenza = { set_de_jure_liege_title = title:d_parma }
+}
+
+found_duchy_of_nuremberg_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_nuremberg = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_nuremberg = { set_de_jure_liege_title = title:e_franconia }
+	title:d_nurnberg = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_ansbach = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_bayreuth = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_gollachgau = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_rangau = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_maulachgau = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_mainwenden = { set_de_jure_liege_title = title:d_nuremberg }
+	title:d_greiffenst = { set_de_jure_liege_title = title:k_east_franconia }
+	title:d_abenberg = { set_de_jure_liege_title = title:k_east_franconia }
+}
+
+found_duchy_of_fermo_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_fermo = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_fermo = { set_de_jure_liege_title = title:e_romagna }
+	title:d_fermo = { set_de_jure_liege_title = title:d_fermo }
+	title:d_camerino = { set_de_jure_liege_title = title:d_fermo }
+	title:d_piceno = { set_de_jure_liege_title = title:d_fermo }
+	title:d_teramo = { set_de_jure_liege_title = title:d_fermo }
+}
+
+found_duchy_of_thurgau_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_thurgau = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_thurgau = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:d_thurgau = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_kyburg = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_zurich = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_clettgau = { set_de_jure_liege_title = title:k_thurgau }
+	title:c_schwyz = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_toggenburg = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_sankt_gallen = { set_de_jure_liege_title = title:k_thurgau }
+	title:d_rapperswil = { set_de_jure_liege_title = title:k_thurgau }
+}
+
+found_duchy_of_tubingen_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_tubingen = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_tubingen = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:d_tubingen = { set_de_jure_liege_title = title:d_tubingen }
+	title:d_nagoldgau = { set_de_jure_liege_title = title:d_tubingen }
+	title:d_urach = { set_de_jure_liege_title = title:d_tubingen }
+	title:d_teck = { set_de_jure_liege_title = title:d_tubingen }
+	title:d_zollern = { set_de_jure_liege_title = title:d_tubingen }
+}
+
+found_duchy_of_baden_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_baden = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_baden = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:d_baden = { set_de_jure_liege_title = title:d_baden }
+	title:d_ortenau = { set_de_jure_liege_title = title:d_baden }
+	title:d_wurmgau = { set_de_jure_liege_title = title:d_baden }
+	title:d_eberstein = { set_de_jure_liege_title = title:d_baden }
+	title:d_pfinzgau = { set_de_jure_liege_title = title:d_baden }
+}
+
+found_duchy_of_wurttemberg_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_wurttemberg = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_wurttemberg = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:d_wurttemberg = { set_de_jure_liege_title = title:d_wurttemberg }
+	title:d_vaihingen = { set_de_jure_liege_title = title:d_wurttemberg }
+	title:d_murrgau = { set_de_jure_liege_title = title:d_wurttemberg }
+	title:d_neckargau = { set_de_jure_liege_title = title:d_wurttemberg }
+	#title:c_laufen = { set_de_jure_liege_title = title:d_wurttemberg }
+}
+
+found_duchy_of_pfalz_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_pfalz = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_pfalz = { set_de_jure_liege_title = title:e_franconia }
+	title:d_lobdengau = { set_de_jure_liege_title = title:d_pfalz }
+	title:d_speyer = { set_de_jure_liege_title = title:d_pfalz }
+	title:d_worms = { set_de_jure_liege_title = title:d_pfalz }
+	title:d_stahleck = { set_de_jure_liege_title = title:d_pfalz }
+	title:d_elsenzgau = { set_de_jure_liege_title = title:d_pfalz }
+	title:d_mainz = { set_de_jure_liege_title = title:k_mainz }
+	title:d_rheingau = { set_de_jure_liege_title = title:k_mainz }
+	title:d_klingenberg = { set_de_jure_liege_title = title:k_mainz }
+	title:d_maingau = { set_de_jure_liege_title = title:k_mainz }
+}
+
+found_duchy_of_chester_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_chester = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_chester = { set_de_jure_liege_title = title:e_england }
+	title:d_cheshire = { set_de_jure_liege_title = title:d_chester }
+	title:d_leyland = { set_de_jure_liege_title = title:d_chester }
+	title:d_salford = { set_de_jure_liege_title = title:d_chester }
+	title:d_flintshire = { set_de_jure_liege_title = title:d_chester }
+}
+
+found_duchy_of_sandomiersk_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_sandomiersk = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_sandomiersk = { set_de_jure_liege_title = title:e_polania }
+	title:d_sandomierska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_stezycka = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_radomska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_zarnow = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_tarnowska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_wislica = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_lubelska = { set_de_jure_liege_title = title:d_sandomiersk }
+}
+
+found_duchy_of_sieradz_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_sieradz = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_sieradz = { set_de_jure_liege_title = title:e_polania }
+	title:d_sieradzka = { set_de_jure_liege_title = title:d_sieradz }
+	title:d_wielunska = { set_de_jure_liege_title = title:d_sieradz }
+	title:d_radomsko = { set_de_jure_liege_title = title:d_sieradz }
+}
+
+found_duchy_of_lecz_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_lecz = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_lecz = { set_de_jure_liege_title = title:e_polania }
+	title:d_leczycka = { set_de_jure_liege_title = title:d_lecz }
+}
+
+found_duchy_of_szekelyfold_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_szekelyfold = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_szekelyfold = { set_de_jure_liege_title = title:e_pannonia }
+	title:d_szekelyfold = { set_de_jure_liege_title = title:k_szekelyfold }
+	title:d_haromszek = { set_de_jure_liege_title = title:k_szekelyfold }
+	title:d_csik = { set_de_jure_liege_title = title:k_szekelyfold }
+	title:d_maros = { set_de_jure_liege_title = title:k_szekelyfold }
+	title:d_szekelyfold = { set_county_culture = culture:mogyer }
+	title:d_haromszek = { set_county_culture = culture:mogyer }
+	title:d_csik = { set_county_culture = culture:mogyer }
+	title:d_maros = { set_county_culture = culture:mogyer }
+}
+
+found_duchy_of_siebenburgen_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_siebenburgen = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_siebenburgen = { set_de_jure_liege_title = title:e_pannonia }
+	title:d_sibinj = { set_de_jure_liege_title = title:d_siebenburgen }
+	title:d_tarnava = { set_de_jure_liege_title = title:d_siebenburgen }
+	title:d_fogaras = { set_de_jure_liege_title = title:d_siebenburgen }
+	title:d_barcasag = { set_de_jure_liege_title = title:d_siebenburgen }
+	title:d_sibinj = { set_county_culture = culture:saxon }
+	title:d_tarnava = { set_county_culture = culture:saxon }
+	title:d_fogaras = { set_county_culture = culture:saxon }
+	title:d_barcasag = { set_county_culture = culture:saxon }
+}
+
+partition_bavaria_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_oberbayern = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_oberbayern = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:d_munchen = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_andechs = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_eschenlohe = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_freising = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_abensberg = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_parsberg = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_ingolstadt = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_scheyern = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_lechsgemund = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_wasserburg = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_falkenstein = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_pinzgau = { set_de_jure_liege_title = title:d_oberbayern }
+	title:d_sundergau = { set_de_jure_liege_title = title:d_oberbayern }
+}
+
+partition_upper_bavaria_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_ingolstadt = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_ingolstadt = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:d_ingolstadt = { set_de_jure_liege_title = title:d_ingolstadt }
+	title:d_scheyern = { set_de_jure_liege_title = title:d_ingolstadt }
+	title:d_lechsgemund = { set_de_jure_liege_title = title:d_ingolstadt }
+	title:d_wasserburg = { set_de_jure_liege_title = title:d_ingolstadt }
+	title:d_falkenstein = { set_de_jure_liege_title = title:d_ingolstadt }
+	title:d_pinzgau = { set_de_jure_liege_title = title:d_ingolstadt }
+}
+
+partition_lower_bavaria_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_landshut = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_landshut = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:d_rothenburg = { set_de_jure_liege_title = title:d_landshut }
+	title:d_geisenhausen = { set_de_jure_liege_title = title:d_landshut }
+	title:d_frontenhausen = { set_de_jure_liege_title = title:d_landshut }
+	title:d_chiemgau = { set_de_jure_liege_title = title:d_landshut }
+	title:d_mattiggau = { set_de_jure_liege_title = title:d_landshut }
+	title:d_isengau = { set_de_jure_liege_title = title:d_landshut }
+}
+found_duchy_of_villena_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_villena = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_villena = { set_de_jure_liege_title = title:e_valencia }
+	title:d_villena = { set_de_jure_liege_title = title:d_villena }
+	title:d_chinchilla = { set_de_jure_liege_title = title:d_villena }
+	title:d_utiel = { set_de_jure_liege_title = title:d_villena }
+	title:d_iniesta = { set_de_jure_liege_title = title:d_villena }
+}
+found_duchy_of_teruel_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_teruel = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_teruel = { set_de_jure_liege_title = title:e_upper_march }
+	title:d_teruel = { set_de_jure_liege_title = title:d_teruel }
+	title:d_alpuente = { set_de_jure_liege_title = title:d_teruel }
+	title:d_albarracin = { set_de_jure_liege_title = title:d_teruel }
+	title:d_maestrazgo = { set_de_jure_liege_title = title:d_teruel }
+}
+found_duchy_of_la_mancha_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_la_mancha = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_la_mancha = { set_de_jure_liege_title = title:e_andalusia }
+	title:d_calatrava = { set_de_jure_liege_title = title:d_la_mancha }
+	title:d_alcaraz = { set_de_jure_liege_title = title:d_la_mancha }
+	title:d_alarcon = { set_de_jure_liege_title = title:d_la_mancha }
+	title:d_consuegra = { set_de_jure_liege_title = title:d_la_mancha }
+	title:d_mora = { set_de_jure_liege_title = title:d_la_mancha }
+}
+found_duchy_of_salamanca_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_salamanca = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_salamanca = { set_de_jure_liege_title = title:e_asturias }
+	title:d_salamanca = { set_de_jure_liege_title = title:d_salamanca }
+	title:d_ciudad_rodrigo = { set_de_jure_liege_title = title:d_salamanca }
+	title:d_alba_de_tormes = { set_de_jure_liege_title = title:d_salamanca }
+	title:d_ledesma = { set_de_jure_liege_title = title:d_salamanca }
+	title:d_bejar = { set_de_jure_liege_title = title:d_salamanca }
+}
+
+found_duchy_of_segovia_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_segovia = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_segovia = { set_de_jure_liege_title = title:e_asturias }
+	title:d_segovia = { set_de_jure_liege_title = title:d_segovia }
+	title:d_cuellar = { set_de_jure_liege_title = title:d_segovia }
+	title:d_avila = { set_de_jure_liege_title = title:d_segovia }
+	title:d_olmedo = { set_de_jure_liege_title = title:d_segovia }
+	title:d_arevalo = { set_de_jure_liege_title = title:d_segovia }
+}
+found_duchy_of_abruzzi_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_atri = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_atri = { set_de_jure_liege_title = title:e_sicily }
+	title:d_marsi = { set_de_jure_liege_title = title:d_atri }
+	title:d_abruzzi = { set_de_jure_liege_title = title:d_atri }
+	title:d_chieti = { set_de_jure_liege_title = title:d_atri }
+	title:d_lanciano = { set_de_jure_liege_title = title:d_atri }
+	title:d_valva = { set_de_jure_liege_title = title:d_atri }
+	title:d_penne = { set_de_jure_liege_title = title:d_atri }
+	title:d_manoppello = { set_de_jure_liege_title = title:d_atri }
+}
+
+found_duchy_of_plzen_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_plzen = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:k_plzen = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_plzen = { set_de_jure_liege_title = title:k_plzen }
+	title:d_tachov = { set_de_jure_liege_title = title:k_plzen }
+	title:d_tuhost = { set_de_jure_liege_title = title:k_plzen }
+}
+found_duchy_of_bechyne_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_bechyne = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_bechyne = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_bechyne = { set_de_jure_liege_title = title:d_bechyne }
+	title:d_krumlov = { set_de_jure_liege_title = title:d_bechyne }
+	title:d_doudleby = { set_de_jure_liege_title = title:d_bechyne }
+	title:d_landstein = { set_de_jure_liege_title = title:d_bechyne }
+	title:d_vitoraz = { set_de_jure_liege_title = title:d_bechyne }
+}
+found_duchy_of_prachen_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_prachen = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_prachen = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_prachen = { set_de_jure_liege_title = title:d_prachen }
+	title:d_pisek = { set_de_jure_liege_title = title:d_prachen }
+}
+found_duchy_of_litomerice_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_litomerice = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_litomerice = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_litomerice = { set_de_jure_liege_title = title:d_litomerice }
+	title:d_zatec = { set_de_jure_liege_title = title:d_litomerice }
+	title:d_loket = { set_de_jure_liege_title = title:d_litomerice }
+}
+found_duchy_of_boleslav_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_boleslav = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_boleslav = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_boleslav = { set_de_jure_liege_title = title:d_boleslav }
+	title:d_psov = { set_de_jure_liege_title = title:d_boleslav }
+	title:d_decin = { set_de_jure_liege_title = title:d_boleslav }
+}
+found_duchy_of_hradec_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_hradec = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_hradec = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_hradec = { set_de_jure_liege_title = title:d_hradec }
+	title:d_libice = { set_de_jure_liege_title = title:d_hradec }
+}
+found_duchy_of_chrudim_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_chrudim = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_chrudim = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_chrudim = { set_de_jure_liege_title = title:d_chrudim }
+	title:d_kladsko = { set_de_jure_liege_title = title:d_chrudim }
+}
+found_duchy_of_caslav_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_caslav = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_caslav = { set_de_jure_liege_title = title:e_bohemia }
+	title:d_caslav = { set_de_jure_liege_title = title:d_caslav }
+	title:d_chynov = { set_de_jure_liege_title = title:d_caslav }
+}
+found_duchy_of_muzaka_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_muzaka = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_muzaka = { set_de_jure_liege_title = title:e_albania }
+	title:d_muzaka = { set_de_jure_liege_title = title:d_muzaka }
+	title:d_antipatreia = { set_de_jure_liege_title = title:d_muzaka }
+	title:d_dryinopolis = { set_de_jure_liege_title = title:d_muzaka }
+	title:d_koloneia = { set_de_jure_liege_title = title:d_muzaka }
+}
+found_duchy_of_arbanon_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_arbanon = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_arbanon = { set_de_jure_liege_title = title:e_epirus }
+	title:d_arbanon = { set_de_jure_liege_title = title:d_arbanon }
+	title:d_mat = { set_de_jure_liege_title = title:d_arbanon }
+	title:d_hiskampis = { set_de_jure_liege_title = title:d_arbanon }
+	title:d_debar = { set_de_jure_liege_title = title:d_arbanon }
+	title:d_dagnum = { set_de_jure_liege_title = title:d_arbanon }
+}
+found_duchy_of_limburg_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:d_limburg = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_limbourg = { set_de_jure_liege_title = title:d_limburg }
+	title:d_sprimont = { set_de_jure_liege_title = title:d_limburg }
+	title:d_salm = { set_de_jure_liege_title = title:d_limburg }
+}
+found_duchy_of_liege_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_liege = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:d_liege = { set_de_jure_liege_title = title:k_liege }
+	#title:c_condrusia = { set_de_jure_liege_title = title:d_liege }
+	title:d_stavelot = { set_de_jure_liege_title = title:k_liege }
+}

@@ -1,0 +1,1264 @@
+{
+  "target_kingdom": "k_italy",
+  "staged_out_duchies": [
+    "d_istria"
+  ],
+  "duchies": {
+    "d_friuli": {
+      "capital": "c_friuli",
+      "color": [
+        135,
+        205,
+        145
+      ],
+      "counties": {
+        "c_friuli": {
+          "color": [
+            135,
+            205,
+            145
+          ],
+          "baronies": [
+            "b_cividale",
+            "b_udine",
+            "b_valvasone",
+            "b_pordenone",
+            "b_osopo",
+            "b_gemona",
+            "b_spilimbergo"
+          ]
+        },
+        "c_aquileia": {
+          "color": [
+            125,
+            195,
+            135
+          ],
+          "baronies": [
+            "b_aquileia",
+            "b_grado",
+            "b_farra",
+            "b_marano",
+            "b_mortegliano",
+            "b_caorle",
+            "b_eraclea",
+            "b_bibione"
+          ]
+        },
+        "c_trieste": {
+          "color": [
+            145,
+            210,
+            155
+          ],
+          "baronies": [
+            "b_duino",
+            "b_monfalcone",
+            "b_trieste",
+            "b_kopar"
+          ]
+        },
+        "c_carnia": {
+          "color": [
+            120,
+            185,
+            130
+          ],
+          "baronies": [
+            "b_tolmezzo",
+            "b_celina",
+            "b_toppo"
+          ]
+        },
+        "c_oderzo": {
+          "color": [
+            140,
+            200,
+            150
+          ],
+          "baronies": [
+            "b_oderzo",
+            "b_cittanova",
+            "b_portogruaro",
+            "b_prata",
+            "b_ramuscello"
+          ]
+        },
+        "c_gorz": {
+          "color": [
+            130,
+            190,
+            140
+          ],
+          "baronies": [
+            "b_gorizia",
+            "b_triglavski",
+            "b_postojna",
+            "b_vipava",
+            "b_idria"
+          ]
+        }
+      }
+    },
+    "d_verona": {
+      "capital": "c_verona",
+      "color": [
+        235,
+        195,
+        115
+      ],
+      "counties": {
+        "c_verona": {
+          "color": [
+            235,
+            195,
+            115
+          ],
+          "baronies": [
+            "b_verona",
+            "b_isola",
+            "b_lessinia",
+            "b_garda",
+            "b_nogara",
+            "b_soave",
+            "b_avio",
+            "b_grezzana",
+            "b_bardolino",
+            "b_cerea"
+          ]
+        },
+        "c_bassano": {
+          "color": [
+            225,
+            185,
+            105
+          ],
+          "baronies": [
+            "b_ceneta",
+            "b_conegliano",
+            "b_cordignano",
+            "b_romano",
+            "b_cittadella",
+            "b_asolo",
+            "b_bassano"
+          ]
+        },
+        "c_treviso": {
+          "color": [
+            240,
+            200,
+            125
+          ],
+          "baronies": [
+            "b_treviso",
+            "b_resana",
+            "b_collalto",
+            "b_altino"
+          ]
+        },
+        "c_vicenza": {
+          "color": [
+            230,
+            190,
+            110
+          ],
+          "baronies": [
+            "b_vicenza",
+            "b_thiene",
+            "b_arzignano",
+            "b_schio",
+            "b_lonigo"
+          ]
+        },
+        "c_feltre": {
+          "color": [
+            220,
+            180,
+            100
+          ],
+          "baronies": [
+            "b_feltre",
+            "b_asiago",
+            "b_tesino"
+          ]
+        },
+        "c_belluno": {
+          "color": [
+            215,
+            175,
+            95
+          ],
+          "baronies": [
+            "b_belluno",
+            "b_cadore"
+          ]
+        },
+        "c_padua": {
+          "color": [
+            245,
+            205,
+            130
+          ],
+          "baronies": [
+            "b_padua",
+            "b_montegalda",
+            "b_celsano",
+            "b_carrara_padua",
+            "b_piove"
+          ]
+        },
+        "c_este": {
+          "color": [
+            235,
+            190,
+            110
+          ],
+          "baronies": [
+            "b_montagnana",
+            "b_este",
+            "b_monselice",
+            "b_legnago"
+          ]
+        },
+        "c_polesine": {
+          "color": [
+            225,
+            180,
+            100
+          ],
+          "baronies": [
+            "b_lendinara",
+            "b_castelmassa",
+            "b_vangadizza",
+            "b_ficarolo"
+          ]
+        }
+      }
+    },
+    "d_trent": {
+      "capital": "c_trent",
+      "color": [
+        225,
+        145,
+        115
+      ],
+      "counties": {
+        "c_trent": {
+          "color": [
+            250,
+            150,
+            220
+          ],
+          "baronies": [
+            "b_trento",
+            "b_bolzano",
+            "b_salurno",
+            "b_rovereto",
+            "b_telvana"
+          ]
+        },
+        "c_eppan": {
+          "color": [
+            250,
+            150,
+            220
+          ],
+          "baronies": [
+            "b_cles",
+            "b_eppan",
+            "b_caldaro"
+          ]
+        },
+        "c_arco": {
+          "color": [
+            250,
+            150,
+            220
+          ],
+          "baronies": [
+            "b_arco",
+            "b_riva",
+            "b_stenico",
+            "b_toblino",
+            "b_lodrone"
+          ]
+        }
+      }
+    },
+    "d_piedmonte": {
+      "capital": "c_turin",
+      "color": [
+        205,
+        135,
+        195
+      ],
+      "counties": {
+        "c_turin": {
+          "color": [
+            195,
+            115,
+            135
+          ],
+          "baronies": [
+            "b_turin",
+            "b_avigliana",
+            "b_canavese",
+            "b_cirie",
+            "b_pinerolo",
+            "b_fruttuaria",
+            "b_novalesa",
+            "b_perosa",
+            "b_piossasco"
+          ]
+        },
+        "c_chieri": {
+          "color": [
+            90,
+            5,
+            15
+          ],
+          "baronies": [
+            "b_chieri",
+            "b_carmagnola",
+            "b_gassino"
+          ]
+        },
+        "c_canavese": {
+          "color": [
+            115,
+            25,
+            45
+          ],
+          "baronies": [
+            "b_ivrea",
+            "b_rivarolo_canavese",
+            "b_canave",
+            "b_bard"
+          ]
+        },
+        "c_novara": {
+          "color": [
+            195,
+            140,
+            130
+          ],
+          "baronies": [
+            "b_novara",
+            "b_biandrate",
+            "b_pombia",
+            "b_vespolate"
+          ]
+        },
+        "c_vercelli": {
+          "color": [
+            195,
+            110,
+            130
+          ],
+          "baronies": [
+            "b_vercelli",
+            "b_masserano",
+            "b_santhia",
+            "b_sesia",
+            "b_biella",
+            "b_palestro",
+            "b_masino"
+          ]
+        },
+        "c_pombia": {
+          "color": [
+            240,
+            175,
+            255
+          ],
+          "baronies": [
+            "b_arona",
+            "b_domodossola",
+            "b_orta",
+            "b_verbania"
+          ]
+        },
+        "c_cuneo": {
+          "color": [
+            195,
+            130,
+            145
+          ],
+          "baronies": [
+            "b_saluzzo",
+            "b_cavour",
+            "b_auriate",
+            "b_racconigi"
+          ]
+        },
+        "c_piedmonte": {
+          "color": [
+            195,
+            130,
+            145
+          ],
+          "baronies": [
+            "b_cuneo",
+            "b_pedona",
+            "b_savigliano",
+            "b_fossano",
+            "b_pollentia",
+            "b_clavesana",
+            "b_bagienna",
+            "b_demonte"
+          ]
+        }
+      }
+    },
+    "d_monferrato": {
+      "capital": "c_monferrato",
+      "color": [
+        135,
+        175,
+        215
+      ],
+      "counties": {
+        "c_monferrato": {
+          "color": [
+            135,
+            175,
+            215
+          ],
+          "baronies": [
+            "b_monferrato",
+            "b_gabiano",
+            "b_casale",
+            "b_chivasso",
+            "b_annone",
+            "b_masio",
+            "b_trino",
+            "b_caluso",
+            "b_valenza",
+            "b_bassignana",
+            "b_marengo"
+          ]
+        },
+        "c_asti": {
+          "color": [
+            125,
+            165,
+            205
+          ],
+          "baronies": [
+            "b_asti",
+            "b_cortanze",
+            "b_monta",
+            "b_alba_di_monferrato"
+          ]
+        },
+        "c_bosco": {
+          "color": [
+            145,
+            185,
+            225
+          ],
+          "baronies": [
+            "b_bosco",
+            "b_acqui",
+            "b_vasto",
+            "b_incisa"
+          ]
+        },
+        "c_carretto": {
+          "color": [
+            130,
+            170,
+            210
+          ],
+          "baronies": [
+            "b_carretto",
+            "b_serralunga",
+            "b_giusvalla"
+          ]
+        },
+        "c_mondovi": {
+          "color": [
+            140,
+            180,
+            220
+          ],
+          "baronies": [
+            "b_mondovi",
+            "b_ceva",
+            "b_casotto"
+          ]
+        }
+      }
+    },
+    "d_genoa": {
+      "capital": "c_genoa",
+      "color": [
+        195,
+        155,
+        105
+      ],
+      "counties": {
+        "c_genoa": {
+          "color": [
+            195,
+            155,
+            105
+          ],
+          "baronies": [
+            "b_genoa",
+            "b_aveto",
+            "b_cremeno",
+            "b_torriglia",
+            "b_nervi",
+            "b_voltri"
+          ]
+        },
+        "c_tigullia": {
+          "color": [
+            185,
+            145,
+            95
+          ],
+          "baronies": [
+            "b_chiavari",
+            "b_rapallo",
+            "b_borzone"
+          ]
+        },
+        "c_savona": {
+          "color": [
+            205,
+            165,
+            115
+          ],
+          "baronies": [
+            "b_ponzone",
+            "b_campo",
+            "b_savona",
+            "b_arenzano",
+            "b_noli",
+            "b_loano"
+          ]
+        },
+        "c_ventimiglia": {
+          "color": [
+            190,
+            150,
+            100
+          ],
+          "baronies": [
+            "b_ventimiglia",
+            "b_san_remo",
+            "b_badalucco",
+            "b_menton",
+            "b_monaco"
+          ]
+        },
+        "c_albenga": {
+          "color": [
+            200,
+            160,
+            110
+          ],
+          "baronies": [
+            "b_albenga",
+            "b_oneglia",
+            "b_toirano"
+          ]
+        },
+        "c_luni": {
+          "color": [
+            180,
+            140,
+            90
+          ],
+          "baronies": [
+            "b_carrara",
+            "b_luni",
+            "b_pontremoli",
+            "b_fivizzano",
+            "b_aulla",
+            "b_arcola",
+            "b_massa_carrara"
+          ]
+        },
+        "c_lavagna": {
+          "color": [
+            195,
+            155,
+            105
+          ],
+          "baronies": [
+            "b_lavagna",
+            "b_portovenere",
+            "b_varese_ligure",
+            "b_brugnato"
+          ]
+        }
+      }
+    },
+    "d_lombardia": {
+      "capital": "c_lombardia",
+      "color": [
+        215,
+        115,
+        130
+      ],
+      "counties": {
+        "c_lombardia": {
+          "color": [
+            185,
+            120,
+            205
+          ],
+          "baronies": [
+            "b_milano",
+            "b_monza",
+            "b_rho",
+            "b_landriano",
+            "b_merate",
+            "b_gorgonzola"
+          ]
+        },
+        "c_seprio": {
+          "color": [
+            170,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_castelseprio",
+            "b_gallarate",
+            "b_varese",
+            "b_germignaga",
+            "b_angera",
+            "b_besozzo"
+          ]
+        },
+        "c_burgaria": {
+          "color": [
+            170,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_parabiago",
+            "b_legnano",
+            "b_saronno",
+            "b_castano"
+          ]
+        },
+        "c_brescia": {
+          "color": [
+            170,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_brescia",
+            "b_leno",
+            "b_iseo",
+            "b_chiari",
+            "b_bedizzole",
+            "b_sirmione",
+            "b_montichiari",
+            "b_salo",
+            "b_bovegno",
+            "b_val_camonica",
+            "b_san_salvatore_brescia"
+          ]
+        },
+        "c_bergamo": {
+          "color": [
+            170,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_bergamo",
+            "b_lecco",
+            "b_clusone",
+            "b_trezzo",
+            "b_telgate",
+            "b_cortenuova",
+            "b_brembana"
+          ]
+        },
+        "c_valtelina": {
+          "color": [
+            170,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_sondrio",
+            "b_tirano",
+            "b_bormio",
+            "b_teglio",
+            "b_grosio"
+          ]
+        },
+        "c_como": {
+          "color": [
+            240,
+            175,
+            255
+          ],
+          "baronies": [
+            "b_como",
+            "b_erba",
+            "b_nesso",
+            "b_menasio"
+          ]
+        },
+        "c_ticino": {
+          "color": [
+            240,
+            175,
+            255
+          ],
+          "baronies": [
+            "b_lugano",
+            "b_bellinzona",
+            "b_locarno",
+            "b_misox",
+            "b_biasca"
+          ]
+        },
+        "c_chiavenna": {
+          "color": [
+            240,
+            175,
+            255
+          ],
+          "baronies": [
+            "b_chiavenna",
+            "b_morbegno",
+            "b_san_giacum",
+            "b_traona"
+          ]
+        },
+        "c_pavia": {
+          "color": [
+            200,
+            155,
+            255
+          ],
+          "baronies": [
+            "b_pavia",
+            "b_magenta",
+            "b_corteolona",
+            "b_binasco"
+          ]
+        },
+        "c_lodi": {
+          "color": [
+            220,
+            135,
+            255
+          ],
+          "baronies": [
+            "b_brembio",
+            "b_lodi",
+            "b_codogno"
+          ]
+        },
+        "c_lomello": {
+          "color": [
+            220,
+            135,
+            255
+          ],
+          "baronies": [
+            "b_lomello",
+            "b_vigevano",
+            "b_garlasco",
+            "b_mortara"
+          ]
+        },
+        "c_crema": {
+          "color": [
+            220,
+            160,
+            210
+          ],
+          "baronies": [
+            "b_crema",
+            "b_treviglio",
+            "b_spino",
+            "b_caravaggio"
+          ]
+        },
+        "c_cremona": {
+          "color": [
+            220,
+            160,
+            210
+          ],
+          "baronies": [
+            "b_cremona",
+            "b_casalmaggiore",
+            "b_soncino",
+            "b_bressanoro",
+            "b_piadena",
+            "b_pontevico",
+            "b_sospiro"
+          ]
+        }
+      }
+    },
+    "d_cispadana": {
+      "capital": "c_piacenza",
+      "color": [
+        190,
+        120,
+        175
+      ],
+      "counties": {
+        "c_piacenza": {
+          "color": [
+            255,
+            160,
+            195
+          ],
+          "baronies": [
+            "b_piacenza",
+            "b_roncaglia",
+            "b_busseto",
+            "b_san_sisto",
+            "b_gropparello",
+            "b_florentiola"
+          ]
+        },
+        "c_fidentia": {
+          "color": [
+            255,
+            160,
+            195
+          ],
+          "baronies": [
+            "b_borgosandonnino",
+            "b_fornovo",
+            "b_castellarquato",
+            "b_borgo_taro",
+            "b_bardi"
+          ]
+        },
+        "c_bobbio": {
+          "color": [
+            255,
+            160,
+            195
+          ],
+          "baronies": [
+            "b_bobbio",
+            "b_varzi",
+            "b_zavattarello"
+          ]
+        },
+        "c_tortona": {
+          "color": [
+            170,
+            105,
+            195
+          ],
+          "baronies": [
+            "b_tortona",
+            "b_voghera",
+            "b_stradella",
+            "b_fortunago",
+            "b_olubra",
+            "b_casteggio"
+          ]
+        }
+      }
+    },
+    "d_emilia": {
+      "capital": "c_modena",
+      "color": [
+        130,
+        195,
+        175
+      ],
+      "counties": {
+        "c_modena": {
+          "color": [
+            130,
+            195,
+            175
+          ],
+          "baronies": [
+            "b_modena",
+            "b_nonantola",
+            "b_vignola",
+            "b_fossalta",
+            "b_mirandola",
+            "b_finale_emilia"
+          ]
+        },
+        "c_frignano": {
+          "color": [
+            120,
+            185,
+            165
+          ],
+          "baronies": [
+            "b_sestola",
+            "b_pavullo",
+            "b_sassuolo",
+            "b_frignano"
+          ]
+        },
+        "c_reggio": {
+          "color": [
+            140,
+            205,
+            185
+          ],
+          "baronies": [
+            "b_reggio_emilia",
+            "b_arceto",
+            "b_carpi",
+            "b_bagnolo",
+            "b_guastalla",
+            "b_novellara"
+          ]
+        },
+        "c_canossa": {
+          "color": [
+            125,
+            190,
+            170
+          ],
+          "baronies": [
+            "b_canossa",
+            "b_felina",
+            "b_sarzano",
+            "b_carpineti"
+          ]
+        },
+        "c_parma": {
+          "color": [
+            135,
+            200,
+            180
+          ],
+          "baronies": [
+            "b_parma",
+            "b_berceto",
+            "b_brescello",
+            "b_torrechiara",
+            "b_montechiarugolo",
+            "b_palasone"
+          ]
+        },
+        "c_mantua": {
+          "color": [
+            145,
+            210,
+            190
+          ],
+          "baronies": [
+            "b_mantua",
+            "b_goito",
+            "b_rodigo",
+            "b_sabbioneta",
+            "b_ostiglia",
+            "b_asola",
+            "b_marmirolo"
+          ]
+        },
+        "c_gonzaga": {
+          "color": [
+            130,
+            195,
+            175
+          ],
+          "baronies": [
+            "b_gonzaga",
+            "b_luzzara",
+            "b_felonica",
+            "b_poggio_rusco"
+          ]
+        }
+      }
+    },
+    "d_pisa": {
+      "capital": "c_pisa",
+      "color": [
+        155,
+        205,
+        130
+      ],
+      "counties": {
+        "c_pisa": {
+          "color": [
+            180,
+            186,
+            30
+          ],
+          "baronies": [
+            "b_pisa",
+            "b_porto_pisano",
+            "b_rosignano",
+            "b_cascina",
+            "b_lari",
+            "b_livorno"
+          ]
+        },
+        "c_piombino": {
+          "color": [
+            180,
+            186,
+            30
+          ],
+          "baronies": [
+            "b_cecina",
+            "b_piombino",
+            "b_massamaritima",
+            "b_scarlino",
+            "b_donoratico",
+            "b_monteverdi"
+          ]
+        },
+        "c_elba": {
+          "color": [
+            180,
+            186,
+            30
+          ],
+          "baronies": [
+            "b_elba",
+            "b_marciana"
+          ]
+        }
+      }
+    },
+    "d_toscana": {
+      "capital": "c_firenze",
+      "color": [
+        235,
+        185,
+        110
+      ],
+      "counties": {
+        "c_firenze": {
+          "color": [
+            235,
+            185,
+            110
+          ],
+          "baronies": [
+            "b_firenze",
+            "b_impruneta",
+            "b_certaldo",
+            "b_signa",
+            "b_sanminiato",
+            "b_empoli",
+            "b_pontedera"
+          ]
+        },
+        "c_fiesole": {
+          "color": [
+            225,
+            175,
+            100
+          ],
+          "baronies": [
+            "b_fiesole",
+            "b_reggello",
+            "b_montevarchi",
+            "b_nipozzano"
+          ]
+        },
+        "c_casentino": {
+          "color": [
+            240,
+            190,
+            115
+          ],
+          "baronies": [
+            "b_casentino",
+            "b_camaldoli",
+            "b_modigliana"
+          ]
+        },
+        "c_volterra": {
+          "color": [
+            230,
+            180,
+            105
+          ],
+          "baronies": [
+            "b_montaione",
+            "b_volterra",
+            "b_pisano",
+            "b_peccioli"
+          ]
+        },
+        "c_lucca": {
+          "color": [
+            220,
+            170,
+            95
+          ],
+          "baronies": [
+            "b_lucca",
+            "b_versilia",
+            "b_camaiore",
+            "b_marlia",
+            "b_garfagnana",
+            "b_bargiglio"
+          ]
+        },
+        "c_guidi": {
+          "color": [
+            245,
+            195,
+            120
+          ],
+          "baronies": [
+            "b_pistorja",
+            "b_mogne",
+            "b_cerbaia",
+            "b_prato",
+            "b_mugello",
+            "b_barberino"
+          ]
+        },
+        "c_nievole": {
+          "color": [
+            235,
+            185,
+            110
+          ],
+          "baronies": [
+            "b_altopascio",
+            "b_vinci",
+            "b_nievole",
+            "b_fucecchio"
+          ]
+        },
+        "c_arezzo": {
+          "color": [
+            225,
+            175,
+            100
+          ],
+          "baronies": [
+            "b_arezzo",
+            "b_vallombrosa",
+            "b_bibbiena",
+            "b_subbiano"
+          ]
+        },
+        "c_cortona": {
+          "color": [
+            240,
+            190,
+            115
+          ],
+          "baronies": [
+            "b_sinalunga",
+            "b_cortona",
+            "b_castiglion"
+          ]
+        },
+        "c_siena": {
+          "color": [
+            230,
+            180,
+            105
+          ],
+          "baronies": [
+            "b_siena",
+            "b_san_gimignano",
+            "b_chianti",
+            "b_casole_delsa",
+            "b_berardenga",
+            "b_asciano",
+            "b_valdambra"
+          ]
+        },
+        "c_chiusi": {
+          "color": [
+            220,
+            170,
+            95
+          ],
+          "baronies": [
+            "b_chiusi",
+            "b_montepulciano",
+            "b_radicofani",
+            "b_san_salvatore",
+            "b_castiglione_chiusino"
+          ]
+        },
+        "c_montalcino": {
+          "color": [
+            245,
+            195,
+            120
+          ],
+          "baronies": [
+            "b_montieri",
+            "b_montalcino",
+            "b_santa_fiora",
+            "b_paganico",
+            "b_montemassi"
+          ]
+        },
+        "c_orbetello": {
+          "color": [
+            235,
+            185,
+            110
+          ],
+          "baronies": [
+            "b_orbetello",
+            "b_talamone",
+            "b_capalbio"
+          ]
+        },
+        "c_grosseto": {
+          "color": [
+            225,
+            175,
+            100
+          ],
+          "baronies": [
+            "b_castigliano",
+            "b_grosseto",
+            "b_vetulonia",
+            "b_roselle"
+          ]
+        },
+        "c_soana": {
+          "color": [
+            240,
+            190,
+            115
+          ],
+          "baronies": [
+            "b_saturnia",
+            "b_soana",
+            "b_silvana"
+          ]
+        },
+        "c_castro": {
+          "color": [
+            230,
+            180,
+            105
+          ],
+          "baronies": [
+            "b_farnese",
+            "b_vulci",
+            "b_montalto",
+            "b_bisenzio"
+          ]
+        }
+      }
+    }
+  }
+}

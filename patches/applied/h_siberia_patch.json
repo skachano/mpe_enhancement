@@ -1,0 +1,518 @@
+{
+  "target_file": "eastern_europe_steppe/h_siberia.json",
+  "summary": "Bottom-up 867 CE audit of h_siberia: fixed disconnected d_petropavolsk (moved c_petropavolsk to d_tara, promoted c_sargatka as settled capital of renamed d_petropavolsk/Sargatka) and disconnected k_aley (moved d_kondoma to k_salair); split oversized k_ala_tau by creating k_narym for the northern Selkup-Ket taiga (d_narim, d_sochur, d_yenisei) and converting its capitals from nomad/herder to tribal_holding; corrected k_lanikaz from mislabeled Middle Ob taiga to Middle Irtysh Kimek steppe ulus (and updated d_omsk, d_kainsk, d_pavlodar to ulus); renamed k_ostyaki to Tura; and replaced post-867 Russian and Soviet town/village names across c_ and d_ tiers with pre-867 indigenous toponyms and local hydronyms.",
+  "create_titles": {
+    "k_narym": {
+      "tier": "k",
+      "parent": "e_ob",
+      "capital": "c_narim",
+      "english_name": "Narym",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_ala_tau"
+        ],
+        "historical_entity": "Selkup-Ket Narym & Ket-Tym Taiga Confederation (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split northern Selkup-Samoyed and Ket taiga watershed (d_narim, d_sochur, d_yenisei) from oversized 8-county k_ala_tau (Kuznetsk Alatau / Upper Chulym Turkic zone)."
+      }
+    }
+  },
+  "reparent": {
+    "c_petropavolsk": "d_tara",
+    "d_kondoma": "k_salair",
+    "d_narim": "k_narym",
+    "d_sochur": "k_narym",
+    "d_yenisei": "k_narym"
+  },
+  "set_capital": {
+    "d_petropavolsk": "c_sargatka"
+  },
+  "update_titles": {
+    "k_ostyaki": {
+      "english_name": "Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tura-Tavda Mansi (Vogul) Tribal Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Renamed from misleading 'Lower Ob-Khanty' to Tura to match its actual Tura-Tagil-Tavda Trans-Ural geography."
+      }
+    },
+    "k_lanikaz": {
+      "english_name": "Middle Irtysh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kimek Middle Irtysh & Chany Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Corrected mislabeled Selkup-Khanty Middle Ob description to Kimek Middle Irtysh & Lake Chany steppe ulus matching d_omsk, d_kainsk, and d_pavlodar."
+      }
+    },
+    "d_tyumen": {
+      "english_name": "Lower Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tura Mansi Taiga Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned with pre-867 hydronym capital Lower Tura (replacing 1586 Russian fortress Tyumen)."
+      }
+    },
+    "d_belogorje": {
+      "english_name": "Demyanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Demyanka Irtysh Forest-Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced Russian 'Belogorje' with pre-867 capital hydronym Demyanka."
+      }
+    },
+    "d_kazanskoye": {
+      "english_name": "Saltaim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saltaim-Tenis Lake-Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 18th-century Russian village name Kazanskoye with local Lake Saltaim hydronym."
+      }
+    },
+    "d_petropavolsk": {
+      "english_name": "Sargatka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sargatka West-Irtysh Forest-Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Restored contiguity by moving east-bank c_petropavolsk to d_tara and promoting c_sargatka as settled capital."
+      }
+    },
+    "d_omsk": {
+      "english_name": "Lower Om",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Om-Irtysh Kimek Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1716 Russian fortress Omsk with pre-867 hydronym Lower Om and corrected historical_type from kihelkond to ulus."
+      }
+    },
+    "d_kainsk": {
+      "english_name": "Kain",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kain-Chany Baraba Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1722 Russian ostrog Kainsk with Baraba Tatar root Kain and corrected historical_type from kihelkond to ulus."
+      }
+    },
+    "d_pavlodar": {
+      "english_name": "Kereku",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kereku-Yamysh Middle Irtysh Kimek Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1861 Russian imperial name Pavlodar with pre-Russian Kipchak/Kimek toponym Kereku and corrected historical_type from kihelkond to ulus."
+      }
+    },
+    "d_tomsk": {
+      "english_name": "Lower Tom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tom River Forest-Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1604 Russian ostrog Tomsk with pre-867 hydronym Lower Tom."
+      }
+    },
+    "d_narim": {
+      "english_name": "Narym",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Narym Selkup-Samoyed River Territory (867)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "k_narym",
+        "notes": "Reparented to k_narym; medieval Selkup-Samoyed Narym (Pegaya Orda) taiga polity continuous with k_narym."
+      }
+    },
+    "d_sochur": {
+      "english_name": "Sochur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sochur-Ket Taiga Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Reparented to k_narym and updated historical_type from steppe ulus to taiga tribal_territory."
+      }
+    },
+    "d_yenisei": {
+      "english_name": "Yenisei",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Yenisei Ket-Samoyed Taiga Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Reparented to k_narym and updated historical_type from steppe ulus to taiga tribal_territory."
+      }
+    },
+    "d_kolyvan": {
+      "english_name": "Chaus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chaus-Ob Baraba Forest-Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1797 Russian name Kolyvan with local Chaus River hydronym."
+      }
+    },
+    "c_tyumen": {
+      "english_name": "Lower Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tura River Settlement",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1586 Russian fortress Tyumen (and post-13th-century Chingi-Tura) with pre-867 Lower Tura hydronym."
+      }
+    },
+    "c_turinsk": {
+      "english_name": "Middle Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tura River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1600 Russian ostrog Turinsk with pre-867 Middle Tura hydronym."
+      }
+    },
+    "c_shantoskoye": {
+      "english_name": "Nitsa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nitsa River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian -skoye village name Shantoskoye with local Nitsa River tributary hydronym."
+      }
+    },
+    "c_deriabinskoye": {
+      "english_name": "Salda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Salda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Russian village name Deriabinskoye with local Salda River tributary hydronym."
+      }
+    },
+    "c_verkhoturye": {
+      "english_name": "Upper Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Tura River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1598 Russian ostrog Verkhoturye with pre-867 Upper Tura hydronym."
+      }
+    },
+    "c_kandiskaya": {
+      "english_name": "Upper Konda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Konda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian adjectival form Kandiskaya with pre-867 Upper Konda hydronym."
+      }
+    },
+    "c_khanty-mansiisk": {
+      "english_name": "Nazym",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nazym River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1931/1940 Soviet foundation Khanty-Mansiisk with local Khanty Nazym River hydronym."
+      }
+    },
+    "c_sukhorukova": {
+      "english_name": "Northern Sosva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Northern Sosva River Settlement",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian settler village name Sukhorukova with pre-867 Northern Sosva hydronym."
+      }
+    },
+    "c_belogorye": {
+      "english_name": "Yendyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yendyr River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village name Belogorye with local Khanty Yendyr River hydronym."
+      }
+    },
+    "c_vagaiskoy": {
+      "english_name": "Lower Vagay",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Vagay River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Russian ostrog form Vagaiskoy with pre-867 Lower Vagay hydronym."
+      }
+    },
+    "c_demiianka": {
+      "english_name": "Demyanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Demyanka River",
+        "historical_type": "hydronym",
+        "notes": "Standardized spelling of Demyanka River hydronym."
+      }
+    },
+    "c_ust-ishim": {
+      "english_name": "Lower Ishim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ishim River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1631 Russian ostrog Ust-Ishim with pre-867 Lower Ishim hydronym."
+      }
+    },
+    "c_vikulova": {
+      "english_name": "Middle Ishim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Ishim River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1691 Russian village Vikulova with pre-867 Middle Ishim hydronym."
+      }
+    },
+    "c_yalu_torovsk": {
+      "english_name": "Middle Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tobol River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1659 Russian ostrog Yalutorovsk with pre-867 Middle Tobol hydronym."
+      }
+    },
+    "c_zavialova": {
+      "english_name": "Osha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Osha River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village Zavialova with local Osha River tributary hydronym."
+      }
+    },
+    "c_kartaszevo": {
+      "english_name": "Uy",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Uy River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village Kartaszevo with local Uy River tributary hydronym."
+      }
+    },
+    "c_petropavolsk": {
+      "english_name": "Middle Irtysh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Irtysh East Bank",
+        "historical_type": "hydronym",
+        "notes": "Reparented to d_tara for contiguity; set to unsettled_holding as non-capital slot under d_tara."
+      }
+    },
+    "c_sargatka": {
+      "english_name": "Sargatka",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Sargatka Irtysh Settlement",
+        "historical_type": "settlement",
+        "notes": "Promoted to settled tribal_holding capital of d_petropavolsk (Sargatka) after moving disconnected c_petropavolsk to d_tara."
+      }
+    },
+    "c_kazanskoye": {
+      "english_name": "Saltaim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Saltaim",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Russian village Kazanskoye with indigenous Lake Saltaim hydronym."
+      }
+    },
+    "c_tukalinsk": {
+      "english_name": "Tyukala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tyukala River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1759 Russian settlement Tyukalinsk with pre-Russian Tyukala hydronym."
+      }
+    },
+    "c_omsk": {
+      "english_name": "Lower Om",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Om-Irtysh Confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1716 Russian fortress Omsk with pre-867 Lower Om hydronym."
+      }
+    },
+    "c_tatarka": {
+      "english_name": "Tarka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarka River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1894 railway town Tatarsk/Tatarka with local Tarka River hydronym."
+      }
+    },
+    "c_kainsk": {
+      "english_name": "Kain",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kain Baraba Settlement",
+        "historical_type": "settlement",
+        "notes": "Replaced 1722 Russian ostrog Kainsk with Baraba Tatar toponym Kain."
+      }
+    },
+    "c_pavlodar": {
+      "english_name": "Kereku",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kereku Irtysh Crossing",
+        "historical_type": "settlement",
+        "notes": "Replaced 1861 Russian imperial name Pavlodar with pre-Russian Kipchak/Kimek toponym Kereku."
+      }
+    },
+    "c_tatarki": {
+      "english_name": "Burla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Burla River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village name Tatarki with local Burla River hydronym."
+      }
+    },
+    "c_yamishevo": {
+      "english_name": "Yamysh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Yamysh",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1715 Russian fortress form Yamishevo with Turkic Lake Yamysh hydronym."
+      }
+    },
+    "c_koriakovsky": {
+      "english_name": "Shiderty",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shiderty River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1720 Russian Cossack outpost Koriakovsky with local Shiderty River hydronym."
+      }
+    },
+    "c_poperech": {
+      "english_name": "Sentelek",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sentelek River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian-derived Poperech with local Altai Sentelek River hydronym."
+      }
+    },
+    "c_tomsk": {
+      "english_name": "Lower Tom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tom River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1604 Russian ostrog Tomsk with pre-867 Lower Tom hydronym."
+      }
+    },
+    "c_narim": {
+      "english_name": "Narym",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Narym Selkup Settlement",
+        "historical_type": "settlement",
+        "notes": "Changed from nomad_holding to tribal_holding to reflect Selkup taiga hunter-fisher society."
+      }
+    },
+    "c_sochur": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Sochur Taiga Settlement",
+        "historical_type": "settlement",
+        "notes": "Changed from nomad_holding to tribal_holding to reflect Selkup-Ket taiga society."
+      }
+    },
+    "c_yenisei": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Middle Yenisei Ket Settlement",
+        "historical_type": "settlement",
+        "notes": "Changed from herder_holding to tribal_holding to reflect Middle Yenisei Ket taiga society."
+      }
+    },
+    "c_belska": {
+      "english_name": "Kas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kas River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Russian ostrog Belska with local Kas River tributary hydronym."
+      }
+    },
+    "c_kolyvan": {
+      "english_name": "Chaus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chaus River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1797 Russian name Kolyvan with local Chaus River hydronym."
+      }
+    },
+    "c_kayask": {
+      "english_name": "Kaya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaya Steppe Slot",
+        "historical_type": "topographic",
+        "notes": "Removed Russian -sk suffix from Kayask."
+      }
+    },
+    "c_gorko": {
+      "english_name": "Tuz-Kul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tuz-Kul Salt Lakes",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian Gorko ('bitter lake') with Turkic hydronym Tuz-Kul."
+      }
+    },
+    "c_dolgo": {
+      "english_name": "Lower Kulunda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Kulunda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian Dolgo ('long lake') with pre-867 Lower Kulunda hydronym."
+      }
+    },
+    "c_gorkoalei": {
+      "english_name": "Lower Aley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Aley River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian hybrid Gorkoalei with pre-867 Lower Aley hydronym."
+      }
+    },
+    "c_topolno": {
+      "english_name": "Upper Burla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Burla River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village name Topolno with local Upper Burla River hydronym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

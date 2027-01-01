@@ -1,0 +1,1044 @@
+{
+  "target_kingdom": "k_old_franconia",
+  "description": "867 Carolingian Pagus/Gau regrouping for k_old_franconia (East Austrasia / Franconia + Hesse + Thuringia; carved from raw k_east_francia; c_pfinzgau assigned to d_neckarfranken; c_densigau & c_gottingen queued for k_saxony)",
+  "duchies": {
+    "d_mainz": {
+      "capital": "c_mainz",
+      "color": [
+        185,
+        65,
+        65
+      ],
+      "counties": {
+        "c_stahleck": {
+          "pagus_name": "Bacharach / Upper Nahe–Rhine Gorge",
+          "color": [
+            165,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_stahleck",
+            "b_boppard",
+            "b_rheinfels"
+          ]
+        },
+        "c_mainz": {
+          "pagus_name": "Mainzgau (Pagus Mogontiacensis)",
+          "color": [
+            165,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_mainz",
+            "b_neckheim",
+            "b_bingen",
+            "b_ingelheim"
+          ]
+        },
+        "c_sponheim": {
+          "pagus_name": "Nahegau North (Pagus Nachgowe)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_sponheim2",
+            "b_kreusnach",
+            "b_sponhem",
+            "b_birkenfeld"
+          ]
+        },
+        "c_raugrave": {
+          "pagus_name": "Nahegau South / Kyrburg",
+          "color": [
+            145,
+            140,
+            153
+          ],
+          "baronies": [
+            "b_grumbach",
+            "b_rockenhausen",
+            "b_kyrburg"
+          ]
+        },
+        "c_wildgrave": {
+          "pagus_name": "Glan / Upper Nahe (Pagus Nachgowe West)",
+          "color": [
+            145,
+            140,
+            153
+          ],
+          "baronies": [
+            "b_lichtenberg",
+            "b_veldenz",
+            "b_cosla"
+          ]
+        },
+        "c_worms": {
+          "pagus_name": "Wormsgau (Pagus Wormatiensis)",
+          "color": [
+            150,
+            150,
+            150
+          ],
+          "baronies": [
+            "b_worms",
+            "b_alzey",
+            "b_oppenheim",
+            "b_frankenthal",
+            "b_bolanden"
+          ]
+        },
+        "c_kaiserslautern": {
+          "pagus_name": "Blies–Lauter / Westrich (Lauter/Kaiserslautern)",
+          "color": [
+            145,
+            140,
+            153
+          ],
+          "baronies": [
+            "b_kaiserslautern",
+            "b_letningen",
+            "b_falkensteinburg",
+            "b_gravenstein",
+            "b_stauf",
+            "b_otterberg"
+          ]
+        },
+        "c_speyer": {
+          "pagus_name": "Speyergau (Pagus Spirensis)",
+          "color": [
+            145,
+            145,
+            160
+          ],
+          "baronies": [
+            "b_speyer",
+            "b_germersheim",
+            "b_friesenheim",
+            "b_landau",
+            "b_trifels",
+            "b_winzingen"
+          ]
+        },
+        "c_weissenburg": {
+          "pagus_name": "Speyergau South / Wissembourg Abbey",
+          "color": [
+            129,
+            129,
+            129
+          ],
+          "baronies": [
+            "b_weissenburg",
+            "b_lauterburg",
+            "b_fleckenstein"
+          ]
+        }
+      }
+    },
+    "d_west_franconia": {
+      "capital": "c_frankfurt",
+      "color": [
+        170,
+        170,
+        170
+      ],
+      "counties": {
+        "c_diez": {
+          "pagus_name": "Niederlahngau (Pagus Loganahi Inferior)",
+          "color": [
+            165,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_diez",
+            "b_usingen"
+          ]
+        },
+        "c_katzenelnbogen": {
+          "pagus_name": "Einrichgau (Pagus Heinrici)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_logenstein",
+            "b_katzenelnbogen",
+            "b_kaub"
+          ]
+        },
+        "c_rheingau": {
+          "pagus_name": "Rheingau (Pagus Ringowe)",
+          "color": [
+            165,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_schonau",
+            "b_geisenheim",
+            "b_eltville"
+          ]
+        },
+        "c_konigssondergau": {
+          "pagus_name": "Königssondergau (Royal Fisc Wiesbaden)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_wiesbaden",
+            "b_eppstein",
+            "b_hochheim"
+          ]
+        },
+        "c_niddagau": {
+          "pagus_name": "Niddagau (Pagus Nitachgowe)",
+          "color": [
+            165,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_hoenberg",
+            "b_kronberg"
+          ]
+        },
+        "c_frankfurt": {
+          "pagus_name": "Wetterau–Frankfurt (Pagus Wetareiba / Franconofurt)",
+          "color": [
+            190,
+            190,
+            190
+          ],
+          "baronies": [
+            "b_frankfurt",
+            "b_karben"
+          ]
+        },
+        "c_kinzig": {
+          "pagus_name": "Kinzig / East Wetterau (Pagus Wetareiba East)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_hanau",
+            "b_windecken",
+            "b_budingen",
+            "b_altenstadt",
+            "b_selbold"
+          ]
+        },
+        "c_rieneck": {
+          "pagus_name": "Spessart / Sinn–Main (Pagus Waldsassi Edge)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_rieneck",
+            "b_schluchtern",
+            "b_lohr"
+          ]
+        },
+        "c_klingenberg": {
+          "pagus_name": "Maingau East / Aschaffenburg",
+          "color": [
+            175,
+            160,
+            160
+          ],
+          "baronies": [
+            "b_klingenberg",
+            "b_gelnhausen",
+            "b_aschaffenburg"
+          ]
+        },
+        "c_maingau": {
+          "pagus_name": "Maingau (Pagus Moingowe)",
+          "color": [
+            170,
+            170,
+            170
+          ],
+          "baronies": [
+            "b_ostheim",
+            "b_seligenstadt",
+            "b_rotaha"
+          ]
+        },
+        "c_oberrheingau": {
+          "pagus_name": "Oberrheingau / Lorsch (Pagus Renensis Superior)",
+          "color": [
+            155,
+            165,
+            180
+          ],
+          "baronies": [
+            "b_bessingen",
+            "b_russelsheim",
+            "b_offenbach",
+            "b_besensheim",
+            "b_lorsch"
+          ]
+        }
+      }
+    },
+    "d_neckarfranken": {
+      "capital": "c_lobdengau",
+      "color": [
+        165,
+        115,
+        75
+      ],
+      "counties": {
+        "c_erbach": {
+          "pagus_name": "Plumgau / Odenwald (Pagus Plumgowe)",
+          "color": [
+            170,
+            170,
+            170
+          ],
+          "baronies": [
+            "b_erbach",
+            "b_reinheim",
+            "b_breuberg"
+          ]
+        },
+        "c_lobdengau": {
+          "pagus_name": "Lobdengau (Pagus Lobodunensis)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_lobdenburg",
+            "b_heidelberg",
+            "b_lampertheim",
+            "b_weinheim"
+          ]
+        },
+        "c_durne": {
+          "pagus_name": "Wingarteiba / Bauland (Pagus Wingartheiba)",
+          "color": [
+            145,
+            155,
+            145
+          ],
+          "baronies": [
+            "b_durne",
+            "b_mosbach",
+            "b_adelsheim",
+            "b_eberbach",
+            "b_amorbach",
+            "b_mildenburg",
+            "b_lohrbach"
+          ]
+        },
+        "c_wertheim": {
+          "pagus_name": "Waldsassengau / Main–Tauber Bend",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_kreuzwertheim",
+            "b_wertheim",
+            "b_bischofsheim",
+            "b_holzkirchen_wertheim"
+          ]
+        },
+        "c_elsenzgau": {
+          "pagus_name": "Elsenzgau / Kraichgau North (Pagus Alisanzgowe)",
+          "color": [
+            145,
+            145,
+            160
+          ],
+          "baronies": [
+            "b_wiesloch",
+            "b_hockenheim",
+            "b_ostringen"
+          ]
+        },
+        "c_pfinzgau": {
+          "pagus_name": "Pfinzgau / Kraichgau West (Pagus Phinzigowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_breteheim",
+            "b_durlach",
+            "b_bruchsal"
+          ]
+        },
+        "c_laufen": {
+          "pagus_name": "Kraichgau / Neckar–Wimpfen (Pagus Creichgowe)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_sinsheim",
+            "b_lauffen",
+            "b_wimpfen",
+            "b_dilsberg"
+          ]
+        },
+        "c_vaihingen": {
+          "pagus_name": "Enzgau (Pagus Enzigowe)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_vaihingen",
+            "b_eppingen",
+            "b_besigheim"
+          ]
+        },
+        "c_murrgau": {
+          "pagus_name": "Murrgau (Pagus Murragowe)",
+          "color": [
+            140,
+            140,
+            140
+          ],
+          "baronies": [
+            "b_lowenstein",
+            "b_marbach",
+            "b_winnenden"
+          ]
+        }
+      }
+    },
+    "d_east_franconia": {
+      "capital": "c_wurzburg",
+      "color": [
+        245,
+        245,
+        255
+      ],
+      "counties": {
+        "c_saalgau": {
+          "pagus_name": "Saalgau (Pagus Salagowe)",
+          "color": [
+            220,
+            220,
+            240
+          ],
+          "baronies": [
+            "b_hammelburg",
+            "b_werngau",
+            "b_steckelberg"
+          ]
+        },
+        "c_wiltberg": {
+          "pagus_name": "Grabfeld & Hassgau (Pagus Grapfeld)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_wiltberg",
+            "b_schweinfurt",
+            "b_hassfurt",
+            "b_ebern",
+            "b_salz",
+            "b_hallstadt"
+          ]
+        },
+        "c_coburg": {
+          "pagus_name": "Banzgau / Upper Grabfeld",
+          "color": [
+            255,
+            240,
+            255
+          ],
+          "baronies": [
+            "b_coburg",
+            "b_sonneberg",
+            "b_banz"
+          ]
+        },
+        "c_lichtenfels": {
+          "pagus_name": "Radenzgau North (Pagus Ratenzgowe)",
+          "color": [
+            245,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_lichtenfels",
+            "b_giech",
+            "b_redwitz"
+          ]
+        },
+        "c_wurzburg": {
+          "pagus_name": "Wern–Main / Gozfeld (Pagus Gozfeld)",
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "baronies": [
+            "b_wurzburg",
+            "b_hochberg",
+            "b_karlstadt",
+            "b_kitzingen",
+            "b_giebelstadt",
+            "b_bergtheim"
+          ]
+        },
+        "c_volkfeldgau": {
+          "pagus_name": "Volkfeld (Pagus Folcfeld)",
+          "color": [
+            240,
+            240,
+            250
+          ],
+          "baronies": [
+            "b_casel",
+            "b_ebelsbach",
+            "b_gochsheim",
+            "b_schwarzach"
+          ]
+        },
+        "c_bamberg": {
+          "pagus_name": "Radenzgau (Pagus Ratenzgowe)",
+          "color": [
+            240,
+            240,
+            250
+          ],
+          "baronies": [
+            "b_aurach",
+            "b_bamberg",
+            "b_burgebrach",
+            "b_erlangen",
+            "b_forchheim",
+            "b_zenna"
+          ]
+        },
+        "c_iphgau": {
+          "pagus_name": "Iffgau / Ehegau (Pagus Iphigowe)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_iphofen",
+            "b_ochsenfurt",
+            "b_ippesheim"
+          ]
+        }
+      }
+    },
+    "d_rangau": {
+      "capital": "c_rangau",
+      "color": [
+        210,
+        145,
+        75
+      ],
+      "counties": {
+        "c_hohenlohe": {
+          "pagus_name": "Taubergau / Jagstgau (Pagus Tubergowe)",
+          "color": [
+            245,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_hohenlohe",
+            "b_mergentheim",
+            "b_krautheim",
+            "b_bartenstein_lohe"
+          ]
+        },
+        "c_kochergau": {
+          "pagus_name": "Kochergau (Pagus Chochingowe)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_hall",
+            "b_neufels",
+            "b_weinsberg",
+            "b_heilbronn"
+          ]
+        },
+        "c_maulachgau": {
+          "pagus_name": "Mulachgau (Pagus Mulachgowe)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_crailsheim",
+            "b_stockenburg",
+            "b_langenburg"
+          ]
+        },
+        "c_gollachgau": {
+          "pagus_name": "Gollachgau (Pagus Gollachgowe)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_rothenburg2",
+            "b_uffenheim",
+            "b_feuchtwangen"
+          ]
+        },
+        "c_rangau": {
+          "pagus_name": "Rangau North (Pagus Rangowe)",
+          "color": [
+            240,
+            240,
+            255
+          ],
+          "baronies": [
+            "b_riedfeld",
+            "b_heilsbronn",
+            "b_cadolzburg",
+            "b_windsheim"
+          ]
+        },
+        "c_ansbach": {
+          "pagus_name": "Rangau South / Onoldsbach",
+          "color": [
+            220,
+            220,
+            240
+          ],
+          "baronies": [
+            "b_ansbach",
+            "b_colmberg",
+            "b_hasenried"
+          ]
+        },
+        "c_abenberg": {
+          "pagus_name": "Rangau East / Rednitz",
+          "color": [
+            240,
+            240,
+            255
+          ],
+          "baronies": [
+            "b_abenberg",
+            "b_weissenburg2",
+            "b_pleinfeld"
+          ]
+        },
+        "c_truhendingen": {
+          "pagus_name": "Sualafeld (Pagus Sualafeld)",
+          "color": [
+            240,
+            240,
+            250
+          ],
+          "baronies": [
+            "b_treuchtlingen",
+            "b_trubending",
+            "b_dinkelsbuhl"
+          ]
+        },
+        "c_drachgau": {
+          "pagus_name": "Virngrund / Ries Edge (Drachgau)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_aalen",
+            "b_ellwangen",
+            "b_goggingen"
+          ]
+        }
+      }
+    },
+    "d_hesse": {
+      "capital": "c_kassel",
+      "color": [
+        180,
+        160,
+        160
+      ],
+      "counties": {
+        "c_lahngau": {
+          "pagus_name": "Haigergau / Upper Dill (Pagus Loganahi)",
+          "color": [
+            170,
+            145,
+            165
+          ],
+          "baronies": [
+            "b_dillenburg",
+            "b_siegen",
+            "b_weilburg",
+            "b_haiger"
+          ]
+        },
+        "c_solms": {
+          "pagus_name": "Erda / Solms (Middle Lahn)",
+          "color": [
+            190,
+            170,
+            170
+          ],
+          "baronies": [
+            "b_greifenstein",
+            "b_solms"
+          ]
+        },
+        "c_nassau": {
+          "pagus_name": "Lower Lahn / Nassau",
+          "color": [
+            180,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_nassau",
+            "b_humbach",
+            "b_limburg"
+          ]
+        },
+        "c_gleiberg": {
+          "pagus_name": "Oberlahngau (Pagus Loganahi Superior)",
+          "color": [
+            180,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_gleiberg",
+            "b_giessen",
+            "b_wetzlar"
+          ]
+        },
+        "c_marburg": {
+          "pagus_name": "Oberlahngau North / Lahn–Eder",
+          "color": [
+            190,
+            170,
+            170
+          ],
+          "baronies": [
+            "b_marburg",
+            "b_wetter",
+            "b_blankenstein",
+            "b_amanaburg"
+          ]
+        },
+        "c_wetter": {
+          "pagus_name": "Wetterau North (Pagus Wetareiba)",
+          "color": [
+            180,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_munzenberg",
+            "b_friedberg2",
+            "b_nidda",
+            "b_gedern"
+          ]
+        },
+        "c_ziegenhain": {
+          "pagus_name": "Oberhessen / Fritzlar (Pagus Hassorum)",
+          "color": [
+            180,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_ziegenhain",
+            "b_fritzlar",
+            "b_borken",
+            "b_alsfeld",
+            "b_immichenhain",
+            "b_schwarzenborn"
+          ]
+        },
+        "c_kassel": {
+          "pagus_name": "Hessengau (Pagus Hassorum / Chatti)",
+          "color": [
+            180,
+            160,
+            160
+          ],
+          "baronies": [
+            "b_kassel",
+            "b_hofgeismar",
+            "b_krukenburg",
+            "b_boyneburg",
+            "b_wallenstein",
+            "b_melsungen",
+            "b_reichenbach"
+          ]
+        },
+        "c_wartenberg": {
+          "pagus_name": "Buchonia West / Vogelsberg",
+          "color": [
+            190,
+            155,
+            165
+          ],
+          "baronies": [
+            "b_lauterbach",
+            "b_hosenfeld",
+            "b_herbstein",
+            "b_kyricheim"
+          ]
+        },
+        "c_hersfeld": {
+          "pagus_name": "Hersfeld Abbey Immunity (Pagus Hassorum East)",
+          "color": [
+            180,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_hersfeld",
+            "b_bebra"
+          ]
+        },
+        "c_fulda": {
+          "pagus_name": "Buchonia / Fulda Abbey (Pagus Grapfeld North)",
+          "color": [
+            195,
+            155,
+            155
+          ],
+          "baronies": [
+            "b_fulda",
+            "b_neidhartshausen",
+            "b_hunfeld"
+          ]
+        }
+      }
+    },
+    "d_thuringia": {
+      "capital": "c_gleichen",
+      "color": [
+        200,
+        160,
+        181
+      ],
+      "counties": {
+        "c_hanstein": {
+          "pagus_name": "Werragau / Eichsfeld West",
+          "color": [
+            220,
+            160,
+            205
+          ],
+          "baronies": [
+            "b_hanstein",
+            "b_witzenhausen",
+            "b_munden",
+            "b_eschwege"
+          ]
+        },
+        "c_gleichenstein": {
+          "pagus_name": "Eichsfeld / Germaramark",
+          "color": [
+            205,
+            155,
+            200
+          ],
+          "baronies": [
+            "b_gleichenstein",
+            "b_muhlhausen",
+            "b_langensalza",
+            "b_heiligenstadt"
+          ]
+        },
+        "c_hohenstein": {
+          "pagus_name": "Helmegau (Pagus Helmegowe)",
+          "color": [
+            200,
+            145,
+            155
+          ],
+          "baronies": [
+            "b_hohenstein",
+            "b_stolberg",
+            "b_nordhausen"
+          ]
+        },
+        "c_klettenberg": {
+          "pagus_name": "Ohmfeld / Lower Helmegau",
+          "color": [
+            210,
+            160,
+            180
+          ],
+          "baronies": [
+            "b_klettenberg",
+            "b_lohra",
+            "b_duderstadt"
+          ]
+        },
+        "c_sondershausen": {
+          "pagus_name": "Helmegau South / Hainleite",
+          "color": [
+            200,
+            145,
+            155
+          ],
+          "baronies": [
+            "b_sondershausen",
+            "b_ebeleben"
+          ]
+        },
+        "c_beichlingen": {
+          "pagus_name": "Nabelgau / Kyffhäuser",
+          "color": [
+            200,
+            160,
+            181
+          ],
+          "baronies": [
+            "b_beichtinen",
+            "b_tilleda",
+            "b_memleben"
+          ]
+        },
+        "c_querfurt": {
+          "pagus_name": "Hassegau / Friesenfeld (Pagus Hassagowe)",
+          "color": [
+            220,
+            160,
+            205
+          ],
+          "baronies": [
+            "b_querfurt",
+            "b_wiehe"
+          ]
+        },
+        "c_gleichen": {
+          "pagus_name": "Altgau / Erfurt (Pagus Turingorum)",
+          "color": [
+            220,
+            160,
+            205
+          ],
+          "baronies": [
+            "b_gleichen",
+            "b_erfurt",
+            "b_tonna",
+            "b_gotha"
+          ]
+        },
+        "c_schmalkalden": {
+          "pagus_name": "Westergau / Wartburg–Ringgau",
+          "color": [
+            220,
+            160,
+            205
+          ],
+          "baronies": [
+            "b_schmalkalden",
+            "b_eisenach",
+            "b_wartburg",
+            "b_hallenburg"
+          ]
+        },
+        "c_kefernburg": {
+          "pagus_name": "Längwitz / Arnstadt (Pagus Langewizi)",
+          "color": [
+            200,
+            145,
+            155
+          ],
+          "baronies": [
+            "b_kafernburg",
+            "b_arnstadt",
+            "b_ilmenau"
+          ]
+        },
+        "c_orlamunde": {
+          "pagus_name": "Ilmgau / Husitin (Pagus Husitin)",
+          "color": [
+            210,
+            160,
+            180
+          ],
+          "baronies": [
+            "b_orlamunde",
+            "b_weimar",
+            "b_jena"
+          ]
+        },
+        "c_lobdaburg": {
+          "pagus_name": "Orlagau (Pagus Orla)",
+          "color": [
+            200,
+            145,
+            155
+          ],
+          "baronies": [
+            "b_arnshaugk",
+            "b_saalfeld",
+            "b_lobdaburg",
+            "b_schleiz",
+            "b_auma"
+          ]
+        },
+        "c_schwarzburg": {
+          "pagus_name": "Sorabian March / Upper Saale",
+          "color": [
+            220,
+            145,
+            155
+          ],
+          "baronies": [
+            "b_schwarzburg",
+            "b_lutenberg",
+            "b_lobenstein"
+          ]
+        },
+        "c_henneberg": {
+          "pagus_name": "Tullifeld / Grabfeld East",
+          "color": [
+            220,
+            160,
+            181
+          ],
+          "baronies": [
+            "b_henneberg",
+            "b_schleusingen",
+            "b_meiningen",
+            "b_salzungen"
+          ]
+        }
+      }
+    }
+  }
+}

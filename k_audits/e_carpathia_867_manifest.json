@@ -1,0 +1,46 @@
+{
+  "empire": "e_carpathia",
+  "framework": "E1 + K2",
+  "start_date": "867-01-01",
+  "kingdoms": {
+    "k_hungary": {
+      "file": "k_hungary_867_v1.txt",
+      "duchies": 7,
+      "counties": 39,
+      "baronies": 260
+    },
+    "k_nitra": {
+      "file": "k_nitra_867_v1.txt",
+      "duchies": 3,
+      "counties": 20,
+      "baronies": 114
+    },
+    "k_dacia": {
+      "file": "k_dacia_867_v1.txt",
+      "duchies": 3,
+      "counties": 19,
+      "baronies": 105
+    },
+    "k_wallachia": {
+      "file": "k_wallachia_867_v1.txt",
+      "duchies": 2,
+      "counties": 10,
+      "baronies": 64
+    },
+    "k_moldavia": {
+      "file": "k_moldavia_867_v1.txt",
+      "duchies": 3,
+      "counties": 19,
+      "baronies": 78
+    }
+  },
+  "localization_notes": {
+    "c_jasz": "13th-century J\u00e1sz ethnonym; localize neutrally for 867",
+    "c_nagykun": "13th-century Cumania ethnonym; localize neutrally for 867",
+    "c_kiskun": "13th-century Cumania ethnonym; localize neutrally for 867",
+    "c_bucuresti": "14th-15th c. urban center; keep polygon",
+    "c_braila": "14th-15th c. urban center; keep polygon",
+    "d_bukovina": "18th-c. Habsburg label; localize as Upper Moldavia/Suceava in medieval eras",
+    "d_bugeac": "Ottoman-era label; keep as steppe-coastal march"
+  }
+}

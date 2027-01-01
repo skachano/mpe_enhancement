@@ -1,0 +1,1535 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "macro_region": "india",
+  "baseline_titles": [
+    {
+      "baseline_key": "h_rajastan",
+      "tier": "h",
+      "baseline_macro_region": "india",
+      "baseline_parent": null,
+      "baseline_english_name": "Rajastan",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_pratihara"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Split e_punjab into e_takka (k_lahore/Lahur, k_trigarta, k_multan cap c_multan) and e_gandhara (k_gandhara).",
+        "Renamed k_ajmer -> k_sapadalaksha (cap c_shakambhari), k_bhakkar -> k_aror (cap c_aror), k_pamir -> k_bolor (cap c_gilgit).",
+        "Proposed cross-region transfer of d_sarikol (Sarikol/Tashkurgan) from k_bolor to eastern_europe_steppe (k_kashgar)."
+      ],
+      "rationale_867": "'Rajastan' is an 18th-19th c. colonial coinage; in 867 CE Northern India's imperial sphere was dominated by the Gurjara-Pratihara Empire of Mihira Bhoja I centered at Kanyakubja.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_bengal",
+      "tier": "h",
+      "baseline_macro_region": "india",
+      "baseline_parent": null,
+      "baseline_english_name": "Bengal Empire",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_gauda"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_nadia -> k_radha, k_ratanpur -> k_tummana (cap c_tummana), k_garhjats -> k_suvarnapura, k_chotanagpur -> k_khijjinga, k_sutiya -> k_haruppeswara.",
+        "Updated k_kasi capital from 1359 CE c_jaunpur to ancient c_varanasi."
+      ],
+      "rationale_867": "Pala emperors in 867 CE (Narayanapala) styled themselves Gaudeshvara ('Lord of Gauda'); renaming h_bengal -> h_gauda eliminates post-medieval framing and duplication with e_bengal.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_deccan",
+      "tier": "h",
+      "baseline_macro_region": "india",
+      "baseline_parent": null,
+      "baseline_english_name": "Deccan Empire",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_deccan"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_kalyani -> k_manyakheta, k_raichur_doab -> k_ededore (cap c_vatapi), k_devagiri -> k_mulaka (cap c_pratishthana), k_udayagiri -> k_pakanadu, k_warangal -> k_sabbinadu (cap c_balkonda), k_racakonda -> k_nalgonda.",
+        "Updated e_maharastra capital from 1187 CE c_devagiri to ancient c_pratishthana."
+      ],
+      "rationale_867": "Reframed english_name from 'Deccan Empire' to authentic 867 Sanskrit 'Dakshinapatha' for the Rashtrakuta imperial sphere (Amoghavarsha I at Manyakheta) and Dravidian realms.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_india",
+      "tier": "h",
+      "baseline_macro_region": "india",
+      "baseline_parent": null,
+      "baseline_english_name": "India",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_india"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Preserved untouched per R3 as decision-formed titular true hegemony of Bharatavarsha / Chakravartin India.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kosala",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Kosala",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_kanyakubja"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "In 867 CE, Kanyakubja (Kannauj) was the Gurjara-Pratihara imperial capital of Madhyadesha, whereas Kosala (k_saryupara) was only its eastern province.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_delhi",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Delhi",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_kuru"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Re-capitaled e_kuru from 11th-c. c_lal_kot to c_indraprastha."
+      ],
+      "rationale_867": "Delhi / Lal Kot was founded in the 11th century by the Tomaras; in 867 CE the upper Yamuna-Sarasvati realm was Kuru-Indraprastha.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_rajputana",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Rajputana",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_marudesa"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_ajmer -> k_sapadalaksha (cap c_shakambhari; Ajayameru founded c. 1113 CE)."
+      ],
+      "rationale_867": "'Rajputana' is a post-medieval/colonial label; in 867 CE the Mandore Pratiharas, Shakambhari Chahamanas, and Medapata Guhilas inhabited Marudesa / Maru-Sapadalaksha.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_gujarat",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Gujarat",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_gurjaratra"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Renamed to 9th-century Sanskrit Gurjaratra (attested 861 CE Ghatiyala inscription / Arabic al-Jurz), encompassing Chavda Gurjara-Mandala, Saindhava Saurashtra, Anartta, and Rashtrakuta Lata.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_malwa",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Malwa",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_malwa"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Reframed english_name to authentic 867 Sanskrit 'Malava' (Avanti-Malava & Akara-Dasarna).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_punjab",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Punjab",
+      "disposition": "split",
+      "target_keys": [
+        "e_takka",
+        "e_gandhara"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Split k_gandhara (44 c_) out of e_punjab into new e_gandhara (Hindu Shahi kingdom of Udabhandapura, cap c_udabhanda).",
+        "Renamed remaining e_punjab -> e_takka (Takka-Desha, Trigarta & Multan), reframed k_lahore -> 'Lahur', and updated k_multan capital from c_malava to c_multan."
+      ],
+      "rationale_867": "'Punjab' is a post-867 Persian exonym; in 867 CE Takka-Desha (with Trigarta & Banu Munabbih Multan) and Kallar's Hindu Shahi Kingdom of Gandhara were distinct realms.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_sindh",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Sindh",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sindh"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_bhakkar -> k_aror (cap c_aror) since Bhakkar rose later than 867 Aror/Alor."
+      ],
+      "rationale_867": "Retained for the Habbari Emirate of al-Mansura & Sindhu (867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kashmir",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Kashmir",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kashmir"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_pamir -> k_bolor (cap c_gilgit) for 867 Dardic-Burusho Bolor/Bruzha.",
+        "Proposed cross-region transfer of d_sarikol (Sarikol/Tashkurgan) to eastern_europe_steppe (k_kashgar)."
+      ],
+      "rationale_867": "Retained for the Utpala Kingdom of Kashmir under Avantivarman (r. 855-883 CE) and adjacent cis-Karakoram Bolor.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_himalaya",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_rajastan",
+      "baseline_english_name": "Himalaya",
+      "disposition": "retained",
+      "target_keys": [
+        "e_himalaya"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained as 867 geographic sphere encompassing Katyuri Kartikeyapura (Kurmanchal), Khasa-Desha, Licchavi-Thakuri Nepalamandala, and Kirata Limbuwan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_bengal",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Bengal",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bengal"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_nadia -> k_radha (11th-12th c. Sena Nadia replaced by 867 Radha)."
+      ],
+      "rationale_867": "Retained under h_gauda for the Pala Bengal Delta (Gauda, Varendra, Vanga, Radha, Suhma & Tripura/Harikela, 867).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_bihar",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Bihar",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_magadha"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_kasi capital from 1359 CE c_jaunpur to ancient c_varanasi."
+      ],
+      "rationale_867": "'Bihar' is a 12th-century Turko-Islamic name from Buddhist viharas; in 867 CE this Pala imperial core was Magadha.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_gondwana",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Gondwana",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_dahala"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_ratanpur -> k_tummana (cap c_tummana; Ratnapura was founded in the 11th century)."
+      ],
+      "rationale_867": "'Gondwana' is late medieval; in 867 CE this region was Dahala-Mandala (Chedi), ruled by Kalachuri Kokalla I from Tripuri.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_orissa",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Orissa",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_utkala"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_garhjats -> k_suvarnapura and k_chotanagpur -> k_khijjinga."
+      ],
+      "rationale_867": "Renamed from colonial/modern 'Orissa' to 867 Sanskrit Utkala (Bhauma-Kara Tosali/Utkala, Somavamshi Daksina Kosala & Eastern Ganga Kalinga).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kamarupa",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Kamarupa",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kamarupa"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_sutiya -> k_haruppeswara (Sutiya kingdom dates to 1187 CE; Haruppeswara was the 867 Mlechchha/Salastambha capital)."
+      ],
+      "rationale_867": "Retained for the Mlechchha (Salastambha) Kingdom of Kamarupa at Haruppeswara in 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_jaintia",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Jaintia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_jaintia"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for 867 Srihatta and the Khasi-Jaintia-Garo tribal hills.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_manipur",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_bengal",
+      "baseline_english_name": "Manipur",
+      "disposition": "retained",
+      "target_keys": [
+        "e_manipur"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for 867 Kangleipak / Meitei valley and hill confederacies.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_karnata",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Karnata",
+      "disposition": "retained",
+      "target_keys": [
+        "e_karnata"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_kalyani -> k_manyakheta (11th-c. Kalyani replaced by 867 Rashtrakuta capital Manyakheta).",
+        "Renamed k_raichur_doab -> k_ededore (cap c_vatapi; Raichur fort dates to 1294 CE)."
+      ],
+      "rationale_867": "Retained for the Rashtrakuta core of Karnata (Amoghavarsha I at Manyakheta) and Western Gangas of Talakad in 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_maharastra",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Maharastra",
+      "disposition": "retained",
+      "target_keys": [
+        "e_maharastra"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Updated e_maharastra capital from 1187 CE c_devagiri to ancient c_pratishthana.",
+        "Renamed k_devagiri -> k_mulaka (cap c_pratishthana)."
+      ],
+      "rationale_867": "Retained for Rashtrakuta Maharashtra, Vidarbha, and Silahara Konkana in 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_andhra",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Andhra",
+      "disposition": "retained",
+      "target_keys": [
+        "e_andhra"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Aligned k_udayagiri -> k_pakanadu."
+      ],
+      "rationale_867": "Retained for the Eastern Chalukya Kingdom of Vengi under Gunaga Vijayaditya III (848-892 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_telingana",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Telingana",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_sabbinadu"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_warangal -> k_sabbinadu (cap c_balkonda) and k_racakonda -> k_nalgonda.",
+        "Re-capitaled e_sabbinadu from Kakatiya Warangal to settled castle_holding c_balkonda."
+      ],
+      "rationale_867": "Kakatiya Warangal rose in the 12th century and Rachakonda in 1365 CE; in 867 CE Telangana was Sabbinadu under the Vemulavada and Mudigonda Chalukyas.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kanara",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Kanara",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kanara"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for 867 coastal Haiva and Alupa Alvakheda.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_tamilakam",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Tamilakam",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tamilakam"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for 867 Pallava Tondaimandalam, Early Chola Tanjavur (Vijayalaya), Pandya Madurai (Varaguna II), Kulasekhara Chera, and Ay/Venadu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_lanka",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Lanka",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lanka"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for the Anuradhapura Kingdom of Sri Lanka under Sena II (r. 853-887 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_maldives",
+      "tier": "e",
+      "baseline_macro_region": "india",
+      "baseline_parent": "h_deccan",
+      "baseline_english_name": "Maldives",
+      "disposition": "retained",
+      "target_keys": [
+        "e_maldives"
+      ],
+      "target_macro_regions": [
+        "india"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained for pre-Islamic Diva Mahal maritime atoll chiefdoms (attested in 9th-c. Arab accounts).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "e_andhra",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_vengipura",
+      "english_name": "Andhra",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_andhra"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_pakanadu",
+        "k_vengi"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 7,
+        "c": 33
+      },
+      "rationale_867": "Eastern Chalukya Kingdom of Vengi under Gunaga Vijayaditya III in 867 CE."
+    },
+    {
+      "key": "e_bengal",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_gaur",
+      "english_name": "Bengal",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_bengal"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gauda",
+        "k_varendra",
+        "k_vanga",
+        "k_tripura",
+        "k_radha",
+        "k_suhma"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 23,
+        "c": 95
+      },
+      "rationale_867": "Pala Bengal Delta (Gauda, Varendra, Vanga, Radha, Suhma & Tripura/Harikela) in 867 CE."
+    },
+    {
+      "key": "e_dahala",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_tripuri",
+      "english_name": "Dahala",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gondwana"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dahala",
+        "k_tummana"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 7,
+        "c": 26
+      },
+      "rationale_867": "Dahala-Mandala / Chedi under Kalachuri Kokalla I at Tripuri in 867 CE (replaces late-medieval e_gondwana)."
+    },
+    {
+      "key": "e_gandhara",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_udabhanda",
+      "english_name": "Gandhara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_punjab"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gandhara"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 8,
+        "c": 44
+      },
+      "rationale_867": "Hindu Shahi Kingdom of Gandhara & Udabhandapura under Kallar/Lalliya in 867 CE (split from e_punjab)."
+    },
+    {
+      "key": "e_gurjaratra",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_anahilapataka",
+      "english_name": "Gurjaratra",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gujarat"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gurjara_mandala",
+        "k_anartta",
+        "k_saurashtra",
+        "k_lata"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 15,
+        "c": 72
+      },
+      "rationale_867": "9th-century Sanskrit Gurjaratra (Chavda, Saindhava & Rashtrakuta-Lata realms in 867 CE)."
+    },
+    {
+      "key": "e_himalaya",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_kathmandu",
+      "english_name": "Himalaya",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_himalaya"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kurmanchal",
+        "k_khasa",
+        "k_nepal",
+        "k_limbuwan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 16,
+        "c": 57
+      },
+      "rationale_867": "Katyuri Kartikeyapura, Khasa, Licchavi-Thakuri Nepalamandala & Kirata realms in 867 CE."
+    },
+    {
+      "key": "e_jaintia",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_srihatta",
+      "english_name": "Jaintia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_jaintia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_jaintia"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 4,
+        "c": 12
+      },
+      "rationale_867": "Srihatta & Khasi-Jaintia-Garo hill polities in 867 CE."
+    },
+    {
+      "key": "e_kamarupa",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_haruppeswara",
+      "english_name": "Kamarupa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_kamarupa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kamarupanagara",
+        "k_haruppeswara",
+        "k_para_lauhitya",
+        "k_naga"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 15,
+        "c": 57
+      },
+      "rationale_867": "Mlechchha (Salastambha) Kingdom of Kamarupa at Haruppeswara in 867 CE."
+    },
+    {
+      "key": "e_kanara",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_honnore",
+      "english_name": "Kanara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_kanara"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kanara",
+        "k_alupa"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 4,
+        "c": 14
+      },
+      "rationale_867": "Coastal Haiva & Alupa Alvakheda in 867 CE."
+    },
+    {
+      "key": "e_kanyakubja",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_kanyakubja",
+      "english_name": "Kanyakubja",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kosala"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kanyakubja",
+        "k_saryupara",
+        "k_jejakabhukti"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 16,
+        "c": 75
+      },
+      "rationale_867": "Kanyakubja & Madhyadesha, Mihira Bhoja I's imperial seat in 867 CE (replaces baseline e_kosala)."
+    },
+    {
+      "key": "e_karnata",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_manyakheta",
+      "english_name": "Karnata",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_karnata"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_manyakheta",
+        "k_gangavadi",
+        "k_nulambavadi",
+        "k_ededore",
+        "k_renandu"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 96
+      },
+      "rationale_867": "Rashtrakuta core of Karnata (Manyakheta) and Western Gangas of Talakad in 867 CE."
+    },
+    {
+      "key": "e_kashmir",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_srinagara",
+      "english_name": "Kashmir",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_kashmir"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kasmira",
+        "k_bolor"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 11,
+        "c": 42
+      },
+      "rationale_867": "Utpala Kingdom of Kashmir under Avantivarman (855-883 CE) and cis-Karakoram Bolor."
+    },
+    {
+      "key": "e_kuru",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_indraprastha",
+      "english_name": "Kuru",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_delhi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kuru",
+        "k_haritanaka",
+        "k_mathura",
+        "k_vodamayutja"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 17,
+        "c": 86
+      },
+      "rationale_867": "Kuru, Haritanaka & Surasena centered at Indraprastha in 867 CE (replaces 11th-c. e_delhi / Lal Kot)."
+    },
+    {
+      "key": "e_lanka",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_anuradhapura",
+      "english_name": "Lanka",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_lanka"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dakhina_desa",
+        "k_ruhunu",
+        "k_sinhala"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 74
+      },
+      "rationale_867": "Anuradhapura Kingdom of Sri Lanka under Sena II in 867 CE."
+    },
+    {
+      "key": "e_magadha",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_pataliputra",
+      "english_name": "Magadha",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_bihar"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_magadha",
+        "k_tirabhukti",
+        "k_kasi",
+        "k_jharkand"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 92
+      },
+      "rationale_867": "Magadha, Tirabhukti, Kasi & Jharkhand march under Pala rule in 867 CE (replaces 12th-c. e_bihar)."
+    },
+    {
+      "key": "e_maharastra",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_pratishthana",
+      "english_name": "Maharastra",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_maharastra"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_mulaka",
+        "k_vidharba",
+        "k_konkana",
+        "k_nasikya",
+        "k_rattapadi"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 21,
+        "c": 98
+      },
+      "rationale_867": "Rashtrakuta Maharashtra (Pratishthana, Lattalura, Vidarbha & Silahara Konkana) in 867 CE."
+    },
+    {
+      "key": "e_maldives",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_mahal",
+      "english_name": "Maldives",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_maldives"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_maldives"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 3,
+        "c": 15
+      },
+      "rationale_867": "Pre-Islamic Diva Mahal atoll chiefdoms in 867 CE."
+    },
+    {
+      "key": "e_malwa",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_ujjayini",
+      "english_name": "Malava",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_malwa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dadhipadra",
+        "k_akara_dasarna",
+        "k_anupa"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 13,
+        "c": 61
+      },
+      "rationale_867": "Avanti-Malava & Akara-Dasarna in 867 CE."
+    },
+    {
+      "key": "e_manipur",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_manipur",
+      "english_name": "Manipur",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_manipur"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_manipur"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 2,
+        "c": 7
+      },
+      "rationale_867": "Kangleipak / Meitei valley and hill confederacies in 867 CE."
+    },
+    {
+      "key": "e_marudesa",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_shakambhari",
+      "english_name": "Marudesa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_rajputana"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_maru",
+        "k_jangladesh",
+        "k_stravani",
+        "k_medapata",
+        "k_sapadalaksha"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 19,
+        "c": 97
+      },
+      "rationale_867": "Marudesa & Sapadalaksha in 867 CE (replaces post-medieval/colonial e_rajputana)."
+    },
+    {
+      "key": "e_sabbinadu",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_balkonda",
+      "english_name": "Sabbinadu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_telingana"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sabbinadu",
+        "k_nalgonda"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 12,
+        "c": 45
+      },
+      "rationale_867": "Sabbinadu & Vemulavada-Mudigonda Chalukya realms in 867 CE (replaces 12th-c. Kakatiya e_telingana)."
+    },
+    {
+      "key": "e_sindh",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_mansura",
+      "english_name": "Sindh",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_sindh"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sauvira",
+        "k_aror"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 12,
+        "c": 65
+      },
+      "rationale_867": "Habbari Emirate of al-Mansura & Sindhu in 867 CE."
+    },
+    {
+      "key": "e_takka",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": "h_pratihara",
+      "capital": "c_lahur",
+      "english_name": "Takka",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_punjab"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_multan",
+        "k_lahore",
+        "k_trigarta"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 20,
+        "c": 111
+      },
+      "rationale_867": "Takka-Desha, Trigarta & Banu Munabbih Multan in 867 CE (replaces post-867 Persian 'Punjab' after splitting Gandhara)."
+    },
+    {
+      "key": "e_tamilakam",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": "h_deccan",
+      "capital": "c_tanjavur",
+      "english_name": "Tamilakam",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_tamilakam"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_pandya_nadu",
+        "k_kongu_nadu",
+        "k_chola_nadu",
+        "k_chera_nadu",
+        "k_venadu",
+        "k_tondai_nadu"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 28,
+        "c": 135
+      },
+      "rationale_867": "Pallava, Early Chola, Pandya, Kulasekhara Chera & Ay/Venadu realms of Tamilakam in 867 CE."
+    },
+    {
+      "key": "e_utkala",
+      "tier": "e",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": "h_gauda",
+      "capital": "c_katak",
+      "english_name": "Utkala",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_orissa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tosali",
+        "k_khijjinga",
+        "k_daksina_kosala",
+        "k_suvarnapura",
+        "k_kalinga",
+        "k_dandakaranya"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 27,
+        "c": 100
+      },
+      "rationale_867": "Utkala, Tosali, Daksina Kosala & Kalinga (Bhauma-Kara, Somavamshi & Eastern Ganga in 867 CE; replaces e_orissa)."
+    },
+    {
+      "key": "h_deccan",
+      "tier": "h",
+      "macro_region": "india",
+      "file": "india/h_deccan.json",
+      "parent": null,
+      "capital": "c_manyakheta",
+      "english_name": "Dakshinapatha",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_deccan"
+      ],
+      "e_children": [
+        "e_maharastra",
+        "e_kanara",
+        "e_karnata",
+        "e_tamilakam",
+        "e_andhra",
+        "e_sabbinadu",
+        "e_lanka",
+        "e_maldives"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 26,
+        "d": 107,
+        "c": 510
+      },
+      "rationale_867": "Dakshinapatha — Rashtrakuta Imperial Sphere (Amoghavarsha I at Manyakheta) and Dravidian realms (867 CE)."
+    },
+    {
+      "key": "h_gauda",
+      "tier": "h",
+      "macro_region": "india",
+      "file": "india/h_gauda.json",
+      "parent": null,
+      "capital": "c_gaur",
+      "english_name": "Gauda",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_bengal"
+      ],
+      "e_children": [
+        "e_bengal",
+        "e_kamarupa",
+        "e_jaintia",
+        "e_manipur",
+        "e_magadha",
+        "e_dahala",
+        "e_utkala"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 24,
+        "d": 99,
+        "c": 389
+      },
+      "rationale_867": "Gauda — Pala Imperial Sphere (Narayanapala, Gaudeshvara in 867 CE), replacing 'Bengal Empire'."
+    },
+    {
+      "key": "h_india",
+      "tier": "h",
+      "macro_region": "india",
+      "file": "india/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "India",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_india"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Preserved R3 locked titular true hegemony of Bharatavarsha / Chakravartin India."
+    },
+    {
+      "key": "h_pratihara",
+      "tier": "h",
+      "macro_region": "india",
+      "file": "india/h_pratihara.json",
+      "parent": null,
+      "capital": "c_kanyakubja",
+      "english_name": "Gurjara-Pratihara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_rajastan"
+      ],
+      "e_children": [
+        "e_sindh",
+        "e_takka",
+        "e_gandhara",
+        "e_kuru",
+        "e_gurjaratra",
+        "e_marudesa",
+        "e_malwa",
+        "e_kanyakubja",
+        "e_himalaya",
+        "e_kashmir"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 31,
+        "d": 147,
+        "c": 710
+      },
+      "rationale_867": "Gurjara-Pratihara Empire / Aryavarta imperial sphere of Mihira Bhoja I (867 CE), replacing colonial 'Rajastan'."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "title": "k_ajmer -> k_sapadalaksha",
+      "parent_e": "e_marudesa",
+      "action": "rename",
+      "rationale_867": "Ajmer (Ajayameru) was founded c. 1113 CE; 867 Chahamana realm was Sapadalaksha centered at Shakambhari."
+    },
+    {
+      "title": "k_gandhara",
+      "parent_e": "e_gandhara",
+      "action": "reparent",
+      "rationale_867": "Moved from split e_punjab into e_gandhara for Kallar's Hindu Shahi kingdom at Udabhandapura in 867 CE."
+    },
+    {
+      "title": "k_lahore",
+      "parent_e": "e_takka",
+      "action": "reframe_name",
+      "rationale_867": "Reframed english_name from 'Lahore' to pre-867 'Lahur' under Takka-Desha (e_takka)."
+    },
+    {
+      "title": "k_multan",
+      "parent_e": "e_takka",
+      "action": "update_capital",
+      "rationale_867": "Updated capital from c_malava to c_multan (Banu Munabbih Multan seat in 867 CE)."
+    },
+    {
+      "title": "k_bhakkar -> k_aror",
+      "parent_e": "e_sindh",
+      "action": "rename",
+      "rationale_867": "Bhakkar island fort is post-867; Aror (Alor) was the 867 metropolis of Upper Sindh."
+    },
+    {
+      "title": "k_pamir -> k_bolor",
+      "parent_e": "e_kashmir",
+      "action": "rename",
+      "rationale_867": "Renamed to 867 Dardic-Burusho Bolor/Bruzha (cap c_gilgit); d_sarikol proposed for cross-region transfer to eastern_europe_steppe."
+    },
+    {
+      "title": "k_nadia -> k_radha",
+      "parent_e": "e_bengal",
+      "action": "rename",
+      "rationale_867": "Nabadwip/Nadia rose under the 11th-12th c. Senas; 867 western Bengal was Radha."
+    },
+    {
+      "title": "k_kasi",
+      "parent_e": "e_magadha",
+      "action": "update_capital",
+      "rationale_867": "Updated capital from 1359 CE c_jaunpur to ancient c_varanasi."
+    },
+    {
+      "title": "k_ratanpur -> k_tummana",
+      "parent_e": "e_dahala",
+      "action": "rename",
+      "rationale_867": "Ratnapura dates to 11th c. Ratnadeva I; updated key and capital to 9th-c. Tummana (c_tummana)."
+    },
+    {
+      "title": "k_garhjats -> k_suvarnapura",
+      "parent_e": "e_utkala",
+      "action": "rename",
+      "rationale_867": "Replaced late-medieval Garhjats with 867 Somavamshi Suvarnapura."
+    },
+    {
+      "title": "k_chotanagpur -> k_khijjinga",
+      "parent_e": "e_utkala",
+      "action": "rename",
+      "rationale_867": "Replaced medieval Chotanagpur with 867 Bhanja Khijjingakota (Khijjinga)."
+    },
+    {
+      "title": "k_sutiya -> k_haruppeswara",
+      "parent_e": "e_kamarupa",
+      "action": "rename",
+      "rationale_867": "Sutiya/Chutiya kingdom dates to 1187 CE; Haruppeswara was the 867 Mlechchha/Salastambha capital."
+    },
+    {
+      "title": "k_kalyani -> k_manyakheta",
+      "parent_e": "e_karnata",
+      "action": "rename",
+      "rationale_867": "Kalyani became Chalukya capital in the 11th century; 867 Rashtrakuta capital was Manyakheta."
+    },
+    {
+      "title": "k_raichur_doab -> k_ededore",
+      "parent_e": "e_karnata",
+      "action": "rename",
+      "rationale_867": "Raichur fort dates to 1294 CE; 867 region was Ededore-Nadu with capital c_vatapi (Badami)."
+    },
+    {
+      "title": "k_devagiri -> k_mulaka",
+      "parent_e": "e_maharastra",
+      "action": "rename",
+      "rationale_867": "Devagiri fortress was built in 1187 CE; renamed to 867 Mulaka with capital c_pratishthana (Paithan)."
+    },
+    {
+      "title": "k_udayagiri -> k_pakanadu",
+      "parent_e": "e_andhra",
+      "action": "rename",
+      "rationale_867": "Aligned key to authentic 867 Eastern Chalukya Pakanadu."
+    },
+    {
+      "title": "k_warangal -> k_sabbinadu",
+      "parent_e": "e_sabbinadu",
+      "action": "rename",
+      "rationale_867": "Kakatiya Warangal rose in the 12th century; renamed to 867 Vemulavada Chalukya Sabbinadu (cap c_balkonda)."
+    },
+    {
+      "title": "k_racakonda -> k_nalgonda",
+      "parent_e": "e_sabbinadu",
+      "action": "rename",
+      "rationale_867": "Rachakonda was founded in 1365 CE; aligned key to Nalgonda (c_nalgonda)."
+    }
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "india",
+      "to_region": "eastern_europe_steppe",
+      "title_keys": [
+        "d_sarikol"
+      ],
+      "target_parent": "k_kashgar",
+      "rationale_867": "d_sarikol (c_sarikol, c_tashkurgan, c_dafdar) lies east of the Mintaka/Kunjerab watershed in the Taghdumbash Pamir / western Tarim Basin (historically Qiepantuo / Sarikol in the Kashgar-Khotan orbit of h_turan, rather than cis-Karakoram Bolor/Kashmir)."
+    }
+  ]
+}

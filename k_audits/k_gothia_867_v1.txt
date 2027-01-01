@@ -1,0 +1,981 @@
+	k_gothia = {
+		color = { 165 75 125 }
+
+		capital = c_narbonne
+
+		d_septimania = {
+			color = { 125 95 195 }
+			capital = c_nimes
+
+			c_nimes = { # 
+				color = { 85 80 160 }
+				b_beaucaire = {
+					province = 16008
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_beucaire
+						name_list_catalan = cn_bellcaire
+					}
+				}
+				b_nimes = {
+					province = 2016
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_nimes
+						name_list_catalan = cn_nimes
+					}
+				}
+				b_aiguesmortes = {
+					province = 16009
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_aigas_mortas
+						name_list_catalan = cn_aiguesmortes
+					}
+				}
+				b_saintgilles = {
+					province = 16010
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_sant_geli
+						name_list_catalan = cn_sant_geli
+					}
+				}
+				b_ratis = {
+					province = 16011 
+					
+					color = { 85 80 160 }
+				}
+				b_lunel = {
+					province = 16012 
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_lunel
+						name_list_catalan = cn_lunel
+					}
+				}
+			}
+			c_melgueil = { # Melgueil & Montpellier (Pagus Substantionensis)
+				color = { 75 70 167 }
+				b_melgueil = {
+					province = 16004
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_melguelh
+						name_list_catalan = cn_melguer
+					}
+				}
+				b_maguelone = {
+					province = 16005
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_magalona
+						name_list_catalan = cn_magalona
+					}
+				}
+				b_sommiers = {
+					province = 16006
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_someire
+						name_list_catalan = cn_someire
+					}
+				}
+				b_substantion = {
+					province = 16007
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_substancion
+						name_list_catalan = cn_substancion
+					}
+				}
+				b_montpellier = {
+					province = 2015
+					
+					color = { 85 80 160 }
+				
+					cultural_names = {
+						name_list_occitan = cn_montpelhier
+						name_list_catalan = cn_montpeller
+					}
+				}
+			}
+			c_uses = { # 
+				color = { 130 120 230 }
+				b_uzege = {
+					province = 2216
+					
+					color = { 130 120 230 }
+				}
+				b_uzes = {
+					province = 15998
+					
+					color = { 130 120 230 }
+				}
+				b_navacelles = {
+					province = 15999
+					
+					color = { 130 120 230 }
+				}
+				b_bagnols_sur_ceze = {
+					province = 16000
+					
+					color = { 130 120 230 }
+				}
+				b_barjac = {
+					province = 16001
+					
+					color = { 130 120 230 }
+				}
+				b_roquemaure = {
+					province = 16002
+					
+					color = { 130 120 230 }
+				}
+				b_sabran = {
+					province = 16003
+					
+					color = { 130 120 230 }
+				}
+			}
+			c_alais = { # 
+				color = { 130 120 230 }
+				b_cevennes = {
+					province = 15993
+					
+					color = { 85 80 160 }
+				}
+				b_alais = {
+					province = 15994
+					
+					color = { 130 120 230 }
+				}
+				b_sauve = {
+					province = 15995
+					
+					color = { 85 80 160 }
+				}
+				b_bricac = {
+					province = 15996
+					
+					color = { 85 80 160 }
+				}
+				b_meyrueis = {
+					province = 15997
+					
+					color = { 85 80 160 }
+				}
+			}
+			c_agde = { # 
+				color = { 115 100 220 }
+				b_meze = {
+					province = 16029
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_mesa
+						name_list_catalan = cn_mesa
+					}
+				}
+				b_agde = {
+					province = 2014
+					
+					color = { 115 100 220 }
+				}
+				b_aumelas = {
+					province = 16030
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_aumelac
+						name_list_catalan = cn_aumelac
+					}
+				}
+				b_bessan = {
+					province = 26955
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_becan
+						name_list_catalan = cn_becan
+					}
+				}
+			}
+			c_lodeve = { # 
+				color = { 115 100 220 }
+				b_lodeve = {
+					province = 2219
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_lodeva
+						name_list_catalan = cn_lodeva
+					}
+				}
+				b_pezenas = {
+					province = 16027
+					
+					color = { 115 100 220 }
+				}
+				b_clermontlodeve = {
+					province = 16028
+					
+					color = { 115 100 220 }
+				}
+				b_vissec = {
+					province = 2218
+					
+					color = { 85 80 160 }
+				}
+			}
+			c_beziers = { # 
+				color = { 115 100 220 }
+				b_cervian = {
+					province = 15988
+					
+					color = { 115 100 220 }
+				}
+				b_beziers = {
+					province = 2013
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_besiers
+						name_list_catalan = cn_besers
+					}
+				}
+				b_olargues = {
+					province = 15989
+					
+					color = { 115 100 220 }
+				}
+				b_puisserguier = {
+					province = 15990
+					
+					color = { 115 100 220 }
+				}
+				b_stponsdethomieres = {
+					province = 15991
+					
+					color = { 115 100 220 }
+				}
+				b_bedarieux = {
+					province = 15992
+					
+					color = { 115 100 220 }
+				}
+			}
+		}
+		d_narbonne = {
+			color = { 185 85 115 }
+			capital = c_narbonne
+
+			c_narbonne = { # 
+				color = { 110 100 155 }
+				b_montseret = {
+					province = 16023
+					
+					color = { 110 100 155 }
+				}
+				b_gruissan = {
+					province = 16024
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_grussan
+						name_list_catalan = cn_grussan
+					}
+				}
+				b_narbonne = {
+					province = 2005
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_narbona
+						name_list_catalan = cn_narbona
+					}
+				}
+				b_leucate = {
+					province = 16025
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_leucata
+						name_list_catalan = cn_leucata
+					}
+				}
+				b_termes = {
+					province = 16026
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_terme
+						name_list_catalan = cn_terme
+					}
+				}
+			}
+			c_carcassonne = { # 
+				color = { 110 100 155 }
+				b_carcassonne = {
+					province = 2006
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_carcassona
+						name_list_catalan = cn_carcassona
+					}
+				}
+				b_cabardes = {
+					province = 16013
+					
+					color = { 110 100 155 }
+				}
+				b_alzonne = {
+					province = 16014
+					
+					color = { 110 100 155 }
+				}
+				b_montlaur = {
+					province = 16015
+					
+					color = { 110 100 155 }
+				}
+				b_lagrasse = {
+					province = 16016
+					
+					color = { 115 100 220 }
+				}
+			}
+			c_razes = { # 
+				color = { 110 100 155 }
+				b_razes = {
+					province = 16020
+					
+					color = { 70 60 170 }
+				
+					cultural_names = {
+						name_list_occitan = cn_rases_occ
+						name_list_catalan = cn_rases_cat
+					}
+				}
+				b_quillan = {
+					province = 16021
+					
+					color = { 70 60 170 }
+				
+					cultural_names = {
+						name_list_occitan = cn_quilhan
+						name_list_catalan = cn_quilhan
+					}
+				}
+				b_limoux = {
+					province = 2447
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_limos
+						name_list_catalan = cn_limos
+					}
+				}
+				b_fanjeaux = {
+					province = 16022
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_fanjaus
+						name_list_catalan = cn_fanjaus
+					}
+				}
+			}
+			c_minervois = { # 
+				color = { 110 100 155 }
+				b_minerve = {
+					province = 16017
+					
+					color = { 115 100 220 }
+				
+					cultural_names = {
+						name_list_occitan = cn_menerba
+						name_list_catalan = cn_menerba
+					}
+				}
+				b_lezignan = {
+					province = 16018
+					
+					color = { 110 100 155 }
+				
+					cultural_names = {
+						name_list_occitan = cn_lesinhan
+						name_list_catalan = cn_lesinhan
+					}
+				}
+				b_caunes = {
+					province = 16019
+					
+					color = { 110 100 155 }
+				}
+			}
+		}
+		d_barcelona = {
+			color = { 166 100 72 }
+			capital = c_barcelona
+
+			c_barcelona = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 166 100 72 }
+				b_barcelona = {
+					province = 1862
+
+					color = { 166 100 72 }
+
+					cultural_names = {
+						name_list_bedouin = cn_barshiluna
+						name_list_baranis = cn_barshiluna
+						name_list_butr = cn_barshiluna
+						name_list_zaghawa = cn_barshiluna
+						name_list_levantine = cn_barshiluna
+						name_list_egyptian = cn_barshiluna
+						name_list_maghrebi = cn_barshiluna
+						name_list_andalusian = cn_barshiluna
+						name_list_yemeni = cn_barshiluna
+					}
+				}
+				b_mataro = {
+					province = 18607
+
+					color = { 166 100 72 }
+				}
+				b_terrassa = {
+					province = 18608
+
+					color = { 166 100 72 }
+				}
+				b_granollers = {
+					province = 18609
+
+					color = { 166 100 72 }
+				}
+				b_castelldefels = {
+					province = 18610
+
+					color = { 166 100 72 }
+				}
+				b_cervello = {
+					province = 18611
+
+					color = { 166 100 72 }
+				}
+				b_sant_cugat = {
+					province = 18612
+
+					color = { 166 100 72 }
+				}
+				b_montcada = {
+					province = 18613
+
+					color = { 166 100 72 }
+				}
+			}
+			c_berga = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 166 100 72 }
+				b_berga = {
+					province = 18614
+
+					color = { 145 105 90 }
+				}
+				b_cardona = { #Cardona
+					province = 1877
+
+					color = { 166 100 72 }
+				}
+				b_pinos = {
+					province = 18615
+
+					color = { 166 100 72 }
+				}
+				b_puig_reig = {
+					province = 18616
+
+					color = { 166 100 72 }
+				}
+				b_lluca = {
+					province = 18617
+
+					color = { 166 100 72 }
+				}
+				b_baga = {
+					province = 18618
+
+					color = { 166 100 72 }
+				}
+			}
+			c_manresa = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 166 100 72 }
+				b_calaf = {
+					province = 18619
+
+					color = { 166 100 72 }
+				}
+				b_manresa = {
+					province = 18620
+
+					color = { 166 100 72 }
+				}
+				b_odena = {
+					province = 18621
+
+					color = { 166 100 72 }
+				}
+			}
+			c_osona = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 145 105 90 }
+				b_vic = {
+					province = 18622
+
+					color = { 145 105 90 }
+				}
+				b_moia = {
+					province = 1875
+
+					color = { 145 105 90 }
+				}
+				b_ripoll = {
+					province = 18623
+
+					color = { 145 105 90 }
+				}
+				b_torello = {
+					province = 18624
+
+					color = { 145 105 90 }
+				}
+				b_centelles = {
+					province = 18625
+
+					color = { 166 100 72 }
+				}
+				b_artes = {
+					province = 18626
+
+					color = { 166 100 72 }
+				}
+			}
+			c_penedes = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 145 105 90 }
+				b_olerdola = {
+					province = 18627
+
+					color = { 145 105 90 }
+				}
+				b_claramunt = {
+					province = 18628
+
+					color = { 145 105 90 }
+				}
+				b_sitges = {
+					province = 1861
+
+					color = { 166 100 72 }
+				}
+				b_calafell = {
+					province = 18629
+
+					color = { 160 80 65 }
+				}
+			}
+			c_besalu = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 145 105 90 }
+				b_besalu = {
+					province = 18630
+
+					color = { 145 105 90 }
+				}
+				b_olot = {
+					province = 1867
+
+					color = { 145 105 90 }
+				}
+				b_santa_pau = {
+					province = 18631
+
+					color = { 145 105 90 }
+				}
+				b_montagut = {
+					province = 18632
+
+					color = { 145 105 90 }
+				}
+				b_figueres = {
+					province = 18633
+
+					color = { 170 115 110 }
+				}
+				b_setcases = {
+					province = 18649
+
+					color = { 145 105 90 }
+				}
+			}
+			c_girona = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 170 115 110 }
+				b_guixols = {
+					province = 18634
+
+					color = { 170 115 110 }
+				}
+				b_girona = {
+					province = 1864
+
+					color = { 170 115 110 }
+
+					cultural_names = {
+						name_list_bedouin = cn_harundah
+						name_list_baranis = cn_harundah
+						name_list_butr = cn_harundah
+						name_list_zaghawa = cn_harundah
+						name_list_levantine = cn_harundah
+						name_list_egyptian = cn_harundah
+						name_list_maghrebi = cn_harundah
+						name_list_andalusian = cn_harundah
+						name_list_yemeni = cn_harundah
+					}
+
+				}
+				b_farners = {
+					province = 18635
+
+					color = { 170 115 110 }
+				}
+				b_loredo = {
+					province = 1863
+
+					color = { 166 100 72 }
+				}
+				b_pallafols = {
+					province = 18636
+
+					color = { 166 100 72 }
+				}
+				b_banyoles = {
+					province = 18637
+
+					color = { 166 100 72 }
+				}
+				b_palamos = {
+					province = 18638
+
+					color = { 166 100 72 }
+				}
+				b_llagostera = {
+					province = 18639
+
+					color = { 166 100 72 }
+				}
+				b_caldes = {
+					province = 18640
+
+					color = { 166 100 72 }
+				}
+			}
+			c_rossello = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 170 115 110 }
+				b_perpignan = { #Perpinya
+					province = 1866
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_perpinhan
+						name_list_catalan = cn_perpinya
+					}
+				}
+				b_peyrepertuse = {
+					province = 18641
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_peirapertusa
+						name_list_catalan = cn_perapertusa
+					}
+				}
+				b_toulouges = {
+					province = 18642
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_toluges
+						name_list_catalan = cn_toluges
+					}
+				}
+				b_aguilar_perpignan = {
+					province = 18643
+
+					color = { 170 115 110 }
+				}
+				b_elne = {
+					province = 18644
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_elna
+						name_list_catalan = cn_elna
+					}
+				}
+				b_callioure = {
+					province = 18645
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_cotlliure
+						name_list_catalan = cn_cotlliure
+					}
+				}
+				b_vallespir = {
+					province = 18646
+
+					color = { 170 115 110 }
+				}
+			}
+			c_conflent = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 170 115 110 }
+				b_prades_rossello = { #8798
+					province = 8798
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_prada
+						name_list_catalan = cn_prada
+					}
+				}
+				b_rodenis = {
+					province = 18647
+
+					color = { 170 115 110 }
+				}
+				b_fenouillet = {
+					province = 18648
+
+					color = { 170 115 110 }
+		
+					cultural_names = {
+						name_list_occitan = cn_fenolhet
+						name_list_catalan = cn_fenollet
+					}
+				}
+			}
+			c_ampurias = { # Imported from 00_landed_titles_2.txt (d_barcelona)
+				color = { 170 115 110 }
+				b_ampurias = {
+					province = 18650
+
+					color = { 170 115 110 }
+				}
+				b_roses = {
+					province = 1865
+
+					color = { 170 115 110 }
+				}
+				b_peralada = {
+					province = 18651
+
+					color = { 170 115 110 }
+				}
+				b_ullastret = {
+					province = 18652
+
+					color = { 166 100 72 }
+				}
+			}
+		}
+		d_urgell = {
+			color = { 166 150 72 }
+			capital = c_urgell
+
+			c_urgell = { # Imported from 00_landed_titles_2.txt (d_urgell)
+				color = { 170 97 92 }
+				b_castellciutat = {
+					province = 18653
+
+					color = { 170 97 92 }
+				}
+				b_seu_d_urgell = { #8801
+					province = 8801
+
+					color = { 170 97 92 }
+				}
+				b_santa_cecilia_elins = {
+					province = 18654
+
+					color = { 170 97 92 }
+				}
+				b_urgell = {
+					province = 1878
+
+					color = { 170 97 92 }
+				}
+				b_organya = {
+					province = 18655
+
+					color = { 170 97 92 }
+				}
+				b_solsona = {
+					province = 1876
+
+					color = { 170 97 92 }
+				}
+				b_andorra = { #Seu d'Urgell
+					province = 1869
+
+					color = { 170 97 92 }
+				}
+				b_gualter = {
+					province = 18656
+
+					color = { 170 97 92 }
+				}
+				b_bassella = {
+					province = 18657
+
+					color = { 170 97 92 }
+				}
+				b_piteus = {
+					province = 18658
+
+					color = { 170 97 92 }
+				}
+			}
+			c_balaguer = { # Imported from 00_landed_titles_2.txt (d_urgell)
+				color = { 180 97 92 }
+				b_balaguer = {
+					province = 1884
+
+					color = { 180 97 92 }
+				}
+				b_agramunt = { #8796
+					province = 8796
+
+					color = { 180 97 92 }
+				}
+				b_meia = {
+					province = 18659
+
+					color = { 180 97 92 }
+				}
+				b_ager = {
+					province = 18660
+
+					color = { 180 97 92 }
+				}
+				b_cubells = {
+					province = 18661
+
+					color = { 180 97 92 }
+				}
+				b_camarasa = {
+					province = 18662
+
+					color = { 180 97 92 }
+				}
+			}
+			c_pallas = { # Imported from 00_landed_titles_2.txt (d_urgell)
+				color = { 170 97 92 }
+				b_sort = { #8799 b_pallars_jussa
+					province = 8799
+
+					color = { 170 97 92 }
+				}
+				b_vielha = {
+					province = 18663
+
+					color = { 170 97 92 }
+				}
+				b_lladorre = { #8800 b_pallars_sobira
+					province = 8800
+
+					color = { 155 90 55 }
+				}
+				b_talarn = {
+					province = 1870
+
+					color = { 170 97 92 }
+				}
+				b_sarroca = {
+					province = 18664
+
+					color = { 155 90 55 }
+				}
+				b_tremp = {
+					province = 18665
+
+					color = { 155 90 55 }
+				}
+			}
+			c_puigcerda = { # Imported from 00_landed_titles_2.txt (d_urgell)
+				color = { 145 105 90 }
+				b_puigcerda = {
+					province = 1868
+
+					color = { 145 105 90 }
+				}
+				b_capcir = {
+					province = 18666
+
+					color = { 145 105 90 }
+				}
+				b_llivia = { #8797
+					province = 8797
+
+					color = { 145 105 90 }
+				}
+				b_ribes = {
+					province = 18667
+
+					color = { 145 105 90 }
+				}
+				b_barida = {
+					province = 18668
+
+					color = { 145 105 90 }
+				}
+				b_formigueres = {
+					province = 18669
+
+					color = { 145 105 90 }
+				}
+			}
+		}
+	}

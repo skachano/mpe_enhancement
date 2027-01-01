@@ -1,0 +1,20 @@
+﻿# MPE 867: 6x Scaled Realm-Size Script Values for Baronies-as-Counties Map (24,709 counties)
+
+minor_realm_size = 72
+medium_realm_size = 144
+massive_realm_size = 504
+small_empire_size_value = 450
+greatest_of_khans_target_counties = 600
+
+mpo_greatest_of_khans_target_counties = {
+	value = 300
+}
+mpo_greatest_of_khans_target_counties_tributaries = {
+	value = 600
+}
+mpo_gok_world_conquest_target_counties = {
+	value = 9000
+}
+mpo_gok_world_conquest_target_counties_tributaries = {
+	value = 12000
+}

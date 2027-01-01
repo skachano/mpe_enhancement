@@ -1,0 +1,6423 @@
+{
+  "schema_version": "1.0",
+  "file_id": "h_lusung",
+  "macro_region": "east_se_asia",
+  "start_date": "867-01-01",
+  "status": "reviewed",
+  "revision": 1,
+  "last_updated": "2026-12-29",
+  "titles": {
+    "h_lusung": {
+      "tier": "h",
+      "parent": null,
+      "capital": "c_PHI_Tondo",
+      "color": [
+        181,
+        104,
+        123
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Lusung",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "e_nusantara"
+        ],
+        "historical_entity": "Lusung / Philippine–Formosan Austronesian Maritime Sphere (867)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "867 East Asia mechanical review (Option 2 maritime SE Asia reorganization)"
+        ],
+        "notes": "Split from h_nusantara into a distinct northern Austronesian / Wanua maritime sphere uniting Luzon (e_lusung), Visayas-Mindanao (e_kabisay-an), and Taiwan (e_liuqiu)."
+      },
+      "historicity_867": null,
+      "children": [
+        "e_lusung",
+        "e_kabisay-an",
+        "e_liuqiu"
+      ]
+    },
+    "e_lusung": {
+      "tier": "e",
+      "parent": "h_lusung",
+      "capital": "c_PHI_Tondo",
+      "color": [
+        240,
+        160,
+        30
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Lusung",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "k_lusung"
+        ],
+        "historical_entity": "Luzon & Mindoro Barangay Polities (Tondo, Ma-i, Pangasinan, 867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "867 audit: Luzon & Mindoro Barangay Polities (Tondo, Ma-i, Pangasinan, 867) (from MPE k_lusung)."
+      },
+      "historicity_867": null,
+      "children": [
+        "k_PHI_tondo",
+        "k_PHI_ilocana",
+        "k_PHI_cagayan",
+        "k_PHI_sandao"
+      ]
+    },
+    "k_PHI_tondo": {
+      "tier": "k",
+      "parent": "e_lusung",
+      "capital": "c_PHI_Tondo",
+      "color": [
+        205,
+        150,
+        21
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tondo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_tondo"
+        ],
+        "historical_entity": "Tondo & Manila Bay Tagalog Polity (867)",
+        "historical_type": "realm",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_tondo to k_PHI_tondo."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_tondo",
+        "d_PHI_kalilayan",
+        "d_PHI_ma-i",
+        "d_PHI_ibalong",
+        "d_PHI_masbate"
+      ]
+    },
+    "d_PHI_tondo": {
+      "tier": "d",
+      "parent": "k_PHI_tondo",
+      "capital": "c_PHI_Tondo",
+      "color": [
+        225,
+        202,
+        19
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tondo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_tondo"
+        ],
+        "historical_entity": "Phi Tondo",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_tondo to d_PHI_tondo."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tondo",
+        "c_PHI_Kapampangan",
+        "c_PHI_Maynila",
+        "c_PHI_Batangan",
+        "c_PHI_Binangonan"
+      ]
+    },
+    "c_PHI_Tondo": {
+      "tier": "c",
+      "parent": "d_PHI_tondo",
+      "capital": "c_PHI_Tondo",
+      "province_id": 11021,
+      "barony_key": "b_PHI_Tondo",
+      "holding_867": "tribal_holding",
+      "color": [
+        205,
+        181,
+        23
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tondo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tondo"
+        ],
+        "historical_entity": "Phi Tondo",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tondo) in Phi Tondo (Phi Tondo)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_tondo",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tondo",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tondo) in Phi Tondo (Phi Tondo).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kapampangan": {
+      "tier": "c",
+      "parent": "d_PHI_tondo",
+      "capital": "c_PHI_Kapampangan",
+      "province_id": 11020,
+      "barony_key": "b_PHI_Kapampangan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        179,
+        131,
+        9
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kapampangan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kapampangan"
+        ],
+        "historical_entity": "Phi Kapampangan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kapampangan (province 11020) to 1-barony county c_PHI_Kapampangan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kapampangan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Maynila": {
+      "tier": "c",
+      "parent": "d_PHI_tondo",
+      "capital": "c_PHI_Maynila",
+      "province_id": 11024,
+      "barony_key": "b_PHI_Maynila",
+      "holding_867": "unsettled_holding",
+      "color": [
+        168,
+        179,
+        40
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Maynilad",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Maynila"
+        ],
+        "historical_entity": "Maynilad / Pasig Estuary Settlement (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix, restored indigenous phytotoponym Maynilad, and demoted anachronistic 867 city_holding to unsettled_holding (Tondo was the primary Manila Bay seat in 867)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Maynilad",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Batangan": {
+      "tier": "c",
+      "parent": "d_PHI_tondo",
+      "capital": "c_PHI_Batangan",
+      "province_id": 11025,
+      "barony_key": "b_PHI_Batangan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        183,
+        20
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Batangan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Batangan"
+        ],
+        "historical_entity": "Phi Batangan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Batangan (province 11025) to 1-barony county c_PHI_Batangan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Batangan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Binangonan": {
+      "tier": "c",
+      "parent": "d_PHI_tondo",
+      "capital": "c_PHI_Binangonan",
+      "province_id": 11022,
+      "barony_key": "b_PHI_Binangonan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        216,
+        29
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Binangonan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Binangonan"
+        ],
+        "historical_entity": "Phi Binangonan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Binangonan (province 11022) to 1-barony county c_PHI_Binangonan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Binangonan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_kalilayan": {
+      "tier": "d",
+      "parent": "k_PHI_tondo",
+      "capital": "c_PHI_Pilila",
+      "color": [
+        148,
+        110,
+        19
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kalilayan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_kalilayan"
+        ],
+        "historical_entity": "Phi Kalilayan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_kalilayan to d_PHI_kalilayan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Pilila",
+        "c_PHI_Bondoc",
+        "c_PHI_Pulilu",
+        "c_PHI_Malindig"
+      ]
+    },
+    "c_PHI_Pilila": {
+      "tier": "c",
+      "parent": "d_PHI_kalilayan",
+      "capital": "c_PHI_Pilila",
+      "province_id": 11023,
+      "barony_key": "b_PHI_Pilila",
+      "holding_867": "tribal_holding",
+      "color": [
+        194,
+        177,
+        52
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pilila",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pilila"
+        ],
+        "historical_entity": "Phi Pilila",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Pilila) in Phi Kalilayan (Phi Tondo)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_kalilayan",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pilila",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Pilila) in Phi Kalilayan (Phi Tondo).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Bondoc": {
+      "tier": "c",
+      "parent": "d_PHI_kalilayan",
+      "capital": "c_PHI_Bondoc",
+      "province_id": 11026,
+      "barony_key": "b_PHI_Bondoc",
+      "holding_867": "unsettled_holding",
+      "color": [
+        142,
+        90,
+        19
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bondoc",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bondoc"
+        ],
+        "historical_entity": "Phi Bondoc",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Bondoc (province 11026) to 1-barony county c_PHI_Bondoc."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bondoc",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Pulilu": {
+      "tier": "c",
+      "parent": "d_PHI_kalilayan",
+      "capital": "c_PHI_Pulilu",
+      "province_id": 11031,
+      "barony_key": "b_PHI_Pulilu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        172,
+        144,
+        34
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pulilu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pulilu"
+        ],
+        "historical_entity": "Phi Pulilu",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Pulilu (province 11031) to 1-barony county c_PHI_Pulilu."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pulilu",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Malindig": {
+      "tier": "c",
+      "parent": "d_PHI_kalilayan",
+      "capital": "c_PHI_Malindig",
+      "province_id": 11033,
+      "barony_key": "b_PHI_Malindig",
+      "holding_867": "unsettled_holding",
+      "color": [
+        142,
+        112,
+        21
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Malindig",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Malindig"
+        ],
+        "historical_entity": "Phi Malindig",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Malindig (province 11033) to 1-barony county c_PHI_Malindig."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Malindig",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_ma-i": {
+      "tier": "d",
+      "parent": "k_PHI_tondo",
+      "capital": "c_PHI_Pinamalayan",
+      "color": [
+        196,
+        131,
+        18
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ma-i",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_ma-i"
+        ],
+        "historical_entity": "Ma-i (Mindoro) Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped MPE 'Phi ' prefix and normalized capitalization to Ma-i."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Pinamalayan",
+        "c_PHI_Mamburao",
+        "c_PHI_Dongon",
+        "c_PHI_Bongabong"
+      ]
+    },
+    "c_PHI_Pinamalayan": {
+      "tier": "c",
+      "parent": "d_PHI_ma-i",
+      "capital": "c_PHI_Pinamalayan",
+      "province_id": 11037,
+      "barony_key": "b_PHI_Pinamalayan",
+      "holding_867": "tribal_holding",
+      "color": [
+        200,
+        146,
+        10
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pinamalayan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pinamalayan"
+        ],
+        "historical_entity": "Phi Pinamalayan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Pinamalayan) in Phi Ma-I (Phi Tondo)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_ma-i",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pinamalayan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Pinamalayan) in Phi Ma-I (Phi Tondo).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Mamburao": {
+      "tier": "c",
+      "parent": "d_PHI_ma-i",
+      "capital": "c_PHI_Mamburao",
+      "province_id": 11038,
+      "barony_key": "b_PHI_Mamburao",
+      "holding_867": "unsettled_holding",
+      "color": [
+        150,
+        70,
+        8
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Mamburao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Mamburao"
+        ],
+        "historical_entity": "Phi Mamburao",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Mamburao (province 11038) to 1-barony county c_PHI_Mamburao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Mamburao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Dongon": {
+      "tier": "c",
+      "parent": "d_PHI_ma-i",
+      "capital": "c_PHI_Dongon",
+      "province_id": 11039,
+      "barony_key": "b_PHI_Dongon",
+      "holding_867": "unsettled_holding",
+      "color": [
+        225,
+        162,
+        35
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Dongon",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Dongon"
+        ],
+        "historical_entity": "Phi Dongon",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Dongon (province 11039) to 1-barony county c_PHI_Dongon."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Dongon",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Bongabong": {
+      "tier": "c",
+      "parent": "d_PHI_ma-i",
+      "capital": "c_PHI_Bongabong",
+      "province_id": 11040,
+      "barony_key": "b_PHI_Bongabong",
+      "holding_867": "unsettled_holding",
+      "color": [
+        195,
+        110,
+        21
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bongabong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bongabong"
+        ],
+        "historical_entity": "Phi Bongabong",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Bongabong (province 11040) to 1-barony county c_PHI_Bongabong."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bongabong",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_ibalong": {
+      "tier": "d",
+      "parent": "k_PHI_tondo",
+      "capital": "c_PHI_Ibat",
+      "color": [
+        255,
+        112,
+        22
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibalong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_ibalong"
+        ],
+        "historical_entity": "Phi Ibalong",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_ibalong to d_PHI_ibalong."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Ibat",
+        "c_PHI_Daet",
+        "c_PHI_Ibalon",
+        "c_PHI_Sorsogon",
+        "c_PHI_Katanduan"
+      ]
+    },
+    "c_PHI_Ibat": {
+      "tier": "c",
+      "parent": "d_PHI_ibalong",
+      "capital": "c_PHI_Ibat",
+      "province_id": 11029,
+      "barony_key": "b_PHI_Ibat",
+      "holding_867": "tribal_holding",
+      "color": [
+        235,
+        153,
+        53
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibat",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Ibat"
+        ],
+        "historical_entity": "Phi Ibat",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Ibat) in Phi Ibalong (Phi Tondo)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_ibalong",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ibat",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Ibat) in Phi Ibalong (Phi Tondo).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Daet": {
+      "tier": "c",
+      "parent": "d_PHI_ibalong",
+      "capital": "c_PHI_Daet",
+      "province_id": 11027,
+      "barony_key": "b_PHI_Daet",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        73,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Daet",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Daet"
+        ],
+        "historical_entity": "Phi Daet",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Daet (province 11027) to 1-barony county c_PHI_Daet."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Daet",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Ibalon": {
+      "tier": "c",
+      "parent": "d_PHI_ibalong",
+      "capital": "c_PHI_Ibalon",
+      "province_id": 11028,
+      "barony_key": "b_PHI_Ibalon",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        110,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibalon",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Ibalon"
+        ],
+        "historical_entity": "Phi Ibalon",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Ibalon (province 11028) to 1-barony county c_PHI_Ibalon."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ibalon",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sorsogon": {
+      "tier": "c",
+      "parent": "d_PHI_ibalong",
+      "capital": "c_PHI_Sorsogon",
+      "province_id": 11030,
+      "barony_key": "b_PHI_Sorsogon",
+      "holding_867": "unsettled_holding",
+      "color": [
+        209,
+        122,
+        47
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sorsogon",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sorsogon"
+        ],
+        "historical_entity": "Phi Sorsogon",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sorsogon (province 11030) to 1-barony county c_PHI_Sorsogon."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sorsogon",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Katanduan": {
+      "tier": "c",
+      "parent": "d_PHI_ibalong",
+      "capital": "c_PHI_Katanduan",
+      "province_id": 11032,
+      "barony_key": "b_PHI_Katanduan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        209,
+        85,
+        47
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Katanduan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Katanduan"
+        ],
+        "historical_entity": "Phi Katanduan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Katanduan (province 11032) to 1-barony county c_PHI_Katanduan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Katanduan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_masbate": {
+      "tier": "d",
+      "parent": "k_PHI_tondo",
+      "capital": "c_PHI_Masbate",
+      "color": [
+        235,
+        223,
+        66
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Masbate",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_masbate"
+        ],
+        "historical_entity": "Phi Masbate",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_masbate to d_PHI_masbate."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Masbate",
+        "c_PHI_Ticao",
+        "c_PHI_Donblon"
+      ]
+    },
+    "c_PHI_Masbate": {
+      "tier": "c",
+      "parent": "d_PHI_masbate",
+      "capital": "c_PHI_Masbate",
+      "province_id": 11035,
+      "barony_key": "b_PHI_Masbate",
+      "holding_867": "tribal_holding",
+      "color": [
+        207,
+        202,
+        40
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Masbate",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Masbate"
+        ],
+        "historical_entity": "Phi Masbate",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Masbate) in Phi Masbate (Phi Tondo)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_masbate",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Masbate",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Masbate) in Phi Masbate (Phi Tondo).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Ticao": {
+      "tier": "c",
+      "parent": "d_PHI_masbate",
+      "capital": "c_PHI_Ticao",
+      "province_id": 11034,
+      "barony_key": "b_PHI_Ticao",
+      "holding_867": "unsettled_holding",
+      "color": [
+        227,
+        210,
+        71
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ticao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Ticao"
+        ],
+        "historical_entity": "Phi Ticao",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Ticao (province 11034) to 1-barony county c_PHI_Ticao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ticao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Donblon": {
+      "tier": "c",
+      "parent": "d_PHI_masbate",
+      "capital": "c_PHI_Donblon",
+      "province_id": 11036,
+      "barony_key": "b_PHI_Donblon",
+      "holding_867": "unsettled_holding",
+      "color": [
+        215,
+        187,
+        61
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Lomlon",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Donblon"
+        ],
+        "historical_entity": "Lomlon (Romblon) Archipelago (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and used pre-Spanish indigenous island name Lomlon."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Lomlon",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "k_PHI_ilocana": {
+      "tier": "k",
+      "parent": "e_lusung",
+      "capital": "c_PHI_Binalatongan",
+      "color": [
+        255,
+        172,
+        26
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pangasinan-Samtoy",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_ilocana"
+        ],
+        "historical_entity": "Pangasinan and Samtoy (Ilocano) Coastal Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Spanish plural 'Ilocos' with pre-colonial Ilocano autonym 'Samtoy'."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_pangasinan",
+        "d_PHI_samtoy",
+        "d_PHI_ivatan",
+        "d_PHI_igorot"
+      ]
+    },
+    "d_PHI_pangasinan": {
+      "tier": "d",
+      "parent": "k_PHI_ilocana",
+      "capital": "c_PHI_Binalatongan",
+      "color": [
+        255,
+        126,
+        24
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pangasinan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_pangasinan"
+        ],
+        "historical_entity": "Phi Pangasinan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_pangasinan to d_PHI_pangasinan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Binalatongan",
+        "c_PHI_Bolinao",
+        "c_PHI_Pantabagan",
+        "c_PHI_Sambala"
+      ]
+    },
+    "c_PHI_Binalatongan": {
+      "tier": "c",
+      "parent": "d_PHI_pangasinan",
+      "capital": "c_PHI_Binalatongan",
+      "province_id": 11006,
+      "barony_key": "b_PHI_Binalatongan",
+      "holding_867": "tribal_holding",
+      "color": [
+        235,
+        78,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Binalatongan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Binalatongan"
+        ],
+        "historical_entity": "Phi Binalatongan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Binalatongan) in Phi Pangasinan (Phi Ilocana)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_pangasinan",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Binalatongan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Binalatongan) in Phi Pangasinan (Phi Ilocana).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Bolinao": {
+      "tier": "c",
+      "parent": "d_PHI_pangasinan",
+      "capital": "c_PHI_Bolinao",
+      "province_id": 11019,
+      "barony_key": "b_PHI_Bolinao",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        123,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bolinao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bolinao"
+        ],
+        "historical_entity": "Phi Bolinao",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Bolinao (province 11019) to 1-barony county c_PHI_Bolinao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bolinao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Pantabagan": {
+      "tier": "c",
+      "parent": "d_PHI_pangasinan",
+      "capital": "c_PHI_Pantabagan",
+      "province_id": 11017,
+      "barony_key": "b_PHI_Pantabagan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        234,
+        162,
+        55
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pantabagan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pantabagan"
+        ],
+        "historical_entity": "Phi Pantabagan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Pantabagan (province 11017) to 1-barony county c_PHI_Pantabagan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pantabagan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sambala": {
+      "tier": "c",
+      "parent": "d_PHI_pangasinan",
+      "capital": "c_PHI_Sambala",
+      "province_id": 11018,
+      "barony_key": "b_PHI_Sambala",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        136,
+        31
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sambala",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sambala"
+        ],
+        "historical_entity": "Phi Sambala",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sambala (province 11018) to 1-barony county c_PHI_Sambala."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sambala",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_samtoy": {
+      "tier": "d",
+      "parent": "k_PHI_ilocana",
+      "capital": "c_PHI_Bigan",
+      "color": [
+        194,
+        230,
+        27
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Samtoy",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_samtoy"
+        ],
+        "historical_entity": "Phi Samtoy",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_samtoy to d_PHI_samtoy."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Bigan",
+        "c_PHI_Kandong",
+        "c_PHI_Nagparitan"
+      ]
+    },
+    "c_PHI_Bigan": {
+      "tier": "c",
+      "parent": "d_PHI_samtoy",
+      "capital": "c_PHI_Bigan",
+      "province_id": 11004,
+      "barony_key": "b_PHI_Bigan",
+      "holding_867": "tribal_holding",
+      "color": [
+        206,
+        221,
+        43
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bigan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bigan"
+        ],
+        "historical_entity": "Phi Bigan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Bigan) in Phi Samtoy (Phi Ilocana)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_samtoy",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bigan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Bigan) in Phi Samtoy (Phi Ilocana).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kandong": {
+      "tier": "c",
+      "parent": "d_PHI_samtoy",
+      "capital": "c_PHI_Kandong",
+      "province_id": 11005,
+      "barony_key": "b_PHI_Kandong",
+      "holding_867": "unsettled_holding",
+      "color": [
+        190,
+        235,
+        21
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kandong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kandong"
+        ],
+        "historical_entity": "Phi Kandong",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kandong (province 11005) to 1-barony county c_PHI_Kandong."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kandong",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Nagparitan": {
+      "tier": "c",
+      "parent": "d_PHI_samtoy",
+      "capital": "c_PHI_Nagparitan",
+      "province_id": 11003,
+      "barony_key": "b_PHI_Nagparitan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        121,
+        184,
+        9
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Nagparitan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Nagparitan"
+        ],
+        "historical_entity": "Phi Nagparitan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Nagparitan (province 11003) to 1-barony county c_PHI_Nagparitan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Nagparitan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_ivatan": {
+      "tier": "d",
+      "parent": "k_PHI_ilocana",
+      "capital": "c_PHI_Babuyan",
+      "color": [
+        176,
+        194,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ivatan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_ivatan"
+        ],
+        "historical_entity": "Phi Ivatan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_ivatan to d_PHI_ivatan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Babuyan",
+        "c_PHI_Calayan",
+        "c_PHI_Aparri"
+      ]
+    },
+    "c_PHI_Babuyan": {
+      "tier": "c",
+      "parent": "d_PHI_ivatan",
+      "capital": "c_PHI_Babuyan",
+      "province_id": 11001,
+      "barony_key": "b_PHI_Babuyan",
+      "holding_867": "tribal_holding",
+      "color": [
+        175,
+        197,
+        21
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Babuyan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Babuyan"
+        ],
+        "historical_entity": "Phi Babuyan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Babuyan) in Phi Ivatan (Phi Ilocana)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_ivatan",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Babuyan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Babuyan) in Phi Ivatan (Phi Ilocana).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Calayan": {
+      "tier": "c",
+      "parent": "d_PHI_ivatan",
+      "capital": "c_PHI_Calayan",
+      "province_id": 11002,
+      "barony_key": "b_PHI_Calayan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        201,
+        214,
+        20
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Calayan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Calayan"
+        ],
+        "historical_entity": "Phi Calayan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Calayan (province 11002) to 1-barony county c_PHI_Calayan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Calayan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Aparri": {
+      "tier": "c",
+      "parent": "d_PHI_ivatan",
+      "capital": "c_PHI_Aparri",
+      "province_id": 11007,
+      "barony_key": "b_PHI_Aparri",
+      "holding_867": "unsettled_holding",
+      "color": [
+        168,
+        165,
+        44
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Aparri",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Aparri"
+        ],
+        "historical_entity": "Phi Aparri",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Aparri (province 11007) to 1-barony county c_PHI_Aparri."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Aparri",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_igorot": {
+      "tier": "d",
+      "parent": "k_PHI_ilocana",
+      "capital": "c_PHI_Apayo",
+      "color": [
+        221,
+        178,
+        28
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Igorot",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_igorot"
+        ],
+        "historical_entity": "Phi Igorot",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_igorot to d_PHI_igorot."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Apayo",
+        "c_PHI_Kalinga",
+        "c_PHI_Benguet"
+      ]
+    },
+    "c_PHI_Apayo": {
+      "tier": "c",
+      "parent": "d_PHI_igorot",
+      "capital": "c_PHI_Apayo",
+      "province_id": 11008,
+      "barony_key": "b_PHI_Apayo",
+      "holding_867": "tribal_holding",
+      "color": [
+        217,
+        161,
+        42
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Apayo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Apayo"
+        ],
+        "historical_entity": "Phi Apayo",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Apayo) in Phi Igorot (Phi Ilocana)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_igorot",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Apayo",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Apayo) in Phi Igorot (Phi Ilocana).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kalinga": {
+      "tier": "c",
+      "parent": "d_PHI_igorot",
+      "capital": "c_PHI_Kalinga",
+      "province_id": 11010,
+      "barony_key": "b_PHI_Kalinga",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        173,
+        19
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kalinga",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kalinga"
+        ],
+        "historical_entity": "Phi Kalinga",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kalinga (province 11010) to 1-barony county c_PHI_Kalinga."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kalinga",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Benguet": {
+      "tier": "c",
+      "parent": "d_PHI_igorot",
+      "capital": "c_PHI_Benguet",
+      "province_id": 11014,
+      "barony_key": "b_PHI_Benguet",
+      "holding_867": "unsettled_holding",
+      "color": [
+        229,
+        198,
+        47
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Benguet",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Benguet"
+        ],
+        "historical_entity": "Phi Benguet",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Benguet (province 11014) to 1-barony county c_PHI_Benguet."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Benguet",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "k_PHI_cagayan": {
+      "tier": "k",
+      "parent": "e_lusung",
+      "capital": "c_PHI_Cagayan",
+      "color": [
+        247,
+        113,
+        25
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibanag-Cagayan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_cagayan"
+        ],
+        "historical_entity": "Ibanag-Cagayan River Valley Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_cagayan to k_PHI_cagayan."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_cagayan_valley",
+        "d_PHI_kasiguranin"
+      ]
+    },
+    "d_PHI_cagayan_valley": {
+      "tier": "d",
+      "parent": "k_PHI_cagayan",
+      "capital": "c_PHI_Cagayan",
+      "color": [
+        210,
+        109,
+        23
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibanag",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_cagayan_valley"
+        ],
+        "historical_entity": "Ibanag River Basin Chiefdoms (867)",
+        "historical_type": "hydronym",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Aligned county name with 867 capital Ibanag Basin and removed modern 'Phi Cagayan Valley' phrasing."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Cagayan",
+        "c_PHI_Engano",
+        "c_PHI_Ilongot"
+      ]
+    },
+    "c_PHI_Cagayan": {
+      "tier": "c",
+      "parent": "d_PHI_cagayan_valley",
+      "capital": "c_PHI_Cagayan",
+      "province_id": 11011,
+      "barony_key": "b_PHI_Cagayan",
+      "holding_867": "tribal_holding",
+      "color": [
+        187,
+        74,
+        9
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ibanag Basin",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Cagayan"
+        ],
+        "historical_entity": "Ibanag / Cagayan River Valley Chiefdoms (867)",
+        "historical_type": "hydronym",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "867 R3 resolution: replaced post-867 name with Ibanag River Basin."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_cagayan_valley",
+        "anachronism_type": "post_867_eponym",
+        "is_historical_at_867": false,
+        "first_mention_year": 1900,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ibanag River Basin",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Engano": {
+      "tier": "c",
+      "parent": "d_PHI_cagayan_valley",
+      "capital": "c_PHI_Engano",
+      "province_id": 11009,
+      "barony_key": "b_PHI_Engano",
+      "holding_867": "unsettled_holding",
+      "color": [
+        187,
+        106,
+        34
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Palaui",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Engano"
+        ],
+        "historical_entity": "Palaui Headland and Northeastern Cagayan Coast (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Spanish colonial 'Cape Engaño' ('Phi Engano') with indigenous coastal headland name Palaui."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Palaui",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Ilongot": {
+      "tier": "c",
+      "parent": "d_PHI_cagayan_valley",
+      "capital": "c_PHI_Ilongot",
+      "province_id": 11012,
+      "barony_key": "b_PHI_Ilongot",
+      "holding_867": "unsettled_holding",
+      "color": [
+        220,
+        105,
+        28
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ilongot",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Ilongot"
+        ],
+        "historical_entity": "Phi Ilongot",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Ilongot (province 11012) to 1-barony county c_PHI_Ilongot."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ilongot",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_kasiguranin": {
+      "tier": "d",
+      "parent": "k_PHI_cagayan",
+      "capital": "c_PHI_Tagalao",
+      "color": [
+        173,
+        130,
+        17
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kasiguranin",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_kasiguranin"
+        ],
+        "historical_entity": "Phi Kasiguranin",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_kasiguranin to d_PHI_kasiguranin."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tagalao",
+        "c_PHI_Kirino",
+        "c_PHI_Palana"
+      ]
+    },
+    "c_PHI_Tagalao": {
+      "tier": "c",
+      "parent": "d_PHI_kasiguranin",
+      "capital": "c_PHI_Tagalao",
+      "province_id": 11015,
+      "barony_key": "b_PHI_Tagalao",
+      "holding_867": "tribal_holding",
+      "color": [
+        153,
+        101,
+        8
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tagalao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tagalao"
+        ],
+        "historical_entity": "Phi Tagalao",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tagalao) in Phi Kasiguranin (Phi Cagayan)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_kasiguranin",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tagalao",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tagalao) in Phi Kasiguranin (Phi Cagayan).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kirino": {
+      "tier": "c",
+      "parent": "d_PHI_kasiguranin",
+      "capital": "c_PHI_Kirino",
+      "province_id": 11013,
+      "barony_key": "b_PHI_Kirino",
+      "holding_867": "unsettled_holding",
+      "color": [
+        192,
+        130,
+        26
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Addalam",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kirino"
+        ],
+        "historical_entity": "Addalam River Basin (867)",
+        "historical_type": "hydronym",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1971 modern eponym 'Kirino' (President Elpidio Quirino) with pre-867 Addalam River hydronym."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Addalam",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Palana": {
+      "tier": "c",
+      "parent": "d_PHI_kasiguranin",
+      "capital": "c_PHI_Palana",
+      "province_id": 11016,
+      "barony_key": "b_PHI_Palana",
+      "holding_867": "unsettled_holding",
+      "color": [
+        127,
+        70,
+        6
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Palana",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Palana"
+        ],
+        "historical_entity": "Phi Palana",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Palana (province 11016) to 1-barony county c_PHI_Palana."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Palana",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "k_PHI_sandao": {
+      "tier": "k",
+      "parent": "e_lusung",
+      "capital": "c_PHI_Taytay",
+      "color": [
+        231,
+        207,
+        26
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ma-i",
+      "cultural_names": {
+        "name_list_han": "cn_sandao"
+      },
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_sandao"
+        ],
+        "historical_entity": "Ma-i (Mindoro) & Calamianes Barangay Polities (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_sandao to k_PHI_sandao."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_taytay",
+        "d_PHI_south_palawan"
+      ]
+    },
+    "d_PHI_taytay": {
+      "tier": "d",
+      "parent": "k_PHI_sandao",
+      "capital": "c_PHI_Taytay",
+      "color": [
+        252,
+        143,
+        20
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Taytay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_taytay"
+        ],
+        "historical_entity": "Phi Taytay",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_taytay to d_PHI_taytay."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Taytay",
+        "c_PHI_Jamayan",
+        "c_PHI_Cuyo"
+      ]
+    },
+    "c_PHI_Taytay": {
+      "tier": "c",
+      "parent": "d_PHI_taytay",
+      "capital": "c_PHI_Taytay",
+      "province_id": 11043,
+      "barony_key": "b_PHI_Taytay",
+      "holding_867": "tribal_holding",
+      "color": [
+        206,
+        116,
+        45
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Taytay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Taytay"
+        ],
+        "historical_entity": "Phi Taytay",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Taytay) in Phi Taytay (Phi Sandao)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_taytay",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Taytay",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Taytay) in Phi Taytay (Phi Sandao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Jamayan": {
+      "tier": "c",
+      "parent": "d_PHI_taytay",
+      "capital": "c_PHI_Jamayan",
+      "province_id": 11041,
+      "barony_key": "b_PHI_Jamayan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        145,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Jamayan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Jamayan"
+        ],
+        "historical_entity": "Phi Jamayan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Jamayan (province 11041) to 1-barony county c_PHI_Jamayan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Jamayan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Cuyo": {
+      "tier": "c",
+      "parent": "d_PHI_taytay",
+      "capital": "c_PHI_Cuyo",
+      "province_id": 11042,
+      "barony_key": "b_PHI_Cuyo",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        105,
+        17
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Cuyo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Cuyo"
+        ],
+        "historical_entity": "Phi Cuyo",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Cuyo (province 11042) to 1-barony county c_PHI_Cuyo."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Cuyo",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_south_palawan": {
+      "tier": "d",
+      "parent": "k_PHI_sandao",
+      "capital": "c_PHI_Tagbanwa",
+      "color": [
+        255,
+        224,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tagbanwa",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_south_palawan"
+        ],
+        "historical_entity": "Tagbanwa and Southern Palawan Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Aligned county name with 867 capital Tagbanwa Coast and removed modern directional 'South Palawan'."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tagbanwa",
+        "c_PHI_Pala_wan",
+        "c_PHI_Balabac"
+      ]
+    },
+    "c_PHI_Tagbanwa": {
+      "tier": "c",
+      "parent": "d_PHI_south_palawan",
+      "capital": "c_PHI_Tagbanwa",
+      "province_id": 11044,
+      "barony_key": "b_PHI_Tagbanwa",
+      "holding_867": "tribal_holding",
+      "color": [
+        209,
+        141,
+        10
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tagbanwa Coast",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tagbanwa"
+        ],
+        "historical_entity": "Southern Palawan Indigenous Tagbanwa Territory (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "867 R3 resolution: replaced post-867 name with Palawan-Tagbanwa Coast."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_south_palawan",
+        "anachronism_type": "early_modern_foundation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1900,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Palawan-Tagbanwa Coast",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Pala_wan": {
+      "tier": "c",
+      "parent": "d_PHI_south_palawan",
+      "capital": "c_PHI_Pala_wan",
+      "province_id": 11045,
+      "barony_key": "b_PHI_Pala_wan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        212,
+        15
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Palawan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pala_wan"
+        ],
+        "historical_entity": "Palawan Mainland Coast (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and normalized spacing in Palawan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Palawan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Balabac": {
+      "tier": "c",
+      "parent": "d_PHI_south_palawan",
+      "capital": "c_PHI_Balabac",
+      "province_id": 11046,
+      "barony_key": "b_PHI_Balabac",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        186,
+        26
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Balabac",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Balabac"
+        ],
+        "historical_entity": "Phi Balabac",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Balabac (province 11046) to 1-barony county c_PHI_Balabac."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Balabac",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "e_kabisay-an": {
+      "tier": "e",
+      "parent": "h_lusung",
+      "capital": "c_PHI_Irong_Irong",
+      "color": [
+        196,
+        66,
+        10
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kabisay-an",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "k_kabisay-an"
+        ],
+        "historical_entity": "Visayan and Mindanao Maritime Sphere (867)",
+        "historical_type": "realm",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Normalized capitalization from 'Kabisay-An' to 'Kabisay-an'."
+      },
+      "historicity_867": null,
+      "children": [
+        "k_PHI_visayas",
+        "k_PHI_maguindanao",
+        "k_PHI_butuan"
+      ]
+    },
+    "k_PHI_visayas": {
+      "tier": "k",
+      "parent": "e_kabisay-an",
+      "capital": "c_PHI_Irong_Irong",
+      "color": [
+        176,
+        43,
+        32
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Visayas",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_visayas"
+        ],
+        "historical_entity": "Visayan Kedatuan Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_visayas to k_PHI_visayas."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_panay",
+        "d_PHI_buglas",
+        "d_PHI_bool_and_cebu",
+        "d_PHI_tandaya",
+        "d_PHI_samar"
+      ]
+    },
+    "d_PHI_panay": {
+      "tier": "d",
+      "parent": "k_PHI_visayas",
+      "capital": "c_PHI_Irong_Irong",
+      "color": [
+        130,
+        47,
+        61
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Panay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_panay"
+        ],
+        "historical_entity": "Phi Panay",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_panay to d_PHI_panay."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Irong_Irong",
+        "c_PHI_Hamtik",
+        "c_PHI_Akean",
+        "c_PHI_Himal-os"
+      ]
+    },
+    "c_PHI_Irong_Irong": {
+      "tier": "c",
+      "parent": "d_PHI_panay",
+      "capital": "c_PHI_Irong_Irong",
+      "province_id": 11062,
+      "barony_key": "b_PHI_Irong_Irong",
+      "holding_867": "tribal_holding",
+      "color": [
+        127,
+        44,
+        52
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Irong-Irong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Irong_Irong"
+        ],
+        "historical_entity": "Irong-Irong Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Stripped 'Phi ' prefix and restored proper Hiligaynon hyphenation."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_panay",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Irong-Irong",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Irong Irong) in Phi Panay (Phi Visayas).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Hamtik": {
+      "tier": "c",
+      "parent": "d_PHI_panay",
+      "capital": "c_PHI_Hamtik",
+      "province_id": 11063,
+      "barony_key": "b_PHI_Hamtik",
+      "holding_867": "unsettled_holding",
+      "color": [
+        160,
+        57,
+        72
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Hamtik",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Hamtik"
+        ],
+        "historical_entity": "Phi Hamtik",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Hamtik (province 11063) to 1-barony county c_PHI_Hamtik."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Hamtik",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Akean": {
+      "tier": "c",
+      "parent": "d_PHI_panay",
+      "capital": "c_PHI_Akean",
+      "province_id": 11064,
+      "barony_key": "b_PHI_Akean",
+      "holding_867": "unsettled_holding",
+      "color": [
+        132,
+        57,
+        78
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Akean",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Akean"
+        ],
+        "historical_entity": "Phi Akean",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Akean (province 11064) to 1-barony county c_PHI_Akean."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Akean",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Himal-os": {
+      "tier": "c",
+      "parent": "d_PHI_panay",
+      "capital": "c_PHI_Himal-os",
+      "province_id": 11061,
+      "barony_key": "b_PHI_Himal-os",
+      "holding_867": "unsettled_holding",
+      "color": [
+        176,
+        88,
+        121
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Himal-os",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Himal-os"
+        ],
+        "historical_entity": "Himal-os (Guimaras) Island (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and normalized capitalization."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Himal-os",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_buglas": {
+      "tier": "d",
+      "parent": "k_PHI_visayas",
+      "capital": "c_PHI_Binalbagan",
+      "color": [
+        146,
+        49,
+        38
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Buglas",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_buglas"
+        ],
+        "historical_entity": "Phi Buglas",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_buglas to d_PHI_buglas."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Binalbagan",
+        "c_PHI_Ilog",
+        "c_PHI_Dananguet",
+        "c_PHI_Nabingkalan"
+      ]
+    },
+    "c_PHI_Binalbagan": {
+      "tier": "c",
+      "parent": "d_PHI_buglas",
+      "capital": "c_PHI_Binalbagan",
+      "province_id": 11060,
+      "barony_key": "b_PHI_Binalbagan",
+      "holding_867": "tribal_holding",
+      "color": [
+        166,
+        33,
+        34
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Binalbagan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Binalbagan"
+        ],
+        "historical_entity": "Phi Binalbagan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Binalbagan) in Phi Buglas (Phi Visayas)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_buglas",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Binalbagan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Binalbagan) in Phi Buglas (Phi Visayas).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Ilog": {
+      "tier": "c",
+      "parent": "d_PHI_buglas",
+      "capital": "c_PHI_Ilog",
+      "province_id": 11058,
+      "barony_key": "b_PHI_Ilog",
+      "holding_867": "unsettled_holding",
+      "color": [
+        192,
+        112,
+        77
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ilog",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Ilog"
+        ],
+        "historical_entity": "Phi Ilog",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Ilog (province 11058) to 1-barony county c_PHI_Ilog."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ilog",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Dananguet": {
+      "tier": "c",
+      "parent": "d_PHI_buglas",
+      "capital": "c_PHI_Dananguet",
+      "province_id": 11057,
+      "barony_key": "b_PHI_Dananguet",
+      "holding_867": "unsettled_holding",
+      "color": [
+        126,
+        48,
+        36
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Dananguet",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Dananguet"
+        ],
+        "historical_entity": "Phi Dananguet",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Dananguet (province 11057) to 1-barony county c_PHI_Dananguet."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Dananguet",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Nabingkalan": {
+      "tier": "c",
+      "parent": "d_PHI_buglas",
+      "capital": "c_PHI_Nabingkalan",
+      "province_id": 11059,
+      "barony_key": "b_PHI_Nabingkalan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        176,
+        69,
+        47
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Nabingkalan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Nabingkalan"
+        ],
+        "historical_entity": "Phi Nabingkalan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Nabingkalan (province 11059) to 1-barony county c_PHI_Nabingkalan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Nabingkalan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_bool_and_cebu": {
+      "tier": "d",
+      "parent": "k_PHI_visayas",
+      "capital": "c_PHI_Bool",
+      "color": [
+        164,
+        25,
+        27
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bool",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_bool_and_cebu"
+        ],
+        "historical_entity": "Bool and Sugbu Visayan Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix, removed Hispanized 'Cebu' and 'And', and aligned with 867 capital Bool."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Bool",
+        "c_PHI_Sugbu",
+        "c_PHI_Siaro",
+        "c_PHI_Katugasan"
+      ]
+    },
+    "c_PHI_Bool": {
+      "tier": "c",
+      "parent": "d_PHI_bool_and_cebu",
+      "capital": "c_PHI_Bool",
+      "province_id": 11053,
+      "barony_key": "b_PHI_Bool",
+      "holding_867": "tribal_holding",
+      "color": [
+        162,
+        25,
+        40
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bool",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bool"
+        ],
+        "historical_entity": "Phi Bool",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Bool) in Phi Bool And Cebu (Phi Visayas)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_bool_and_cebu",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bool",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Bool) in Phi Bool And Cebu (Phi Visayas).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sugbu": {
+      "tier": "c",
+      "parent": "d_PHI_bool_and_cebu",
+      "capital": "c_PHI_Sugbu",
+      "province_id": 11054,
+      "barony_key": "b_PHI_Sugbu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        192,
+        53,
+        47
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sugbu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sugbu"
+        ],
+        "historical_entity": "Phi Sugbu",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sugbu (province 11054) to 1-barony county c_PHI_Sugbu."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sugbu",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Siaro": {
+      "tier": "c",
+      "parent": "d_PHI_bool_and_cebu",
+      "capital": "c_PHI_Siaro",
+      "province_id": 11055,
+      "barony_key": "b_PHI_Siaro",
+      "holding_867": "unsettled_holding",
+      "color": [
+        210,
+        88,
+        61
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Siaro",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Siaro"
+        ],
+        "historical_entity": "Phi Siaro",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Siaro (province 11055) to 1-barony county c_PHI_Siaro."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Siaro",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Katugasan": {
+      "tier": "c",
+      "parent": "d_PHI_bool_and_cebu",
+      "capital": "c_PHI_Katugasan",
+      "province_id": 11056,
+      "barony_key": "b_PHI_Katugasan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        180,
+        21,
+        18
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Katugasan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Katugasan"
+        ],
+        "historical_entity": "Phi Katugasan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Katugasan (province 11056) to 1-barony county c_PHI_Katugasan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Katugasan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_tandaya": {
+      "tier": "d",
+      "parent": "k_PHI_visayas",
+      "capital": "c_PHI_Baybay",
+      "color": [
+        177,
+        51,
+        9
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tandaya",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_tandaya"
+        ],
+        "historical_entity": "Phi Tandaya",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_tandaya to d_PHI_tandaya."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Baybay",
+        "c_PHI_Kankabatok",
+        "c_PHI_Panamao"
+      ]
+    },
+    "c_PHI_Baybay": {
+      "tier": "c",
+      "parent": "d_PHI_tandaya",
+      "capital": "c_PHI_Baybay",
+      "province_id": 11052,
+      "barony_key": "b_PHI_Baybay",
+      "holding_867": "tribal_holding",
+      "color": [
+        164,
+        30,
+        8
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Baybay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Baybay"
+        ],
+        "historical_entity": "Phi Baybay",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Baybay) in Phi Tandaya (Phi Visayas)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_tandaya",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Baybay",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Baybay) in Phi Tandaya (Phi Visayas).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kankabatok": {
+      "tier": "c",
+      "parent": "d_PHI_tandaya",
+      "capital": "c_PHI_Kankabatok",
+      "province_id": 11051,
+      "barony_key": "b_PHI_Kankabatok",
+      "holding_867": "unsettled_holding",
+      "color": [
+        153,
+        53,
+        15
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kankabatok",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kankabatok"
+        ],
+        "historical_entity": "Phi Kankabatok",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kankabatok (province 11051) to 1-barony county c_PHI_Kankabatok."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kankabatok",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Panamao": {
+      "tier": "c",
+      "parent": "d_PHI_tandaya",
+      "capital": "c_PHI_Panamao",
+      "province_id": 11050,
+      "barony_key": "b_PHI_Panamao",
+      "holding_867": "unsettled_holding",
+      "color": [
+        223,
+        122,
+        43
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Panamao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Panamao"
+        ],
+        "historical_entity": "Phi Panamao",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Panamao (province 11050) to 1-barony county c_PHI_Panamao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Panamao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_samar": {
+      "tier": "d",
+      "parent": "k_PHI_visayas",
+      "capital": "c_PHI_Catarman",
+      "color": [
+        193,
+        65,
+        59
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Samar",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_samar"
+        ],
+        "historical_entity": "Phi Samar",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_samar to d_PHI_samar."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Catarman",
+        "c_PHI_Catbalogan",
+        "c_PHI_Borongan"
+      ]
+    },
+    "c_PHI_Catarman": {
+      "tier": "c",
+      "parent": "d_PHI_samar",
+      "capital": "c_PHI_Catarman",
+      "province_id": 11047,
+      "barony_key": "b_PHI_Catarman",
+      "holding_867": "tribal_holding",
+      "color": [
+        147,
+        31,
+        24
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Catarman",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Catarman"
+        ],
+        "historical_entity": "Phi Catarman",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Catarman) in Phi Samar (Phi Visayas)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_samar",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Catarman",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Catarman) in Phi Samar (Phi Visayas).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Catbalogan": {
+      "tier": "c",
+      "parent": "d_PHI_samar",
+      "capital": "c_PHI_Catbalogan",
+      "province_id": 11048,
+      "barony_key": "b_PHI_Catbalogan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        184,
+        53,
+        59
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Catbalogan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Catbalogan"
+        ],
+        "historical_entity": "Phi Catbalogan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Catbalogan (province 11048) to 1-barony county c_PHI_Catbalogan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Catbalogan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Borongan": {
+      "tier": "c",
+      "parent": "d_PHI_samar",
+      "capital": "c_PHI_Borongan",
+      "province_id": 11049,
+      "barony_key": "b_PHI_Borongan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        212,
+        72,
+        79
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Borongan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Borongan"
+        ],
+        "historical_entity": "Phi Borongan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Borongan (province 11049) to 1-barony county c_PHI_Borongan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Borongan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "k_PHI_maguindanao": {
+      "tier": "k",
+      "parent": "e_kabisay-an",
+      "capital": "c_PHI_Tubok",
+      "color": [
+        227,
+        84,
+        60
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pulangi-Sulu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_maguindanao"
+        ],
+        "historical_entity": "Pulangi-Sulu Maritime Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_maguindanao to k_PHI_maguindanao."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_lanao",
+        "d_PHI_cotabato",
+        "d_PHI_zamboanga",
+        "d_PHI_maguindanao",
+        "d_PHI_sulu"
+      ]
+    },
+    "d_PHI_lanao": {
+      "tier": "d",
+      "parent": "k_PHI_maguindanao",
+      "capital": "c_PHI_Tubok",
+      "color": [
+        181,
+        78,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Lanao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_lanao"
+        ],
+        "historical_entity": "Phi Lanao",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_lanao to d_PHI_lanao."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tubok",
+        "c_PHI_Masiu",
+        "c_PHI_Marahui",
+        "c_PHI_Tagoloan"
+      ]
+    },
+    "c_PHI_Tubok": {
+      "tier": "c",
+      "parent": "d_PHI_lanao",
+      "capital": "c_PHI_Tubok",
+      "province_id": 11080,
+      "barony_key": "b_PHI_Tubok",
+      "holding_867": "tribal_holding",
+      "color": [
+        187,
+        90,
+        30
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tubok",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tubok"
+        ],
+        "historical_entity": "Phi Tubok",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tubok) in Phi Lanao (Phi Maguindanao)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_lanao",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tubok",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tubok) in Phi Lanao (Phi Maguindanao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Masiu": {
+      "tier": "c",
+      "parent": "d_PHI_lanao",
+      "capital": "c_PHI_Masiu",
+      "province_id": 11079,
+      "barony_key": "b_PHI_Masiu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        227,
+        149,
+        73
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Masiu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Masiu"
+        ],
+        "historical_entity": "Phi Masiu",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Masiu (province 11079) to 1-barony county c_PHI_Masiu."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Masiu",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Marahui": {
+      "tier": "c",
+      "parent": "d_PHI_lanao",
+      "capital": "c_PHI_Marahui",
+      "province_id": 11081,
+      "barony_key": "b_PHI_Marahui",
+      "holding_867": "unsettled_holding",
+      "color": [
+        188,
+        68,
+        37
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ranaw",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Marahui"
+        ],
+        "historical_entity": "Lake Ranaw (Lanao) Maranao Basin (867)",
+        "historical_type": "hydronym",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Spanish orthography 'Phi Marahui' with indigenous Maranao lake name Ranaw."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Ranaw",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Tagoloan": {
+      "tier": "c",
+      "parent": "d_PHI_lanao",
+      "capital": "c_PHI_Tagoloan",
+      "province_id": 11076,
+      "barony_key": "b_PHI_Tagoloan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        227,
+        115,
+        11
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tagoloan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tagoloan"
+        ],
+        "historical_entity": "Phi Tagoloan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Tagoloan (province 11076) to 1-barony county c_PHI_Tagoloan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tagoloan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_cotabato": {
+      "tier": "d",
+      "parent": "k_PHI_maguindanao",
+      "capital": "c_PHI_Bagua_Inged",
+      "color": [
+        197,
+        120,
+        16
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kutawato",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_cotabato"
+        ],
+        "historical_entity": "Lower Pulangi / Kutawato Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and restored indigenous Maguindanaon name Kutawato."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Bagua_Inged",
+        "c_PHI_Malaybalay",
+        "c_PHI_Idalemen"
+      ]
+    },
+    "c_PHI_Bagua_Inged": {
+      "tier": "c",
+      "parent": "d_PHI_cotabato",
+      "capital": "c_PHI_Bagua_Inged",
+      "province_id": 11092,
+      "barony_key": "b_PHI_Bagua_Inged",
+      "holding_867": "tribal_holding",
+      "color": [
+        218,
+        105,
+        18
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bagua-Inged",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bagua_Inged"
+        ],
+        "historical_entity": "Bagua-Inged Pulangi Settlement (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Stripped 'Phi ' prefix and normalized hyphenation."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_cotabato",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bagua-Inged",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Bagua Inged) in Phi Cotabato (Phi Maguindanao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Malaybalay": {
+      "tier": "c",
+      "parent": "d_PHI_cotabato",
+      "capital": "c_PHI_Malaybalay",
+      "province_id": 11077,
+      "barony_key": "b_PHI_Malaybalay",
+      "holding_867": "unsettled_holding",
+      "color": [
+        151,
+        64,
+        8
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Malaybalay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Malaybalay"
+        ],
+        "historical_entity": "Phi Malaybalay",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Malaybalay (province 11077) to 1-barony county c_PHI_Malaybalay."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Malaybalay",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Idalemen": {
+      "tier": "c",
+      "parent": "d_PHI_cotabato",
+      "capital": "c_PHI_Idalemen",
+      "province_id": 11078,
+      "barony_key": "b_PHI_Idalemen",
+      "holding_867": "unsettled_holding",
+      "color": [
+        199,
+        136,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Idalemen",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Idalemen"
+        ],
+        "historical_entity": "Phi Idalemen",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Idalemen (province 11078) to 1-barony county c_PHI_Idalemen."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Idalemen",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_zamboanga": {
+      "tier": "d",
+      "parent": "k_PHI_maguindanao",
+      "capital": "c_PHI_Tukuran",
+      "color": [
+        212,
+        95,
+        0
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Jambangan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_zamboanga"
+        ],
+        "historical_entity": "Jambangan (Subanen-Sama Peninsula) Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and restored pre-Spanish indigenous name Jambangan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tukuran",
+        "c_PHI_Kumalarang",
+        "c_PHI_Bolong"
+      ]
+    },
+    "c_PHI_Tukuran": {
+      "tier": "c",
+      "parent": "d_PHI_zamboanga",
+      "capital": "c_PHI_Tukuran",
+      "province_id": 11082,
+      "barony_key": "b_PHI_Tukuran",
+      "holding_867": "tribal_holding",
+      "color": [
+        231,
+        96,
+        20
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tukuran",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tukuran"
+        ],
+        "historical_entity": "Phi Tukuran",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tukuran) in Phi Zamboanga (Phi Maguindanao)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_zamboanga",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tukuran",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tukuran) in Phi Zamboanga (Phi Maguindanao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kumalarang": {
+      "tier": "c",
+      "parent": "d_PHI_zamboanga",
+      "capital": "c_PHI_Kumalarang",
+      "province_id": 11083,
+      "barony_key": "b_PHI_Kumalarang",
+      "holding_867": "unsettled_holding",
+      "color": [
+        209,
+        109,
+        10
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kumalarang",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kumalarang"
+        ],
+        "historical_entity": "Phi Kumalarang",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kumalarang (province 11083) to 1-barony county c_PHI_Kumalarang."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kumalarang",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Bolong": {
+      "tier": "c",
+      "parent": "d_PHI_zamboanga",
+      "capital": "c_PHI_Bolong",
+      "province_id": 11084,
+      "barony_key": "b_PHI_Bolong",
+      "holding_867": "unsettled_holding",
+      "color": [
+        222,
+        76,
+        11
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Bolong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Bolong"
+        ],
+        "historical_entity": "Phi Bolong",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Bolong (province 11084) to 1-barony county c_PHI_Bolong."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Bolong",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_maguindanao": {
+      "tier": "d",
+      "parent": "k_PHI_maguindanao",
+      "capital": "c_PHI_Tamontaka",
+      "color": [
+        228,
+        164,
+        0
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Maguindanao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_maguindanao"
+        ],
+        "historical_entity": "Phi Maguindanao",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_maguindanao to d_PHI_maguindanao."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Tamontaka",
+        "c_PHI_Lebak",
+        "c_PHI_Sapakan",
+        "c_PHI_Makar"
+      ]
+    },
+    "c_PHI_Tamontaka": {
+      "tier": "c",
+      "parent": "d_PHI_maguindanao",
+      "capital": "c_PHI_Tamontaka",
+      "province_id": 11089,
+      "barony_key": "b_PHI_Tamontaka",
+      "holding_867": "tribal_holding",
+      "color": [
+        182,
+        165,
+        25
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tamontaka",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tamontaka"
+        ],
+        "historical_entity": "Phi Tamontaka",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tamontaka) in Phi Maguindanao (Phi Maguindanao)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_maguindanao",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tamontaka",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Tamontaka) in Phi Maguindanao (Phi Maguindanao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Lebak": {
+      "tier": "c",
+      "parent": "d_PHI_maguindanao",
+      "capital": "c_PHI_Lebak",
+      "province_id": 11090,
+      "barony_key": "b_PHI_Lebak",
+      "holding_867": "unsettled_holding",
+      "color": [
+        227,
+        138,
+        11
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Lebak",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Lebak"
+        ],
+        "historical_entity": "Phi Lebak",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Lebak (province 11090) to 1-barony county c_PHI_Lebak."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Lebak",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sapakan": {
+      "tier": "c",
+      "parent": "d_PHI_maguindanao",
+      "capital": "c_PHI_Sapakan",
+      "province_id": 11091,
+      "barony_key": "b_PHI_Sapakan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        182,
+        100,
+        9
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sapakan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sapakan"
+        ],
+        "historical_entity": "Phi Sapakan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sapakan (province 11091) to 1-barony county c_PHI_Sapakan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sapakan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Makar": {
+      "tier": "c",
+      "parent": "d_PHI_maguindanao",
+      "capital": "c_PHI_Makar",
+      "province_id": 11095,
+      "barony_key": "b_PHI_Makar",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        174,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Makar",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Makar"
+        ],
+        "historical_entity": "Phi Makar",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Makar (province 11095) to 1-barony county c_PHI_Makar."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Makar",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_sulu": {
+      "tier": "d",
+      "parent": "k_PHI_maguindanao",
+      "capital": "c_PHI_Matangal",
+      "color": [
+        244,
+        140,
+        31
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sulu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_sulu"
+        ],
+        "historical_entity": "Phi Sulu",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_sulu to d_PHI_sulu."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Matangal",
+        "c_PHI_Sulug",
+        "c_PHI_Pangutaran",
+        "c_PHI_Tawi_Tawi"
+      ]
+    },
+    "c_PHI_Matangal": {
+      "tier": "c",
+      "parent": "d_PHI_sulu",
+      "capital": "c_PHI_Matangal",
+      "province_id": 11085,
+      "barony_key": "b_PHI_Matangal",
+      "holding_867": "tribal_holding",
+      "color": [
+        235,
+        106,
+        27
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Matangal",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Matangal"
+        ],
+        "historical_entity": "Phi Matangal",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Matangal) in Phi Sulu (Phi Maguindanao)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_sulu",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Matangal",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Matangal) in Phi Sulu (Phi Maguindanao).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sulug": {
+      "tier": "c",
+      "parent": "d_PHI_sulu",
+      "capital": "c_PHI_Sulug",
+      "province_id": 11086,
+      "barony_key": "b_PHI_Sulug",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        130,
+        42
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sulug",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sulug"
+        ],
+        "historical_entity": "Phi Sulug",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sulug (province 11086) to 1-barony county c_PHI_Sulug."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sulug",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Pangutaran": {
+      "tier": "c",
+      "parent": "d_PHI_sulu",
+      "capital": "c_PHI_Pangutaran",
+      "province_id": 11087,
+      "barony_key": "b_PHI_Pangutaran",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        132,
+        20
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pangutaran",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Pangutaran"
+        ],
+        "historical_entity": "Phi Pangutaran",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Pangutaran (province 11087) to 1-barony county c_PHI_Pangutaran."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pangutaran",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Tawi_Tawi": {
+      "tier": "c",
+      "parent": "d_PHI_sulu",
+      "capital": "c_PHI_Tawi_Tawi",
+      "province_id": 11088,
+      "barony_key": "b_PHI_Tawi_Tawi",
+      "holding_867": "unsettled_holding",
+      "color": [
+        214,
+        130,
+        11
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tawi-Tawi",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tawi_Tawi"
+        ],
+        "historical_entity": "Tawi-Tawi Archipelago (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Stripped 'Phi ' prefix and restored standard hyphenation."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tawi-Tawi",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "k_PHI_butuan": {
+      "tier": "k",
+      "parent": "e_kabisay-an",
+      "capital": "c_PHI_Butuan",
+      "color": [
+        245,
+        65,
+        0
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Butuan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_PHI_butuan"
+        ],
+        "historical_entity": "Rajahnate of Butuan & Caraga Chiefdoms (867)",
+        "historical_type": "realm",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_PHI_butuan to k_PHI_butuan."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_PHI_butuan",
+        "d_PHI_calagan",
+        "d_PHI_mandaya",
+        "d_PHI_sarangani"
+      ]
+    },
+    "d_PHI_butuan": {
+      "tier": "d",
+      "parent": "k_PHI_butuan",
+      "capital": "c_PHI_Butuan",
+      "color": [
+        199,
+        40,
+        36
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Butuan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_butuan"
+        ],
+        "historical_entity": "Phi Butuan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_butuan to d_PHI_butuan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Butuan",
+        "c_PHI_Cabadbaran",
+        "c_PHI_Baganga",
+        "c_PHI_Agusan"
+      ]
+    },
+    "c_PHI_Butuan": {
+      "tier": "c",
+      "parent": "d_PHI_butuan",
+      "capital": "c_PHI_Butuan",
+      "province_id": 11075,
+      "barony_key": "b_PHI_Butuan",
+      "holding_867": "tribal_holding",
+      "color": [
+        235,
+        19,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Butuan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Butuan"
+        ],
+        "historical_entity": "Phi Butuan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Butuan) in Phi Butuan (Phi Butuan)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_butuan",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Butuan",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Butuan) in Phi Butuan (Phi Butuan).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Cabadbaran": {
+      "tier": "c",
+      "parent": "d_PHI_butuan",
+      "capital": "c_PHI_Cabadbaran",
+      "province_id": 11069,
+      "barony_key": "b_PHI_Cabadbaran",
+      "holding_867": "unsettled_holding",
+      "color": [
+        176,
+        54,
+        38
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Cabadbaran",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Cabadbaran"
+        ],
+        "historical_entity": "Phi Cabadbaran",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Cabadbaran (province 11069) to 1-barony county c_PHI_Cabadbaran."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Cabadbaran",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Baganga": {
+      "tier": "c",
+      "parent": "d_PHI_butuan",
+      "capital": "c_PHI_Baganga",
+      "province_id": 11070,
+      "barony_key": "b_PHI_Baganga",
+      "holding_867": "unsettled_holding",
+      "color": [
+        215,
+        61,
+        50
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Baganga",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Baganga"
+        ],
+        "historical_entity": "Phi Baganga",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Baganga (province 11070) to 1-barony county c_PHI_Baganga."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Baganga",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Agusan": {
+      "tier": "c",
+      "parent": "d_PHI_butuan",
+      "capital": "c_PHI_Agusan",
+      "province_id": 11074,
+      "barony_key": "b_PHI_Agusan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        172,
+        25,
+        35
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Agusan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Agusan"
+        ],
+        "historical_entity": "Phi Agusan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Agusan (province 11074) to 1-barony county c_PHI_Agusan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Agusan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_calagan": {
+      "tier": "d",
+      "parent": "k_PHI_butuan",
+      "capital": "c_PHI_Surigao",
+      "color": [
+        215,
+        75,
+        16
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Calagan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_calagan"
+        ],
+        "historical_entity": "Phi Calagan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_calagan to d_PHI_calagan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Surigao",
+        "c_PHI_Dinagat",
+        "c_PHI_Siargao",
+        "c_PHI_Tandag"
+      ]
+    },
+    "c_PHI_Surigao": {
+      "tier": "c",
+      "parent": "d_PHI_calagan",
+      "capital": "c_PHI_Surigao",
+      "province_id": 11067,
+      "barony_key": "b_PHI_Surigao",
+      "holding_867": "tribal_holding",
+      "color": [
+        227,
+        66,
+        11
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Surigao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Surigao"
+        ],
+        "historical_entity": "Phi Surigao",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Surigao (province 11067) to 1-barony county c_PHI_Surigao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Surigao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Dinagat": {
+      "tier": "c",
+      "parent": "d_PHI_calagan",
+      "capital": "c_PHI_Dinagat",
+      "province_id": 11065,
+      "barony_key": "b_PHI_Dinagat",
+      "holding_867": "unsettled_holding",
+      "color": [
+        213,
+        62,
+        30
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Dinagat",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Dinagat"
+        ],
+        "historical_entity": "Phi Dinagat",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Dinagat (province 11065) to 1-barony county c_PHI_Dinagat."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Dinagat",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Siargao": {
+      "tier": "c",
+      "parent": "d_PHI_calagan",
+      "capital": "c_PHI_Siargao",
+      "province_id": 11066,
+      "barony_key": "b_PHI_Siargao",
+      "holding_867": "unsettled_holding",
+      "color": [
+        206,
+        93,
+        31
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Siargao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Siargao"
+        ],
+        "historical_entity": "Phi Siargao",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Siargao (province 11066) to 1-barony county c_PHI_Siargao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Siargao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Tandag": {
+      "tier": "c",
+      "parent": "d_PHI_calagan",
+      "capital": "c_PHI_Tandag",
+      "province_id": 11068,
+      "barony_key": "b_PHI_Tandag",
+      "holding_867": "unsettled_holding",
+      "color": [
+        226,
+        96,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tandag",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Tandag"
+        ],
+        "historical_entity": "Phi Tandag",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Tandag (province 11068) to 1-barony county c_PHI_Tandag."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tandag",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_mandaya": {
+      "tier": "d",
+      "parent": "k_PHI_butuan",
+      "capital": "c_PHI_Magugpo",
+      "color": [
+        230,
+        39,
+        0
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Mandaya",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_mandaya"
+        ],
+        "historical_entity": "Phi Mandaya",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_mandaya to d_PHI_mandaya."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Magugpo",
+        "c_PHI_Mati",
+        "c_PHI_Kuambog"
+      ]
+    },
+    "c_PHI_Magugpo": {
+      "tier": "c",
+      "parent": "d_PHI_mandaya",
+      "capital": "c_PHI_Magugpo",
+      "province_id": 11073,
+      "barony_key": "b_PHI_Magugpo",
+      "holding_867": "tribal_holding",
+      "color": [
+        234,
+        57,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Magugpo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Magugpo"
+        ],
+        "historical_entity": "Phi Magugpo",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Magugpo) in Phi Mandaya (Phi Butuan)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_mandaya",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Magugpo",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Magugpo) in Phi Mandaya (Phi Butuan).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Mati": {
+      "tier": "c",
+      "parent": "d_PHI_mandaya",
+      "capital": "c_PHI_Mati",
+      "province_id": 11071,
+      "barony_key": "b_PHI_Mati",
+      "holding_867": "unsettled_holding",
+      "color": [
+        184,
+        81,
+        26
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Mati",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Mati"
+        ],
+        "historical_entity": "Phi Mati",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Mati (province 11071) to 1-barony county c_PHI_Mati."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Mati",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Kuambog": {
+      "tier": "c",
+      "parent": "d_PHI_mandaya",
+      "capital": "c_PHI_Kuambog",
+      "province_id": 11072,
+      "barony_key": "b_PHI_Kuambog",
+      "holding_867": "unsettled_holding",
+      "color": [
+        220,
+        20,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kuambog",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Kuambog"
+        ],
+        "historical_entity": "Phi Kuambog",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Kuambog (province 11072) to 1-barony county c_PHI_Kuambog."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kuambog",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_PHI_sarangani": {
+      "tier": "d",
+      "parent": "k_PHI_butuan",
+      "capital": "c_PHI_Malita",
+      "color": [
+        246,
+        109,
+        0
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sarangani",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_PHI_sarangani"
+        ],
+        "historical_entity": "Phi Sarangani",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_PHI_sarangani to d_PHI_sarangani."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_PHI_Malita",
+        "c_PHI_Glan",
+        "c_PHI_Sarangani"
+      ]
+    },
+    "c_PHI_Malita": {
+      "tier": "c",
+      "parent": "d_PHI_sarangani",
+      "capital": "c_PHI_Malita",
+      "province_id": 11094,
+      "barony_key": "b_PHI_Malita",
+      "holding_867": "tribal_holding",
+      "color": [
+        235,
+        115,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Malita",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Malita"
+        ],
+        "historical_entity": "Phi Malita",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Malita) in Phi Sarangani (Phi Butuan)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_PHI_sarangani",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Malita",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Phi Malita) in Phi Sarangani (Phi Butuan).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Glan": {
+      "tier": "c",
+      "parent": "d_PHI_sarangani",
+      "capital": "c_PHI_Glan",
+      "province_id": 11096,
+      "barony_key": "b_PHI_Glan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        78,
+        12
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Glan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Glan"
+        ],
+        "historical_entity": "Phi Glan",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Glan (province 11096) to 1-barony county c_PHI_Glan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Glan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_PHI_Sarangani": {
+      "tier": "c",
+      "parent": "d_PHI_sarangani",
+      "capital": "c_PHI_Sarangani",
+      "province_id": 11097,
+      "barony_key": "b_PHI_Sarangani",
+      "holding_867": "unsettled_holding",
+      "color": [
+        235,
+        155,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sarangani",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_PHI_Sarangani"
+        ],
+        "historical_entity": "Phi Sarangani",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_PHI_Sarangani (province 11097) to 1-barony county c_PHI_Sarangani."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sarangani",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "e_liuqiu": {
+      "tier": "e",
+      "parent": "h_lusung",
+      "capital": "c_taiwan_changhua",
+      "color": [
+        71,
+        160,
+        60
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Liuqiu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "k_liuqiu"
+        ],
+        "historical_entity": "Formosan Austronesian Tribal Confederations (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "867 audit: Formosan Austronesian Tribal Confederations (867) (from MPE k_liuqiu)."
+      },
+      "historicity_867": null,
+      "children": [
+        "k_liuqiu"
+      ]
+    },
+    "k_liuqiu": {
+      "tier": "k",
+      "parent": "e_liuqiu",
+      "capital": "c_taiwan_changhua",
+      "color": [
+        85,
+        149,
+        57
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Liuqiu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_liuqiu"
+        ],
+        "historical_entity": "Liuqiu",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE d_liuqiu to k_liuqiu."
+      },
+      "historicity_867": null,
+      "children": [
+        "d_babuza",
+        "d_ketagalan",
+        "d_atayal",
+        "d_taokas",
+        "d_hoanya",
+        "d_siraya",
+        "d_paiwan",
+        "d_amis",
+        "d_puyuma",
+        "d_kavalan"
+      ]
+    },
+    "d_babuza": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_changhua",
+      "color": [
+        81,
+        149,
+        40
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Babuza",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_babuza"
+        ],
+        "historical_entity": "Babuza",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_babuza to d_babuza."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_changhua",
+        "c_taiwan_taichung",
+        "c_taiwan_nantou"
+      ]
+    },
+    "c_taiwan_changhua": {
+      "tier": "c",
+      "parent": "d_babuza",
+      "capital": "c_taiwan_changhua",
+      "province_id": 9847,
+      "barony_key": "b_taiwan_changhua",
+      "holding_867": "tribal_holding",
+      "color": [
+        83,
+        127,
+        39
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Poasoa",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_changhua"
+        ],
+        "historical_entity": "Poasoa",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_changhua (province 9847) to 1-barony county c_taiwan_changhua."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_taichung": {
+      "tier": "c",
+      "parent": "d_babuza",
+      "capital": "c_taiwan_taichung",
+      "province_id": 26755,
+      "barony_key": "b_taiwan_taichung",
+      "holding_867": "unsettled_holding",
+      "color": [
+        99,
+        163,
+        44
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Papora",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_taichung"
+        ],
+        "historical_entity": "Papora Plains Austronesian Territory (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Qing/Japanese-era 'Taichung' with indigenous Formosan Papora territory."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Papora",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_nantou": {
+      "tier": "c",
+      "parent": "d_babuza",
+      "capital": "c_taiwan_nantou",
+      "province_id": 26756,
+      "barony_key": "b_taiwan_nantou",
+      "holding_867": "unsettled_holding",
+      "color": [
+        143,
+        195,
+        80
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Thao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_nantou"
+        ],
+        "historical_entity": "Thao Highland Lake Basin (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Qing-era Han town 'Nantou' with indigenous Formosan Thao territory."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Thao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_ketagalan": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_taipei",
+      "color": [
+        61,
+        100,
+        45
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ketagalan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_ketagalan"
+        ],
+        "historical_entity": "Ketagalan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_ketagalan to d_ketagalan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_taipei",
+        "c_taiwan_keelung",
+        "c_taiwan_tamsui"
+      ]
+    },
+    "c_taiwan_taipei": {
+      "tier": "c",
+      "parent": "d_ketagalan",
+      "capital": "c_taiwan_taipei",
+      "province_id": 26760,
+      "barony_key": "b_taiwan_taipei",
+      "holding_867": "tribal_holding",
+      "color": [
+        83,
+        126,
+        65
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Hoba",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_taipei"
+        ],
+        "historical_entity": "Hoba",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_taipei (province 26760) to 1-barony county c_taiwan_taipei."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_keelung": {
+      "tier": "c",
+      "parent": "d_ketagalan",
+      "capital": "c_taiwan_keelung",
+      "province_id": 9851,
+      "barony_key": "b_taiwan_keelung",
+      "holding_867": "unsettled_holding",
+      "color": [
+        75,
+        103,
+        55
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kimaurri",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_keelung"
+        ],
+        "historical_entity": "Kimaurri (Basay/Ketagalan) Harbor Settlement (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced later Hokkien/Spanish exonym 'Keelung' with indigenous Basay/Ketagalan settlement Kimaurri."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kimaurri",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_tamsui": {
+      "tier": "c",
+      "parent": "d_ketagalan",
+      "capital": "c_taiwan_tamsui",
+      "province_id": 26759,
+      "barony_key": "b_taiwan_tamsui",
+      "holding_867": "unsettled_holding",
+      "color": [
+        58,
+        94,
+        38
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kipatauw",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_tamsui"
+        ],
+        "historical_entity": "Kipatauw (Ketagalan) Coastal Settlement (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Hokkien 'Tamsui' with indigenous Ketagalan settlement Kipatauw (distinct from sibling Hoba)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kipatauw",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_atayal": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_new_4",
+      "color": [
+        56,
+        199,
+        34
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Atayal",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_atayal"
+        ],
+        "historical_entity": "Atayal",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_atayal to d_atayal."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_new_4",
+        "c_taiwan_atayal",
+        "c_taiwan_smangus"
+      ]
+    },
+    "c_taiwan_new_4": {
+      "tier": "c",
+      "parent": "d_atayal",
+      "capital": "c_taiwan_new_4",
+      "province_id": 10473,
+      "barony_key": "b_taiwan_new_4",
+      "holding_867": "tribal_holding",
+      "color": [
+        29,
+        174,
+        16
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Ulay",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_new_4"
+        ],
+        "historical_entity": "Ulay",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_new_4 (province 10473) to 1-barony county c_taiwan_new_4."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_atayal": {
+      "tier": "c",
+      "parent": "d_atayal",
+      "capital": "c_taiwan_atayal",
+      "province_id": 26766,
+      "barony_key": "b_taiwan_atayal",
+      "holding_867": "unsettled_holding",
+      "color": [
+        64,
+        182,
+        23
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Atayal",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_atayal"
+        ],
+        "historical_entity": "Atayal",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_atayal (province 26766) to 1-barony county c_taiwan_atayal."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_smangus": {
+      "tier": "c",
+      "parent": "d_atayal",
+      "capital": "c_taiwan_smangus",
+      "province_id": 26770,
+      "barony_key": "b_taiwan_smangus",
+      "holding_867": "unsettled_holding",
+      "color": [
+        62,
+        215,
+        28
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Smangus",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_smangus"
+        ],
+        "historical_entity": "Smangus",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_smangus (province 26770) to 1-barony county c_taiwan_smangus."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_taokas": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_miaoli",
+      "color": [
+        130,
+        174,
+        98
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Taokas",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_taokas"
+        ],
+        "historical_entity": "Taokas",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_taokas to d_taokas."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_miaoli",
+        "c_taiwan_hsinchu",
+        "c_taiwan_taoyuan"
+      ]
+    },
+    "c_taiwan_miaoli": {
+      "tier": "c",
+      "parent": "d_taokas",
+      "capital": "c_taiwan_miaoli",
+      "province_id": 9850,
+      "barony_key": "b_taiwan_miaoli",
+      "holding_867": "tribal_holding",
+      "color": [
+        126,
+        183,
+        87
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Maoli",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_miaoli"
+        ],
+        "historical_entity": "Maoli",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_miaoli (province 9850) to 1-barony county c_taiwan_miaoli."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_hsinchu": {
+      "tier": "c",
+      "parent": "d_taokas",
+      "capital": "c_taiwan_hsinchu",
+      "province_id": 26757,
+      "barony_key": "b_taiwan_hsinchu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        156,
+        192,
+        116
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pokal",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_hsinchu"
+        ],
+        "historical_entity": "Pokal (Taokas) Coastal Plain (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1875 Qing name 'Hsinchu' with indigenous Taokas settlement Pokal."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pokal",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_taoyuan": {
+      "tier": "c",
+      "parent": "d_taokas",
+      "capital": "c_taiwan_taoyuan",
+      "province_id": 26758,
+      "barony_key": "b_taiwan_taoyuan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        72,
+        128,
+        54
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kulon",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_taoyuan"
+        ],
+        "historical_entity": "Kulon Plateau Austronesian Territory (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Qing-era Han name 'Taoyuan' with indigenous Formosan Kulon territory."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Kulon",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_hoanya": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_chiayi",
+      "color": [
+        165,
+        205,
+        115
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Hoanya",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_hoanya"
+        ],
+        "historical_entity": "Hoanya",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_hoanya to d_hoanya."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_chiayi",
+        "c_taiwan_yunlin",
+        "c_taiwan_penghu"
+      ]
+    },
+    "c_taiwan_chiayi": {
+      "tier": "c",
+      "parent": "d_hoanya",
+      "capital": "c_taiwan_chiayi",
+      "province_id": 9846,
+      "barony_key": "b_taiwan_chiayi",
+      "holding_867": "tribal_holding",
+      "color": [
+        167,
+        201,
+        100
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tirosen",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_chiayi"
+        ],
+        "historical_entity": "Tirosen (Hoanya) Chiefdom (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Replaced misplaced 'Siraya' inside d_hoanya with authentic indigenous Hoanya settlement Tirosen."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_hoanya",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Tirosen",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Siraya) in Hoanya (Liuqiu).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_yunlin": {
+      "tier": "c",
+      "parent": "d_hoanya",
+      "capital": "c_taiwan_yunlin",
+      "province_id": 26754,
+      "barony_key": "b_taiwan_yunlin",
+      "holding_867": "unsettled_holding",
+      "color": [
+        177,
+        210,
+        130
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Taliwu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_yunlin"
+        ],
+        "historical_entity": "Taliwu (Hoanya) Plain (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1887 Qing name 'Yunlin' with indigenous Hoanya settlement Taliwu."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Taliwu",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_penghu": {
+      "tier": "c",
+      "parent": "d_hoanya",
+      "capital": "c_taiwan_penghu",
+      "province_id": 26764,
+      "barony_key": "b_taiwan_penghu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        144,
+        176,
+        111
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Penghu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_penghu"
+        ],
+        "historical_entity": "Penghu",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_penghu (province 26764) to 1-barony county c_taiwan_penghu."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_siraya": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_tainan",
+      "color": [
+        91,
+        205,
+        92
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Siraya",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_siraya"
+        ],
+        "historical_entity": "Siraya",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_siraya to d_siraya."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_tainan",
+        "c_taiwan_kaohsiung",
+        "c_taiwan_tsou"
+      ]
+    },
+    "c_taiwan_tainan": {
+      "tier": "c",
+      "parent": "d_siraya",
+      "capital": "c_taiwan_tainan",
+      "province_id": 9848,
+      "barony_key": "b_taiwan_tainan",
+      "holding_867": "tribal_holding",
+      "color": [
+        117,
+        228,
+        123
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sakam",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_tainan"
+        ],
+        "historical_entity": "Sakam (Siraya) Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Replaced raw 'Taiwan Tainan' (1887 Qing name) with indigenous Siraya village Sakam."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_siraya",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sakam",
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Taiwan Tainan) in Siraya (Liuqiu).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_kaohsiung": {
+      "tier": "c",
+      "parent": "d_siraya",
+      "capital": "c_taiwan_kaohsiung",
+      "province_id": 26753,
+      "barony_key": "b_taiwan_kaohsiung",
+      "holding_867": "unsettled_holding",
+      "color": [
+        91,
+        177,
+        82
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Takau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_kaohsiung"
+        ],
+        "historical_entity": "Takau",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_kaohsiung (province 26753) to 1-barony county c_taiwan_kaohsiung."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_tsou": {
+      "tier": "c",
+      "parent": "d_siraya",
+      "capital": "c_taiwan_tsou",
+      "province_id": 26767,
+      "barony_key": "b_taiwan_tsou",
+      "holding_867": "unsettled_holding",
+      "color": [
+        94,
+        231,
+        88
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Tsou",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_tsou"
+        ],
+        "historical_entity": "Tsou",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_tsou (province 26767) to 1-barony county c_taiwan_tsou."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_paiwan": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_pingtung",
+      "color": [
+        132,
+        205,
+        42
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Paiwan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_paiwan"
+        ],
+        "historical_entity": "Paiwan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_paiwan to d_paiwan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_pingtung",
+        "c_taiwan_longkiau",
+        "c_taiwan_paiwan"
+      ]
+    },
+    "c_taiwan_pingtung": {
+      "tier": "c",
+      "parent": "d_paiwan",
+      "capital": "c_taiwan_pingtung",
+      "province_id": 9849,
+      "barony_key": "b_taiwan_pingtung",
+      "holding_867": "tribal_holding",
+      "color": [
+        164,
+        228,
+        50
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Akau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_pingtung"
+        ],
+        "historical_entity": "Akau",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_pingtung (province 9849) to 1-barony county c_taiwan_pingtung."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_longkiau": {
+      "tier": "c",
+      "parent": "d_paiwan",
+      "capital": "c_taiwan_longkiau",
+      "province_id": 26768,
+      "barony_key": "b_taiwan_longkiau",
+      "holding_867": "unsettled_holding",
+      "color": [
+        161,
+        206,
+        59
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Longkiau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_longkiau"
+        ],
+        "historical_entity": "Longkiau",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_longkiau (province 26768) to 1-barony county c_taiwan_longkiau."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_paiwan": {
+      "tier": "c",
+      "parent": "d_paiwan",
+      "capital": "c_taiwan_paiwan",
+      "province_id": 26769,
+      "barony_key": "b_taiwan_paiwan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        127,
+        221,
+        33
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Paiwan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_paiwan"
+        ],
+        "historical_entity": "Paiwan Southern Highland Territory (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Removed anachronistic church_holding in pagan 867 Formosan Taiwan; set to unsettled_holding."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_amis": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_new_1",
+      "color": [
+        64,
+        123,
+        69
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pangcah",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_amis"
+        ],
+        "historical_entity": "Pangcah",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_amis to d_amis."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_new_1",
+        "c_taiwan_hualien"
+      ]
+    },
+    "c_taiwan_new_1": {
+      "tier": "c",
+      "parent": "d_amis",
+      "capital": "c_taiwan_new_1",
+      "province_id": 10463,
+      "barony_key": "b_taiwan_new_1",
+      "holding_867": "tribal_holding",
+      "color": [
+        75,
+        129,
+        81
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kilai",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_new_1"
+        ],
+        "historical_entity": "Kilai",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt",
+          "tarraconian_hre/audit_discrepancy_register.md"
+        ],
+        "notes": "Exception: Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Kilai) in Pangcah (Liuqiu)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "c_amis",
+        "anachronism_type": "unattested_indigenous_or_minor",
+        "is_historical_at_867": false,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Indigenous pre-867 Austronesian/Papuan barangay, kedatuan, or coastal chiefdom (Kilai) in Pangcah (Liuqiu).",
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_hualien": {
+      "tier": "c",
+      "parent": "d_amis",
+      "capital": "c_taiwan_hualien",
+      "province_id": 26762,
+      "barony_key": "b_taiwan_hualien",
+      "holding_867": "unsettled_holding",
+      "color": [
+        52,
+        111,
+        51
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Sakizaya",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_hualien"
+        ],
+        "historical_entity": "Sakizaya Coastal Plain (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced Qing/ROC name 'Hualien' with indigenous Sakizaya territory (distinct from sibling Kilai)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Sakizaya",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_puyuma": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_taitung",
+      "color": [
+        84,
+        154,
+        70
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Puyuma",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_puyuma"
+        ],
+        "historical_entity": "Puyuma",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_puyuma to d_puyuma."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_taitung",
+        "c_taiwan_new_2",
+        "c_taiwan_lanyu"
+      ]
+    },
+    "c_taiwan_taitung": {
+      "tier": "c",
+      "parent": "d_puyuma",
+      "capital": "c_taiwan_taitung",
+      "province_id": 10465,
+      "barony_key": "b_taiwan_taitung",
+      "holding_867": "tribal_holding",
+      "color": [
+        34,
+        108,
+        34
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Puyuma",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_taitung"
+        ],
+        "historical_entity": "Puyuma Heartland Settlement (867)",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1887 Qing name 'Taitung' with indigenous Puyuma heartland aligned with d_puyuma."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Puyuma",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_new_2": {
+      "tier": "c",
+      "parent": "d_puyuma",
+      "capital": "c_taiwan_new_2",
+      "province_id": 26763,
+      "barony_key": "b_taiwan_new_2",
+      "holding_867": "unsettled_holding",
+      "color": [
+        87,
+        146,
+        76
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pangcah",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_new_2"
+        ],
+        "historical_entity": "Pangcah",
+        "historical_type": "unsettled_slot",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_new_2 (province 26763) to 1-barony county c_taiwan_new_2."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_lanyu": {
+      "tier": "c",
+      "parent": "d_puyuma",
+      "capital": "c_taiwan_lanyu",
+      "province_id": 26765,
+      "barony_key": "b_taiwan_lanyu",
+      "holding_867": "unsettled_holding",
+      "color": [
+        113,
+        171,
+        90
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Pongso no Tao",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_lanyu"
+        ],
+        "historical_entity": "Pongso no Tao (Tao/Yami Island) (867)",
+        "historical_type": "topographic",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1947 ROC name 'Lanyu' with indigenous Tao autonym Pongso no Tao."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Pongso no Tao",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "d_kavalan": {
+      "tier": "d",
+      "parent": "k_liuqiu",
+      "capital": "c_taiwan_new_3",
+      "color": [
+        42,
+        162,
+        45
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kavalan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_kavalan"
+        ],
+        "historical_entity": "Kavalan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Baseline tier shift from MPE c_kavalan to d_kavalan."
+      },
+      "historicity_867": null,
+      "children": [
+        "c_taiwan_new_3",
+        "c_taiwan_yilan"
+      ]
+    },
+    "c_taiwan_new_3": {
+      "tier": "c",
+      "parent": "d_kavalan",
+      "capital": "c_taiwan_new_3",
+      "province_id": 10466,
+      "barony_key": "b_taiwan_new_3",
+      "holding_867": "tribal_holding",
+      "color": [
+        56,
+        181,
+        45
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Kavalan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_new_3"
+        ],
+        "historical_entity": "Kavalan",
+        "historical_type": "tribal_territory",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Promoted from MPE barony b_taiwan_new_3 (province 10466) to 1-barony county c_taiwan_new_3."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    },
+    "c_taiwan_yilan": {
+      "tier": "c",
+      "parent": "d_kavalan",
+      "capital": "c_taiwan_yilan",
+      "province_id": 26761,
+      "barony_key": "b_taiwan_yilan",
+      "holding_867": "unsettled_holding",
+      "color": [
+        41,
+        160,
+        50
+      ],
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "english_name": "Karewan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taiwan_yilan"
+        ],
+        "historical_entity": "Karewan (Kavalan) Lanyang Plain Settlement (867)",
+        "historical_type": "settlement",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/06_philippines.txt"
+        ],
+        "notes": "Replaced 1875 Qing name 'Yilan' with indigenous Kavalan settlement Karewan (distinct from sibling Kavalan)."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": null,
+        "anachronism_type": "unmatched_mpe_province",
+        "is_historical_at_867": null,
+        "first_mention_year": null,
+        "pre_867_historical_names": [],
+        "replacement_applied": "Karewan",
+        "exception_reason": null,
+        "source_url": null
+      },
+      "children": []
+    }
+  }
+}

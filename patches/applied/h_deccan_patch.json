@@ -1,0 +1,427 @@
+{
+  "target_file": "india/h_deccan.json",
+  "summary": "Bottom-up 867 CE audit of h_deccan (Dakshinapatha): resolved all mainland d_ and k_ spatial discontiguities (created d_mayiladuthurai in k_chola_nadu, reparented c_erode to d_dharapuram, created k_tagadur in e_tamilakam), fixed unsettled/misaligned capitals (d_vemulavada -> c_vemulavada, d_nagapattinam -> c_nagapattinam2, d_manyakheta -> c_manyakheta, d_senkadagalapura -> c_matale, d_vanni -> c_mannar), and replaced post-867/colonial barony and county names with attested pre-867 settlements, hydronyms, and landforms.",
+  "create_titles": {
+    "d_mayiladuthurai": {
+      "tier": "d",
+      "parent": "k_chola_nadu",
+      "capital": "c_nagapattinam",
+      "english_name": "Mayiladuthurai",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_nagapattinam",
+          "b_puhar",
+          "b_kumbakonam"
+        ],
+        "historical_entity": "Northern Kaveri Delta (Mayiladuthurai-Puhar-Kumbakonam nadu, 867)",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+          "h_deccan_spatial.json"
+        ],
+        "notes": "Created to resolve mainland discontiguity in d_cholamandalam (c_kumbakonam) and d_nagapattinam (c_nagapattinam, c_puhar) across the Kaveri river channels; groups the contiguous northern delta ports and temples around Mayiladuthurai."
+      }
+    },
+    "k_tagadur": {
+      "tier": "k",
+      "parent": "e_tamilakam",
+      "capital": "c_tagadur",
+      "english_name": "Tagadur",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_tagadur",
+          "c_mazhavarnadu"
+        ],
+        "historical_entity": "Tagadur and Mazhavar Nadu (Adigaman / Northern Kongu-Ganga March, 867)",
+        "historical_type": "realm",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+          "h_deccan_spatial.json"
+        ],
+        "notes": "Created to resolve mainland discontiguity in k_kongu_nadu; groups the contiguous northern Kaveri-bank marchlands of d_tagadur (Adigaman Dharmapuri) and d_mazhavarnadu under e_tamilakam, bordering k_tondai_nadu."
+      }
+    }
+  },
+  "reparent": {
+    "c_nagapattinam": "d_mayiladuthurai",
+    "c_puhar": "d_mayiladuthurai",
+    "c_kumbakonam": "d_mayiladuthurai",
+    "c_erode": "d_dharapuram",
+    "d_tagadur": "k_tagadur",
+    "d_mazhavarnadu": "k_tagadur"
+  },
+  "set_capital": {
+    "d_nagapattinam": "c_nagapattinam2",
+    "d_vemulavada": "c_vemulavada",
+    "d_manyakheta": "c_manyakheta",
+    "d_senkadagalapura": "c_matale",
+    "d_vanni": "c_mannar"
+  },
+  "update_titles": {
+    "c_amraoti": {
+      "english_name": "Amravati",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Amravati (Udumbaravati)",
+        "historical_type": "settlement",
+        "notes": "Replaced British colonial spelling 'Amraoti' with indigenous pre-867 'Amravati'."
+      }
+    },
+    "c_gawilgarh": {
+      "english_name": "Melghat",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Melghat (Satpura highland ridge)",
+        "historical_type": "topographic",
+        "notes": "Gawilgarh fort was built in 1425 CE under the Bahmani Sultanate; replaced with pre-867 Satpura ridge toponym Melghat and marked unsettled_holding."
+      }
+    },
+    "c_nagpur": {
+      "english_name": "Kanhan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kanhan River valley",
+        "historical_type": "hydronym",
+        "notes": "Nagpur was founded in 1702 CE by Gond king Bakht Buland Shah; replaced with local Kanhan River hydronym."
+      }
+    },
+    "c_janjira": {
+      "english_name": "Rajapuri",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Rajapuri (ancient Konkan coastal port)",
+        "historical_type": "settlement",
+        "notes": "Janjira derives from post-867 Arabic/Siddi 'Jazira' (15th-16th c.); replaced with pre-867 Konkan port name Rajapuri."
+      }
+    },
+    "c_ahmadnagar": {
+      "english_name": "Bhingar",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bhingar (pre-1494 settlement on the Sina River)",
+        "historical_type": "settlement",
+        "notes": "Ahmadnagar was founded in 1494 CE by Malik Ahmad Nizam Shah I; replaced with the antecedent settlement Bhingar and set to unsettled_holding."
+      }
+    },
+    "c_qandhar": {
+      "english_name": "Kandhara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kandhara (Rashtrakuta fortress seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Islamicate spelling 'Qandhar' with indigenous Rashtrakuta-era 'Kandhara'."
+      }
+    },
+    "c_sholapur": {
+      "english_name": "Sonnalige",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sonnalige (Sonalapura)",
+        "historical_type": "settlement",
+        "notes": "Replaced British colonial spelling 'Sholapur' with pre-colonial Kannada/Marathi toponym 'Sonnalige'."
+      }
+    },
+    "c_khuldabad": {
+      "english_name": "Bhadravati",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bhadravati (ancient town near Elapura)",
+        "historical_type": "settlement",
+        "notes": "Khuldabad was named after Mughal emperor Aurangzeb's burial in 1707 CE; replaced with pre-867 Bhadravati (distinct from sibling c_elapura)."
+      }
+    },
+    "d_srirangapatna": {
+      "english_name": "Yadugiri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yadugiri (Western Ganga district, 867)",
+        "historical_type": "county",
+        "notes": "Srirangapatna temple-town was founded in 894 CE; aligned county name with its settled 867 capital c_srirangapatna (Yadugiri)."
+      }
+    },
+    "c_seringapatam": {
+      "english_name": "Kabini",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kabini River valley",
+        "historical_type": "hydronym",
+        "notes": "Seringapatam is the British colonial Anglicization of post-867 Srirangapatna (894 CE); replaced with local Kabini River hydronym."
+      }
+    },
+    "c_mercara": {
+      "english_name": "Talakaveri",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Talakaveri (source of the Kaveri in Kodagu)",
+        "historical_type": "topographic",
+        "notes": "Mercara (Madikeri) was founded in 1681 CE by Muddu Raja; replaced with pre-867 sacred Kaveri source Talakaveri."
+      }
+    },
+    "c_vijayanagara": {
+      "english_name": "Pampakshetra",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pampakshetra (ancient sacred site of Pampa on the Tungabhadra)",
+        "historical_type": "settlement",
+        "notes": "Vijayanagara was founded in 1336 CE; replaced with pre-867 Chalukya-attested Pampakshetra."
+      }
+    },
+    "c_gulbarga": {
+      "english_name": "Kalaburagi",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kalaburagi (Rashtrakuta-era Kannada town)",
+        "historical_type": "settlement",
+        "notes": "Replaced 14th-century Bahmani Persianized form 'Gulbarga' with pre-867 Kannada 'Kalaburagi'."
+      }
+    },
+    "c_manyakheta": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Manyakheta (Rashtrakuta imperial capital, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted imperial Rashtrakuta capital of Amoghavarsha I (founded c. 850 CE) to castle_holding and aligned as capital of d_manyakheta, k_manyakheta, and e_karnata."
+      }
+    },
+    "c_belgaum": {
+      "english_name": "Venugrama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Venugrama (ancient Belagavi)",
+        "historical_type": "settlement",
+        "notes": "Replaced British colonial spelling 'Belgaum' with Rashtrakuta/Ratta-era Sanskrit/Prakrit 'Venugrama'."
+      }
+    },
+    "d_ramnad": {
+      "english_name": "Periyapattinam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Periyapattinam (Pandya coastal district, 867)",
+        "historical_type": "county",
+        "notes": "Ramnad is the British colonial contraction of the 17th-century Sethupati principality; aligned county name with its settled 867 capital c_periyapattinam."
+      }
+    },
+    "c_ramnadhapuram": {
+      "english_name": "Mugavai",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mugavai (pre-Sethupati Tamil settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced early-modern Sethupati-era 'Ramnadhapuram' with traditional Tamil name 'Mugavai'."
+      }
+    },
+    "c_cochin": {
+      "english_name": "Vembanad",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Vembanad lagoon",
+        "historical_type": "hydronym",
+        "notes": "Cochin harbor formed after the 1341 CE Periyar flood and bears a colonial Anglicization; replaced with pre-867 Vembanad lagoon hydronym."
+      }
+    },
+    "c_calicut": {
+      "english_name": "Nediyiruppu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nediyiruppu (Eranad chieftaincy seat, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Calicut is a colonial Anglicization of Kozhikode, which rose after the 11th-century Chera decline; replaced with 9th-century Eranad seat Nediyiruppu."
+      }
+    },
+    "c_trichur": {
+      "english_name": "Thrissur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Thrissur (Tirushivaperur)",
+        "historical_type": "settlement",
+        "notes": "Replaced British colonial Anglicization 'Trichur' with indigenous 'Thrissur'."
+      }
+    },
+    "c_pulicat": {
+      "english_name": "Pazhaverkadu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pazhaverkadu (ancient Tamil port of Pralayakaveri)",
+        "historical_type": "settlement",
+        "notes": "Replaced European colonial Anglicization 'Pulicat' with pre-867 Tamil name 'Pazhaverkadu'."
+      }
+    },
+    "c_vellore": {
+      "english_name": "Velur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Velur (Pallava-era settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced British colonial Anglicization 'Vellore' with indigenous Tamil 'Velur'."
+      }
+    },
+    "c_yanaon": {
+      "english_name": "Yanam",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yanam (Godavari delta settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced 18th-century French colonial spelling 'Yanaon' with indigenous Telugu 'Yanam'."
+      }
+    },
+    "c_rajamahendravaram": {
+      "english_name": "Gautami Godavari",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gautami Godavari distributary",
+        "historical_type": "hydronym",
+        "notes": "Rajamahendravaram was named after 10th/11th-century Eastern Chalukya rulers (Amma I / Rajaraja Narendra); replaced with Gautami Godavari hydronym and set to unsettled_holding."
+      }
+    },
+    "c_masulipatnam": {
+      "english_name": "Machilipatnam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Machilipatnam (ancient Maisolia port)",
+        "historical_type": "city",
+        "notes": "Replaced British colonial spelling 'Masulipatnam' with indigenous Telugu 'Machilipatnam'."
+      }
+    },
+    "d_realkotte": {
+      "english_name": "Kolamba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kolamba (Maya coastal district, 867)",
+        "historical_type": "county",
+        "notes": "Kotte fortress was built in the 14th century; aligned county name with its settled 867 capital c_kolamba (Kolamba)."
+      }
+    },
+    "d_senkadagalapura": {
+      "english_name": "Matula",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Matula Janapada (central highland district, 867)",
+        "historical_type": "county",
+        "notes": "Senkadagalapura (Kandy) was founded in the 14th century; renamed county to Mahavamsa-attested Matula and shifted capital to c_matale."
+      }
+    },
+    "c_matale": {
+      "english_name": "Matula",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Matula (Matale, Mahavamsa highland center)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted pre-867 Matula Janapada seat to castle_holding to serve as settled capital of d_senkadagalapura in place of 14th-century Senkadagalapura."
+      }
+    },
+    "c_senkadagalapura": {
+      "english_name": "Mahaweli",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Mahaweli Ganga valley",
+        "historical_type": "hydronym",
+        "notes": "Senkadagalapura was founded in the 14th century by Vikramabahu III; replaced with Upper Mahaweli hydronym and set to unsettled_holding."
+      }
+    },
+    "c_kandy": {
+      "english_name": "Hanthana",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hanthana mountain range",
+        "historical_type": "topographic",
+        "notes": "Kandy is a 16th-century European/Portuguese exonym; replaced with local Hanthana highland landform."
+      }
+    },
+    "c_trincomalee": {
+      "english_name": "Gokanna",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gokanna (Mahavamsa/Culavamsa eastern port)",
+        "historical_type": "settlement",
+        "notes": "Replaced colonial spelling 'Trincomalee' with pre-867 Pali/Sinhala chronicle name 'Gokanna'."
+      }
+    },
+    "d_vanni": {
+      "english_name": "Mannar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mannar (northwestern Rajarata coast, 867)",
+        "historical_type": "county",
+        "notes": "Vanni chieftaincies emerged in the 13th century; aligned county name and capital with ancient port/coast of Mannar (c_mannar)."
+      }
+    },
+    "c_vemulavada": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Vemulavada (Lembulavatika, Vemulavada Chalukya capital, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted from unsettled_holding to castle_holding to fix d_vemulavada's unsettled capital bug; Vemulavada was the active 867 capital of the Vemulavada Chalukyas."
+      }
+    },
+    "d_golkonda": {
+      "english_name": "Wargal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wargal (Telangana hill district, 867)",
+        "historical_type": "county",
+        "notes": "Golkonda fort dates to the 12th-14th centuries; aligned county name with its settled 867 capital c_wargal (Wargal)."
+      }
+    },
+    "c_golkonda": {
+      "english_name": "Musi",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Musi River valley",
+        "historical_type": "hydronym",
+        "notes": "Golkonda fort was established in the 12th-14th centuries; replaced with local Musi River hydronym and set to unsettled_holding."
+      }
+    },
+    "c_warangal": {
+      "english_name": "Orangallu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Orangallu (Orugallu)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Anglicized 'Warangal' with pre-867 indigenous Telugu 'Orangallu', matching d_orangallu."
+      }
+    },
+    "c_nagapattinam2": {
+      "holding_867": "city_holding",
+      "based_on": {
+        "historical_entity": "Nagapattinam (Pallava/Chola coastal port and vihara, 867)",
+        "historical_type": "city",
+        "notes": "Promoted to city_holding to serve as settled capital of d_nagapattinam after c_nagapattinam (Mayiladuthurai) was moved to contiguous d_mayiladuthurai."
+      }
+    },
+    "c_gangaikondacolapuram": {
+      "english_name": "Kollidam",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kollidam River (northern Kaveri distributary)",
+        "historical_type": "hydronym",
+        "notes": "Gangaikondacholapuram was founded c. 1025 CE by Rajendra Chola I; replaced with Sangam/Tevaram-attested Kollidam River hydronym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

@@ -1,0 +1,102 @@
+{
+  "empire": "e_spain",
+  "framework": "E1 + K2",
+  "start_date": "867-01-01",
+  "patched_at": "2026-12-24",
+  "kingdoms": {
+    "k_andalusia": {
+      "file": "k_andalusia_867_v3.txt",
+      "spec": "andalusia_867_pagi_v3.json",
+      "status": "compiled_v3",
+      "duchies": 8,
+      "counties": 47,
+      "baronies": 245
+    },
+    "k_aragon": {
+      "file": "k_aragon_867_v3.txt",
+      "spec": "aragon_867_pagi_v3.json",
+      "status": "compiled_v3",
+      "duchies": 3,
+      "counties": 16,
+      "baronies": 104
+    },
+    "k_valencia": {
+      "file": "k_valencia_867_v1_2.txt",
+      "spec": "valencia_867_pagi_v1_2.json",
+      "status": "compiled_v1_2",
+      "duchies": 4,
+      "counties": 21,
+      "baronies": 121
+    },
+    "k_leon": {
+      "file": "k_leon_867_v1.txt",
+      "status": "compiled_v1_bierzo_merged",
+      "duchies": 2,
+      "counties": 15,
+      "baronies": 78
+    },
+    "k_spanish_galicia": {
+      "file": "k_spanish_galicia_867_v1.txt",
+      "status": "compiled_v1_bierzo_moved",
+      "duchies": 1,
+      "counties": 11,
+      "baronies": 58
+    },
+    "k_portugal": {
+      "file": "k_portugal_867_v1.txt",
+      "status": "compiled_v1_capital_c_porto",
+      "duchies": 2,
+      "counties": 12,
+      "baronies": 68
+    },
+    "k_badajoz": {
+      "file": "00_landed_titles_2.txt",
+      "status": "raw_mpe",
+      "duchies": 4,
+      "counties": 20,
+      "baronies": 123
+    },
+    "k_castille": {
+      "file": "00_landed_titles_2.txt",
+      "status": "raw_mpe",
+      "duchies": 2,
+      "counties": 15,
+      "baronies": 80
+    },
+    "k_navarra": {
+      "file": "00_landed_titles_2.txt",
+      "status": "raw_mpe",
+      "duchies": 3,
+      "counties": 12,
+      "baronies": 55
+    },
+    "k_asturias": {
+      "file": "k_asturias_titular_867.txt",
+      "status": "titular_shell",
+      "duchies": 0,
+      "counties": 0,
+      "baronies": 0
+    },
+    "k_catalonia": {
+      "file": "k_catalonia_retired_867.txt",
+      "status": "retired_titular",
+      "duchies": 0,
+      "counties": 0,
+      "baronies": 0
+    },
+    "k_granada": {
+      "file": "k_granada_titular_867.txt",
+      "status": "titular_shell",
+      "duchies": 0,
+      "counties": 0,
+      "baronies": 0
+    },
+    "k_mallorca": {
+      "file": "k_mallorca_titular_867.txt",
+      "status": "titular_shell",
+      "duchies": 0,
+      "counties": 0,
+      "baronies": 0
+    }
+  }
+}

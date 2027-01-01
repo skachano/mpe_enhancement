@@ -1,0 +1,344 @@
+{
+  "target_kingdom": "k_gascony",
+  "duchies": {
+    "d_gascogne": {
+      "capital": "c_marsan",
+      "color": [
+        100,
+        35,
+        225
+      ],
+      "counties": {
+        "c_marsan": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_montdemarsan",
+            "b_marsan",
+            "b_roquefort"
+          ]
+        },
+        "c_labourd": {
+          "pagus_name": "",
+          "color": [
+            105,
+            45,
+            245
+          ],
+          "baronies": [
+            "b_bayonne",
+            "b_hazparne",
+            "b_seignanx",
+            "b_ustaritz"
+          ]
+        },
+        "c_lower_navarra": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_saint_jean",
+            "b_bidache",
+            "b_saint_palais"
+          ]
+        },
+        "c_dax": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_castets",
+            "b_dax",
+            "b_maremne",
+            "b_peyrehorade",
+            "b_chalosse"
+          ]
+        },
+        "c_born": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_born",
+            "b_mimizan"
+          ]
+        },
+        "c_albret": {
+          "pagus_name": "",
+          "color": [
+            80,
+            50,
+            190
+          ],
+          "baronies": [
+            "b_albret",
+            "b_belin",
+            "b_labouheyre",
+            "b_sore",
+            "b_pissos",
+            "b_cazeneuve",
+            "b_sabres",
+            "b_brassenx"
+          ]
+        },
+        "c_tartas": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_morcenx",
+            "b_tartas",
+            "b_marensin",
+            "b_laharie"
+          ]
+        },
+        "c_tursan": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_tursan",
+            "b_aira",
+            "b_saint_sever"
+          ]
+        },
+        "c_gabardan": {
+          "pagus_name": "",
+          "color": [
+            175,
+            45,
+            165
+          ],
+          "baronies": [
+            "b_gabarret",
+            "b_gabardan"
+          ]
+        },
+        "c_bazadais": {
+          "pagus_name": "",
+          "color": [
+            101,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_captieux",
+            "b_bazadais",
+            "b_lareole",
+            "b_granhos",
+            "b_pujols",
+            "b_lugues",
+            "b_verdelais"
+          ]
+        }
+      }
+    },
+    "d_armagnac": {
+      "capital": "c_armagnac",
+      "color": [
+        145,
+        30,
+        175
+      ],
+      "counties": {
+        "c_armagnac": {
+          "pagus_name": "",
+          "color": [
+            145,
+            30,
+            175
+          ],
+          "baronies": [
+            "b_armagnac",
+            "b_eauze",
+            "b_riscle",
+            "b_nogaro",
+            "b_cazaubon",
+            "b_flaran"
+          ]
+        },
+        "c_fezensac": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_fesensac",
+            "b_auch",
+            "b_gimoes",
+            "b_mauvezin"
+          ]
+        },
+        "c_gaure": {
+          "pagus_name": "",
+          "color": [
+            175,
+            45,
+            155
+          ],
+          "baronies": [
+            "b_gaure",
+            "b_fleurance"
+          ]
+        },
+        "c_pardiac": {
+          "pagus_name": "",
+          "color": [
+            175,
+            45,
+            155
+          ],
+          "baronies": [
+            "b_pardiac",
+            "b_marciac",
+            "b_plaisance"
+          ]
+        },
+        "c_lomagne": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_lomagne",
+            "b_auvillar",
+            "b_lectoure"
+          ]
+        }
+      }
+    },
+    "d_bigorre": {
+      "capital": "c_bigorre",
+      "color": [
+        140,
+        35,
+        199
+      ],
+      "counties": {
+        "c_bigorre": {
+          "pagus_name": "",
+          "color": [
+            165,
+            35,
+            170
+          ],
+          "baronies": [
+            "b_bigorre",
+            "b_tarbes",
+            "b_lourdes",
+            "b_maubourguet",
+            "b_montaner",
+            "b_castelbajac"
+          ]
+        },
+        "c_bearn": {
+          "pagus_name": "",
+          "color": [
+            155,
+            50,
+            150
+          ],
+          "baronies": [
+            "b_pau",
+            "b_orthez",
+            "b_lescun",
+            "b_mourenx",
+            "b_lembeye",
+            "b_nay",
+            "b_oloron",
+            "b_lescar"
+          ]
+        },
+        "c_soule": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_mauleonlicharre",
+            "b_soule"
+          ]
+        }
+      }
+    },
+    "d_comminges": {
+      "capital": "c_comminges",
+      "color": [
+        175,
+        55,
+        165
+      ],
+      "counties": {
+        "c_comminges": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_saint_gaudens",
+            "b_bertrand_de_comminges",
+            "b_aurignac",
+            "b_luchon",
+            "b_aspet"
+          ]
+        },
+        "c_astarac": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_astarac",
+            "b_simorre",
+            "b_mirande",
+            "b_magnoac",
+            "b_labarthe"
+          ]
+        },
+        "c_couserans": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_couserans",
+            "b_saint_beat",
+            "b_saint_lizier",
+            "b_rieux"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1022 @@
+	k_wales = {
+		color = { 135 25 3 }
+
+		capital = c_cardiganshire
+
+		d_gwynedd = {
+			color = { 100 0 0 }
+			capital = c_anglesey
+
+			c_anglesey = {
+				color = { 85 0 0 }
+				b_yns_mon = {
+					province = 1673
+
+					color = { 85 0 0 }
+				}
+				b_penmon = {
+					province = 15179
+
+					color = { 85 0 0 }
+				}
+				b_cemais = {
+					province = 15180
+
+					color = { 85 0 0 }
+				}
+				b_holyhead = {	#Caer Gybi
+					province = 1674
+
+					color = { 85 0 0 }
+					
+					cultural_names = {
+						name_list_norman = cn_holyhead
+						name_list_english = cn_holyhead
+					}
+				}
+			}
+			c_merioneth = {
+				color = { 105 20 20 }
+				b_tywyn = {
+					province = 15181
+
+					color = { 105 20 20 }
+				}
+				b_dolgellau = {
+					province = 15182
+
+					color = { 105 20 20 }
+				}
+				b_mawddwy = {
+					province = 15183
+
+					color = { 105 20 20 }
+				}
+			}
+			c_dunoding = {
+				color = { 125 0 10 }
+				b_harlech = {	#Harlech
+					province = 1665
+
+					color = { 105 20 20 }
+				}
+				b_ardudwy = {
+					province = 15184
+
+					color = { 105 20 20 }
+				}
+				b_criccieth = {
+					province = 15185
+
+					color = { 90 25 0 }
+				}
+			}
+			c_penllyn = {
+				color = { 90 25 0 }
+				b_corwen = {
+					province = 15186
+
+					color = { 105 20 20 }
+				}
+				b_tryweryn = {
+					province = 1666
+
+					color = { 105 20 20 }
+				}
+			}
+			c_caernarfonshire = {
+				color = { 90 25 0 }
+				b_caernarfon = {
+					province = 1667
+
+					color = { 90 25 0 }
+				}
+				b_bangor_fawr = {
+					province = 15187
+
+					color = { 90 25 0 }
+				}
+				b_gwyrfai = {
+					province = 15188
+
+					color = { 90 25 0 }
+				}
+			}
+			c_arllechwedd = {
+				color = { 125 0 10 }
+				b_llandudno = {
+					province = 15189
+
+					color = { 90 25 0 }
+				}
+				b_arllechwedd = {
+					province = 1669
+
+					color = { 90 25 0 }
+				}
+			}
+			c_lynn = {
+				color = { 125 0 10 }
+				b_nefyn = {
+					province = 15190
+
+					color = { 90 25 0 }
+				}
+				b_llyn = {
+					province = 1668
+
+					color = { 90 25 0 }
+				}
+			}
+			c_denbighshire = {
+				color = { 125 0 10 }
+				b_denbigh = {	#Dinbych
+					province = 1670
+
+					color = { 125 0 10 }
+					
+					cultural_names = {
+						name_list_norman = cn_denbigh
+						name_list_english = cn_denbigh
+					}
+				}
+				b_ruthin = {	#Rhuthun
+					province = 1672
+					
+					color = { 125 0 10 }
+					
+					cultural_names = {
+						name_list_norman = cn_ruthin
+						name_list_english = cn_ruthin
+					}
+				}
+				b_degannwy = {
+					province = 15191
+					
+					color = { 125 0 10 }
+				}
+				b_dolwyddelan = {
+					province = 15192
+					
+					color = { 125 0 10 }
+				}
+				b_saint_asaph = {
+					province = 15193
+					
+					color = { 125 0 10 }
+					
+					cultural_names = {
+						name_list_irish = cn_llanelwy
+						name_list_gaelic = cn_llanelwy
+						name_list_pictish = cn_llanelwy
+						name_list_welsh = cn_llanelwy
+						name_list_cumbrian = cn_llanelwy
+						name_list_cornish = cn_llanelwy
+						name_list_breton = cn_llanelwy
+					}
+				}
+			}
+			c_flintshire = {
+				color = { 125 0 10 }
+				b_flint = {
+					province = 15194
+					
+					color = { 125 0 10 }	
+					
+					cultural_names = {
+						name_list_irish = cn_cwnsyllt
+						name_list_gaelic = cn_cwnsyllt
+						name_list_pictish = cn_cwnsyllt
+						name_list_welsh = cn_cwnsyllt
+						name_list_cumbrian = cn_cwnsyllt
+						name_list_cornish = cn_cwnsyllt
+						name_list_breton = cn_cwnsyllt
+					}
+				}
+				b_rhyl = {
+					province = 15195
+					
+					color = { 125 0 10 }					
+					
+				}
+				b_wrexham = {	#Tegeingl
+					province = 1671
+
+					color = { 125 0 10 }
+					
+					cultural_names = {
+						name_list_norman = cn_wrexham
+						name_list_english = cn_wrexham
+						name_list_anglo_saxon = cn_wryhtelham
+						name_list_old_saxon = cn_wryhtelham
+						name_list_norwegian = cn_wryhtelham
+						name_list_swedish = cn_wryhtelham
+						name_list_danish = cn_wryhtelham
+						name_list_norse = cn_wryhtelham
+					}
+				}
+				b_penarlag = {
+					province = 15196
+					
+					color = { 125 0 10 }
+					
+					cultural_names = {
+						name_list_norman = cn_hawarden
+						name_list_english = cn_hawarden
+						name_list_anglo_saxon = cn_heahworthign
+						name_list_old_saxon = cn_heahworthign
+						name_list_norwegian = cn_heahworthign
+						name_list_swedish = cn_heahworthign
+						name_list_danish = cn_heahworthign
+						name_list_norse = cn_heahworthign
+					}
+				}
+			}
+		}
+		d_powys = {
+			color = { 115 30 30 }
+			capital = c_maldwyn
+
+			c_maldwyn = {
+				color = { 110 25 25 }
+				b_welshpool = {	#Mathrafal
+					province = 1663
+
+					color = { 110 25 25 }
+				}
+				b_powys = {	#Mathrafal
+					province = 15197
+
+					color = { 110 25 25 }
+					
+					cultural_names = {
+						#Technically a different town: Welshpool is Y Trallwng, whereas b_welshpool is currently Mathrafal, historic seat of the Princes of Powys.
+						name_list_norman = cn_welshpool
+						name_list_english = cn_welshpool
+					}
+				}
+				b_trefaldwyn = {	#Mathrafal
+					province = 15198
+
+					color = { 110 25 25 }
+					
+					cultural_names = {
+						#Technically a different town: Welshpool is Y Trallwng, whereas b_welshpool is currently Mathrafal, historic seat of the Princes of Powys.
+						name_list_norman = cn_montgomery
+						name_list_english = cn_montgomery
+					}
+				}
+				b_cereinion = {
+					province = 15199
+
+					color = { 110 25 25 }
+				}
+				b_mechain = {
+					province = 15200
+
+					color = { 110 25 25 }
+				}
+			}
+			c_cyfeiliog = {
+				color = { 95 30 30 }
+				b_newtown = {	#Dolforwyn
+					province = 15201
+
+					color = { 110 25 25 }
+					
+					cultural_names = {
+						name_list_norman = cn_newtown
+						name_list_english = cn_newtown
+					}
+				}
+				b_arvester = {
+					province = 15202
+
+					color = { 95 30 30 }
+
+					cultural_names = {
+						name_list_irish = cn_arwystli
+						name_list_gaelic = cn_arwystli
+						name_list_pictish = cn_arwystli
+						name_list_welsh = cn_arwystli
+						name_list_cumbrian = cn_arwystli
+						name_list_cornish = cn_arwystli
+						name_list_breton = cn_arwystli
+					}
+				}
+				b_machynlleth = {	#Machynlleth
+					province = 1664
+
+					color = { 110 25 25 }
+				}
+			}
+			c_powys_fadog = {
+				color = { 95 30 30 }
+				b_dinas_bran = {
+					province = 15203
+
+					color = { 110 25 25 }
+				}
+				b_maelor = {
+					province = 15204
+
+					color = { 110 25 25 }
+					
+					cultural_names = {
+						name_list_norman = cn_chirk
+						name_list_english = cn_chirk
+						name_list_anglo_saxon = cn_chirk
+						name_list_old_saxon = cn_chirk
+						name_list_norwegian = cn_chirk
+						name_list_swedish = cn_chirk
+						name_list_danish = cn_chirk
+						name_list_norse = cn_chirk
+					}
+				}
+				b_penllyn = {
+					province = 15205
+
+					color = { 110 25 25 }
+				}
+			}
+			c_sir_faesyfed = {
+				color = { 95 30 30 }
+				b_llandrindod = {
+					province = 1661
+
+					color = { 95 30 30 }
+
+					cultural_names = {
+						name_list_norman = cn_llandrindod_wells
+						name_list_english = cn_llandrindod_wells
+					}
+				}
+				b_elfael = {
+					province = 15206
+
+					color = { 95 30 30 }
+				}
+				b_radnor = {
+					province = 15207
+
+					color = { 95 30 30 }
+				}
+			}
+			c_maelinydd = {
+				color = { 95 35 35 }
+				b_maelinydd = {
+					province = 15208
+
+					color = { 95 30 30 }
+				}
+			}
+			c_gwrtheyrnion = {
+				color = { 95 35 30 }
+				b_gwrtheyrnion = {
+					province = 1662
+
+					color = { 95 30 30 }
+				}
+			}
+			c_brecknockshire = {
+				color = { 215 150 115 }
+				b_brecon = {	#Aberhonddu
+					province = 1659
+
+					color = { 215 150 115 }
+
+					cultural_names = {
+						#Brecon is the modern form.
+						name_list_norman = cn_brecknock
+						name_list_english = cn_brecknock
+					}
+				}
+				b_talgarth = {
+					province = 15209
+
+					color = { 215 150 115 }
+
+					#Talgarth is actually the modern & historic name in both English & Welsh, albeit accented in Old Welsh.
+				}
+				b_blaenllyfni = {
+					province = 15210
+
+					color = { 215 150 115 }
+				}
+			}
+			c_builth = {
+				color = { 210 140 90 }
+				b_rhayader = {	#Rhaeadr Gwy
+					province = 15211
+
+					color = { 95 30 30 }
+
+					cultural_names = {
+						name_list_norman = cn_rhayader
+						name_list_english = cn_rhayader
+					}
+				}
+				b_builth = {
+					province = 1660
+
+					color = { 215 150 115 }
+					
+					cultural_names = {
+						name_list_irish = cn_buellt
+						name_list_gaelic = cn_buellt
+						name_list_pictish = cn_buellt
+						name_list_welsh = cn_buellt
+						name_list_cumbrian = cn_buellt
+						name_list_cornish = cn_buellt
+						name_list_breton = cn_buellt
+					}
+				}
+				b_llanwrtyd = {
+					province = 15212
+
+					color = { 215 150 115 }
+				}
+			}
+			c_ewyas = {
+				color = { 115 35 35 }
+				b_ewyas = {
+					province = 15213
+
+					color = { 110 45 35 }
+				}
+				b_hay = {
+					province = 15214
+
+					color = { 110 45 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_gelli
+						name_list_gaelic = cn_gelli
+						name_list_pictish = cn_gelli
+						name_list_welsh = cn_gelli
+						name_list_cumbrian = cn_gelli
+						name_list_cornish = cn_gelli
+						name_list_breton = cn_gelli
+					}
+				}
+			}
+		}
+		d_deheubarth = {
+			color = { 240 167 91 }
+			capital = c_carmarthenshire
+
+			c_carmarthenshire = {
+				color = { 245 170 100 }
+				b_carmarthen = {	#Caerfyrddin
+					province = 1652
+
+					color = { 245 170 100 }
+					
+					cultural_names = {
+						name_list_norman = cn_carmarthen
+						name_list_english = cn_carmarthen
+					}
+				}
+				b_talacharn = {
+					province = 15215
+
+					color = { 245 170 100 }
+				}
+				b_penrhyn = {
+					province = 15216
+
+					color = { 245 170 100 }
+				}
+				b_amgoed = {
+					province = 15217
+
+					color = { 245 170 100 }
+				}
+			}
+			c_seisyllwg = {
+				color = { 245 170 100 }
+				b_dinefwr = {
+					province = 15218
+
+					color = { 245 170 100 }
+					
+					cultural_names = {
+						name_list_norman = cn_dynevor
+						name_list_english = cn_dynevor
+					}
+				}
+				b_lampeter = {
+					province = 15219
+
+					color = { 245 170 100 }
+					
+					cultural_names = {
+						name_list_welsh = cn_lampeter	
+						name_list_irish = cn_lampeter
+						name_list_gaelic = cn_lampeter
+						name_list_pictish = cn_lampeter
+						name_list_cumbrian = cn_lampeter
+						name_list_cornish = cn_lampeter
+						name_list_breton = cn_lampeter					
+					}
+				}
+				b_llandovery = {	#Llanymddyfri
+					province = 1653
+
+					color = { 245 170 100 }
+					
+					cultural_names = {
+						name_list_norman = cn_llandovery
+						name_list_english = cn_llandovery
+					}
+				}
+				b_carreg_cennen = {
+					province = 15220
+
+					color = { 245 170 100 }
+				}
+			}
+			c_cydweli = {
+				color = { 110 10 0 }
+				b_kidwelly = {
+					province = 15221
+
+					color = { 245 170 100 }
+					
+					cultural_names = {
+						name_list_welsh = cn_kidwelly	
+						name_list_cumbrian = cn_kidwelly	
+						name_list_cornish = cn_kidwelly
+						name_list_breton = cn_kidwelly	
+						name_list_pictish = cn_kidwelly	
+						name_list_irish = cn_kidwelly
+						name_list_gaelic = cn_kidwelly			
+					}
+				}
+				b_carnwyllion = {
+					province = 15222
+
+					color = { 220 190 145 }
+				}
+			}
+			c_cardiganshire = {
+				color = { 110 10 0 }
+				b_ceredigion = {	#Ceredigion
+					province = 1657
+
+					color = { 110 10 0 }
+					
+				}
+				b_tregaron = {	#Aberteifi
+					province = 15223
+
+					color = { 110 10 0 }
+					
+				}
+				b_cardigan = {	#Aberteifi
+					province = 15224
+
+					color = { 110 10 0 }
+
+					cultural_names = {
+						name_list_norman = cn_cardigan
+						name_list_english = cn_cardigan
+					}
+				}
+				b_caerwedros = {	
+					province = 15225
+
+					color = { 110 10 0 }
+				}
+				b_mefenydd = {	
+					province = 15226
+
+					color = { 110 10 0 }
+				}
+			}
+			c_penweddig = {
+				color = { 210 140 90 }
+				b_penweddig = {	
+					province = 15227
+
+					color = { 110 10 0 }
+				}
+				b_aberystwyth = {
+					province = 1658
+
+					color = { 110 10 0 }
+				}
+				b_strata_florida = {	
+					province = 15228
+
+					color = { 110 10 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_ystrad_fflur
+						name_list_gaelic = cn_ystrad_fflur
+						name_list_pictish = cn_ystrad_fflur
+						name_list_welsh = cn_ystrad_fflur
+						name_list_cumbrian = cn_ystrad_fflur
+						name_list_cornish = cn_ystrad_fflur
+						name_list_breton = cn_ystrad_fflur
+					}
+				}
+			}
+			c_emlyn = {
+				color = { 210 140 90 }
+				b_emlyn = {	
+					province = 15229
+
+					color = { 110 10 0 }
+				}
+				b_cilgerran = {	
+					province = 15230
+
+					color = { 110 10 0 }
+				}
+			}
+			c_pembrokeshire = {
+				color = { 210 140 90 }
+				b_pembroke = {	#Penfro
+					province = 1654
+
+					color = { 210 140 90 }
+					
+					cultural_names = {
+						name_list_norman = cn_pembroke
+						name_list_english = cn_pembroke
+					}
+				}
+				b_tenby = {
+					province = 15231
+
+					color = { 210 140 90 }
+					
+					cultural_names = {
+						name_list_irish = cn_dinbych
+						name_list_gaelic = cn_dinbych
+						name_list_pictish = cn_dinbych
+						name_list_welsh = cn_dinbych
+						name_list_cumbrian = cn_dinbych
+						name_list_cornish = cn_dinbych
+						name_list_breton = cn_dinbych
+					}
+				}
+			}
+			c_rhos = {
+				color = { 120 12 0 }
+				b_rhos = {
+					province = 15232
+
+					color = { 210 140 90 }
+				}
+				b_llanhuadain = {
+					province = 15233
+
+					color = { 210 140 90 }
+					
+					cultural_names = {
+						name_list_norman = cn_llawhaden
+						name_list_english = cn_llawhaden
+					}
+				}
+				b_haverfordwest = {	#Caer Alun
+					province = 15234
+
+					color = { 210 140 90 }
+
+					cultural_names = {
+						name_list_norman = cn_haeferford
+						name_list_english = cn_haeferford
+						name_list_anglo_saxon = cn_haeferford
+						name_list_old_saxon = cn_haeferford
+						name_list_norse = cn_haeferford
+						name_list_norwegian = cn_haeferford
+						name_list_danish = cn_haeferford
+						name_list_swedish = cn_haeferford
+					}
+				}
+			}
+			c_cemais = {
+				color = { 120 12 0 }
+				b_eglwyswrw = {
+					province = 15235
+
+					color = { 210 140 90 }
+				}
+				b_fishguard = {	#Abergwaun
+					province = 1656
+
+					color = { 210 140 90 }
+
+					#Technically, not established till the mid-to-late 900s.
+					
+					cultural_names = {
+						#Pre-Anglicisation name of Fishguard.
+						name_list_norman = cn_fiscard
+						name_list_english = cn_fiscard
+					}
+				}
+			}
+			c_pebidiog = {
+				color = { 110 10 0 }
+				b_pencaer = {
+					province = 15236
+
+					color = { 210 140 90 }
+				}
+				b_st_davids = {	#Tyddewi
+					province = 1655
+
+					color = { 210 140 90 }
+					
+					cultural_names = {
+						name_list_norman = cn_st_davids
+						name_list_english = cn_st_davids
+					}
+				}
+			}
+		}
+		d_morgannwg = {
+			color = { 201 111 23 }
+			capital = c_glamorgan
+
+			c_glamorgan = {
+				color = { 220 190 145 }
+				b_cardiff = {	#Caerdyf
+					province = 1649
+
+					color = { 220 190 145 }
+
+					cultural_names = {
+						name_list_norman = cn_cardiff
+						name_list_english = cn_cardiff
+						name_list_anglo_saxon = cn_cardiff
+						name_list_old_saxon = cn_cardiff
+						name_list_norse = cn_cardiff
+						name_list_norwegian = cn_cardiff
+						name_list_danish = cn_cardiff
+						name_list_swedish = cn_cardiff
+					}
+				}
+				b_ogwr = {	#Ogmore
+					province = 15237
+
+					color = { 220 190 145 }	
+
+					cultural_names = {
+						name_list_norman = cn_ogmore
+						name_list_english = cn_ogmore
+						name_list_anglo_saxon = cn_ogmore
+						name_list_old_saxon = cn_ogmore
+						name_list_norse = cn_ogmore
+						name_list_norwegian = cn_ogmore
+						name_list_danish = cn_ogmore
+						name_list_swedish = cn_ogmore
+					}
+				}
+				b_llandaff = {
+					province = 15238
+
+					color = { 220 190 145 }	
+				}
+				b_caerphilly = {	#Caerffili
+					province = 1651
+
+					color = { 220 190 145 }
+
+					cultural_names = {
+						name_list_norman = cn_caerphilly
+						name_list_english = cn_caerphilly
+						name_list_french = cn_caerphilly
+					}
+				}
+				b_merthyr = {
+					province = 15239
+
+					color = { 220 190 145 }
+
+					cultural_names = {
+						name_list_norman = cn_morlais
+						name_list_english = cn_morlais
+						name_list_french = cn_morlais						
+					}
+				}
+				b_neath = {
+					province = 15240
+
+					color = { 220 190 145 }
+
+					cultural_names = {
+						name_list_irish = cn_nedd
+						name_list_gaelic = cn_nedd
+						name_list_pictish = cn_nedd
+						name_list_welsh = cn_nedd
+						name_list_cumbrian = cn_nedd
+						name_list_cornish = cn_nedd
+						name_list_breton = cn_nedd					
+					}
+				}
+				b_margam = {
+					province = 15241
+
+					color = { 220 190 145 }	
+				}
+			}
+			c_gwyr = {
+				color = { 150 190 145 }
+				b_gower = {	#Ogmore
+					province = 15242
+
+					color = { 220 190 145 }	
+
+					cultural_names = {
+						name_list_norman = cn_gower
+						name_list_english = cn_gower
+						name_list_french = cn_gower	
+					}
+					
+				}
+				b_swansea = {	#Abertawe
+					province = 1650
+
+					color = { 220 190 145 }
+					
+					cultural_names = {
+						name_list_norman = cn_swansea
+						name_list_english = cn_swansea
+						name_list_french = cn_swansea
+					}
+				}
+				b_loughor = {
+					province = 15243
+
+					color = { 220 190 145 }
+					
+					cultural_names = {
+						name_list_irish = cn_llwchwr
+						name_list_gaelic = cn_llwchwr
+						name_list_pictish = cn_llwchwr
+						name_list_welsh = cn_llwchwr
+						name_list_cumbrian = cn_llwchwr
+						name_list_cornish = cn_llwchwr
+						name_list_breton = cn_llwchwr
+					}
+				}
+			}
+			c_monmouthshire = {
+				color = { 210 165 60 }
+				b_caerllion = {	#Caerllion
+					province = 1630
+
+					color = { 210 165 60 }
+
+					cultural_names = {
+						name_list_norman = cn_caerleon
+						name_list_english = cn_caerleon
+					}
+				}
+				b_rhaglan = {
+					province = 1631
+
+					color = { 210 165 60 }
+				}
+				b_abergavenny = {
+					province = 15244
+
+					color = { 210 165 60 }
+					
+					cultural_names = {
+						name_list_irish = cn_abergafenni
+						name_list_gaelic = cn_abergafenni
+						name_list_pictish = cn_abergafenni
+						name_list_welsh = cn_abergafenni
+						name_list_cumbrian = cn_abergafenni
+						name_list_cornish = cn_abergafenni
+						name_list_breton = cn_abergafenni
+					}
+				}
+				b_chepstow = {
+					province = 15245
+
+					color = { 245 85 20 }
+					
+					cultural_names = {
+						name_list_irish = cn_caerwent
+						name_list_gaelic = cn_caerwent
+						name_list_pictish = cn_caerwent
+						name_list_welsh = cn_caerwent
+						name_list_cumbrian = cn_caerwent
+						name_list_cornish = cn_caerwent
+						name_list_breton = cn_caerwent
+					}
+				}
+				b_monmouth = {
+					province = 15246
+
+					color = { 110 45 35 }
+
+					cultural_names = {
+						name_list_norman = cn_monmouth
+						name_list_english = cn_monmouth
+						name_list_anglo_saxon = cn_monnowmutha
+						name_list_old_saxon = cn_monnowmutha
+						name_list_norse = cn_monnowmutha
+						name_list_norwegian = cn_monnowmutha
+						name_list_danish = cn_monnowmutha
+						name_list_swedish = cn_monnowmutha
+					}
+				}
+				b_tintern = {
+					province = 15247
+
+					color = { 110 45 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_tyndyrn
+						name_list_gaelic = cn_tyndyrn
+						name_list_pictish = cn_tyndyrn
+						name_list_welsh = cn_tyndyrn
+						name_list_cumbrian = cn_tyndyrn
+						name_list_cornish = cn_tyndyrn
+						name_list_breton = cn_tyndyrn
+					}
+				}
+			}
+			c_gwynllwg = {
+				color = { 215 155 60 }
+				b_gwynllwg = {
+					province = 15248
+
+					color = { 210 165 60 }
+				}
+				b_casnewydd = {
+					province = 15249
+
+					color = { 210 165 60 }
+
+					cultural_names = {
+						name_list_norman = cn_newport
+						name_list_english = cn_newport
+					}
+				}
+				b_machen = {
+					province = 15250
+
+					color = { 210 165 60 }
+				}
+			}
+			c_ergyng = {
+				color = { 215 155 60 }
+				b_irchenfield = {
+					province = 15251
+
+					color = { 110 45 35 }
+					
+					cultural_names = {
+						name_list_norman = cn_arcenfelde
+						name_list_english = cn_arcenfelde
+						name_list_anglo_saxon = cn_ircingafeld
+						name_list_old_saxon = cn_ircingafeld
+						name_list_norse = cn_ircingafeld
+						name_list_norwegian = cn_ircingafeld
+						name_list_danish = cn_ircingafeld
+						name_list_swedish = cn_ircingafeld
+						
+						name_list_irish = cn_ergyng
+						name_list_gaelic = cn_ergyng
+						name_list_pictish = cn_ergyng
+						name_list_welsh = cn_ergyng
+						name_list_cumbrian = cn_ergyng
+						name_list_cornish = cn_ergyng
+						name_list_breton = cn_ergyng
+					}
+				}
+				b_llantilio = {
+					province = 15252
+
+					color = { 110 45 35 }
+
+					cultural_names = {
+						name_list_norman = cn_white_castle
+						name_list_english = cn_white_castle
+					}
+				}
+				b_skenfrith = {
+					province = 15253
+
+					color = { 110 45 35 }
+
+					cultural_names = {
+						name_list_irish = cn_ynysgynwraidd
+						name_list_gaelic = cn_ynysgynwraidd
+						name_list_pictish = cn_ynysgynwraidd
+						name_list_welsh = cn_ynysgynwraidd
+						name_list_cumbrian = cn_ynysgynwraidd
+						name_list_cornish = cn_ynysgynwraidd
+						name_list_breton = cn_ynysgynwraidd
+					}
+				}
+			}
+		}
+	}

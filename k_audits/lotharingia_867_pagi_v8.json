@@ -1,0 +1,1465 @@
+{
+  "target_kingdom": "k_lotharingia",
+  "description": "867 Carolingian Pagus/Gau regrouping for MPE k_lotharingia (v8: east-of-IJssel seam patch — shifted b_emmerik from c_arnhem to c_zutphen and pulled b_laar from k_saxony.d_westfalen.c_bentheim into c_twente)",
+  "duchies": {
+    "d_upper_lorraine": {
+      "capital": "c_metz",
+      "color": [
+        90,
+        90,
+        125
+      ],
+      "counties": {
+        "c_metz": {
+          "pagus_name": "Metzgau (Pagus Mettensis)",
+          "color": [
+            95,
+            95,
+            130
+          ],
+          "baronies": [
+            "b_metz",
+            "b_remilly",
+            "b_luttange"
+          ]
+        },
+        "c_niedgau": {
+          "pagus_name": "Niedgau (Pagus Nidensis)",
+          "color": [
+            85,
+            85,
+            135
+          ],
+          "baronies": [
+            "b_busendorf",
+            "b_faulquemont"
+          ]
+        },
+        "c_saarbrucken": {
+          "pagus_name": "Metz Saargau (Lower Saargau - South)",
+          "color": [
+            90,
+            90,
+            110
+          ],
+          "baronies": [
+            "b_saarbrucken",
+            "b_wadgassen",
+            "b_nagalbach"
+          ]
+        },
+        "c_rosselgau": {
+          "pagus_name": "Rosselgau (Pagus Rosellensis)",
+          "color": [
+            85,
+            85,
+            115
+          ],
+          "baronies": [
+            "b_forbach",
+            "b_puttlingen"
+          ]
+        },
+        "c_zweibrucken": {
+          "pagus_name": "Bliesgau (Pagus Blesensis - Core)",
+          "color": [
+            120,
+            180,
+            153
+          ],
+          "baronies": [
+            "b_blieskastel",
+            "b_zweibrucken",
+            "b_hohenburg_saar",
+            "b_hornbach",
+            "b_saargemund"
+          ]
+        },
+        "c_bitsch": {
+          "pagus_name": "Wasgau (Pagus Vasgoviensis)",
+          "color": [
+            110,
+            165,
+            140
+          ],
+          "baronies": [
+            "b_bitsch"
+          ]
+        },
+        "c_puttlingen": {
+          "pagus_name": "Albgau (Pagus Albensis)",
+          "color": [
+            80,
+            80,
+            115
+          ],
+          "baronies": [
+            "b_saaralben",
+            "b_finstigen"
+          ]
+        },
+        "c_dagsburg": {
+          "pagus_name": "Ober-Saargau (Upper Saargau)",
+          "color": [
+            100,
+            205,
+            230
+          ],
+          "baronies": [
+            "b_sarrebourg",
+            "b_dagsburg"
+          ]
+        },
+        "c_salingau": {
+          "pagus_name": "Seillegau / Saulnois (Pagus Salnensis)",
+          "color": [
+            90,
+            95,
+            135
+          ],
+          "baronies": [
+            "b_marsal",
+            "b_chateau_salins"
+          ]
+        },
+        "c_scarpone": {
+          "pagus_name": "Scarponnois (Pagus Scarponensis)",
+          "color": [
+            85,
+            90,
+            125
+          ],
+          "baronies": [
+            "b_scarpone",
+            "b_mousson",
+            "b_gorze",
+            "b_ars"
+          ]
+        },
+        "c_nancy": {
+          "pagus_name": "Chaumontois (Meurthe Lowlands)",
+          "color": [
+            85,
+            85,
+            140
+          ],
+          "baronies": [
+            "b_nancy",
+            "b_lunstadt",
+            "b_saint_nicolas_de_port"
+          ]
+        },
+        "c_langenstein": {
+          "pagus_name": "Chaumontois (Vosges Abbeys / Vezouze)",
+          "color": [
+            75,
+            95,
+            145
+          ],
+          "baronies": [
+            "b_saint_die",
+            "b_senones",
+            "b_langenstein",
+            "b_blankenberg",
+            "b_rixingen"
+          ]
+        },
+        "c_epinal": {
+          "pagus_name": "Chaumontois (South / Vosges)",
+          "color": [
+            75,
+            80,
+            135
+          ],
+          "baronies": [
+            "b_epinal",
+            "b_charmes",
+            "b_nossoncourt",
+            "b_remiremont"
+          ]
+        },
+        "c_toulois": {
+          "pagus_name": "Toulois (Pagus Tullensis)",
+          "color": [
+            80,
+            80,
+            130
+          ],
+          "baronies": [
+            "b_toul",
+            "b_gondreville",
+            "b_liverdun",
+            "b_colombey"
+          ]
+        },
+        "c_saintois": {
+          "pagus_name": "Saintois (Pagus Suggentensis)",
+          "color": [
+            75,
+            75,
+            130
+          ],
+          "baronies": [
+            "b_vaudemont",
+            "b_vezelise",
+            "b_mirecourt"
+          ]
+        },
+        "c_neufchateau": {
+          "pagus_name": "Soulossois (Pagus Solocensis)",
+          "color": [
+            75,
+            75,
+            125
+          ],
+          "baronies": [
+            "b_soulosse",
+            "b_neufchateau",
+            "b_chatenois",
+            "b_vittel",
+            "b_pompierre"
+          ]
+        }
+      }
+    },
+    "d_bar": {
+      "capital": "c_verdun",
+      "color": [
+        75,
+        110,
+        165
+      ],
+      "counties": {
+        "c_verdun": {
+          "pagus_name": "Verdunois (Pagus Virdunensis)",
+          "color": [
+            80,
+            115,
+            170
+          ],
+          "baronies": [
+            "b_verdun",
+            "b_etain",
+            "b_clermont_en_argonne",
+            "b_varennes"
+          ]
+        },
+        "c_briey": {
+          "pagus_name": "Woëvre (Pagus Vabrensis)",
+          "color": [
+            80,
+            90,
+            135
+          ],
+          "baronies": [
+            "b_briey",
+            "b_hayange",
+            "b_longwy",
+            "b_landres"
+          ]
+        },
+        "c_bar": {
+          "pagus_name": "Barrois (Pagus Barrensis)",
+          "color": [
+            70,
+            105,
+            160
+          ],
+          "baronies": [
+            "b_bar",
+            "b_ligny",
+            "b_commercy",
+            "b_apremont",
+            "b_jaulny",
+            "b_argonne"
+          ]
+        },
+        "c_dormois": {
+          "pagus_name": "Dormois (Pagus Dulcomensis)",
+          "color": [
+            85,
+            120,
+            175
+          ],
+          "baronies": [
+            "b_doulcon",
+            "b_beaumont_en_argonne"
+          ]
+        },
+        "c_vaucouleurs": {
+          "pagus_name": "Ornois (Pagus Odornensis)",
+          "color": [
+            65,
+            100,
+            155
+          ],
+          "baronies": [
+            "b_ornois",
+            "b_vaucouleurs",
+            "b_grand",
+            "b_gondrecourt"
+          ]
+        }
+      }
+    },
+    "d_luxembourg": {
+      "capital": "c_luxembourg",
+      "color": [
+        110,
+        110,
+        160
+      ],
+      "counties": {
+        "c_luxembourg": {
+          "pagus_name": "Moselgau (Pagus Mosellensis)",
+          "color": [
+            110,
+            110,
+            160
+          ],
+          "baronies": [
+            "b_luxembourg",
+            "b_bettembourg",
+            "b_remich",
+            "b_grevenmacher",
+            "b_garnich",
+            "b_messancy",
+            "b_thionville",
+            "b_sierck",
+            "b_wincheringen"
+          ]
+        },
+        "c_arlon": {
+          "pagus_name": "Arlon (Pagus Arlonensis)",
+          "color": [
+            105,
+            115,
+            155
+          ],
+          "baronies": [
+            "b_arlon"
+          ]
+        },
+        "c_chiny": {
+          "pagus_name": "Ivois (Pagus Evodiensis)",
+          "color": [
+            95,
+            105,
+            150
+          ],
+          "baronies": [
+            "b_chiny",
+            "b_virton",
+            "b_montmedy"
+          ]
+        }
+      }
+    },
+    "d_trier": {
+      "capital": "c_trier",
+      "color": [
+        140,
+        120,
+        110
+      ],
+      "counties": {
+        "c_trier": {
+          "pagus_name": "Triergau (Pagus Treverensis)",
+          "color": [
+            140,
+            120,
+            110
+          ],
+          "baronies": [
+            "b_trier",
+            "b_konz",
+            "b_waldrach",
+            "b_grimburg",
+            "b_veldenz2",
+            "b_wittlich",
+            "b_ramstein",
+            "b_trierweiler"
+          ]
+        },
+        "c_sankt_wendel": {
+          "pagus_name": "Trier / Nahegau Edge (St. Wendel)",
+          "color": [
+            130,
+            150,
+            130
+          ],
+          "baronies": [
+            "b_sankt_wendel"
+          ]
+        },
+        "c_manderscheid": {
+          "pagus_name": "Bidgau (Pagus Bedensis)",
+          "color": [
+            135,
+            115,
+            105
+          ],
+          "baronies": [
+            "b_bitburg",
+            "b_manderscheid",
+            "b_gerolstein",
+            "b_echternach",
+            "b_diekirch",
+            "b_vianden"
+          ]
+        },
+        "c_prum": {
+          "pagus_name": "Carosgau (Pagus Carucum)",
+          "color": [
+            130,
+            110,
+            100
+          ],
+          "baronies": [
+            "b_prum",
+            "b_hamm_eifel"
+          ]
+        },
+        "c_virneburg": {
+          "pagus_name": "Eifelgau South (Pagus Eiflensis)",
+          "color": [
+            150,
+            130,
+            120
+          ],
+          "baronies": [
+            "b_virneburg",
+            "b_adenau2"
+          ]
+        },
+        "c_saargau": {
+          "pagus_name": "Trier Saargau (Lower Saargau - North)",
+          "color": [
+            90,
+            85,
+            130
+          ],
+          "baronies": [
+            "b_saarburg",
+            "b_merzig",
+            "b_wadern"
+          ]
+        },
+        "c_koblenz": {
+          "pagus_name": "Mayengau (Pagus Magnacensis)",
+          "color": [
+            145,
+            125,
+            115
+          ],
+          "baronies": [
+            "b_koblenz",
+            "b_andernach",
+            "b_mayen",
+            "b_bassenheim",
+            "b_burresheim",
+            "b_cochem"
+          ]
+        },
+        "c_trechirgau": {
+          "pagus_name": "Trechirgau (Pagus Trechire)",
+          "color": [
+            138,
+            118,
+            108
+          ],
+          "baronies": [
+            "b_kastellaun",
+            "b_eltz"
+          ]
+        }
+      }
+    },
+    "d_lower_lorraine": {
+      "capital": "c_liege",
+      "color": [
+        100,
+        135,
+        175
+      ],
+      "counties": {
+        "c_namur": {
+          "pagus_name": "Lommegau (Pagus Lomacensis)",
+          "color": [
+            95,
+            130,
+            170
+          ],
+          "baronies": [
+            "b_namur",
+            "b_fernelmont",
+            "b_gembloux",
+            "b_fosses",
+            "b_andenne",
+            "b_dinant",
+            "b_florennes",
+            "b_charleroi",
+            "b_couvin",
+            "b_lobbes"
+          ]
+        },
+        "c_condrusia": {
+          "pagus_name": "Condroz & Famenne (Pagus Condrustensis)",
+          "color": [
+            105,
+            140,
+            180
+          ],
+          "baronies": [
+            "b_huy",
+            "b_chinay",
+            "b_famenne",
+            "b_rochefort_famenne"
+          ]
+        },
+        "c_liege": {
+          "pagus_name": "Luikgau (Pagus Leodiensis)",
+          "color": [
+            110,
+            145,
+            185
+          ],
+          "baronies": [
+            "b_liege",
+            "b_herstal",
+            "b_amay"
+          ]
+        },
+        "c_hasbania": {
+          "pagus_name": "Hesbaye (Pagus Hasbaniensis)",
+          "color": [
+            115,
+            150,
+            190
+          ],
+          "baronies": [
+            "b_tongeren",
+            "b_borgloon",
+            "b_landen",
+            "b_diest"
+          ]
+        },
+        "c_stavelot": {
+          "pagus_name": "Stavelot-Malmedy Abbey Immunity",
+          "color": [
+            100,
+            130,
+            160
+          ],
+          "baronies": [
+            "b_stavelot",
+            "b_malmedy"
+          ]
+        },
+        "c_maastricht": {
+          "pagus_name": "Ober-Maasgau (Masau Superior)",
+          "color": [
+            120,
+            155,
+            195
+          ],
+          "baronies": [
+            "b_maastricht",
+            "b_hasselt",
+            "b_bilzen",
+            "b_hechtel",
+            "b_thorn",
+            "b_horn_maas",
+            "b_weert"
+          ]
+        },
+        "c_heinsberg": {
+          "pagus_name": "Unter-Maasgau (Masau Subterior)",
+          "color": [
+            130,
+            160,
+            200
+          ],
+          "baronies": [
+            "b_susteren",
+            "b_heinsberg",
+            "b_geilenkirchen"
+          ]
+        },
+        "c_bouillon": {
+          "pagus_name": "West Ardennes / Bouillon–St-Hubert",
+          "color": [
+            85,
+            120,
+            160
+          ],
+          "baronies": [
+            "b_bouillon",
+            "b_givet",
+            "b_revin",
+            "b_orchimont",
+            "b_veves",
+            "b_paliseul",
+            "b_saint_hubert"
+          ]
+        },
+        "c_laroche": {
+          "pagus_name": "East Ardennes / Bastogne–Salm",
+          "color": [
+            80,
+            115,
+            155
+          ],
+          "baronies": [
+            "b_bastogne",
+            "b_la_roche",
+            "b_clervaux",
+            "b_wiltz",
+            "b_salm",
+            "b_sankt_vith"
+          ]
+        },
+        "c_wassenberg": {
+          "pagus_name": "Roermond / Wassenberg (Maasgau East)",
+          "color": [
+            125,
+            155,
+            195
+          ],
+          "baronies": [
+            "b_roermond",
+            "b_wassenberg"
+          ]
+        },
+        "c_kessel": {
+          "pagus_name": "Kessel (Maasgau North)",
+          "color": [
+            130,
+            160,
+            195
+          ],
+          "baronies": [
+            "b_kessel",
+            "b_horst"
+          ]
+        }
+      }
+    },
+    "d_brabant": {
+      "capital": "c_brabant",
+      "color": [
+        140,
+        145,
+        95
+      ],
+      "counties": {
+        "c_brabant": {
+          "pagus_name": "Brabantgau (Pagus Bracbatensis)",
+          "color": [
+            140,
+            145,
+            95
+          ],
+          "baronies": [
+            "b_leuven",
+            "b_wavre",
+            "b_aarschot",
+            "b_tienen",
+            "b_brussels",
+            "b_nivelles",
+            "b_aalst",
+            "b_grimbergen",
+            "b_oudenaarde",
+            "b_boelare"
+          ]
+        },
+        "c_antwerpen": {
+          "pagus_name": "Ryen (Pagus Rien)",
+          "color": [
+            150,
+            155,
+            105
+          ],
+          "baronies": [
+            "b_antwerpen",
+            "b_beveren",
+            "b_bergen_op_zoom",
+            "b_malle",
+            "b_mechelen",
+            "b_lier"
+          ]
+        },
+        "c_hainaut": {
+          "pagus_name": "Hainaut (Pagus Hainoensis)",
+          "color": [
+            125,
+            130,
+            80
+          ],
+          "baronies": [
+            "b_mons",
+            "b_ath",
+            "b_leuze",
+            "b_bavay",
+            "b_enghien",
+            "b_ronse",
+            "b_saint_ghislain",
+            "b_avesnes",
+            "b_chimay",
+            "b_malboden"
+          ]
+        },
+        "c_cambray": {
+          "pagus_name": "Cambrésis (Pagus Cameracensis)",
+          "color": [
+            115,
+            120,
+            70
+          ],
+          "baronies": [
+            "b_cambrai",
+            "b_crevecoeur_cambrai",
+            "b_le_cateau"
+          ]
+        },
+        "c_valenciennes": {
+          "pagus_name": "Famars (Pagus Fanomartensis)",
+          "color": [
+            110,
+            115,
+            65
+          ],
+          "baronies": [
+            "b_famars",
+            "b_valenciennes"
+          ]
+        },
+        "c_kempen": {
+          "pagus_name": "Toxandria (Pagus Texandria)",
+          "color": [
+            155,
+            160,
+            110
+          ],
+          "baronies": [
+            "b_eindhoven",
+            "b_helmond",
+            "b_tilburg",
+            "b_turnhout",
+            "b_geel",
+            "b_herentals",
+            "b_orthen",
+            "b_gemert"
+          ]
+        },
+        "c_breda": {
+          "pagus_name": "Breda / South Strijen",
+          "color": [
+            165,
+            170,
+            120
+          ],
+          "baronies": [
+            "b_breda",
+            "b_hoogstraten",
+            "b_rosendaal"
+          ]
+        }
+      }
+    },
+    "d_julich": {
+      "capital": "c_aachen",
+      "color": [
+        175,
+        145,
+        75
+      ],
+      "counties": {
+        "c_aachen": {
+          "pagus_name": "Aachen Royal Fisc",
+          "color": [
+            195,
+            165,
+            85
+          ],
+          "baronies": [
+            "b_aachen"
+          ]
+        },
+        "c_inda": {
+          "pagus_name": "Inda / Kornelimünster Abbey",
+          "color": [
+            185,
+            155,
+            80
+          ],
+          "baronies": [
+            "b_kornelimunster"
+          ]
+        },
+        "c_julich": {
+          "pagus_name": "Jülichgau (Pagus Juliacensis)",
+          "color": [
+            175,
+            145,
+            75
+          ],
+          "baronies": [
+            "b_julich",
+            "b_eschweiler",
+            "b_duren",
+            "b_erkelenz",
+            "b_gladbach"
+          ]
+        },
+        "c_zulpich": {
+          "pagus_name": "Zülpichgau (Pagus Tulpiacensis)",
+          "color": [
+            165,
+            135,
+            65
+          ],
+          "baronies": [
+            "b_zulpich",
+            "b_nideggen",
+            "b_munstereifel",
+            "b_hengebach"
+          ]
+        },
+        "c_blankenheim": {
+          "pagus_name": "Eifelgau North (Pagus Eiflensis)",
+          "color": [
+            160,
+            130,
+            60
+          ],
+          "baronies": [
+            "b_blankenheim",
+            "b_monschau",
+            "b_bullingen"
+          ]
+        },
+        "c_limbourg": {
+          "pagus_name": "Liugas (Pagus Lewa)",
+          "color": [
+            155,
+            125,
+            55
+          ],
+          "baronies": [
+            "b_limbourg",
+            "b_valkenburg",
+            "b_eupen",
+            "b_franchimont",
+            "b_vise"
+          ]
+        },
+        "c_sprimont": {
+          "pagus_name": "Liugas South (Ourthe)",
+          "color": [
+            150,
+            120,
+            50
+          ],
+          "baronies": [
+            "b_sprimont",
+            "b_durbuy",
+            "b_verviers"
+          ]
+        }
+      }
+    },
+    "d_cleves": {
+      "capital": "c_cleves",
+      "color": [
+        175,
+        95,
+        95
+      ],
+      "counties": {
+        "c_cleves": {
+          "pagus_name": "Düffelgau (Pagus Dubla)",
+          "color": [
+            175,
+            95,
+            95
+          ],
+          "baronies": [
+            "b_kleve",
+            "b_goch",
+            "b_kalkar"
+          ]
+        },
+        "c_duffelgau": {
+          "pagus_name": "Hamaland / Rhine-Issel",
+          "color": [
+            165,
+            85,
+            85
+          ],
+          "baronies": [
+            "b_aspel",
+            "b_wezel",
+            "b_anholt"
+          ]
+        },
+        "c_moers": {
+          "pagus_name": "Hattuariergau (Pagus Hattuaria)",
+          "color": [
+            185,
+            105,
+            105
+          ],
+          "baronies": [
+            "b_xanten",
+            "b_moers",
+            "b_gildegau"
+          ]
+        },
+        "c_guelders": {
+          "pagus_name": "Geldern / Hattuariergau West",
+          "color": [
+            180,
+            100,
+            100
+          ],
+          "baronies": [
+            "b_geldern",
+            "b_venlo",
+            "b_kempen"
+          ]
+        }
+      }
+    },
+    "d_koln": {
+      "capital": "c_cologne",
+      "color": [
+        155,
+        115,
+        155
+      ],
+      "counties": {
+        "c_cologne": {
+          "pagus_name": "Kölngau (Pagus Coloniensis)",
+          "color": [
+            165,
+            125,
+            165
+          ],
+          "baronies": [
+            "b_cologne",
+            "b_deutz"
+          ]
+        },
+        "c_neuss": {
+          "pagus_name": "Nievenheimgau (Pagus Nivenheim)",
+          "color": [
+            160,
+            120,
+            160
+          ],
+          "baronies": [
+            "b_neuss",
+            "b_dormagen",
+            "b_dyck",
+            "b_bedburg"
+          ]
+        },
+        "c_bonn": {
+          "pagus_name": "Bonngau (Pagus Bunnensis)",
+          "color": [
+            155,
+            115,
+            155
+          ],
+          "baronies": [
+            "b_bonn",
+            "b_lechenich",
+            "b_rheinbach",
+            "b_bergerhausen"
+          ]
+        },
+        "c_neuenahr": {
+          "pagus_name": "Ahrgau (Pagus Aragowe)",
+          "color": [
+            150,
+            110,
+            150
+          ],
+          "baronies": [
+            "b_ahrweiler",
+            "b_nauenahr",
+            "b_remagen"
+          ]
+        },
+        "c_duisburg": {
+          "pagus_name": "Duisburg / Kaiserswerth Rhine Bridgeheads",
+          "color": [
+            145,
+            105,
+            145
+          ],
+          "baronies": [
+            "b_duisburg",
+            "b_kaiserwerth"
+          ]
+        }
+      }
+    },
+    "d_holland": {
+      "capital": "c_holland",
+      "color": [
+        235,
+        80,
+        30
+      ],
+      "counties": {
+        "c_holland": {
+          "pagus_name": "Holland / Maasland (Pagus Masalant)",
+          "color": [
+            235,
+            85,
+            30
+          ],
+          "baronies": [
+            "b_den_haag",
+            "b_rotterdam",
+            "b_delft"
+          ]
+        },
+        "c_rijnland": {
+          "pagus_name": "Rijnland (Pagus Rijnland)",
+          "color": [
+            240,
+            89,
+            55
+          ],
+          "baronies": [
+            "b_leiden",
+            "b_alphen",
+            "b_warmond"
+          ]
+        },
+        "c_amstelland": {
+          "pagus_name": "Amstelland / Nifterlake (Pagus Nifterlaca)",
+          "color": [
+            245,
+            99,
+            50
+          ],
+          "baronies": [
+            "b_amsterdam",
+            "b_mijdrecht",
+            "b_muiden"
+          ]
+        },
+        "c_teisterbant": {
+          "pagus_name": "Teisterbant (Pagus Testrebant)",
+          "color": [
+            235,
+            85,
+            30
+          ],
+          "baronies": [
+            "b_arkel",
+            "b_waardenburg",
+            "b_dort"
+          ]
+        },
+        "c_westfriesland": {
+          "pagus_name": "Westflinge / Texel (Pagus Texla / Westflinge)",
+          "color": [
+            245,
+            99,
+            50
+          ],
+          "baronies": [
+            "b_medemblik",
+            "b_edam",
+            "b_hoorn",
+            "b_den_helder",
+            "b_enkhuizen"
+          ]
+        },
+        "c_kennemerland": {
+          "pagus_name": "Kennemerland (Pagus Kinnim)",
+          "color": [
+            200,
+            100,
+            30
+          ],
+          "baronies": [
+            "b_haarlem",
+            "b_zaandam",
+            "b_aalkmar",
+            "b_egmond"
+          ]
+        },
+        "c_zeeland": {
+          "pagus_name": "Zeeland & Strijen (Pagus Scaldis / Strijen)",
+          "color": [
+            200,
+            100,
+            30
+          ],
+          "baronies": [
+            "b_middelburg",
+            "b_tholen",
+            "b_brielle",
+            "b_zierikzee",
+            "b_goes",
+            "b_strijen",
+            "b_overflakkee",
+            "b_vlissingen",
+            "b_beveland",
+            "b_zevenbergen",
+            "b_steenbergen",
+            "b_oosterhout"
+          ]
+        }
+      }
+    },
+    "d_utrecht": {
+      "capital": "c_nedersticht",
+      "color": [
+        170,
+        100,
+        10
+      ],
+      "counties": {
+        "c_nedersticht": {
+          "pagus_name": "Nedersticht / Lake Almere (Utrecht)",
+          "color": [
+            160,
+            100,
+            10
+          ],
+          "baronies": [
+            "b_utrecth",
+            "b_naarden",
+            "b_gouda",
+            "b_woerden",
+            "b_ten_goye"
+          ]
+        },
+        "c_oversticht": {
+          "pagus_name": "Salland / Vollenhove (Pagus Islo / Salalant)",
+          "color": [
+            180,
+            120,
+            10
+          ],
+          "baronies": [
+            "b_zwolle",
+            "b_deventer",
+            "b_kampen",
+            "b_ommen",
+            "b_fulnaho"
+          ]
+        },
+        "c_twente": {
+          "pagus_name": "Twente & Niedergrafschaft (Pagus Tuianti)",
+          "color": [
+            200,
+            145,
+            40
+          ],
+          "baronies": [
+            "b_enschede",
+            "b_almelo",
+            "b_hardenberg",
+            "b_emlichheim",
+            "b_coevorden",
+            "b_heckesberg",
+            "b_laar"
+          ]
+        },
+        "c_groningen": {
+          "pagus_name": "Drenthe / Groningen (Pagus Threant)",
+          "color": [
+            200,
+            145,
+            40
+          ],
+          "baronies": [
+            "b_groningen",
+            "b_assen",
+            "b_emmen",
+            "b_meppel",
+            "b_midwolda",
+            "b_pithelo",
+            "b_vredewold"
+          ]
+        }
+      }
+    },
+    "d_gelre": {
+      "capital": "c_batavia",
+      "color": [
+        200,
+        60,
+        40
+      ],
+      "counties": {
+        "c_batavia": {
+          "pagus_name": "Betuwe / Nijmegen (Pagus Batua)",
+          "color": [
+            200,
+            60,
+            40
+          ],
+          "baronies": [
+            "b_tiel",
+            "b_dorestad",
+            "b_cuik",
+            "b_ravenstein",
+            "b_nijmegen",
+            "b_batenburg",
+            "b_elst"
+          ]
+        },
+        "c_arnhem": {
+          "pagus_name": "Veluwe / Flehite (Pagus Felua)",
+          "color": [
+            235,
+            45,
+            30
+          ],
+          "baronies": [
+            "b_arnhem",
+            "b_amersfoort",
+            "b_harderwijk",
+            "b_apeldoorn",
+            "b_voorthuizen"
+          ]
+        },
+        "c_zutphen": {
+          "pagus_name": "Zutphen / Hamaland North & Liemers (Emmerich)",
+          "color": [
+            195,
+            30,
+            5
+          ],
+          "baronies": [
+            "b_zutphen",
+            "b_bredevoort",
+            "b_borculo",
+            "b_emmerik"
+          ]
+        }
+      }
+    },
+    "d_frisia": {
+      "capital": "c_dokkum",
+      "color": [
+        190,
+        90,
+        10
+      ],
+      "counties": {
+        "c_dokkum": {
+          "pagus_name": "Oostergo / Dokkum (Pagus Ostergo)",
+          "color": [
+            190,
+            90,
+            10
+          ],
+          "baronies": [
+            "b_leeuwarden",
+            "b_ameland",
+            "b_dokkum",
+            "b_kollum"
+          ]
+        },
+        "c_ostfriesland": {
+          "pagus_name": "Federgo / Brookmerland / Harlingerland",
+          "color": [
+            205,
+            70,
+            5
+          ],
+          "baronies": [
+            "b_emden",
+            "b_aurich",
+            "b_norden",
+            "b_bant",
+            "b_esens"
+          ]
+        },
+        "c_emsgau": {
+          "pagus_name": "Emsgau / Reiderland (Pagus Emesgowe)",
+          "color": [
+            190,
+            90,
+            10
+          ],
+          "baronies": [
+            "b_leer",
+            "b_papenburg",
+            "b_weener",
+            "b_lengenerland"
+          ]
+        },
+        "c_ostringen": {
+          "pagus_name": "Östringen / Wangerland (Pagus Astringi)",
+          "color": [
+            175,
+            70,
+            20
+          ],
+          "baronies": [
+            "b_wilhelmshaven",
+            "b_zetel",
+            "b_wangerland"
+          ]
+        },
+        "c_rustringen": {
+          "pagus_name": "Rüstringen (Pagus Riustri)",
+          "color": [
+            190,
+            90,
+            10
+          ],
+          "baronies": [
+            "b_varel",
+            "b_butjadingen",
+            "b_brake"
+          ]
+        },
+        "c_frisia": {
+          "pagus_name": "Hunsingo / Fivelingo (Ommelanden)",
+          "color": [
+            175,
+            70,
+            20
+          ],
+          "baronies": [
+            "b_delfzijl",
+            "b_appingedam",
+            "b_leens",
+            "b_borkum",
+            "b_hunsigo"
+          ]
+        },
+        "c_westergo": {
+          "pagus_name": "Westergo (Pagus Westergo)",
+          "color": [
+            170,
+            97,
+            17
+          ],
+          "baronies": [
+            "b_fronakre",
+            "b_harlingen",
+            "b_wadeilannen",
+            "b_den_burg"
+          ]
+        },
+        "c_zuidergo": {
+          "pagus_name": "Zuidergo / Stavoren (Pagus Sudergo)",
+          "color": [
+            190,
+            90,
+            10
+          ],
+          "baronies": [
+            "b_staveren",
+            "b_sneek",
+            "b_kuinre"
+          ]
+        },
+        "c_bornego": {
+          "pagus_name": "Bornego / Steenwijk",
+          "color": [
+            205,
+            70,
+            5
+          ],
+          "baronies": [
+            "b_steenwijk",
+            "b_bornego",
+            "b_drachten"
+          ]
+        }
+      }
+    },
+    "d_alsace": {
+      "capital": "c_strassburg",
+      "color": [
+        205,
+        205,
+        230
+      ],
+      "counties": {
+        "c_strassburg": {
+          "pagus_name": "Nordgau / Lower Alsace (Pagus Alsatiae Borealis)",
+          "color": [
+            205,
+            205,
+            230
+          ],
+          "baronies": [
+            "b_strassburg",
+            "b_haguenau",
+            "b_lichtberg",
+            "b_maursmunster",
+            "b_seltz",
+            "b_erstein",
+            "b_lutzelstein",
+            "b_rosheim"
+          ]
+        },
+        "c_colmar": {
+          "pagus_name": "Colmar / Central Alsace (Upper Nordgau–Sundgau)",
+          "color": [
+            210,
+            200,
+            220
+          ],
+          "baronies": [
+            "b_horburg",
+            "b_selestat",
+            "b_obernai",
+            "b_murbach",
+            "b_kaisersberg",
+            "b_rappoltstein",
+            "b_ebersheim",
+            "b_thuringheim",
+            "b_egisheim",
+            "b_colmar"
+          ]
+        },
+        "c_sundgau": {
+          "pagus_name": "Sundgau / Upper Alsace (Pagus Suntgowe)",
+          "color": [
+            215,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_landser",
+            "b_mulhouse",
+            "b_altkirch",
+            "b_ferrette",
+            "b_sennenheim",
+            "b_ensisheim",
+            "b_dammerkirch"
+          ]
+        },
+        "c_basel": {
+          "pagus_name": "Basel & Augstgau (Basilia / Pagus Augustgowe)",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_augst",
+            "b_basel",
+            "b_laufen_basel"
+          ]
+        }
+      }
+    }
+  }
+}

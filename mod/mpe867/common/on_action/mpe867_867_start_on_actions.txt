@@ -1,0 +1,12 @@
+﻿on_game_start = {
+	on_actions = {
+		mpe867_867_claims_bridge_on_action
+	}
+}
+
+mpe867_867_claims_bridge_on_action = {
+	trigger = { game_start_date = 867.1.1 }
+	effect = {
+		mpe867_apply_867_claims_effect = yes
+	}
+}

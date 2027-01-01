@@ -1,0 +1,990 @@
+{
+  "target_kingdom": "k_saxony",
+  "status": "FINAL v1 (d_angria kept unified at 22c/75b; county-level barony fixes + trans-Saale Elbe–Saale border applied)",
+  "description": "867 Carolingian Gau regrouping for k_saxony v1: preserves unified d_angria (22c/75b); applies Stör, Heeslingen/Zeven, Loingau/Soltau, Cuxhaven/Hadeln, Wiedenbrück, Werla, Arendsee, Vorsfelde, and Osterwieck barony fixes; moves trans-Saale c_dessau (4b) and east-bank c_mersenburg baronies (b_halle, b_wettin, b_leipzig, b_groitzsch) to k_sorbia staging alongside c_morizani & c_zerbst.",
+  "duchies": {
+    "d_holstein": {
+      "capital": "c_hamburg",
+      "color": [
+        172,
+        112,
+        112
+      ],
+      "counties": {
+        "c_ditmarschen": {
+          "pagus_name": "Dithmarschen (Pagus Thiatmaresgaho)",
+          "color": [
+            165,
+            95,
+            100
+          ],
+          "baronies": [
+            "b_ditmarschen",
+            "b_meldorf",
+            "b_heide",
+            "b_brunsbuttel"
+          ]
+        },
+        "c_holstein": {
+          "pagus_name": "Holsatia & Stör Valley (Pagus Holsatorum)",
+          "color": [
+            175,
+            100,
+            115
+          ],
+          "baronies": [
+            "b_segeberg",
+            "b_neumunster",
+            "b_rendsborg",
+            "b_kellinghausen",
+            "b_hanerau",
+            "b_itzehoe",
+            "b_steinburg"
+          ]
+        },
+        "c_stormarn": {
+          "pagus_name": "Stormarn (Pagus Sturmariorum)",
+          "color": [
+            175,
+            100,
+            115
+          ],
+          "baronies": [
+            "b_pinneberg",
+            "b_wedel",
+            "b_ahrensburg",
+            "b_wohldorf"
+          ]
+        },
+        "c_hamburg": {
+          "pagus_name": "Hammaburg / Stormarn South",
+          "color": [
+            220,
+            170,
+            125
+          ],
+          "baronies": [
+            "b_sollenberge",
+            "b_hamburg",
+            "b_hachede"
+          ]
+        }
+      }
+    },
+    "d_bremen": {
+      "capital": "c_bremen",
+      "color": [
+        178,
+        24,
+        23
+      ],
+      "counties": {
+        "c_wursten": {
+          "pagus_name": "Wursten / Land Wursten",
+          "color": [
+            165,
+            95,
+            100
+          ],
+          "baronies": [
+            "b_sieveren",
+            "b_geestemunde"
+          ]
+        },
+        "c_hadeln": {
+          "pagus_name": "Hadeln & Ritzebüttel (Pagus Haduloha)",
+          "color": [
+            165,
+            95,
+            100
+          ],
+          "baronies": [
+            "b_hadeln",
+            "b_ritzebuttel",
+            "b_bederkesa",
+            "b_cuxhaven"
+          ]
+        },
+        "c_stade": {
+          "pagus_name": "Heilangau West / Stade (Pagus Heilanga)",
+          "color": [
+            175,
+            100,
+            115
+          ],
+          "baronies": [
+            "b_stade",
+            "b_harsefeld",
+            "b_horneburg"
+          ]
+        },
+        "c_wigmodia": {
+          "pagus_name": "Wigmodia (Pagus Wigmodi)",
+          "color": [
+            210,
+            85,
+            95
+          ],
+          "baronies": [
+            "b_lesum",
+            "b_blumenthal",
+            "b_osterholz",
+            "b_vorde"
+          ]
+        },
+        "c_bremen": {
+          "pagus_name": "Bremen & Zeven–Heeslingen (Wigmodia South / Heilangau)",
+          "color": [
+            220,
+            95,
+            95
+          ],
+          "baronies": [
+            "b_bremen",
+            "b_zeven",
+            "b_arahem",
+            "b_heslinge"
+          ]
+        },
+        "c_verden": {
+          "pagus_name": "Sturmigau / Verden (Pagus Sturmi)",
+          "color": [
+            220,
+            85,
+            80
+          ],
+          "baronies": [
+            "b_verden",
+            "b_rotenburg"
+          ]
+        },
+        "c_oldenburg": {
+          "pagus_name": "Ammergau (Pagus Ammeri)",
+          "color": [
+            195,
+            95,
+            70
+          ],
+          "baronies": [
+            "b_oldenburg",
+            "b_stedingen",
+            "b_westerstede",
+            "b_rastede"
+          ]
+        },
+        "c_lerigau": {
+          "pagus_name": "Lerigau (Pagus Leri)",
+          "color": [
+            235,
+            95,
+            85
+          ],
+          "baronies": [
+            "b_wildeshausen",
+            "b_delmenhorst",
+            "b_wardenburg"
+          ]
+        }
+      }
+    },
+    "d_westfalen": {
+      "capital": "c_munster",
+      "color": [
+        240,
+        160,
+        90
+      ],
+      "counties": {
+        "c_saterland": {
+          "pagus_name": "Saterland / Sagelterland (Münsterland NW)",
+          "color": [
+            250,
+            170,
+            65
+          ],
+          "baronies": [
+            "b_oite",
+            "b_saterland"
+          ]
+        },
+        "c_agradingau": {
+          "pagus_name": "Agradingau / Emsland (Pagus Agradingon)",
+          "color": [
+            230,
+            175,
+            110
+          ],
+          "baronies": [
+            "b_lathen",
+            "b_meppen"
+          ]
+        },
+        "c_hasegau": {
+          "pagus_name": "Hasegau (Pagus Hasegowe)",
+          "color": [
+            240,
+            160,
+            90
+          ],
+          "baronies": [
+            "b_weres",
+            "b_cloppenburg",
+            "b_loningen"
+          ]
+        },
+        "c_dersagau": {
+          "pagus_name": "Dersagau (Pagus Dersaburg)",
+          "color": [
+            250,
+            170,
+            65
+          ],
+          "baronies": [
+            "b_dersaburg",
+            "b_vechta",
+            "b_kalvelage"
+          ]
+        },
+        "c_bentheim": {
+          "pagus_name": "Obergrafschaft Bentheim (Pagus Tubalgo Edge)",
+          "color": [
+            250,
+            170,
+            65
+          ],
+          "baronies": [
+            "b_bentheim",
+            "b_nordhorn"
+          ]
+        },
+        "c_tecklenburg": {
+          "pagus_name": "Tecklenburg / Venkigau–Grevengau",
+          "color": [
+            250,
+            170,
+            65
+          ],
+          "baronies": [
+            "b_tecklenburg",
+            "b_ibbenburen",
+            "b_lingen",
+            "b_quackenbruck"
+          ]
+        },
+        "c_osnabruck": {
+          "pagus_name": "Varngau / Osnabrück (Pagus Farngowe)",
+          "color": [
+            240,
+            160,
+            90
+          ],
+          "baronies": [
+            "b_osnabruck",
+            "b_iburg",
+            "b_bersenbruck"
+          ]
+        },
+        "c_hamaland": {
+          "pagus_name": "Westmünsterland / Borken–Vreden–Steinfurt",
+          "color": [
+            195,
+            30,
+            5
+          ],
+          "baronies": [
+            "b_ahaus",
+            "b_coesfeld",
+            "b_bocholt",
+            "b_steinfurt",
+            "b_vreden",
+            "b_velen"
+          ]
+        },
+        "c_munster": {
+          "pagus_name": "Dreingau / Münster (Pagus Threcwiti / Mimigernaford)",
+          "color": [
+            230,
+            175,
+            110
+          ],
+          "baronies": [
+            "b_munster",
+            "b_warendorf",
+            "b_ahlen",
+            "b_cappenberg",
+            "b_rheine",
+            "b_horstmar",
+            "b_beckum"
+          ]
+        },
+        "c_dortmund": {
+          "pagus_name": "Borahtra / Westphalian Hellweg (Dortmund)",
+          "color": [
+            150,
+            165,
+            185
+          ],
+          "baronies": [
+            "b_dortmund",
+            "b_recklinghausen",
+            "b_bochum"
+          ]
+        },
+        "c_huckeswagen": {
+          "pagus_name": "Sauerland–Berg Seam (Hückeswagen–Wipperfürth)",
+          "color": [
+            150,
+            165,
+            185
+          ],
+          "baronies": [
+            "b_hukeswag",
+            "b_wipperfurth"
+          ]
+        },
+        "c_mark": {
+          "pagus_name": "Borahtra–Sauerland (Mark / Hamm)",
+          "color": [
+            145,
+            135,
+            175
+          ],
+          "baronies": [
+            "b_mark",
+            "b_hamm",
+            "b_ludenscheid",
+            "b_wildenburg",
+            "b_altena",
+            "b_hagen"
+          ]
+        },
+        "c_werl": {
+          "pagus_name": "Hellweg / Soest–Werl (Pagus Westfalon)",
+          "color": [
+            230,
+            180,
+            75
+          ],
+          "baronies": [
+            "b_werl",
+            "b_soest"
+          ]
+        },
+        "c_arnsberg": {
+          "pagus_name": "Locdorp / Arnsberg (Sauerland)",
+          "color": [
+            170,
+            170,
+            195
+          ],
+          "baronies": [
+            "b_arnsberg",
+            "b_bilstein",
+            "b_eversberg",
+            "b_attendorn"
+          ]
+        }
+      }
+    },
+    "d_angria": {
+      "capital": "c_minden",
+      "color": [
+        205,
+        105,
+        85
+      ],
+      "counties": {
+        "c_diepholz": {
+          "pagus_name": "Dergau / Diepholz",
+          "color": [
+            220,
+            95,
+            95
+          ],
+          "baronies": [
+            "b_diepholz",
+            "b_twistringen",
+            "b_bassum"
+          ]
+        },
+        "c_bruchhausen": {
+          "pagus_name": "Bruchhausen / Largau",
+          "color": [
+            205,
+            115,
+            75
+          ],
+          "baronies": [
+            "b_bruchhausen",
+            "b_syke",
+            "b_ehrenburg",
+            "b_barenburg"
+          ]
+        },
+        "c_hoya": {
+          "pagus_name": "Hoya / Middle Weser",
+          "color": [
+            205,
+            105,
+            75
+          ],
+          "baronies": [
+            "b_hoya",
+            "b_thedinghausen",
+            "b_bucken"
+          ]
+        },
+        "c_minden": {
+          "pagus_name": "Lidbekegau / Minden (Pagus Entergowe)",
+          "color": [
+            205,
+            105,
+            85
+          ],
+          "baronies": [
+            "b_hockeleve",
+            "b_minden",
+            "b_limberg",
+            "b_rahden_minden"
+          ]
+        },
+        "c_ravensberg": {
+          "pagus_name": "Herford / Weissgau & Wiedenbrück",
+          "color": [
+            230,
+            180,
+            75
+          ],
+          "baronies": [
+            "b_ravensberg",
+            "b_herford",
+            "b_bielefeld",
+            "b_wiedenbruck"
+          ]
+        },
+        "c_lippe": {
+          "pagus_name": "Theotmalli / Lippe (Pagus Thiatmelli)",
+          "color": [
+            190,
+            110,
+            70
+          ],
+          "baronies": [
+            "b_lippe",
+            "b_schwalenberg",
+            "b_sternberg",
+            "b_lemgo"
+          ]
+        },
+        "c_everstein": {
+          "pagus_name": "Augau / Everstein (Pagus Auga)",
+          "color": [
+            190,
+            110,
+            70
+          ],
+          "baronies": [
+            "b_everstein",
+            "b_pyrmont"
+          ]
+        },
+        "c_schauenburg": {
+          "pagus_name": "Bukki / Schaumburg (Pagus Bukki)",
+          "color": [
+            220,
+            75,
+            85
+          ],
+          "baronies": [
+            "b_schauenburg",
+            "b_hausberge",
+            "b_rodenberg"
+          ]
+        },
+        "c_wolpe": {
+          "pagus_name": "Grindigau / Wölpe (Nienburg)",
+          "color": [
+            220,
+            85,
+            80
+          ],
+          "baronies": [
+            "b_wolpe",
+            "b_nienburg",
+            "b_loccum",
+            "b_wasten",
+            "b_ahlden"
+          ]
+        },
+        "c_depenau": {
+          "pagus_name": "Loingau West / Depenau",
+          "color": [
+            220,
+            75,
+            85
+          ],
+          "baronies": [
+            "b_depenau",
+            "b_schwarmstedt"
+          ]
+        },
+        "c_wunstorf": {
+          "pagus_name": "Marstemgau West / Wunstorf",
+          "color": [
+            200,
+            75,
+            75
+          ],
+          "baronies": [
+            "b_wunsdorf"
+          ]
+        },
+        "c_hannover": {
+          "pagus_name": "Marstemgau / Hannover (Pagus Marsthem)",
+          "color": [
+            200,
+            75,
+            75
+          ],
+          "baronies": [
+            "b_hannover",
+            "b_calenberg",
+            "b_hallermund",
+            "b_lehrte"
+          ]
+        },
+        "c_homburg": {
+          "pagus_name": "Guddingen / Homburg",
+          "color": [
+            190,
+            110,
+            70
+          ],
+          "baronies": [
+            "b_homburg",
+            "b_spiegelberg",
+            "b_bodenwerder"
+          ]
+        },
+        "c_paderborn": {
+          "pagus_name": "Padergau (Pagus Paterga)",
+          "color": [
+            230,
+            180,
+            75
+          ],
+          "baronies": [
+            "b_paderborn",
+            "b_lippstadt",
+            "b_driburg"
+          ]
+        },
+        "c_almegau": {
+          "pagus_name": "Almegau (Pagus Almango)",
+          "color": [
+            145,
+            135,
+            175
+          ],
+          "baronies": [
+            "b_wewelsburg",
+            "b_buren"
+          ]
+        },
+        "c_corvey": {
+          "pagus_name": "Augau / Corvey Abbey (Pagus Huxori)",
+          "color": [
+            230,
+            180,
+            75
+          ],
+          "baronies": [
+            "b_corvey"
+          ]
+        },
+        "c_waldeck": {
+          "pagus_name": "Ittergau / Hessengau-Saxon Border (Waldeck)",
+          "color": [
+            240,
+            180,
+            85
+          ],
+          "baronies": [
+            "b_waldeck",
+            "b_marsberg",
+            "b_weidelsburg",
+            "b_warburg",
+            "b_brakel"
+          ]
+        },
+        "c_wittgenstein": {
+          "pagus_name": "Wittgenstein / Upper Lahn–Eder",
+          "color": [
+            240,
+            180,
+            85
+          ],
+          "baronies": [
+            "b_wittenstein",
+            "b_brilon",
+            "b_itterburg",
+            "b_frankenberg",
+            "b_battenberg"
+          ]
+        },
+        "c_gottingen": {
+          "pagus_name": "Leinegau / Rittigau (Pagus Logne / Moronga)",
+          "color": [
+            220,
+            160,
+            205
+          ],
+          "baronies": [
+            "b_northeim",
+            "b_gottingen",
+            "b_plesse",
+            "b_scharzfeld",
+            "b_adelebsen"
+          ]
+        },
+        "c_gandersheim": {
+          "pagus_name": "Suilbergau / Gandersheim (Pagus Sulbirge)",
+          "color": [
+            235,
+            95,
+            85
+          ],
+          "baronies": [
+            "b_dassel",
+            "b_gandersheim",
+            "b_einbeck",
+            "b_nienover"
+          ]
+        },
+        "c_hildesheim": {
+          "pagus_name": "Astfala West / Hildesheim (Pagus Ostfala)",
+          "color": [
+            235,
+            95,
+            85
+          ],
+          "baronies": [
+            "b_hildesheim",
+            "b_alfeld",
+            "b_woldenberg",
+            "b_liebenburg",
+            "b_salder"
+          ]
+        },
+        "c_densigau": {
+          "pagus_name": "Liesgau / Ambergau & Werla (Goslar / Harzburg)",
+          "color": [
+            200,
+            160,
+            181
+          ],
+          "baronies": [
+            "b_goslar",
+            "b_harzburg",
+            "b_werlaburg"
+          ]
+        }
+      }
+    },
+    "d_luneburg": {
+      "capital": "c_luneburg",
+      "color": [
+        180,
+        150,
+        100
+      ],
+      "counties": {
+        "c_heilangau": {
+          "pagus_name": "Heilangau East (Buxtehude / Harburg)",
+          "color": [
+            185,
+            175,
+            130
+          ],
+          "baronies": [
+            "b_hollenstedt",
+            "b_harburg2",
+            "b_ramelsloh",
+            "b_buxtehude"
+          ]
+        },
+        "c_luneburg": {
+          "pagus_name": "Bardengau (Pagus Bardangao)",
+          "color": [
+            200,
+            160,
+            125
+          ],
+          "baronies": [
+            "b_bardowick",
+            "b_ebstorf",
+            "b_luneburg",
+            "b_amelinghausen",
+            "b_winsen",
+            "b_uelzen",
+            "b_bodwede"
+          ]
+        },
+        "c_dalem": {
+          "pagus_name": "Bardengau East / Elbe Crossing (Dalem)",
+          "color": [
+            210,
+            165,
+            120
+          ],
+          "baronies": [
+            "b_dahlenburg",
+            "b_bleckede",
+            "b_ertene"
+          ]
+        },
+        "c_lohingau": {
+          "pagus_name": "Loingau / Soltau–Celle (Pagus Lainga)",
+          "color": [
+            200,
+            160,
+            130
+          ],
+          "baronies": [
+            "b_celle",
+            "b_wynhausen",
+            "b_walsrode",
+            "b_hermannsburg",
+            "b_wietzendorf",
+            "b_hodenhagen",
+            "b_wienhausen",
+            "b_soltau"
+          ]
+        },
+        "c_dannenberg": {
+          "pagus_name": "Wendland North / Drevani (Dannenberg)",
+          "color": [
+            185,
+            175,
+            130
+          ],
+          "baronies": [
+            "b_dannenberg",
+            "b_gartow",
+            "b_ljauci"
+          ]
+        },
+        "c_luchow": {
+          "pagus_name": "Wendland South / Drevani (Lüchow)",
+          "color": [
+            185,
+            175,
+            130
+          ],
+          "baronies": [
+            "b_luchow",
+            "b_tjorska"
+          ]
+        }
+      }
+    },
+    "d_ostfalen": {
+      "capital": "c_brunswick",
+      "color": [
+        200,
+        160,
+        125
+      ],
+      "counties": {
+        "c_gretinge": {
+          "pagus_name": "Gretinge / Flotwedel & Vorsfelde",
+          "color": [
+            220,
+            170,
+            125
+          ],
+          "baronies": [
+            "b_esche",
+            "b_wolfsburg",
+            "b_gifhorn",
+            "b_nordburg",
+            "b_vorsfelde"
+          ]
+        },
+        "c_brunswick": {
+          "pagus_name": "Derlingau West / Brunswick (Pagus Derlingon)",
+          "color": [
+            200,
+            160,
+            130
+          ],
+          "baronies": [
+            "b_brunswick",
+            "b_lutter",
+            "b_peine",
+            "b_meinersen"
+          ]
+        },
+        "c_supplingburg": {
+          "pagus_name": "Derlingau East / Supplinburg",
+          "color": [
+            200,
+            160,
+            130
+          ],
+          "baronies": [
+            "b_supplingburg",
+            "b_wolfenbuttel"
+          ]
+        },
+        "c_haldensleben": {
+          "pagus_name": "Nordthüringgau North (Haldensleben)",
+          "color": [
+            200,
+            180,
+            115
+          ],
+          "baronies": [
+            "b_haldensleben",
+            "b_schoningen",
+            "b_helmstedt",
+            "b_irxleben"
+          ]
+        },
+        "c_osterwalde": {
+          "pagus_name": "Balsamgau West / Altmark & Arendsee (Osterwalde)",
+          "color": [
+            200,
+            180,
+            115
+          ],
+          "baronies": [
+            "b_osterburg",
+            "b_seehausen",
+            "b_kalbe",
+            "b_gardelegen",
+            "b_werben",
+            "b_salzwedel",
+            "b_arendsee"
+          ]
+        },
+        "c_stendal": {
+          "pagus_name": "Balsamgau / Altmark East (Stendal)",
+          "color": [
+            200,
+            180,
+            115
+          ],
+          "baronies": [
+            "b_stendal",
+            "b_wolmirstedt",
+            "b_arneburg",
+            "b_tangermunde"
+          ]
+        }
+      }
+    },
+    "d_anhalt": {
+      "capital": "c_magdeburg",
+      "color": [
+        195,
+        105,
+        80
+      ],
+      "counties": {
+        "c_magdeburg": {
+          "pagus_name": "Nordthüringgau / Magdeburg (805 Frontier)",
+          "color": [
+            175,
+            90,
+            75
+          ],
+          "baronies": [
+            "b_magdeburg",
+            "b_sankt_moritz",
+            "b_unseburg"
+          ]
+        },
+        "c_halberstadt": {
+          "pagus_name": "Harzgau & Osterwieck (Pagus Hardagao)",
+          "color": [
+            170,
+            110,
+            80
+          ],
+          "baronies": [
+            "b_werningerode",
+            "b_halberstadt",
+            "b_quedlinburg",
+            "b_oschersleben",
+            "b_osterwieck"
+          ]
+        },
+        "c_blankenburg": {
+          "pagus_name": "Harzgau South / Blankenburg",
+          "color": [
+            180,
+            115,
+            100
+          ],
+          "baronies": [
+            "b_blankenburg",
+            "b_heimburg",
+            "b_regenstein"
+          ]
+        },
+        "c_ballenstedt": {
+          "pagus_name": "Schwabengau West (Ballenstedt)",
+          "color": [
+            170,
+            110,
+            80
+          ],
+          "baronies": [
+            "b_ballenstedt",
+            "b_harzgerode",
+            "b_aschersleben"
+          ]
+        },
+        "c_arnstein": {
+          "pagus_name": "Schwabengau East / Barby (Arnstein)",
+          "color": [
+            170,
+            110,
+            80
+          ],
+          "baronies": [
+            "b_arnstein",
+            "b_barby",
+            "b_gerbstedt"
+          ]
+        },
+        "c_mansfeld": {
+          "pagus_name": "Hassegau North / Mansfeld (Pagus Hassagowe)",
+          "color": [
+            190,
+            130,
+            105
+          ],
+          "baronies": [
+            "b_mansfeld",
+            "b_sangerhausen",
+            "b_seeburg_mansfeld",
+            "b_eisleben"
+          ]
+        },
+        "c_mersenburg": {
+          "pagus_name": "Hassegau–Merseburg (West of Saale)",
+          "color": [
+            195,
+            85,
+            65
+          ],
+          "baronies": [
+            "b_mersenburg"
+          ]
+        }
+      }
+    }
+  }
+}

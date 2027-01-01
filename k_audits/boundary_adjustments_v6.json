@@ -1,0 +1,103 @@
+{
+  "k_france_to_k_aquitaine": {
+    "d_auvergne_or_limousin": {
+      "c_boussac": [
+        "b_boussac",
+        "b_boussac_bourg",
+        "b_chateaumeillant"
+      ]
+    }
+  },
+  "k_burgundy_to_k_aquitaine": {
+    "d_auvergne": {
+      "c_velay": [
+        "b_montlaur_velay"
+      ]
+    }
+  },
+  "k_lotharingia_to_k_frisia": {
+    "d_holland": {
+      "c_zeeland": [
+        "b_zevenbergen",
+        "b_steenbergen",
+        "b_oosterhout"
+      ]
+    }
+  },
+  "k_frisia_to_k_lotharingia": {
+    "d_lower_lorraine": {
+      "c_wassenberg": [
+        "b_roermond",
+        "b_wassenberg"
+      ],
+      "c_kessel": [
+        "b_kessel",
+        "b_horst"
+      ]
+    },
+    "d_cleves": {
+      "c_guelders": [
+        "b_geldern",
+        "b_venlo",
+        "b_kempen"
+      ]
+    }
+  },
+  "v6_duchy_and_cross_kingdom_reshuffles": {
+    "k_france_to_k_burgundy": {
+      "d_lyon": {
+        "c_beaujeu": [
+          "b_beaujeu",
+          "b_limas",
+          "b_charlieu",
+          "b_pizay",
+          "b_thizy_beaujeu",
+          "b_lay_beaujeu"
+        ],
+        "c_forez": [
+          "b_feurs",
+          "b_montbrison",
+          "b_saint_etienne",
+          "b_saint_bonnet",
+          "b_jourcey",
+          "b_donzy_forez"
+        ],
+        "c_roanne": [
+          "b_roanne",
+          "b_changy",
+          "b_pommiers",
+          "b_urfe",
+          "b_solore"
+        ]
+      }
+    },
+    "k_france_internal": {
+      "d_champagne_to_d_archreims": [
+        "c_chalons",
+        "c_porcien",
+        "c_rethel",
+        "c_mouzon",
+        "c_grandpre",
+        "c_atenois",
+        "c_perthois"
+      ],
+      "d_orleans_to_d_berry": [
+        "c_vierzon",
+        "c_sancerre"
+      ],
+      "d_maine_to_d_blois": [
+        "c_vendome"
+      ]
+    },
+    "k_burgundy_internal": {
+      "d_savoie_to_d_geneva": [
+        "c_saint_maurice",
+        "c_valais"
+      ],
+      "d_transjurania_to_d_upper_burgundy": [
+        "c_elsgau"
+      ]
+    },
+    "k_lotharingia": "unchanged at v5"
+  }
+}

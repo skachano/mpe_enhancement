@@ -1,0 +1,95 @@
+{
+  "target_kingdom": "k_sorbia",
+  "source": "staged from k_east_francia.d_anhalt via k_saxony (v7 -> v10)",
+  "historical_note": "Trans-Elbe and Trans-Saale Slavic districts outside the 805 Diedenhofen Elbe-Saale frontier: Moraciani (c_morizani), Ciervisti (c_zerbst), Serimunt/Dessau (c_dessau, all 4 baronies east of river_saale in provinces.png_), and Neletici/Nudzici/Chutizi (b_halle, b_wettin, b_leipzig, b_groitzsch from c_mersenburg).",
+  "counties": {
+    "c_morizani": {
+      "pagus_name": "Moraciani (Trans-Elbe Polabian district)",
+      "color": [
+        180,
+        115,
+        100
+      ],
+      "baronies": [
+        "b_gommern",
+        "b_mockern",
+        "b_burg_bei_magdeburg",
+        "b_ziesar",
+        "b_gerwisch"
+      ],
+      "province_ids": [
+        3176,
+        3171,
+        17075,
+        17076,
+        17077
+      ]
+    },
+    "c_zerbst": {
+      "pagus_name": "Ciervisti (Trans-Elbe Polabian district)",
+      "color": [
+        170,
+        110,
+        80
+      ],
+      "baronies": [
+        "b_zerbst",
+        "b_coswig",
+        "b_lindow_anhalt",
+        "b_leitzkau"
+      ],
+      "province_ids": [
+        3172,
+        17063,
+        17064,
+        17065
+      ]
+    },
+    "c_dessau": {
+      "pagus_name": "Serimunt / Dessau–Köthen (Trans-Saale)",
+      "color": [
+        195,
+        105,
+        80
+      ],
+      "baronies": [
+        "b_dessau",
+        "b_bernburg",
+        "b_kothen",
+        "b_nienburg2"
+      ],
+      "province_ids": [
+        3023,
+        17060,
+        17061,
+        17062
+      ]
+    }
+  },
+  "trans_saale_baronies_from_c_mersenburg": {
+    "pagus_name": "Neletici / Nudzici / Chutizi (Trans-Saale: Halle, Wettin, Leipzig, Groitzsch)",
+    "color": [
+      195,
+      85,
+      65
+    ],
+    "baronies": [
+      "b_halle",
+      "b_wettin",
+      "b_leipzig",
+      "b_groitzsch"
+    ],
+    "province_ids": [
+      3018,
+      17082,
+      3019,
+      17083
+    ],
+    "suggested_integration": "Form new county (e.g. c_leipzig / c_chutizi) or attach to c_brene / c_osterland during k_sorbia audit."
+  },
+  "totals": {
+    "full_counties": 3,
+    "loose_baronies_count": 4,
+    "total_baronies": 17
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "target_file": "eastern_europe_steppe/h_kimakia.json",
+  "summary": "Bottom-up 867 CE structural, capital, holding, and toponym audit of h_kimakia: reparent k_ulytau (renamed Upper Ishim) from e_turgay to e_qara_dala and k_akaltay (Upper Irtysh/Zaysan) from e_qocho to e_kimek; rename k_saryarka -> Teniz and k_qyzylsaryarka -> Ulytau (capital c_ulytau); replace 40+ post-867 Russian/Soviet/Qing/Mongol-era anachronistic toponyms and typos with pre-867 attested settlements, hydronyms, and landforms (including Semey -> Imakiyya, Akmola -> Bozok, Pishkek -> Jul, Kara Khoja -> Qocho, Jimsar -> Yulishi, Chingiztau -> Shagan); scrub post-867/misassigned cultural_names (cn_urumqi on c_beshbalik/d_beshbalik, cn_yizhou -> cn_beiting on d_beshbalik/k_beshbalik, cn_kaer_jiaozhen on c_kaerji); and convert 9 anachronistic castle_holding slots in the nomadic/desert ulus territories of k_altay, k_gurbantunggut, and k_barkol_gobi to nomad_holding or herder_holding.",
+  "create_titles": {},
+  "reparent": {
+    "k_ulytau": "e_qara_dala",
+    "k_akaltay": "e_kimek"
+  },
+  "set_capital": {
+    "k_qyzylsaryarka": "c_ulytau"
+  },
+  "update_titles": {
+    "k_ulytau": {
+      "english_name": "Upper Ishim",
+      "based_on": {
+        "historical_entity": "Upper Ishim Kimek-Kipchak steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Geographically sits on the northern Upper Ishim / Selety forest-steppe (around Bozok/Astana and Burabay), far north of the Ulytau Mountains (which lie in d_ulytau under k_qyzylsaryarka). Reparented to e_qara_dala and renamed Upper Ishim."
+      }
+    },
+    "k_saryarka": {
+      "english_name": "Teniz",
+      "based_on": {
+        "historical_entity": "Lake Tengiz-Nura steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Renamed from Qarasaryarka to Teniz to avoid confusion with neighboring e_saryarka and reflect the Lake Tengiz basin."
+      }
+    },
+    "k_qyzylsaryarka": {
+      "english_name": "Ulytau",
+      "based_on": {
+        "historical_entity": "Ulytau highlands ulus",
+        "historical_type": "ulus",
+        "notes": "Contains d_ulytau and the Ulytau Mountains; renamed from Qyzylsaryarka to Ulytau with capital shifted to c_ulytau."
+      }
+    },
+    "k_kurgan": {
+      "english_name": "Tobol",
+      "based_on": {
+        "historical_entity": "Middle Tobol steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1679 Russian fort name Kurgan with the regional river hydronym Tobol."
+      }
+    },
+    "k_semey": {
+      "english_name": "Imakiyya",
+      "based_on": {
+        "historical_entity": "Imakiyya (Irtysh Kimek Khaganate core)",
+        "historical_type": "ulus",
+        "notes": "Replaces 1718 Russian fort name Semey (Semipalatinsk) with Imakiyya, the 9th-10th century Kimek capital region on the Irtysh attested by Gardizi and al-Idrisi."
+      }
+    },
+    "k_jinghiz": {
+      "english_name": "Shagan",
+      "based_on": {
+        "historical_entity": "Shagan-Irtysh steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces post-1206 Genghis Khan eponym Chingiztau with the local Irtysh tributary hydronym Shagan."
+      }
+    },
+    "k_kara_khoja": {
+      "english_name": "Qocho",
+      "cultural_names": {
+        "name_list_uyghur": "cn_qocho",
+        "name_list_han": "cn_gaochan"
+      },
+      "based_on": {
+        "historical_entity": "Qocho (Gaochang / Turpan Oasis Kingdom, 867)",
+        "historical_type": "realm",
+        "notes": "Standardized English name from later Turkic-Mongol Kara Khoja to 867 Uyghur Qocho while preserving cn_qocho and cn_gaochan."
+      }
+    },
+    "k_beshbalik": {
+      "cultural_names": {
+        "name_list_han": "cn_beiting"
+      },
+      "based_on": {
+        "historical_entity": "Beshbalik (Beiting Protectorate / Northern Uyghur capital, 867)",
+        "historical_type": "realm",
+        "notes": "Corrected misassigned Han cultural_name from cn_yizhou (Hami) to cn_beiting (Beiting)."
+      }
+    },
+    "c_mirnyy": {
+      "english_name": "Moiynkum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Moiynkum desert-steppe",
+        "historical_type": "topographic",
+        "notes": "Replaces 1956 Soviet settlement name Mirnyy with local landform Moiynkum."
+      }
+    },
+    "c_taldiqorgan": {
+      "english_name": "Karatal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karatal River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1868 Russian settlement name Taldiqorgan with the local Karatal River hydronym."
+      }
+    },
+    "c_kopal": {
+      "english_name": "Aqsu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aqsu River (Zhetysu)",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1847 Cossack fort name Kopal with the local Aqsu River hydronym."
+      }
+    },
+    "c_lyukum": {
+      "english_name": "Saryesik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saryesik-Atyrau sands",
+        "historical_type": "topographic",
+        "notes": "Replaces modern/Soviet settlement name Lyukum with the regional Saryesik landform."
+      }
+    },
+    "d_bazarka": {
+      "english_name": "Bazar-Su",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bazar-Su steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces Russian -ka diminutive Bazarka with Turkic hydronym Bazar-Su."
+      }
+    },
+    "c_bazarka": {
+      "english_name": "Bazar-Su",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bazar-Su River",
+        "historical_type": "hydronym",
+        "notes": "Replaces Russian -ka diminutive Bazarka with Turkic hydronym Bazar-Su."
+      }
+    },
+    "c_kokpektinsk": {
+      "english_name": "Bukon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bukon River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1827 Russian fortress name Kokpektinsk with local tributary hydronym Bukon."
+      }
+    },
+    "d_lepsink": {
+      "english_name": "Lepsi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lepsi River ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1855 Cossack stanitsa name Lepsink with the Lepsi River hydronym."
+      }
+    },
+    "c_lepsink": {
+      "english_name": "Lepsi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lepsi River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1855 Cossack stanitsa name Lepsink with the Lepsi River hydronym."
+      }
+    },
+    "d_karamay": {
+      "english_name": "Jair",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jair Mountain steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1955 oil city name Karamay with the pre-modern Jair Mountains landform."
+      }
+    },
+    "c_karamay": {
+      "english_name": "Jair",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jair Mountains",
+        "historical_type": "topographic",
+        "notes": "Replaces 1955 oil city name Karamay with the Jair Mountains landform."
+      }
+    },
+    "c_baiyang": {
+      "english_name": "Darbut",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Darbut River",
+        "historical_type": "hydronym",
+        "notes": "Replaces modern Chinese name Baiyang with the local Darbut River hydronym."
+      }
+    },
+    "d_jinsko": {
+      "english_name": "Bortala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bortala Valley steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces garbled Qing/Russian toponym Jinsko with the regional Bortala Valley hydronym."
+      }
+    },
+    "c_jinsko": {
+      "english_name": "Bortala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bortala River",
+        "historical_type": "hydronym",
+        "notes": "Replaces garbled Qing/Russian toponym Jinsko with the Bortala River hydronym."
+      }
+    },
+    "d_balashagun": {
+      "english_name": "Balasaghun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balasaghun (Chu Valley Karluk seat)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Fixes spelling typo Balashagun -> Balasaghun to match capital c_balasaghun."
+      }
+    },
+    "c_pishkek": {
+      "english_name": "Jul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jul (Chu Valley Silk Road settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaces 1825 Kokand fort name Pishkek with Jul, the 9th-10th century Chu Valley settlement at modern Bishkek attested by Ibn Khordadbeh and Qudama."
+      }
+    },
+    "d_astana": {
+      "english_name": "Bozok",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bozok fortified Kipchak-Kimek center (8th-10th c.)",
+        "historical_type": "ulus",
+        "notes": "Replaces 1830 Russian fortress name Akmola with Bozok, the archaeologically attested 8th-10th century fortified center on the Upper Ishim."
+      }
+    },
+    "c_astana": {
+      "english_name": "Bozok",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bozok fortified site (8th-10th c.)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces 1830 Russian fortress name Akmola with Bozok, the 8th-10th century fortified steppe site at modern Astana."
+      }
+    },
+    "d_astrakhanka": {
+      "english_name": "Koluton",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koluton River steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1892 Russian settler village name Astrakhanka with the local Koluton River hydronym."
+      }
+    },
+    "c_astrakhanka": {
+      "english_name": "Koluton",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koluton River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1892 Russian settler village name Astrakhanka with the Koluton River hydronym."
+      }
+    },
+    "d_kurgan": {
+      "english_name": "Middle Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tobol steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1679 Russian fort name Kurgan with directional hydronym Middle Tobol."
+      }
+    },
+    "c_kurgan": {
+      "english_name": "Middle Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tobol River reach",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1679 Russian fort name Kurgan with directional hydronym Middle Tobol."
+      }
+    },
+    "c_ukavskaya": {
+      "english_name": "Iset-Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iset-Tobol confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaces Russian -skaya settlement name Ukavskaya with the Iset-Tobol confluence hydronym."
+      }
+    },
+    "c_baklansky": {
+      "english_name": "Kurtamysh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kurtamysh River",
+        "historical_type": "hydronym",
+        "notes": "Replaces Russian -sky settlement name Baklansky with the local Kurtamysh River hydronym."
+      }
+    },
+    "d_kostanay": {
+      "english_name": "Upper Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Tobol steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 1879 Russian settlement name Kostanay with directional hydronym Upper Tobol."
+      }
+    },
+    "c_kostanay": {
+      "english_name": "Upper Tobol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Tobol River reach",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1879 Russian settlement name Kostanay with directional hydronym Upper Tobol."
+      }
+    },
+    "c_ore": {
+      "english_name": "Ayat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ayat River",
+        "historical_type": "hydronym",
+        "notes": "Replaces garbled MPE name Ore with the local Ayat River tributary of the Tobol."
+      }
+    },
+    "c_uktuz": {
+      "english_name": "Lower Ishim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ishim River reach",
+        "historical_type": "hydronym",
+        "notes": "Replaces 18th-century Russian settlement name Uktuz with directional hydronym Lower Ishim."
+      }
+    },
+    "c_mamlyutka": {
+      "english_name": "Mengiser",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Mengiser",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1786 Russian -ka settlement name Mamlyutka with local Lake Mengiser hydronym."
+      }
+    },
+    "d_vargashi": {
+      "english_name": "Suer",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Suer River steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces 17th-18th century Russian settlement name Vargashi with the local Suer River hydronym."
+      }
+    },
+    "c_vargashi": {
+      "english_name": "Suer",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Suer River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 17th-18th century Russian settlement name Vargashi with the Suer River hydronym."
+      }
+    },
+    "c_mostovskoye": {
+      "english_name": "Emurtla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Emurtla River",
+        "historical_type": "hydronym",
+        "notes": "Replaces Russian -skoye settlement name Mostovskoye with local tributary hydronym Emurtla."
+      }
+    },
+    "c_shchuchye": {
+      "english_name": "Tuz-Köl",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tuz-Köl salt lakes",
+        "historical_type": "hydronym",
+        "notes": "Replaces Russian settlement name Shchuchye with Turkic salt-lake hydronym Tuz-Köl."
+      }
+    },
+    "d_kafa": {
+      "english_name": "Shagaly",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shagaly-Teniz steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces garbled MPE toponym Kafa in northern Kazakhstan with local Shagaly River hydronym."
+      }
+    },
+    "c_kafa": {
+      "english_name": "Shagaly",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shagaly River",
+        "historical_type": "hydronym",
+        "notes": "Replaces garbled MPE toponym Kafa with local Shagaly River hydronym."
+      }
+    },
+    "c_kokchetav": {
+      "english_name": "Kökshetau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kökshetau massif",
+        "historical_type": "topographic",
+        "notes": "Replaces Russian colonial spelling Kokchetav with Turkic landform name Kökshetau."
+      }
+    },
+    "c_skramlrak": {
+      "english_name": "Saryköl",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Saryköl",
+        "historical_type": "hydronym",
+        "notes": "Replaces garbled MPE OCR typo Skramlrak with local Lake Saryköl hydronym."
+      }
+    },
+    "c_bayan_aulska": {
+      "english_name": "Bayanaul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bayanaul Mountains",
+        "historical_type": "topographic",
+        "notes": "Replaces Russian adjectival form Bayan Aulska with local landform Bayanaul."
+      }
+    },
+    "d_semey": {
+      "english_name": "Imakiyya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Imakiyya (Irtysh Kimek Khaganate seat)",
+        "historical_type": "ulus",
+        "notes": "Replaces 1718 Russian fort name Semey with 9th-century Kimek capital Imakiyya."
+      }
+    },
+    "c_semey": {
+      "english_name": "Imakiyya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Imakiyya (Kimek Khaganate capital on the Irtysh)",
+        "historical_type": "settlement",
+        "notes": "Replaces 1718 Russian fort name Semey with 9th-century Kimek capital Imakiyya."
+      }
+    },
+    "c_oskemen": {
+      "english_name": "Ulba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulba River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1720 Russian fort name Öskemen (Ust-Kamenogorsk) with local Ulba River hydronym."
+      }
+    },
+    "d_koksemey": {
+      "english_name": "Aq-Uba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aq-Uba (Upper Uba) steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces modern-derived Koksemey with local Upper Uba hydronym Aq-Uba matching its capital."
+      }
+    },
+    "c_ridder": {
+      "english_name": "Aq-Uba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aq-Uba (White Uba) River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1786 Russian engineer eponym Ridder with the local Aq-Uba River hydronym."
+      }
+    },
+    "c_zyryan": {
+      "english_name": "Turgusun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Turgusun River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 1791 Russian discoverer eponym Zyryan (Zyryanovsk) with local Turgusun River hydronym."
+      }
+    },
+    "d_jinghiz": {
+      "english_name": "Shagan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shagan River steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces post-1206 Genghis Khan eponym Jinghiz with local Shagan River hydronym."
+      }
+    },
+    "c_jinghiz": {
+      "english_name": "Shagan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shagan River",
+        "historical_type": "hydronym",
+        "notes": "Replaces post-1206 Genghis Khan eponym Jinghiz with local Shagan River hydronym."
+      }
+    },
+    "c_kalmek-imel": {
+      "english_name": "Toqyrauyn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toqyrauyn River",
+        "historical_type": "hydronym",
+        "notes": "Replaces 17th-century Kalmyk-era anachronism Kalmek-Imel with local Toqyrauyn River hydronym."
+      }
+    },
+    "d_jiren_suat": {
+      "english_name": "Jiren Suat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jiren Suat steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Fixes spelling inconsistency Jiran Suat -> Jiren Suat to match capital c_jiren_suat."
+      }
+    },
+    "d_kara_khoja": {
+      "english_name": "Qocho",
+      "cultural_names": {
+        "name_list_uyghur": "cn_qocho",
+        "name_list_han": "cn_gaochan"
+      },
+      "based_on": {
+        "historical_entity": "Qocho (Gaochang) oasis county",
+        "historical_type": "county",
+        "notes": "Standardized English name from later Kara Khoja to 867 Uyghur Qocho while preserving cn_qocho and cn_gaochan."
+      }
+    },
+    "c_kara_khoja": {
+      "english_name": "Qocho",
+      "cultural_names": {
+        "name_list_uyghur": "cn_qocho",
+        "name_list_han": "cn_gaochan"
+      },
+      "based_on": {
+        "historical_entity": "Qocho (Gaochang) walled oasis capital (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Standardized English name from later Kara Khoja to 867 Uyghur Qocho while preserving cn_qocho and cn_gaochan."
+      }
+    },
+    "d_beshbalik": {
+      "cultural_names": {
+        "name_list_han": "cn_beiting"
+      },
+      "based_on": {
+        "historical_entity": "Beshbalik (Beiting) oasis county",
+        "historical_type": "county",
+        "notes": "Removed 18th-century Mongol anachronism cn_urumqi and fixed Han cultural_name from cn_yizhou (Hami) to cn_beiting."
+      }
+    },
+    "c_beshbalik": {
+      "cultural_names": {
+        "name_list_han": "cn_beiting"
+      },
+      "based_on": {
+        "historical_entity": "Beshbalik (Beiting) walled northern capital (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Removed 18th-century Mongol anachronism cn_urumqi while preserving cn_beiting."
+      }
+    },
+    "c_fukang": {
+      "english_name": "Bogda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bogda Shan foothills",
+        "historical_type": "topographic",
+        "notes": "Replaces 1776 Qing county name Fukang with the Bogda massif landform."
+      }
+    },
+    "d_jimsar": {
+      "english_name": "Yulishi",
+      "cultural_names": {
+        "name_list_han": "cn_yulishi"
+      },
+      "based_on": {
+        "historical_entity": "Yulishi (Tang-era Beiting sub-prefecture)",
+        "historical_type": "county",
+        "notes": "Replaces 18th-century Qing/Dzungar name Jimsar with pre-867 Han/Tang toponym Yulishi."
+      }
+    },
+    "c_jimsar": {
+      "english_name": "Yulishi",
+      "cultural_names": {
+        "name_list_han": "cn_yulishi"
+      },
+      "based_on": {
+        "historical_entity": "Yulishi oasis fortress",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces 18th-century Qing/Dzungar name Jimsar with pre-867 Han/Tang toponym Yulishi."
+      }
+    },
+    "c_wusu": {
+      "english_name": "Shuanghe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shuanghe (Tang frontier garrison/river)",
+        "historical_type": "hydronym",
+        "notes": "Replaces 18th-century Qing toponym Wusu with 7th-8th century Tang frontier name Shuanghe."
+      }
+    },
+    "d_kaerji": {
+      "english_name": "Saur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saur Mountains steppe ulus",
+        "historical_type": "ulus",
+        "notes": "Replaces modern Chinese town name Kaerji (Ka'erjiaozhen) with the pre-modern Saur Mountains landform."
+      }
+    },
+    "c_kaerji": {
+      "english_name": "Saur",
+      "cultural_names": {},
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Saur Mountains nomadic pasture",
+        "historical_type": "topographic",
+        "notes": "Replaces modern Chinese town name Kaerji (and clears cn_kaer_jiaozhen) with Saur Mountains; converts anachronistic castle_holding in nomadic Dzungaria to nomad_holding."
+      }
+    },
+    "c_qinggil": {
+      "holding_867": "herder_holding",
+      "based_on": {
+        "historical_entity": "Qinggil Altay pastoral camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the Altay nomadic zone to herder_holding."
+      }
+    },
+    "c_hoboksar": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Hoboksar nomadic steppe camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in nomadic northern Dzungaria to nomad_holding."
+      }
+    },
+    "c_ulan_chuzir": {
+      "holding_867": "herder_holding",
+      "based_on": {
+        "historical_entity": "Ulan Chuzir Gurbantünggüt pastoral camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the Gurbantünggüt desert-steppe to herder_holding."
+      }
+    },
+    "c_jie_DZU": {
+      "holding_867": "herder_holding",
+      "based_on": {
+        "historical_entity": "Dzungarian desert-steppe pastoral camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the Gurbantünggüt desert-steppe to herder_holding."
+      }
+    },
+    "c_balgun": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Balgun Barköl-Gobi steppe camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the nomadic Barköl-Gobi steppe to nomad_holding."
+      }
+    },
+    "c_kabtag": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Kabtag Barköl-Gobi steppe camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the nomadic Barköl-Gobi steppe to nomad_holding."
+      }
+    },
+    "c_kara-asirgan": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Kara-Asirgan Barköl-Gobi steppe camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the nomadic Barköl-Gobi steppe to nomad_holding."
+      }
+    },
+    "c_boro_burgasu": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Boro Burgasu Barköl-Gobi steppe camp",
+        "historical_type": "tribal_territory",
+        "notes": "Converts anachronistic castle_holding in the nomadic Barköl-Gobi steppe to nomad_holding."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

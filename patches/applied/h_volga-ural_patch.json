@@ -1,0 +1,1166 @@
+{
+  "target_file": "eastern_europe_steppe/h_volga-ural.json",
+  "summary": "Bottom-up 867 CE audit of h_volga-ural: replaced 65+ early-modern, Russian Imperial, and Soviet toponyms and stale cultural_names (including cn_sviyazhsk, cn_belgorod, cn_kirov) with pre-867 hydronyms, hillforts, and indigenous tribal names; converted pagan-era church_holding c_cukataw to tribal_holding; split oversized k_volga_bulgaria (adding k_bersula) and k_voronezh (adding k_oskol); consolidated Mari counties (d_yoshkar-ola, d_mari-turek) into k_martyuba (renamed Mari); moved nomadic Bashkir k_bugurslan (renamed Kinel-Aghidel) from e_volga_bulgaria to e_bashkiria; and realigned Permia duchies so Upper Kama Komi-Permyak counties (d_kargadan, d_palniki) sit in k_ural and d_votkinsk sits in k_udmurtia (capital c_glazov/Cheptsa).",
+  "create_titles": {
+    "k_bersula": {
+      "tier": "k",
+      "parent": "e_volga_bulgaria",
+      "capital": "c_bersula",
+      "english_name": "Bersula",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_bersula",
+          "c_yar-calli",
+          "c_karabolam",
+          "c_samar_VB"
+        ],
+        "historical_entity": "Barsil-Eskel Volga Bulgar Confederation (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Ibn Rusta, Kitab al-A'laq al-Nafisa (c. 903-913)",
+          "Ibn Fadlan, Risala (922)"
+        ],
+        "notes": "Split from oversized 8-county k_volga_bulgaria to model the eastern Barsil/Bersula and Eskel Bulgar tribes along the Kama, Sheshma, and Samara."
+      }
+    },
+    "k_oskol": {
+      "tier": "k",
+      "parent": "e_mordvinia",
+      "capital": "c_oskol",
+      "english_name": "Oskol-Donets",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_oskol",
+          "c_challykala",
+          "c_kalitva"
+        ],
+        "historical_entity": "Oskol-Donets Saltovo-Mayaki Forest-Steppe Frontier (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Saltovo-Mayaki archaeological horizon (8th-10th c.)",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from 6-county k_voronezh to separate the Saltovo-Mayaki / Severian-Alanic Oskol and Seversky Donets frontier from the Upper Don Borshevo hillfort belt."
+      }
+    }
+  },
+  "reparent": {
+    "d_bersula": "k_bersula",
+    "d_yar-calli": "k_bersula",
+    "d_karabolam": "k_bersula",
+    "d_samar_VB": "k_bersula",
+    "d_yoshkar-ola": "k_martyuba",
+    "d_mari-turek": "k_martyuba",
+    "k_bugurslan": "e_bashkiria",
+    "d_oskol": "k_oskol",
+    "d_challykala": "k_oskol",
+    "d_kalitva": "k_oskol",
+    "d_kargadan": "k_ural",
+    "d_palniki": "k_ural",
+    "d_votkinsk": "k_udmurtia"
+  },
+  "set_capital": {
+    "k_martyuba": "c_yoshkar-ola",
+    "k_udmurtia": "c_glazov"
+  },
+  "update_titles": {
+    "k_volga_bulgaria": {
+      "english_name": "Bolghar-Suvar",
+      "based_on": {
+        "historical_entity": "Bolghar-Suvar Core Volga Bulgar Confederation (867)",
+        "historical_type": "realm",
+        "notes": "Refined to western Bolghar-Suvar core after splitting eastern Barsil-Eskel counties into k_bersula."
+      }
+    },
+    "k_kazan": {
+      "english_name": "Kazanka-Kama",
+      "based_on": {
+        "historical_entity": "Lower Kama & Kazanka Bulgar Frontier (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Refined to Lower Kama & Kazanka Bulgar counties after transferring Mari counties to k_martyuba."
+      }
+    },
+    "k_martyuba": {
+      "english_name": "Mari",
+      "based_on": {
+        "historical_entity": "Mari (Cheremis) Vetluga-Kokshaga Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Corrected mislabeled Kama-Ik ulus to authentic 867 Mari (Cheremis) Vetluga-Kokshaga tribal confederation."
+      }
+    },
+    "k_bugurslan": {
+      "english_name": "Kinel-Aghidel",
+      "based_on": {
+        "historical_entity": "Kinel-Aghidel Southern Bashkir Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1748 Bugurslan fortress name and moved nomadic Bashkir Belaya-Kinel ulus to e_bashkiria."
+      }
+    },
+    "k_voronezh": {
+      "english_name": "Borshevo",
+      "based_on": {
+        "historical_entity": "Borshevo Upper Don Hillfort Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Focused on Upper Don Borshevo hillfort belt after splitting Saltovo-Mayaki Oskol-Donets counties into k_oskol."
+      }
+    },
+    "k_ural": {
+      "english_name": "Upper Kama",
+      "based_on": {
+        "historical_entity": "Upper Kama & Vishera Komi-Permyak Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Consolidated Upper Kama, Vishera, Kolva, and Kosa Komi-Permyak counties (d_ural, d_kerken, d_kargadan, d_palniki)."
+      }
+    },
+    "k_udmurtia": {
+      "based_on": {
+        "historical_entity": "Udmurt (Votyak) Cheptsa-Vyatka Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Realigned to Cheptsa, Vyatka, and Votka Udmurt counties with capital at Cheptsa/Idnakar (c_glazov)."
+      }
+    },
+    "k_vogulia": {
+      "based_on": {
+        "historical_entity": "Trans-Ural Iset-Miass Ugrian & Bashkir Confederation (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Corrected historical_entity from northern Sosva-Lozva to the 867 Trans-Ural Iset-Miass forest-steppe Ugrian/Kushnarenkovo horizon."
+      }
+    },
+    "c_simbirsk": {
+      "english_name": "Lower Sviyaga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Sviyaga River Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1648 Russian fortress name Simbirsk with pre-867 Lower Sviyaga hydronym."
+      }
+    },
+    "c_zoa": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zöya (Sviyaga Mouth)",
+        "historical_type": "hydronym",
+        "notes": "Cleared 1551 Russian fortress exonym cn_sviyazhsk; retained pre-867 Volga Bulgar hydronym Zoa."
+      }
+    },
+    "c_cukataw": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Cükätaw (Juketau) Bulgar River Settlement",
+        "historical_type": "settlement",
+        "notes": "Replaced anachronistic pagan-era church_holding/monastery with Volga Bulgar tribal_holding."
+      }
+    },
+    "c_yar_calli": {
+      "english_name": "Chelna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chelna River Crossing (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1626 town name Yar Calli (Naberezhnye Chelny) with pre-867 Chelna river hydronym."
+      }
+    },
+    "d_yar-calli": {
+      "english_name": "Chelna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chelna Lower Kama Bulgar District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Chelna."
+      }
+    },
+    "c_aqsubay": {
+      "english_name": "Maly Cheremshan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maly Cheremshan River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century village name Aqsubay with pre-867 Maly Cheremshan hydronym."
+      }
+    },
+    "c_elmet": {
+      "english_name": "Sheshma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sheshma River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late settlement name Elmet with pre-867 Sheshma river hydronym."
+      }
+    },
+    "c_pokhnishne": {
+      "english_name": "Maly Kinel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maly Kinel River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1888 railway town Pokhnishne (Pokhvistnevo) with pre-867 Maly Kinel hydronym."
+      }
+    },
+    "c_neftegorsk": {
+      "english_name": "Syezzhaya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Syezzhaya River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-century village Zuevka / 1960 Soviet Neftegorsk with pre-867 Syezzhaya hydronym."
+      }
+    },
+    "c_buzuluk": {
+      "english_name": "Buzuluk River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Buzuluk River Steppe Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1736 fortress name Buzuluk as pre-867 Turkic river hydronym Buzuluk River."
+      }
+    },
+    "c_kazan": {
+      "english_name": "Kazanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kazanka River Bulgar Crossing (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-11th/13th-century fortress name Kazan with pre-867 Kazanka river hydronym."
+      }
+    },
+    "d_kazan": {
+      "english_name": "Kazanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kazanka River Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with 867 Kazanka river capital."
+      }
+    },
+    "c_layish": {
+      "english_name": "Myosha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Myosha River Mouth (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1557 fortress name Layish (Laishevo) with pre-867 Myosha hydronym."
+      }
+    },
+    "c_mamadych": {
+      "english_name": "Lower Vyatka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Vyatka Confluence (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval/early-modern settlement Mamadych with pre-867 Lower Vyatka hydronym."
+      }
+    },
+    "d_mamadych": {
+      "english_name": "Lower Vyatka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Vyatka Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Lower Vyatka."
+      }
+    },
+    "c_arsk": {
+      "english_name": "Upper Kazanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kazanka River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-14th-century town name Arsk with pre-867 Upper Kazanka hydronym."
+      }
+    },
+    "c_kukmara": {
+      "english_name": "Shoshma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shoshma River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century village name Kukmara with pre-867 Shoshma hydronym."
+      }
+    },
+    "c_izhevsk": {
+      "english_name": "Izh River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Izh River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1760 ironworks foundation Izhevsk with pre-867 Izh River hydronym."
+      }
+    },
+    "c_mozhga": {
+      "english_name": "Vala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vala River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1835 glassworks town Mozhga with pre-867 Vala river hydronym."
+      }
+    },
+    "c_tsarevokokchaisk": {
+      "english_name": "Kokshaga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kokshaga River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1584 Russian fortress name Tsarevokokchaisk with pre-867 Mari Kokshaga hydronym."
+      }
+    },
+    "c_mari-turek": {
+      "english_name": "Nolya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nolya River Mari Settlement (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1699 settlement name Mari-Turek with pre-867 Mari Nolya river hydronym."
+      }
+    },
+    "d_mari-turek": {
+      "english_name": "Nolya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nolya Mari Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Nolya."
+      }
+    },
+    "c_volzhsk": {
+      "english_name": "Ilet",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ilet River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1940 Soviet city name Volzhsk with pre-867 Ilet river hydronym."
+      }
+    },
+    "c_semenov": {
+      "english_name": "Kerzhenets",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kerzhenets River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1644 Old Believer town Semenov with pre-867 Kerzhenets river hydronym."
+      }
+    },
+    "c_luch": {
+      "english_name": "Lukh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lukh River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed late-medieval Luch as pre-867 Finno-Ugric Lukh river hydronym."
+      }
+    },
+    "c_almetyvesk": {
+      "english_name": "Zay River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Stepnoy Zay River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century village / 1953 Soviet city Almetyvesk with pre-867 Zay River hydronym."
+      }
+    },
+    "c_bugulma": {
+      "english_name": "Bugulma River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bugulma River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1736 Russian sloboda Bugulma as pre-867 Turkic hydronym Bugulma River."
+      }
+    },
+    "c_belebey": {
+      "english_name": "Usen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usen River Steppe Pasture (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1715 settlement Belebey with pre-867 Usen river hydronym."
+      }
+    },
+    "d_belebey": {
+      "english_name": "Usen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usen Steppe-Forest Pasture Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with renamed 867 capital Usen."
+      }
+    },
+    "c_menzelinsk": {
+      "english_name": "Menzelya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Menzelya River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1584 Russian fortress Menzelinsk with pre-867 Menzelya river hydronym."
+      }
+    },
+    "c_cheboksary": {
+      "english_name": "Shupashkar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shupashkar Volga Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1469 Russian chronicle name Cheboksary with indigenous Bulgar-Chuvash/Mari name Shupashkar."
+      }
+    },
+    "d_cheboksary": {
+      "english_name": "Shupashkar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shupashkar Volga Tribal District (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with indigenous 867 capital Shupashkar."
+      }
+    },
+    "c_alatyr": {
+      "english_name": "Alatyr River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alatyr River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1552 Russian fortress Alatyr as pre-867 Alatyr River hydronym."
+      }
+    },
+    "c_morchansk": {
+      "english_name": "Lower Tsna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tsna River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1623 village Morchansk (Morshansk) with pre-867 Lower Tsna hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_chatzk": {
+      "english_name": "Shacha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shacha River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1553 Russian fortress Chatzk (Shatsk) with pre-867 Shacha river hydronym."
+      }
+    },
+    "c_saran": {
+      "english_name": "Middle Sura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Sura Erzya Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1641 fortress name Saran (Saransk) with pre-867 Middle Sura hydronym."
+      }
+    },
+    "d_saran": {
+      "english_name": "Middle Sura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Sura Erzya Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Middle Sura."
+      }
+    },
+    "c_serdosk": {
+      "english_name": "Serdoba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Serdoba River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1698 Russian sloboda Serdosk (Serdobsk) with pre-867 Serdoba hydronym and cleared stale cultural_names."
+      }
+    },
+    "d_serdosk": {
+      "english_name": "Serdoba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Serdoba Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Serdoba and cleared stale cultural_names."
+      }
+    },
+    "c_kirsanov": {
+      "english_name": "Upper Vorona",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Vorona River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1702 Russian eponymous town Kirsanov with pre-867 Upper Vorona hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_kozlov": {
+      "english_name": "Lesnoy Voronezh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lesnoy Voronezh River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1635 fortress Kozlov with pre-867 Lesnoy Voronezh hydronym and cleared stale cultural_names."
+      }
+    },
+    "d_kozlov": {
+      "english_name": "Lesnoy Voronezh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lesnoy Voronezh Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Lesnoy Voronezh and cleared stale cultural_names."
+      }
+    },
+    "c_morsha": {
+      "english_name": "Vysha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vysha River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1623 village name Morsha with pre-867 Vysha river hydronym."
+      }
+    },
+    "c_usman": {
+      "english_name": "Usman River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usman River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1645 fortress Usman as pre-867 Usman River hydronym."
+      }
+    },
+    "c_ryazhsk": {
+      "english_name": "Ryasa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ryasa River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1502 Russian fortress Ryazhsk with pre-867 Ryasa river hydronym."
+      }
+    },
+    "c_lipetsk": {
+      "english_name": "Matyra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Matyra River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-13th-century/1703 town Lipetsk with pre-867 Matyra river hydronym."
+      }
+    },
+    "c_pavlovsk": {
+      "english_name": "Osered",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Osered River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1709 Petrine fortress Pavlovsk with pre-867 Osered river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_babrov": {
+      "english_name": "Bityug",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bityug River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1698 Russian village Babrov (Bobrov) with pre-867 Bityug river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_oskol": {
+      "english_name": "Oskol River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oskol River Saltovo-Mayaki Belt (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1593 fortress Oskol as pre-867 Oskol River hydronym."
+      }
+    },
+    "d_oskol": {
+      "english_name": "Oskol River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oskol River Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Oskol River."
+      }
+    },
+    "c_kolpny": {
+      "english_name": "Sosna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bystraya Sosna River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century village Kolpny with pre-867 Sosna river hydronym."
+      }
+    },
+    "c_chally-kala": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chally-Kala Saltovo-Mayaki Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared 1596 Russian fortress exonym cn_belgorod."
+      }
+    },
+    "d_challykala": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chally-Kala Donets Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Cleared 1596 Russian fortress exonym cn_belgorod."
+      }
+    },
+    "c_korocha": {
+      "english_name": "Korocha River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Korocha River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1637 fortress Korocha as pre-867 Korocha River hydronym."
+      }
+    },
+    "c_rossosh": {
+      "english_name": "Chornaya Kalitva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chornaya Kalitva River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century sloboda Rossosh with pre-867 Chornaya Kalitva hydronym."
+      }
+    },
+    "c_saratov": {
+      "english_name": "Chardym",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chardym Burtas-Mordvin Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 13th-century Golden Horde city Uvek and post-867 cn_saratau with 7th-9th c. Chardym Volga hillfort."
+      }
+    },
+    "d_saratov": {
+      "english_name": "Chardym",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chardym Volga-Burtas District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with 867 Chardym hillfort capital and cleared post-867 cn_saratau."
+      }
+    },
+    "c_hanbalik": {
+      "english_name": "Tereshka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tereshka River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Mongol/Golden Horde toponym Hanbalik with pre-867 Tereshka river hydronym."
+      }
+    },
+    "c_penza": {
+      "english_name": "Burtas",
+      "based_on": {
+        "historical_entity": "Burtas Upper Sura Heartland (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1663 Russian fortress Penza with 9th-century Burtas tribal heartland (retaining cn_burtas)."
+      }
+    },
+    "d_penza": {
+      "english_name": "Burtas",
+      "based_on": {
+        "historical_entity": "Burtas Upper Sura District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with 867 Burtas capital (retaining cn_burtas)."
+      }
+    },
+    "c_saransk": {
+      "english_name": "Upper Sura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Sura River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1641 fortress Saransk with pre-867 Upper Sura hydronym."
+      }
+    },
+    "c_chechkeiev": {
+      "english_name": "Issa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Issa River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1638 fortress Chechkeiev (Shishkeyev) with pre-867 Issa river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_peschanka": {
+      "english_name": "Balanda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balanda River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Russian village Peschanka with pre-867 Balanda river hydronym."
+      }
+    },
+    "c_kalach": {
+      "english_name": "Tolucheyevka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tolucheyevka River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1716 Cossack sloboda Kalach with pre-867 Tolucheyevka river hydronym."
+      }
+    },
+    "c_balachev": {
+      "english_name": "Middle Khopyor",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Khopyor River Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Russian eponymous village Balachev (Balashov) with pre-867 Middle Khopyor hydronym."
+      }
+    },
+    "d_balachev": {
+      "english_name": "Middle Khopyor",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Khopyor Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Middle Khopyor."
+      }
+    },
+    "c_viazovka": {
+      "english_name": "Kardail",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kardail River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Russian village Viazovka with pre-867 Kardail river hydronym."
+      }
+    },
+    "c_tambov": {
+      "english_name": "Middle Tsna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tsna Moksha-Burtas Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1636 Russian fortress Tambov with pre-867 Middle Tsna hydronym."
+      }
+    },
+    "d_tambov": {
+      "english_name": "Middle Tsna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Tsna Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Middle Tsna."
+      }
+    },
+    "c_durovka": {
+      "english_name": "Savala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Savala River Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-18th-century Russian village Durovka with pre-867 Savala river hydronym."
+      }
+    },
+    "d_durovka": {
+      "english_name": "Savala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Savala Tribal District (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with renamed 867 capital Savala."
+      }
+    },
+    "c_kolychev": {
+      "english_name": "Karay",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karay River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian surname village Kolychev with pre-867 Karay river hydronym."
+      }
+    },
+    "c_repnoye": {
+      "english_name": "Lower Vorona",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Vorona River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Russian village Repnoye with pre-867 Lower Vorona hydronym."
+      }
+    },
+    "c_kungur": {
+      "english_name": "Iren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iren River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1648 Russian fortress Kungur with pre-867 Iren river hydronym."
+      }
+    },
+    "c_krasnooufimsk": {
+      "english_name": "Middle Ufa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Ufa River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1736 fortress Krasnooufimsk with pre-867 Middle Ufa hydronym and cleared stale cn_krasnan."
+      }
+    },
+    "c_okhansk": {
+      "english_name": "Ocher",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ocher River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1597 Russian fishing village Okhansk with pre-867 Ocher river hydronym and cleared stale cn_okhan."
+      }
+    },
+    "c_saraninskor": {
+      "english_name": "Tulva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tulva River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1758 Saraninsky ironworks with pre-867 Tulva river hydronym."
+      }
+    },
+    "c_bisserskaya": {
+      "english_name": "Koyva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koyva River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1786 ironworks Bisserskaya with pre-867 Koyva river hydronym and cleared stale cn_bisserk."
+      }
+    },
+    "c_klenovskaya": {
+      "english_name": "Upper Chusovaya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Chusovaya River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern fort Klenovskaya with pre-867 Upper Chusovaya hydronym and cleared stale cn_kleno."
+      }
+    },
+    "c_kirgichanskaya": {
+      "english_name": "Utka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Utka River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1735 Russian fortress Kirgichanskaya with pre-867 Utka river hydronym and cleared stale cn_gichans."
+      }
+    },
+    "c_solikamsk": {
+      "english_name": "Usolka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usolka River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1430 saltworks town Solikamsk with pre-867 Usolka river hydronym and cleared stale cn_solika."
+      }
+    },
+    "c_kolyn": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kolyn Udmurt-Vyatka Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Cleared 1934 Soviet eponym cn_kirov; retained indigenous Udmurt settlement name Kolyn."
+      }
+    },
+    "d_kolyn": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kolyn Finno-Permian Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Cleared 1934 Soviet eponym cn_kirov."
+      }
+    },
+    "c_votkinsk": {
+      "english_name": "Votka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Votka River Udmurt Settlement (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1759 ironworks Votkinsk with pre-867 Votka river hydronym and cleared stale cn_votkhar."
+      }
+    },
+    "d_votkinsk": {
+      "english_name": "Votka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Votka Finno-Permian Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Votka and cleared stale cn_votkhar."
+      }
+    },
+    "c_krasnokamsk": {
+      "english_name": "Lasva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lasva River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1929 Soviet mill town Krasnokamsk with pre-867 Lasva river hydronym and cleared stale cn_krasnok."
+      }
+    },
+    "c_birsk": {
+      "english_name": "Börö",
+      "based_on": {
+        "historical_entity": "Börö (Bir River) Bashkir Crossing (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1663 Russian fortress Birsk with indigenous Bashkir hydronym Börö (retaining cn_bo_ro_)."
+      }
+    },
+    "d_birsk": {
+      "english_name": "Börö",
+      "based_on": {
+        "historical_entity": "Börö Steppe-Forest Pasture Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with indigenous 867 capital Börö (retaining cn_bo_ro_)."
+      }
+    },
+    "c_yeldiatzkaya": {
+      "english_name": "Lower Yuryuzan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Yuryuzan River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1736 Russian fortress Yeldiatzkaya with pre-867 Lower Yuryuzan hydronym and cleared stale cn_yeldia."
+      }
+    },
+    "c_prigoro_tabynsk": {
+      "english_name": "Tabyn",
+      "based_on": {
+        "historical_entity": "Tabyn Bashkir Clan Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1736 Russian fortress Prigoro Tabynsk with indigenous Bashkir Tabyn clan name (retaining cn_tabyn)."
+      }
+    },
+    "d_prigoro_tabynsk": {
+      "english_name": "Tabyn",
+      "based_on": {
+        "historical_entity": "Tabyn Bashkir Clan Ulus (867)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Aligned county name with indigenous Bashkir Tabyn clan name (retaining cn_tabyn)."
+      }
+    },
+    "c_sakmarskoi_gorodok": {
+      "english_name": "Salmysh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Salmysh River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1725 Cossack settlement Sakmarskoi Gorodok with pre-867 Salmysh river hydronym."
+      }
+    },
+    "c_sterlitamak": {
+      "english_name": "Sterlya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sterlya River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1766 Russian salt port Sterlitamak with pre-867 Sterlya river hydronym."
+      }
+    },
+    "c_kumertau": {
+      "english_name": "Nugush",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nugush River Bashkir Pasture (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1947 Soviet coal-mining city Kumertau with pre-867 Nugush river hydronym."
+      }
+    },
+    "d_kumertau": {
+      "english_name": "Nugush",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nugush Steppe-Forest Pasture Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Aligned county name with renamed 867 capital Nugush."
+      }
+    },
+    "c_prechistenskaya": {
+      "english_name": "Bolshoy Ik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bolshoy Ik River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Orenburg Line fortress Prechistenskaya with pre-867 Bolshoy Ik hydronym."
+      }
+    },
+    "c_kaginskoi": {
+      "english_name": "Kaga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaga River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1769 ironworks Kaginskoi with pre-867 Kaga river hydronym."
+      }
+    },
+    "c_verkouralsk": {
+      "english_name": "Upper Yaik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Yaik (Ural) River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1734 fortress Verkouralsk with pre-867 Upper Yaik hydronym and cleared stale cn_malaurala."
+      }
+    },
+    "c_yuldybayevo": {
+      "english_name": "Zilair",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zilair River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century village Yuldybayevo with pre-867 Zilair river hydronym and cleared stale cn_yuldyba."
+      }
+    },
+    "c_achichskaya": {
+      "english_name": "Bisert",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bisert River Steppe-Forest Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1735 Russian fortress Achichskaya with pre-867 Bisert river hydronym and cleared stale cn_achich."
+      }
+    },
+    "c_parizh": {
+      "english_name": "Middle Ay",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Ay River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1842 Cossack village Parizh (named after Paris) with pre-867 Middle Ay hydronym."
+      }
+    },
+    "c_zlatoust": {
+      "english_name": "Taganay",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taganay Mountain Range (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1754 St. John Chrysostom ironworks Zlatoust with indigenous Bashkir toponym Taganay and cleared stale cn_zlat."
+      }
+    },
+    "c_yumanova": {
+      "english_name": "Yuryuzan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Yuryuzan River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century village Yumanova with pre-867 Yuryuzan river hydronym and cleared stale cn_yuman."
+      }
+    },
+    "c_ust-katav": {
+      "english_name": "Katav",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Katav River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1758 ironworks Ust-Katav with pre-867 Bashkir Katav river hydronym."
+      }
+    },
+    "c_yekaterinburg": {
+      "english_name": "Upper Iset",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Iset Trans-Ural Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1723 Petrine city Yekaterinburg with pre-867 Upper Iset hydronym and cleared stale cn_ozera."
+      }
+    },
+    "d_yekaterinburg": {
+      "english_name": "Upper Iset",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Iset Trans-Ural Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Upper Iset and cleared stale cn_ozera."
+      }
+    },
+    "c_alapaevsk": {
+      "english_name": "Neyva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Neyva River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1639 settlement Alapaevsk with pre-867 Neyva river hydronym and cleared stale cn_alapa."
+      }
+    },
+    "c_irbit": {
+      "english_name": "Irbit River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Irbit River (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed 1631 Russian sloboda Irbit as pre-867 Turkic-Ugric hydronym Irbit River."
+      }
+    },
+    "c_kamychlov": {
+      "english_name": "Pyshma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pyshma River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1668 Russian fortress Kamychlov with pre-867 Pyshma river hydronym and cleared stale cn_kamyk."
+      }
+    },
+    "c_chadrinsk": {
+      "english_name": "Middle Iset",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Iset Trans-Ural Pasture (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1662 Russian fortress Chadrinsk (Shadrinsk) with pre-867 Middle Iset hydronym and cleared stale cn_chadra."
+      }
+    },
+    "d_chadrinsk": {
+      "english_name": "Middle Iset",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Iset Trans-Ural Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Middle Iset and cleared stale cn_chadra."
+      }
+    },
+    "c_baklanska": {
+      "english_name": "Techa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Techa River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-18th-century Russian sloboda Baklanska with pre-867 Techa river hydronym and cleared stale cn_baklana."
+      }
+    },
+    "c_chelabinsk": {
+      "english_name": "Miass",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Miass River Trans-Ural Pasture (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1736 Russian fortress Chelabinsk with pre-867 Miass river hydronym and cleared stale cn_chelab."
+      }
+    },
+    "d_chelabinsk": {
+      "english_name": "Miass",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Miass Trans-Ural Kihelkond (867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with renamed 867 capital Miass and cleared stale cn_chelab."
+      }
+    },
+    "c_troizk": {
+      "english_name": "Uy River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Uy River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1743 Holy Trinity fortress Troizk with pre-867 Uy River hydronym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_challykala",
+      "target_file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+      "target_parent": "k_donets",
+      "rationale": "In 867 CE, the Upper Seversky Donets hillforts (Chally-Kala / Khotmyzhsk) formed the northern edge of the Saltovo-Mayaki Alanic-Bulgar forest-steppe frontier adjacent to Verkhnii Saltiv in h_caspian-pontic_steppe.json."
+    }
+  ]
+}

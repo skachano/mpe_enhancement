@@ -1,0 +1,497 @@
+{
+  "target_file": "western_europe/h_britannia.json",
+  "summary": "Bottom-up 867 CE structural, contiguity, capital, holding, cultural-name, and toponym audit for h_britannia: fixed all non-isolated d_ and k_ contiguity breaks (Furness/Cartmel/Grizedale -> d_rheged_south; Thorney -> d_kesteven; Brailes & Southam -> d_oxfordshire; Leightonstone -> d_northamptonshire; Rothesay/Bute -> d_cowal; Iona -> d_muile), merged 1-barony fragment d_gwrtheyrnion into d_maelinydd, settled d_buchan (Ellon) and d_inner_hebrides (Tiree / Mag Luinge) capitals, resolved duplicate d_ and sibling c_ names (Portsmouth, East Surrey, Déisi Muman, Uí Fidgenti, Mull, Monkchester/Newburn swap), fixed 4 copy-paste cultural_names bugs (Allerton, Cartmel, Keighley, Louth), removed anachronistic post-867 church/city holdings (Strata Florida, Guisborough, Scarborough, Whitehaven), and replaced post-867 toponyms across England, Wales, Scotland, and Ireland.",
+  "create_titles": {},
+  "reparent": {
+    "c_furness": "d_rheged_south",
+    "c_cartmel": "d_rheged_south",
+    "c_grizedale": "d_rheged_south",
+    "c_thorney": "d_kesteven",
+    "c_brailes": "d_oxfordshire",
+    "c_southam": "d_oxfordshire",
+    "c_leightonstone": "d_northamptonshire",
+    "c_rothesay": "d_cowal",
+    "c_iona": "d_muile",
+    "c_gwrtheyrnion": "d_maelinydd"
+  },
+  "set_capital": {
+    "d_buchan": "c_ellon",
+    "d_inner_hebrides": "c_tirre"
+  },
+  "update_titles": {
+    "c_ellon": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ellon (Mormaerdom of Buchan seat)",
+        "historical_type": "tribal_territory",
+        "notes": "Ancient inauguration and judicial seat of the Mormaers of Buchan (Earl's Hill); settled tribal_holding capital for d_buchan in 867."
+      }
+    },
+    "c_tirre": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Mag Luinge (Tiree)",
+        "historical_type": "monastery",
+        "notes": "Columban monastery of Campus Lunge (Mag Luinge) on Tiree founded c. 565 CE; serves as settled capital of d_inner_hebrides after moving c_iona to d_muile."
+      }
+    },
+    "c_strata_florida": {
+      "english_name": "Ystrad Fflur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ystrad Fflur (Valley of the Flur)",
+        "historical_type": "hydronym",
+        "notes": "Strata Florida Cistercian abbey was founded in 1164; reverted to pre-867 Welsh valley hydronym Ystrad Fflur and unsettled_holding."
+      }
+    },
+    "c_guisborough": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Guisborough (Ghigesburg)",
+        "historical_type": "unsettled_slot",
+        "notes": "Gisborough Priory was founded in 1119 by Robert de Brus; removed anachronistic 867 church_holding."
+      }
+    },
+    "c_scarborough": {
+      "english_name": "Hackness",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hackness (Hacanos)",
+        "historical_type": "settlement",
+        "notes": "Scarborough (Skardaborg) was founded c. 966 by Thorgils Skarthi; replaced with pre-867 Hackness (monastic site founded 680 by St Hilda) and removed anachronistic city_holding."
+      }
+    },
+    "c_whitehaven": {
+      "english_name": "Moresby",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Moresby (Roman Gabrosentum)",
+        "historical_type": "settlement",
+        "notes": "Whitehaven was an early-modern coal port (first attested 1135, urban 17th c.); replaced with adjacent Roman/early-medieval Moresby and removed anachronistic city_holding."
+      }
+    },
+    "c_monkchester": {
+      "english_name": "Monkchester",
+      "based_on": {
+        "historical_entity": "Monkchester (Munucceaster)",
+        "historical_type": "monastery",
+        "notes": "Fixed accidental name swap between c_monkchester (was 'Newburn', cultural_names cn_munucceaster) and c_newburn."
+      }
+    },
+    "c_newburn": {
+      "english_name": "Newburn",
+      "based_on": {
+        "historical_entity": "Newburn (Niweburh)",
+        "historical_type": "settlement",
+        "notes": "Fixed accidental name swap between c_newburn (was 'Monkchester', cultural_names cn_niweburh) and c_monkchester."
+      }
+    },
+    "c_portsmouth": {
+      "english_name": "Portsmouth",
+      "based_on": {
+        "historical_entity": "Portsmouth (Portesmutha)",
+        "historical_type": "settlement",
+        "notes": "Fixed duplicate sibling english_name 'Portchester' in d_meon; attested as Portesmutha in the Anglo-Saxon Chronicle (s.a. 501)."
+      }
+    },
+    "c_mull": {
+      "english_name": "Mull",
+      "based_on": {
+        "historical_entity": "Isle of Mull (Muile)",
+        "historical_type": "topographic",
+        "notes": "Fixed erroneous english_name 'Iona' on c_mull (which collided with c_iona); Mull is attested in Ptolemy (Maleos) and Adomnan (Malea)."
+      }
+    },
+    "c_dorcester": {
+      "english_name": "Dorchester",
+      "based_on": {
+        "historical_entity": "Dorchester-on-Thames (Dorciccaestre)",
+        "historical_type": "monastery",
+        "notes": "Fixed spelling typo 'Dorcester' -> 'Dorchester' (early Anglo-Saxon West Saxon/Mercian episcopal see founded 634)."
+      }
+    },
+    "c_allerton": {
+      "cultural_names": {
+        "name_list_anglo_saxon": "cn_alvertun",
+        "name_list_old_saxon": "cn_alvertun",
+        "name_list_norwegian": "cn_alvertun",
+        "name_list_swedish": "cn_alvertun",
+        "name_list_danish": "cn_alvertun",
+        "name_list_norse": "cn_alvertun",
+        "name_list_welsh": "cn_alvertun",
+        "name_list_gaelic": "cn_alvertun",
+        "name_list_irish": "cn_alvertun",
+        "name_list_cornish": "cn_alvertun",
+        "name_list_breton": "cn_alvertun",
+        "name_list_pictish": "cn_alvertun",
+        "name_list_cumbrian": "cn_alvertun"
+      }
+    },
+    "c_cartmel": {
+      "cultural_names": {
+        "name_list_norwegian": "cn_kartrmelr",
+        "name_list_danish": "cn_kartrmelr",
+        "name_list_swedish": "cn_kartrmelr",
+        "name_list_norse": "cn_kartrmelr"
+      }
+    },
+    "c_keighley": {
+      "cultural_names": {
+        "name_list_norse": "cn_cyhhaleah",
+        "name_list_norwegian": "cn_cyhhaleah",
+        "name_list_danish": "cn_cyhhaleah",
+        "name_list_swedish": "cn_cyhhaleah",
+        "name_list_anglo_saxon": "cn_cyhhaleah",
+        "name_list_old_saxon": "cn_cyhhaleah"
+      }
+    },
+    "c_louth": {
+      "cultural_names": {
+        "name_list_norse": "cn_lud",
+        "name_list_norwegian": "cn_lud",
+        "name_list_danish": "cn_lud",
+        "name_list_swedish": "cn_lud",
+        "name_list_anglo_saxon": "cn_lud",
+        "name_list_old_saxon": "cn_lud"
+      }
+    },
+    "c_bishops_castle": {
+      "cultural_names": {}
+    },
+    "c_newtown": {
+      "cultural_names": {}
+    },
+    "c_wrexham": {
+      "cultural_names": {}
+    },
+    "c_durham": {
+      "english_name": "Dunholm",
+      "cultural_names": {
+        "name_list_anglo_saxon": "cn_dunholm",
+        "name_list_old_saxon": "cn_dunholm",
+        "name_list_norse": "cn_dunholmr",
+        "name_list_norwegian": "cn_dunholmr",
+        "name_list_swedish": "cn_dunholmr",
+        "name_list_danish": "cn_dunholmr",
+        "name_list_welsh": "cn_gaer_weir",
+        "name_list_cornish": "cn_gaer_weir",
+        "name_list_breton": "cn_gaer_weir",
+        "name_list_cumbrian": "cn_gaer_weir",
+        "name_list_pictish": "cn_gaer_weir",
+        "name_list_irish": "cn_gaer_weir",
+        "name_list_gaelic": "cn_gaer_weir"
+      },
+      "based_on": {
+        "historical_entity": "Dunholm (Wear River Bend)",
+        "historical_type": "topographic",
+        "notes": "Durham city and cathedral were founded in 995 CE; reverted to pre-995 landform name Dunholm and cleared post-1066 Norman cultural names."
+      }
+    },
+    "c_castleacre": {
+      "english_name": "Lexham",
+      "based_on": {
+        "historical_entity": "Lexham / Acre (Laeceham)",
+        "historical_type": "settlement",
+        "notes": "Castle Acre castle was built post-1066 by William de Warenne; aligned english_name with existing pre-867 cultural_names (cn_laeceham)."
+      }
+    },
+    "c_castleton": {
+      "english_name": "Hope",
+      "based_on": {
+        "historical_entity": "Hope (Hop, Derbyshire)",
+        "historical_type": "settlement",
+        "notes": "Castleton (Peveril Castle) is a post-1066 Norman foundation; aligned english_name with pre-867 Hope (cn_hop, royal estate attested 926)."
+      }
+    },
+    "c_newbury": {
+      "english_name": "Speen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Speen (Roman Spinae / OE Spene)",
+        "historical_type": "settlement",
+        "notes": "Newbury was founded c. 1070s as a Norman new borough; replaced with adjacent pre-867 Speen (avoiding collision with sibling c_thatcham)."
+      }
+    },
+    "c_newport": {
+      "english_name": "Lathbury",
+      "based_on": {
+        "historical_entity": "Lathbury (Laettburh)",
+        "historical_type": "settlement",
+        "notes": "Newport Pagnell is a post-1066 Norman borough; aligned english_name with existing pre-867 cultural_names (cn_laettburh)."
+      }
+    },
+    "c_newark2": {
+      "english_name": "Southwell",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southwell (Suthwella)",
+        "historical_type": "settlement",
+        "notes": "Newark-on-Trent ('new work', first attested 1055) is post-867; replaced with neighboring early Mercian minster site Southwell."
+      }
+    },
+    "c_norman_cross": {
+      "english_name": "Yaxley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yaxley (Geakeslea)",
+        "historical_type": "settlement",
+        "notes": "Norman Cross ('Northman's cross') is a post-Danelaw toponym; replaced with pre-867 fenland settlement Yaxley in the same hundred."
+      }
+    },
+    "c_richmond": {
+      "english_name": "Hindrelag",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hindrelag (Pre-1071 Swaledale manor)",
+        "historical_type": "settlement",
+        "notes": "Richmond (Richemont) was founded in 1071 by Alan Rufus; replaced with Hindrelag, the pre-Conquest Domesday settlement on the same site."
+      }
+    },
+    "c_montacute": {
+      "english_name": "Leodgaresburh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Leodgaresburh (Pre-1066 Montacute)",
+        "historical_type": "settlement",
+        "notes": "Montacute (Mons Acutus) was named after the post-1066 Norman castle of Robert of Mortain; replaced with its pre-Conquest Anglo-Saxon name Leodgaresburh."
+      }
+    },
+    "c_egremont": {
+      "english_name": "Ehen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "River Ehen Valley",
+        "historical_type": "hydronym",
+        "notes": "Egremont (Acremont) is a Norman castle foundation c. 1120 by William le Meschin; replaced with local river hydronym Ehen."
+      }
+    },
+    "c_christchurch": {
+      "english_name": "Twynham",
+      "based_on": {
+        "historical_entity": "Twynham (Tweoxneam)",
+        "historical_type": "monastery",
+        "notes": "Renamed Christchurch in the 12th century; aligned english_name with its authentic pre-867 Anglo-Saxon name Twynham (cn_tweoxneam)."
+      }
+    },
+    "c_peterborough": {
+      "english_name": "Medeshamstede",
+      "based_on": {
+        "historical_entity": "Medeshamstede Abbey",
+        "historical_type": "monastery",
+        "notes": "Known as Medeshamstede from its c. 655 foundation until renamed Burh/Peterborough c. 1000; aligned with existing cn_medeshamstede."
+      }
+    },
+    "c_flint": {
+      "english_name": "Cwnsyllt",
+      "based_on": {
+        "historical_entity": "Cwnsyllt (Coleshill, Tegeingl)",
+        "historical_type": "settlement",
+        "notes": "Flint Castle was founded in 1277 by Edward I; aligned english_name with pre-1277 commote/settlement Cwnsyllt (cn_cwnsyllt)."
+      }
+    },
+    "c_saint_asaph": {
+      "english_name": "Llanelwy",
+      "based_on": {
+        "historical_entity": "Llanelwy",
+        "historical_type": "monastery",
+        "notes": "Saint Asaph is the 1143 Anglo-Norman diocese name; aligned english_name with authentic 867 Welsh monastic name Llanelwy (cn_llanelwy)."
+      }
+    },
+    "c_casnewydd": {
+      "english_name": "Maesaleg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maesaleg (Bassaleg)",
+        "historical_type": "settlement",
+        "notes": "Casnewydd (Castell Newydd / Newport) dates to the c. 1093 Norman castle; replaced with early Welsh monastic/territorial center Maesaleg (Bassaleg)."
+      }
+    },
+    "c_peterhead": {
+      "english_name": "Inverugie",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Inverugie (River Ugie mouth)",
+        "historical_type": "hydronym",
+        "notes": "Peterhead was founded in 1593 by George Keith, 5th Earl Marischal; replaced with pre-867 river-mouth hydronym Inverugie."
+      }
+    },
+    "c_queensferry": {
+      "english_name": "Dalmeny",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dalmeny (Dunmanin)",
+        "historical_type": "settlement",
+        "notes": "Queensferry is named after Queen Margaret of Scotland (c. 1070-1093); replaced with pre-867 neighboring Dalmeny."
+      }
+    },
+    "c_coupar_angus": {
+      "english_name": "Meigle",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Meigle (Pictish ecclesiastical center)",
+        "historical_type": "settlement",
+        "notes": "Coupar Angus Abbey was founded in 1164; replaced with adjacent 8th-9th c. Pictish center Meigle."
+      }
+    },
+    "c_st_andrews": {
+      "english_name": "Kilrymont",
+      "based_on": {
+        "historical_entity": "Cennrigmonaid / Kilrymont",
+        "historical_type": "monastery",
+        "notes": "Attested as Cennrigmonaid (Kilrymont) from 747 CE before St. Andrews became standard; aligned with existing cn_kilrymont / cn_cennrigmonaid."
+      }
+    },
+    "c_mortlach": {
+      "english_name": "Strathdon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Strathdon (Upper River Don)",
+        "historical_type": "hydronym",
+        "notes": "Previously named 'Kildrummy' (13th-c. castle); replaced with regional river valley hydronym Strathdon (c_mortlach2 in d_moray already holds 'Mortlach')."
+      }
+    },
+    "c_abbeyleix": {
+      "english_name": "Nore",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper River Nore (An Fheoir)",
+        "historical_type": "hydronym",
+        "notes": "Abbeyleix Cistercian abbey was founded in 1183; replaced with local River Nore hydronym."
+      }
+    },
+    "c_castlebar": {
+      "english_name": "Balla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balla (7th-c. monastic/tribal center)",
+        "historical_type": "settlement",
+        "notes": "Castlebar (Caislean an Bharraigh) dates to the 1235 Norman de Barra castle; replaced with pre-867 Balla in Gailenga."
+      }
+    },
+    "c_castlecomer": {
+      "english_name": "Comer",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comar (Dinin-Cloghogue confluence)",
+        "historical_type": "hydronym",
+        "notes": "Stripped post-1169 Norman 'Castle-' prefix to restore pre-867 Irish confluence toponym Comar (Comer)."
+      }
+    },
+    "c_castlederg": {
+      "english_name": "Derg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "River Derg (An Dearg)",
+        "historical_type": "hydronym",
+        "notes": "Castlederg derives from a 17th-century plantation castle; replaced with River Derg hydronym (c_ardstraw already exists in d_ardstraw)."
+      }
+    },
+    "c_castlelyons": {
+      "english_name": "Magh Liatháin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Magh Liatháin (Plain of Uí Liatháin)",
+        "historical_type": "tribal_territory",
+        "notes": "Castlelyons (Caislean Ui Liathain) dates to the c. 1204 de Barry castle; replaced with pre-867 tribal plain Magh Liatháin."
+      }
+    },
+    "c_castlenoe": {
+      "english_name": "Deel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "River Deel (An Daoil)",
+        "historical_type": "hydronym",
+        "notes": "Castlenoe (Caislean Nua / Newcastle West) dates to a late-12th-c. Norman castle; replaced with local River Deel hydronym."
+      }
+    },
+    "c_castlerahan": {
+      "english_name": "Rahan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rathán (Rahan)",
+        "historical_type": "settlement",
+        "notes": "Stripped post-1169 Norman 'Castle-' prefix to restore pre-867 Gaelic ringfort toponym Rahan (Rathán)."
+      }
+    },
+    "c_castlerea": {
+      "english_name": "Suck",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper River Suck (An tSuca)",
+        "historical_type": "hydronym",
+        "notes": "Castlerea (An Caislean Riabhach) derives from a 14th-century castle; replaced with local River Suck hydronym."
+      }
+    },
+    "c_castlereagh": {
+      "english_name": "Knockbreda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Knockbreda (Cnoc Breda)",
+        "historical_type": "topographic",
+        "notes": "Castlereagh derives from a 14th-century O'Neill castle; replaced with pre-867 ridge/parish toponym Knockbreda."
+      }
+    },
+    "d_durham": {
+      "english_name": "Weardale",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Weardale & Lanchester (Pre-995 Tyne-Tees shire)",
+        "historical_type": "shire",
+        "notes": "Durham was not founded until 995 CE; renamed d_durham to Weardale to reflect its 867 territorial identity around Lanchester and the Wear."
+      }
+    },
+    "d_wokingham_berks": {
+      "english_name": "Berkshire",
+      "based_on": {
+        "historical_entity": "Berkshire (Bearrucscir)",
+        "historical_type": "shire",
+        "notes": "Removed post-867 market town 'Wokingham' from county display name; Bearrucscir is attested in Asser's Life of King Alfred."
+      }
+    },
+    "d_northsomerset": {
+      "english_name": "North Somerset"
+    },
+    "d_tomsaete": {
+      "english_name": "Tomsæte"
+    },
+    "d_surrey_east": {
+      "english_name": "East Surrey",
+      "based_on": {
+        "historical_entity": "East Surrey (Eastern Suthrege)",
+        "historical_type": "shire",
+        "notes": "Disambiguated duplicate english_name 'Surrey' shared with d_surrey."
+      }
+    },
+    "d_lynn": {
+      "english_name": "Llŷn",
+      "based_on": {
+        "historical_entity": "Cantref Llŷn",
+        "historical_type": "cantref",
+        "notes": "Fixed spelling of Welsh cantref Llŷn (was 'Lynn')."
+      }
+    },
+    "d_waterford2": {
+      "english_name": "Déisi Muman",
+      "based_on": {
+        "historical_entity": "Déisi Muman",
+        "historical_type": "tuath",
+        "notes": "Disambiguated duplicate english_name 'Waterford' shared with d_waterford; Déisi Muman was the authentic 867 kingdom/tuath centered on Dungarvan."
+      }
+    },
+    "d_fidgenti": {
+      "english_name": "Uí Fidgenti",
+      "based_on": {
+        "historical_entity": "Uí Fidgenti (Bruree)",
+        "historical_type": "tuath",
+        "notes": "Disambiguated duplicate english_name 'Limerick' shared with d_limerick; Uí Fidgenti (seat at Bruree) was the authentic 867 polity."
+      }
+    }
+  },
+  "retire_titles": [
+    "d_gwrtheyrnion"
+  ],
+  "cross_file_requests": []
+}

@@ -1,0 +1,362 @@
+{
+  "target_kingdom": "k_carinthia",
+  "description": "867 Carantania / Carinthia v1 (East Francia / Bavarian march tier): d_carinthia, d_steyermark, d_krain. d_istria is locked separate (Middle Francia / Adriatic march tier).",
+  "locked_separate_duchies": [
+    "d_istria"
+  ],
+  "duchies": {
+    "d_carinthia": {
+      "capital": "c_karnten",
+      "color": [
+        150,
+        185,
+        225
+      ],
+      "counties": {
+        "c_karnten": {
+          "color": [
+            100,
+            105,
+            120
+          ],
+          "baronies": [
+            "b_klagenfurt",
+            "b_sankt_veit",
+            "b_labot",
+            "b_wolfsberg",
+            "b_gomarn",
+            "b_grabstanj",
+            "b_vovbre_carinthia",
+            "b_bleiburg",
+            "b_kamen_carinthia"
+          ]
+        },
+        "c_lienz": {
+          "color": [
+            55,
+            55,
+            70
+          ],
+          "baronies": [
+            "b_lienz",
+            "b_matrei",
+            "b_kirchheim",
+            "b_anras",
+            "b_virgen"
+          ]
+        },
+        "c_kammersberg": {
+          "color": [
+            90,
+            95,
+            100
+          ],
+          "baronies": [
+            "b_kammersberg",
+            "b_murau",
+            "b_frauenburg"
+          ]
+        },
+        "c_lungau": {
+          "color": [
+            90,
+            95,
+            100
+          ],
+          "baronies": [
+            "b_lungau",
+            "b_ramingstein",
+            "b_tamsweg"
+          ]
+        },
+        "c_knittelfeld": {
+          "color": [
+            105,
+            100,
+            115
+          ],
+          "baronies": [
+            "b_knittelfeld",
+            "b_judenburg",
+            "b_eppenstein",
+            "b_seckau",
+            "b_pols"
+          ]
+        },
+        "c_admont": {
+          "color": [
+            105,
+            100,
+            115
+          ],
+          "baronies": [
+            "b_gallenstein",
+            "b_admont",
+            "b_liezen",
+            "b_windischgarsten",
+            "b_crmljen"
+          ]
+        },
+        "c_villach": {
+          "color": [
+            95,
+            115,
+            120
+          ],
+          "baronies": [
+            "b_villach",
+            "b_feldkirchen",
+            "b_paternion",
+            "b_arnoldstein"
+          ]
+        },
+        "c_gurk": {
+          "color": [
+            85,
+            125,
+            125
+          ],
+          "baronies": [
+            "b_gurk",
+            "b_freisach",
+            "b_stari_dvor_carinthia",
+            "b_grebinj_carinthia"
+          ]
+        },
+        "c_lurngau": {
+          "color": [
+            85,
+            125,
+            125
+          ],
+          "baronies": [
+            "b_lurngau",
+            "b_greifenburg",
+            "b_stall",
+            "b_obervallach",
+            "b_spittal",
+            "b_lengberg",
+            "b_sovodenj_gmund",
+            "b_milje_carinthia"
+          ]
+        }
+      }
+    },
+    "d_steyermark": {
+      "capital": "c_graz",
+      "color": [
+        225,
+        145,
+        145
+      ],
+      "counties": {
+        "c_graz": {
+          "color": [
+            120,
+            100,
+            100
+          ],
+          "baronies": [
+            "b_graz",
+            "b_koflach",
+            "b_feldbach",
+            "b_goritz",
+            "b_pfannberg",
+            "b_riegersburg",
+            "b_voitsberg",
+            "b_rein_styria"
+          ]
+        },
+        "c_leoben": {
+          "color": [
+            120,
+            100,
+            100
+          ],
+          "baronies": [
+            "b_leoben",
+            "b_hauenstein",
+            "b_trofaiach",
+            "b_kapfenberg",
+            "b_bruck_styria"
+          ]
+        },
+        "c_pitten": {
+          "color": [
+            145,
+            110,
+            110
+          ],
+          "baronies": [
+            "b_pitten",
+            "b_forchtenstein",
+            "b_kirchschlag",
+            "b_landsee",
+            "b_turmhof",
+            "b_wiener_neustadt"
+          ]
+        },
+        "c_liebnitz": {
+          "color": [
+            115,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_liebnitz",
+            "b_fresen",
+            "b_lonc",
+            "b_drauburg"
+          ]
+        },
+        "c_pettau": {
+          "color": [
+            115,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_ptuj",
+            "b_ormoz",
+            "b_windische_buhel",
+            "b_maribor",
+            "b_slovenska_bistrica",
+            "b_majsperk"
+          ]
+        },
+        "c_murzzuschlag": {
+          "color": [
+            140,
+            120,
+            120
+          ],
+          "baronies": [
+            "b_murzzuschlag",
+            "b_reichenau_rax",
+            "b_festenburg",
+            "b_pinkafeld",
+            "b_grimmenstein"
+          ]
+        },
+        "c_stubenberg": {
+          "color": [
+            130,
+            130,
+            120
+          ],
+          "baronies": [
+            "b_stubenberg",
+            "b_hartberg",
+            "b_ostfurstenfeld",
+            "b_herberstein"
+          ]
+        }
+      }
+    },
+    "d_krain": {
+      "capital": "c_kranj",
+      "color": [
+        145,
+        205,
+        175
+      ],
+      "counties": {
+        "c_kranj": {
+          "color": [
+            95,
+            120,
+            100
+          ],
+          "baronies": [
+            "b_kranj",
+            "b_golnik",
+            "b_skofja_loka",
+            "b_bled",
+            "b_lipnica",
+            "b_preddvor",
+            "b_smlednik"
+          ]
+        },
+        "c_kamnik": {
+          "color": [
+            85,
+            129,
+            100
+          ],
+          "baronies": [
+            "b_kamnik",
+            "b_gramberk",
+            "b_tustanj"
+          ]
+        },
+        "c_celje": {
+          "color": [
+            95,
+            120,
+            100
+          ],
+          "baronies": [
+            "b_celje",
+            "b_zovnek",
+            "b_velenje",
+            "b_slovenj_gradec",
+            "b_rogatec",
+            "b_pohorje"
+          ]
+        },
+        "c_brestanica": {
+          "color": [
+            95,
+            120,
+            100
+          ],
+          "baronies": [
+            "b_brestanica",
+            "b_sevnica",
+            "b_krsko"
+          ]
+        },
+        "c_ljubljana": {
+          "color": [
+            90,
+            125,
+            115
+          ],
+          "baronies": [
+            "b_ljubljana",
+            "b_ribnica",
+            "b_turjak",
+            "b_visnjagora"
+          ]
+        },
+        "c_windischemark": {
+          "color": [
+            90,
+            125,
+            115
+          ],
+          "baronies": [
+            "b_novomesto",
+            "b_zuzemberk",
+            "b_dobovec",
+            "b_skocjan",
+            "b_mirna"
+          ]
+        },
+        "c_metlika": {
+          "color": [
+            60,
+            125,
+            115
+          ],
+          "baronies": [
+            "b_metlika",
+            "b_kostel",
+            "b_vinica_grad",
+            "b_rudolfswerde"
+          ]
+        }
+      }
+    }
+  }
+}

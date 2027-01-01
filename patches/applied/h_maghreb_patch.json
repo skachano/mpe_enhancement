@@ -1,0 +1,599 @@
+{
+  "target_file": "mediterranean_mena/h_maghreb.json",
+  "summary": "Bottom-up 867 CE structural, contiguity, capital, and toponym audit for h_maghreb: fixed non-contiguous d_jalula (moved c_el_jem to d_mahdiya/Sahel) and k_canarias (split disconnected Madeira archipelago into new k_madeira 'Purpurariae' with settled c_madeira capital), resolved sibling name collisions in d_marrakesh (Aghmat vs. Wadi Tansift) and d_murzuk (Traghan vs. Wadi Barjuj), replaced post-867/colonial/modern toponyms across c_, d_, and k_ tiers, cleared stale cultural_names, and removed anachronistic post-867 church_holdings (al-Mansuriya, Qal'at Bani Hammad, Medea, Bou Saada).",
+  "create_titles": {
+    "k_madeira": {
+      "tier": "k",
+      "parent": "e_maghreb",
+      "capital": "c_madeira",
+      "english_name": "Purpurariae",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_madeira"
+        ],
+        "historical_entity": "Purpurariae / Atlantic Madeira Archipelago (867)",
+        "historical_type": "topographic",
+        "continuity_parent": null,
+        "sources": [
+          "Pliny the Elder, Naturalis Historia VI.36 (Insulae Purpurariae)",
+          "h_maghreb_spatial.json"
+        ],
+        "notes": "Split from k_canarias because d_madeira has no strait adjacency to the Canary Islands in h_maghreb_spatial.json; restores 100% contiguity for both k_canarias and k_madeira."
+      }
+    }
+  },
+  "reparent": {
+    "c_el_jem": "d_mahdiya",
+    "d_madeira": "k_madeira"
+  },
+  "set_capital": {
+    "d_marrakesh": "c_aghmat",
+    "k_tamasna": "c_aghmat",
+    "d_murzuk": "c_traghan",
+    "d_tell_atlas": "c_bechilga",
+    "d_ghumira": "c_ghumira",
+    "d_agadir": "c_tarudant",
+    "d_air": "c_air",
+    "d_ahaggar": "c_ahaggar"
+  },
+  "update_titles": {
+    "d_jalula": {
+      "english_name": "Jalula",
+      "based_on": {
+        "historical_entity": "Kura of Jalula (867)",
+        "historical_type": "kura",
+        "notes": "Removed disconnected coastal c_el_jem (moved to d_mahdiya/Sahel) and trimmed title name to Jalula."
+      }
+    },
+    "c_el_jem": {
+      "english_name": "Thysdrus",
+      "based_on": {
+        "historical_entity": "Thysdrus / Al-Jamm (867)",
+        "historical_type": "settlement",
+        "notes": "Reassigned from disconnected d_jalula to contiguous coastal Sahel (d_mahdiya); uses pre-867 classical name Thysdrus."
+      }
+    },
+    "d_mahdiya": {
+      "english_name": "Sahel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aghlabid Coastal Kura of al-Sahil (867)",
+        "historical_type": "kura",
+        "notes": "Al-Mahdiya was founded in 916-921 CE; renamed shifted county to Sahel and cleared mismatched Carthaginian cultural_names (cn_hadrumetum)."
+      }
+    },
+    "c_mahdiya": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Thapsus / Coastal Sahel Promontory (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared mismatched Carthaginian cultural_names (cn_hadrumetum belongs to Sousse/Hadrumetum, not Thapsus)."
+      }
+    },
+    "d_madeira": {
+      "english_name": "Purpuraria",
+      "based_on": {
+        "historical_entity": "Purpuraria / Madeira Archipelago (867)",
+        "historical_type": "topographic",
+        "notes": "Moved to k_madeira for contiguity; replaced 15th-c. Portuguese colonial name Madeira with pre-867 classical name Purpuraria."
+      }
+    },
+    "c_madeira": {
+      "english_name": "Purpuraria",
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Purpuraria / Jazirat al-Ghanam (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1419 Portuguese name Madeira with classical Purpuraria; set to minimal tribal_holding to satisfy settled-capital invariant for d_madeira and k_madeira."
+      }
+    },
+    "c_funchal": {
+      "english_name": "South Purpuraria",
+      "based_on": {
+        "historical_entity": "Southern Coast of Purpuraria (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Funchal was founded by Portuguese colonists in 1421; replaced with topographic name."
+      }
+    },
+    "c_baleira": {
+      "english_name": "Junonia Minor",
+      "based_on": {
+        "historical_entity": "Junonia Minor / Porto Santo (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Baleira/Porto Santo is a 15th-c. Portuguese name; replaced with Pliny's pre-867 classical name Junonia Minor."
+      }
+    },
+    "c_lanzarote": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Titeroigatra (Indigenous Majos, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared post-1312 eponymous Iberian cultural_names (cn_lanzarote, after Lancelotto Malocello)."
+      }
+    },
+    "d_marrakesh": {
+      "english_name": "Aghmat",
+      "based_on": {
+        "historical_entity": "Masmuda / Maghrawa Principality of Aghmat (867)",
+        "historical_type": "kura",
+        "notes": "Marrakesh was founded in 1070 CE; aligned county name and capital with pre-867 Aghmat (c_aghmat)."
+      }
+    },
+    "c_aghmat": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Aghmat (Pre-Almoravid Berber Capital, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital of d_marrakesh (Aghmat) and k_tamasna in 867."
+      }
+    },
+    "c_marrakesh": {
+      "english_name": "Wadi Tansift",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wadi Tansift Plain (Site of Future Marrakesh, 867)",
+        "historical_type": "hydronym",
+        "notes": "Marrakesh was founded in 1070 CE; renamed to Wadi Tansift to eliminate duplicate sibling 'Aghmat' collision with c_aghmat and marked unsettled in 867."
+      }
+    },
+    "d_murzuk": {
+      "english_name": "Traghan",
+      "based_on": {
+        "historical_entity": "Fezzan Oasis District of Traghan (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Murzuk was founded c. 1310 CE; aligned county name and capital with medieval oasis center Traghan (c_traghan)."
+      }
+    },
+    "c_traghan": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Traghan Oasis (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to settled tribal_holding capital of d_murzuk (Traghan) in 867."
+      }
+    },
+    "c_murzuk": {
+      "english_name": "Wadi Barjuj",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wadi Barjuj / Murzuk Basin Depression (867)",
+        "historical_type": "hydronym",
+        "notes": "Murzuk was founded c. 1310 CE; renamed to Wadi Barjuj to eliminate duplicate sibling 'Traghan' collision with c_traghan and marked unsettled in 867."
+      }
+    },
+    "c_mansuriya": {
+      "english_name": "Sabra",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sabra Locality South of Kairouan (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Al-Mansuriya was founded in 946 CE by Fatimid Caliph al-Mansur; renamed to pre-Fatimid Sabra and removed anachronistic church_holding."
+      }
+    },
+    "c_raqqada": {
+      "english_name": "Wadi Zroud",
+      "based_on": {
+        "historical_entity": "Wadi Zeroud Plain South of Kairouan (867)",
+        "historical_type": "hydronym",
+        "notes": "Raqqada was founded in 876 CE by Aghlabid Emir Ibrahim II (post-867); replaced with local hydronym Wadi Zroud."
+      }
+    },
+    "c_jendouba": {
+      "english_name": "Upper Majarda",
+      "based_on": {
+        "historical_entity": "Upper Medjerda Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Jendouba is a 1966 modern renaming of Souk El Arba; replaced with pre-867 river-reach hydronym Upper Majarda."
+      }
+    },
+    "c_bir_el_ater": {
+      "english_name": "Jabal al-Unq",
+      "based_on": {
+        "historical_entity": "Jabal al-Unq / Onk Ridge (867)",
+        "historical_type": "topographic",
+        "notes": "Bir el-Ater is a modern/colonial-era settlement name; replaced with local topographic massif Jabal al-Unq."
+      }
+    },
+    "c_skikda": {
+      "english_name": "Rusicade",
+      "based_on": {
+        "historical_entity": "Rusicade Coastal Site (867)",
+        "historical_type": "settlement",
+        "notes": "Skikda is the post-1962 modern name (colonial Philippeville 1838); replaced with pre-867 ancient/early medieval name Rusicade."
+      }
+    },
+    "k_kroumerie": {
+      "english_name": "Khumayr & Constantine",
+      "based_on": {
+        "historical_entity": "Aghlabid Governorate of Constantine & Khumayr Highlands (867)",
+        "historical_type": "kura",
+        "notes": "Kroumerie is an 1881 French colonial name; replaced with 867 Khumayr & Constantine."
+      }
+    },
+    "c_ben_gardane": {
+      "english_name": "Bahirat al-Biban",
+      "based_on": {
+        "historical_entity": "Bahirat al-Biban Coastal Lagoon (867)",
+        "historical_type": "hydronym",
+        "notes": "Ben Gardane was founded in the late 19th century as a colonial border post; replaced with local coastal lagoon hydronym."
+      }
+    },
+    "c_medenine": {
+      "english_name": "Dahar",
+      "based_on": {
+        "historical_entity": "Dahar Escarpment / Plateau (867)",
+        "historical_type": "topographic",
+        "notes": "Medenine developed around 17th-century ksour; replaced with local topographic plateau name Dahar."
+      }
+    },
+    "c_ras_lanuf": {
+      "english_name": "Arae Philaenorum",
+      "based_on": {
+        "historical_entity": "Arae Philaenorum / Gulf of Syrte Boundary Landmark (867)",
+        "historical_type": "topographic",
+        "notes": "Ras Lanuf is a 1950s-1960s oil refinery town; replaced with classical/early medieval landmark Arae Philaenorum."
+      }
+    },
+    "c_sidra": {
+      "english_name": "Wadi al-Hamra",
+      "based_on": {
+        "historical_entity": "Wadi al-Hamra Coastal Steppe (867)",
+        "historical_type": "hydronym",
+        "notes": "Sidra (Es Sider) is a 1960s oil terminal; replaced with local coastal wadi hydronym."
+      }
+    },
+    "k_alger": {
+      "english_name": "Mazghanna",
+      "based_on": {
+        "historical_entity": "Banu Mazghanna Sanhaja Confederacy & Central Tell (867)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "e_tahert",
+        "notes": "Al-Jaza'ir (Algiers) was refounded c. 960 CE by Bologhine ibn Ziri; renamed to 9th-c. Banu Mazghanna tribal territory."
+      }
+    },
+    "d_algier": {
+      "english_name": "Mazghanna",
+      "based_on": {
+        "historical_entity": "Coastal District of Banu Mazghanna / Icosium (867)",
+        "historical_type": "qabila",
+        "notes": "Algiers was refounded c. 960 CE; aligned county name with 9th-c. Banu Mazghanna / Icosium."
+      }
+    },
+    "c_algiers": {
+      "english_name": "Icosium",
+      "based_on": {
+        "historical_entity": "Icosium / Settlement of Banu Mazghanna (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Al-Jaza'ir (Algiers) was refounded c. 960 CE by Bologhine ibn Ziri; uses pre-Zirid name Icosium for 867."
+      }
+    },
+    "c_medea": {
+      "english_name": "Lambdia",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ruins of Roman Lambdia (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Medea (Lamdiya) was refounded in 960 CE by Bologhine ibn Ziri; renamed to pre-Zirid Lambdia and removed anachronistic church_holding."
+      }
+    },
+    "d_bejaia": {
+      "english_name": "Saldae",
+      "based_on": {
+        "historical_entity": "Coastal District of Saldae (867)",
+        "historical_type": "kura",
+        "notes": "Bejaia (al-Nasiriya) was founded by the Hammadids in 1067 CE; aligned county name with its pre-867 capital c_bejaia (Saldae)."
+      }
+    },
+    "c_qalaa_bhammad": {
+      "english_name": "Jabal Maadid",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jabal Maadid Mountain Ridge (867)",
+        "historical_type": "topographic",
+        "notes": "Qal'at Bani Hammad was founded in 1007 CE by Hammad ibn Buluggin; replaced with topographic ridge Jabal Maadid and removed anachronistic church_holding."
+      }
+    },
+    "c_bechilga": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Bishilqa / Zabi Iustiniana (Pre-Fatimid Hodna Seat, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital of d_tell_atlas (Hodna) in 867 before the Fatimid foundation of al-Masila in 924."
+      }
+    },
+    "c_masila": {
+      "english_name": "Wadi al-Qasab",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wadi al-Qasab (Site of Future al-Masila, 867)",
+        "historical_type": "hydronym",
+        "notes": "Al-Masila was founded in 924-925 CE by the Fatimids; replaced with local river Wadi al-Qasab and marked unsettled in 867."
+      }
+    },
+    "c_qalat_kiyana": {
+      "english_name": "Jabal Kiyana",
+      "based_on": {
+        "historical_entity": "Jabal Kiyana Massif (867)",
+        "historical_type": "topographic",
+        "notes": "Fortress of Kiyana dates to the Hammadid era (c. 1007); replaced with topographic massif name Jabal Kiyana."
+      }
+    },
+    "d_ashir": {
+      "english_name": "Yashir",
+      "based_on": {
+        "historical_entity": "Talkata Sanhaja Territory of Yashir (867)",
+        "historical_type": "qabila",
+        "notes": "Zirid fortress of Ashir was built in 935 CE; uses pre-Zirid Berber locality name Yashir."
+      }
+    },
+    "c_ashir_yashir": {
+      "english_name": "Yashir",
+      "based_on": {
+        "historical_entity": "Yashir (Pre-Zirid Talkata Seat, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Zirid fortress of Ashir was built in 935 CE; trimmed to pre-Zirid Berber locality Yashir."
+      }
+    },
+    "c_ashir_banya": {
+      "english_name": "Banya",
+      "based_on": {
+        "historical_entity": "Banya Valley (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed post-935 Zirid 'Ashir' prefix."
+      }
+    },
+    "d_bousaada": {
+      "english_name": "Maarif",
+      "based_on": {
+        "historical_entity": "Highland District of Maarif (867)",
+        "historical_type": "qabila",
+        "notes": "Bou Saada is a late medieval/early modern oasis town; aligned county name with its settled capital c_maarif (Maarif)."
+      }
+    },
+    "c_bousaada": {
+      "english_name": "Wadi Maitar",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wadi Maitar Oasis Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Bou Saada postdates 867; replaced with local wadi hydronym and removed anachronistic church_holding."
+      }
+    },
+    "d_orania": {
+      "english_name": "Portus Divini",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Coastal District of Portus Divini / Arzew (867)",
+        "historical_type": "kura",
+        "notes": "Wahran (Oran) was founded in 903 CE by Andalusi sailors; aligned county name with capital c_oran (Portus Divini) and cleared stale cn_wahran cultural_names."
+      }
+    },
+    "c_oran": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Portus Divini / Pre-903 Bay of Oran (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared stale post-903 cn_wahran cultural_names after rename to Portus Divini."
+      }
+    },
+    "c_mostaganem": {
+      "english_name": "Murustaga",
+      "based_on": {
+        "historical_entity": "Murustaga Coastal Site (867)",
+        "historical_type": "settlement",
+        "notes": "Mostaganem was founded in the 11th century under the Almoravids; replaced with pre-867 classical port name Murustaga."
+      }
+    },
+    "d_ghardaia": {
+      "english_name": "Wadi Mzab",
+      "based_on": {
+        "historical_entity": "Zenata / Banu Mzab Oasis Valley (867)",
+        "historical_type": "qabila",
+        "notes": "Ghardaia was founded in 1048-1053 CE by Ibadi refugees; renamed county to Wadi Mzab."
+      }
+    },
+    "c_ghardaia": {
+      "english_name": "Wadi Mzab",
+      "based_on": {
+        "historical_entity": "Wadi Mzab Oasis (867)",
+        "historical_type": "hydronym",
+        "notes": "Ghardaia was founded in 1048-1053 CE; replaced with pre-867 valley hydronym Wadi Mzab."
+      }
+    },
+    "c_al-qulaya": {
+      "english_name": "Wadi Seggeur",
+      "based_on": {
+        "historical_entity": "Wadi Seggeur Oasis Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Al-Qulaya (El Golea / El Meniaa) was founded in the 10th-11th century; replaced with local hydronym Wadi Seggeur."
+      }
+    },
+    "c_tuggurt": {
+      "english_name": "Wadi Righ",
+      "based_on": {
+        "historical_entity": "Wadi Righ Oasis Depression (867)",
+        "historical_type": "hydronym",
+        "notes": "Touggourt is attested from the high/late Middle Ages; replaced with pre-867 oasis valley name Wadi Righ."
+      }
+    },
+    "c_sadrata": {
+      "english_name": "Wadi Mya",
+      "based_on": {
+        "historical_entity": "Wadi Mya Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Sedrata was developed by Ibadi refugees after the fall of Tahert in 909 CE; replaced with local hydronym Wadi Mya."
+      }
+    },
+    "d_tinmallal": {
+      "english_name": "Wadi N'fis",
+      "based_on": {
+        "historical_entity": "High Atlas Valley of Wadi N'fis (867)",
+        "historical_type": "qabila",
+        "notes": "Tinmel was founded in 1124 CE by Ibn Tumart; aligned county name with its pre-867 capital c_tinmallal (Wadi N'fis)."
+      }
+    },
+    "c_as_sawira": {
+      "english_name": "Amogdul",
+      "based_on": {
+        "historical_entity": "Amogdul / Mogador Coastal Anchorage (867)",
+        "historical_type": "settlement",
+        "notes": "Al-Sawira (Essaouira) was founded in 1760; replaced with pre-867 Berber/ancient coastal name Amogdul."
+      }
+    },
+    "c_el_borouj": {
+      "english_name": "Middle Umm al-Rabi",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Oum Er-Rbia River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "El Borouj is a post-medieval town name; replaced with river-reach hydronym Middle Umm al-Rabi and marked unsettled in 867."
+      }
+    },
+    "d_taza": {
+      "english_name": "Ribat Taza",
+      "based_on": {
+        "historical_entity": "Miknasa Pass of Ribat Taza (867)",
+        "historical_type": "qabila",
+        "notes": "Aligned county name with capital c_taza (Ribat Taza) prior to the 1142 Almohad walled city."
+      }
+    },
+    "c_ribat_al-fath": {
+      "english_name": "Shalla",
+      "based_on": {
+        "historical_entity": "Shalla / Sala Colonia (867)",
+        "historical_type": "settlement",
+        "notes": "Ribat al-Fath (Rabat) was founded in 1146/1150 CE by the Almohads; replaced with pre-867 settlement Shalla (Chellah)."
+      }
+    },
+    "c_ghumira": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Ghomara Berber Tribal Seat (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital of d_ghumira (Ghomara) in 867, replacing 1471 Chefchaouen."
+      }
+    },
+    "c_ashawen": {
+      "english_name": "Jabal al-Qalaa",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jabal al-Qalaa Rif Massif (867)",
+        "historical_type": "topographic",
+        "notes": "Chefchaouen (Ashawen) was founded in 1471 CE; replaced with local Rif mountain peak Jabal al-Qalaa and marked unsettled."
+      }
+    },
+    "c_seghir": {
+      "english_name": "Qasr Masmuda",
+      "based_on": {
+        "historical_entity": "Qasr Masmuda Strait Crossing (867)",
+        "historical_type": "settlement",
+        "notes": "Al-Qasr as-Seghir dates to the Almoravid/Almohad period; replaced with attested 8th-9th c. name Qasr Masmuda."
+      }
+    },
+    "c_kasr_al-kabir": {
+      "english_name": "Qasr Abd al-Karim",
+      "based_on": {
+        "historical_entity": "Qasr Abd al-Karim (Idrisid-era Fortified Town, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Al-Qasr al-Kabir is the 12th-c. Almohad renaming; uses 8th-10th c. attested name Qasr Abd al-Karim."
+      }
+    },
+    "c_tiznit": {
+      "english_name": "Sahl Massa",
+      "based_on": {
+        "historical_entity": "Sahl Massa Coastal Plain (867)",
+        "historical_type": "topographic",
+        "notes": "Tiznit was founded in 1882 by Sultan Hassan I; replaced with local topographic plain name Sahl Massa."
+      }
+    },
+    "d_agadir": {
+      "english_name": "Tarudant",
+      "based_on": {
+        "historical_entity": "Sous Valley Principality of Tarudant (867)",
+        "historical_type": "qabila",
+        "notes": "Modern Agadir grew after 1505/1540; aligned county name and capital with pre-867 Sous capital Tarudant (c_tarudant)."
+      }
+    },
+    "c_agadir": {
+      "english_name": "Fumm Wadi Sus",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mouth of Wadi Sous (867)",
+        "historical_type": "hydronym",
+        "notes": "Agadir port grew from 16th-c. Santa Cruz / Agadir Oufella; replaced with coastal river-mouth hydronym Fumm Wadi Sus and marked unsettled."
+      }
+    },
+    "d_wadan": {
+      "english_name": "Wadi Wadan",
+      "based_on": {
+        "historical_entity": "Adrar Oasis Corridor of Wadi Wadan (867)",
+        "historical_type": "qabila",
+        "notes": "Ouadane town was founded c. 1100-1147 CE; aligned county name with capital c_wadan (Wadi Wadan)."
+      }
+    },
+    "c_shinqiti": {
+      "english_name": "Abbayr",
+      "based_on": {
+        "historical_entity": "Abbayr Oasis (Pre-13th c. Predecessor of Chinguetti, 867)",
+        "historical_type": "settlement",
+        "notes": "Chinguetti (Shinqiti) was founded in the 13th century; replaced with its earlier oasis predecessor Abbayr (attested c. 777)."
+      }
+    },
+    "c_iguidi_east": {
+      "english_name": "East Iguidi",
+      "based_on": {
+        "historical_entity": "Eastern Erg Iguidi (867)",
+        "historical_type": "topographic",
+        "notes": "Fixed typo 'Eeast Iguidi' -> 'East Iguidi'."
+      }
+    },
+    "c_taoudeni": {
+      "english_name": "Erg Chech",
+      "based_on": {
+        "historical_entity": "Erg Chech Sand Sea (867)",
+        "historical_type": "topographic",
+        "notes": "Taoudenni salt mines were opened in 1586 after Taghaza was abandoned; replaced with local topographic name Erg Chech."
+      }
+    },
+    "c_air": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Air Massif Tuareg/Gobirawa Center (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to settled tribal_holding capital of d_air in 867, replacing 15th-c. Agadez."
+      },
+      "historicity_867": {
+        "exception_reason": "Pre-867 Air Massif indigenous/Tuareg region name retained as the settled capital of d_air in 867, replacing 15th-c. Agadez."
+      }
+    },
+    "c_agadez": {
+      "english_name": "Wadi Teloua",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wadi Teloua Basin (Site of Future Agadez, 867)",
+        "historical_type": "hydronym",
+        "notes": "Agadez was founded in the 14th-15th century; replaced with local wadi hydronym Wadi Teloua and marked unsettled in 867."
+      }
+    },
+    "c_ahaggar": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ahaggar Massif Tuareg Seat (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to settled tribal_holding capital of d_ahaggar in 867, replacing 1908 Tamanrasset."
+      }
+    },
+    "c_tamanrasset": {
+      "english_name": "Abalessa",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Abalessa Oasis / Tin Hinan Fortress (867)",
+        "historical_type": "settlement",
+        "notes": "Tamanrasset was founded in 1908; replaced with pre-867 Ahaggar oasis center Abalessa and marked unsettled."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

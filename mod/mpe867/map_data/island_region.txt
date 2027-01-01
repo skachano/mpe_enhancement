@@ -1,0 +1,171 @@
+﻿# MPE 867: Tier-Shifted Island Regions
+
+island_region_iceland = {
+	duchies = {
+		d_arnes d_haukadalr d_litlaherad d_rangarvellir d_sudurland d_vestisland
+		d_austisland
+	}
+	counties = {
+		c_akranes c_borgarfjardar c_lon c_eiriksstadir c_hofn c_hunavatn
+		c_olafsvik2 c_south_mula
+	}
+}
+
+island_region_faereyar = {
+	duchies = {
+		d_faereyar
+	}
+}
+
+island_region_shetland = {
+	duchies = {
+		d_shetland
+	}
+}
+
+island_region_britain = {
+	duchies = {
+		d_gairloch d_inverness d_kintail d_lochcarron d_moray d_ross
+		d_banff d_buchan d_marr d_mearns d_assynt d_caithness
+		d_strathnaver d_sutherland d_leodhas d_outer_hebrides d_uibhist d_arran
+		d_ile d_inner_hebrides d_kintyre d_muile d_angus d_fife
+		d_fothriff d_gowrie d_menteith d_stirlingshire d_strathearn d_atholl
+		d_badenoch d_breadalbane d_appin d_argyll d_cowal d_lochaber
+		d_lorne d_morvern d_dunbar d_linlithgowshire d_lothian d_teviotdale
+		d_tweeddale d_carrick d_galloway d_wigtown d_annandale d_ayrshire
+		d_cunningham d_lanarkshire d_lennox d_nithsdale d_renfrew d_isle_of_man
+		d_allerdale d_durham d_norhamshire d_northumberland d_rheged_north d_tynedale
+		d_east_riding d_elmet d_hallamshire d_north_riding d_richmond d_west_riding
+		d_amounderness d_blackburn d_cheshire d_craven d_derby d_leyland
+		d_rheged_south d_salford d_anglesey d_arllechwedd d_caernarfonshire d_denbighshire
+		d_dunoding d_flintshire d_lynn d_merioneth d_penllyn d_cyfeiliog
+		d_maldwyn d_powys_fadog d_maelinydd d_sir_faesyfed d_brecknockshire d_builth
+		d_hereford d_shropshire d_staffordshire d_tomsaete d_warwickshire d_worcestershire
+		d_blything d_breckland d_cambridgeshire d_norfolk d_suffolk d_carmarthenshire
+		d_cydweli d_seisyllwg d_cemais d_pebidiog d_pembrokeshire d_rhos
+		d_cardiganshire d_emlyn d_penweddig d_glamorgan d_gwyr d_ergyng
+		d_ewyas d_gwynllwg d_monmouthshire d_gloucestershire d_oxfordshire d_wiltshire
+		d_winchcombe d_wokingham_berks d_bedford d_berecingas d_buckinghamshire d_essex
+		d_hertfordshire d_lundenwic d_waeclingas d_cornwall d_devon d_lydefordshire
+		d_penwyth d_piltonshire d_pydarshire d_totneshire d_triggshire d_dorset
+		d_hampton d_isle_of_wight d_meon d_northsomerset d_somerset d_ytene
+		d_kent d_surrey d_surrey_east d_west_kent d_arun d_bramber
+		d_chichester d_hastings d_pevensey d_sussex d_antrim d_dal_riata
+		d_iveagh d_ulster d_louth d_monaghan d_oriel d_tyrone
+		d_ailech d_ardstraw d_derry d_fermanagh d_tyrconnell d_aidhne
+		d_connacht d_cruachan d_maigh_seola d_soghain d_west_connacht d_annaly
+		d_breifne d_cavan d_longford d_athlone d_luighne d_meath
+		d_brega d_ciannachta d_dublin d_south_brega d_clonderalaw d_corcomroe
+		d_ennis d_fidgenti d_limerick d_thomond d_bhearra d_carbery
+		d_cork d_desmond d_glendamnach d_kerry d_muskerry d_cliu
+		d_liathain d_ormond d_waterford2 d_carlow d_kildare d_leinster
+		d_offaly d_wexford d_wicklow d_loigis d_ossory d_waterford
+		d_orkney d_huntingdonshire d_kesteven d_leicestershire d_lincolnshire d_lindsey_fens
+		d_northamptonshire d_nottinghamshire d_rutland d_breifne_west_coast d_conmhaicne_mara d_gailenga
+		d_luighne_connacht d_tir_amhalghadha d_umhaill
+	}
+}
+
+island_region_menorca = {
+	duchies = {
+		d_menorca
+	}
+}
+
+island_region_mallorca = {
+	duchies = {
+		d_mallorca
+	}
+}
+
+island_region_iviza = {
+	duchies = {
+		d_iviza
+	}
+}
+
+island_region_sardinia_corsica = {
+	duchies = {
+		d_cagliari d_cixerri d_colostrai d_nora d_sarrabus d_siurgus
+		d_sulcis d_tortoli d_civita d_gallura d_posada d_goceano
+		d_logudoro d_planargia d_sassari d_arborea d_barbagia d_bonorzuli
+		d_ajaccio d_balagna d_bastia d_corte d_vecchio
+	}
+}
+
+island_region_malta = {
+	duchies = {
+		d_malta
+	}
+}
+
+island_region_crete = {
+	duchies = {
+		d_chandax d_chania d_gortyna d_ierapetra d_rethymno d_sfakia
+		d_sitia
+	}
+}
+
+island_region_cyprus = {
+	duchies = {
+		d_cerynia d_famagusta d_karpasia d_limisol d_nicosia d_paphos
+		d_soloi
+	}
+}
+
+island_region_socotra = {
+	duchies = {
+		d_socotra
+	}
+	counties = {
+		c_ghubbah c_qualnsiyah
+	}
+}
+
+island_region_maldives = {
+	duchies = {
+		d_maldives d_thiladhunmathi d_huvadhu
+	}
+}
+
+island_region_canarias = {
+	duchies = {
+		d_canarias d_fuerteventura d_tamaran
+	}
+}
+
+island_region_madeira = {
+	duchies = {
+		d_madeira
+	}
+}
+
+island_region_venice = {
+	duchies = {
+		d_venezia
+	}
+}
+
+island_region_gutland = {
+	duchies = {
+		d_gutland d_sudret d_nordret
+	}
+}
+
+island_region_bornholm = {
+	duchies = {
+		d_bornholm
+	}
+}
+
+island_region_zanzibar = {
+	duchies = {
+		d_zanzibar
+	}
+}
+
+island_region_pemba = {
+	duchies = {
+		d_pemba
+	}
+}

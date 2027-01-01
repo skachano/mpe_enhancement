@@ -1,0 +1,110 @@
+{
+  "target_file": "mediterranean_mena/h_byzantium.json",
+  "summary": "Bottom-up 867 CE toponym and county-name alignment pass for h_byzantium: replaced post-867/late-medieval/early-modern barony and county names (Staniera -> Salmydessos, Zherkovo -> Ustra, Tzia -> Keos, Hilandar -> Zygos, Preveza -> Nikopolis, Angelokastron -> Stratos, Metzovo -> Pindos/Acheloos, Muzaka -> Apollonia, Tirana -> Tirkan) and cleared stale post-867 cultural_names.",
+  "create_titles": {},
+  "reparent": {},
+  "set_capital": {},
+  "update_titles": {
+    "c_salmydessus": {
+      "english_name": "Salmydessos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Salmydessos",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-medieval Italianate portolan form Staniera with pre-867 Byzantine/ancient coastal name Salmydessos."
+      }
+    },
+    "d_zherkovo": {
+      "english_name": "Ustra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tourma / Bandon of Ustra (867)",
+        "historical_type": "theme",
+        "notes": "Aligned shifted county english_name with its 867 capital Ustra (c_zherkovo), removing post-867 name Zherkovo."
+      }
+    },
+    "c_tzia": {
+      "english_name": "Keos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Keos",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-medieval Frankish/Venetian name Tzia with pre-867 Byzantine Greek island name Keos."
+      }
+    },
+    "c_hilandar": {
+      "english_name": "Zygos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zygos (Mount Athos frontier ridge)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1198 Serbian monastic foundation Hilandar with early Byzantine Athonite frontier toponym Zygos."
+      }
+    },
+    "c_preveza": {
+      "english_name": "Nikopolis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nikopolis",
+        "historical_type": "city",
+        "notes": "Replaced post-867 medieval foundation Preveza with pre-867 Roman-Byzantine city Nikopolis on the Actian peninsula."
+      }
+    },
+    "c_angelokastron": {
+      "english_name": "Stratos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Stratos",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 13th-century Angelos-dynasty eponym Angelokastron with ancient/early medieval Akarnanian stronghold Stratos."
+      }
+    },
+    "c_metzovo": {
+      "english_name": "Pindos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pindos (Highland pass)",
+        "historical_type": "topographic",
+        "notes": "Replaced late-medieval (1380) toponym Metzovo with pre-867 Pindos highland name."
+      }
+    },
+    "d_metzovo": {
+      "english_name": "Acheloos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tourma / Bandon of Acheloos (867)",
+        "historical_type": "theme",
+        "notes": "Aligned shifted county english_name with its 867 capital Acheloos (c_gardiki), removing post-867 name Metzovo."
+      }
+    },
+    "c_muzaka": {
+      "english_name": "Apollonia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Apollonia",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-medieval noble family eponym Muzaka with pre-867 Illyrian-Byzantine site Apollonia."
+      }
+    },
+    "d_muzaka": {
+      "english_name": "Apollonia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tourma / Bandon of Apollonia (867)",
+        "historical_type": "theme",
+        "notes": "Replaced late-medieval Muzaka/Muzachia eponym with pre-867 regional name Apollonia and cleared stale cultural_names."
+      }
+    },
+    "c_tirana": {
+      "english_name": "Tirkan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tirkan (Early Byzantine fortress)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced early-modern (1614) foundation Tirana with 6th-century Byzantine fortress name Tirkan attested by Procopius."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

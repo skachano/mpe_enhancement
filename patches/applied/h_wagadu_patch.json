@@ -1,0 +1,470 @@
+{
+  "target_file": "africa/h_wagadu.json",
+  "summary": "Bottom-up 867 CE audit for h_wagadu: fix 4 spatial disconnections (reparent c_dagana to d_podor, c_kaniana to d_bindugu, c_ngoppugu to d_silla, c_pakao to d_jame; create contiguous d_ogo and island county d_bijagos), promote ancient Za capital c_kukiya as capital of d_kukiya, remove all 13 pagan-era church_holdings, and replace post-867/colonial/placeholder toponyms across counties and baronies.",
+  "create_titles": {
+    "d_ogo": {
+      "tier": "d",
+      "parent": "k_silla",
+      "capital": "c_ogo",
+      "english_name": "Ogo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_ogo",
+          "c_cubalel"
+        ],
+        "historical_entity": "Ogo (Middle Senegal Valley ironworking settlement)",
+        "historical_type": "kafu",
+        "continuity_parent": null,
+        "sources": [
+          "Chavane 1985 (Villages de l'ancien Tekrour)",
+          "McIntosh et al. 2016 (Middle Senegal Valley Project)"
+        ],
+        "notes": "Split from disconnected d_silla into a contiguous south-bank Middle Senegal kafu centered on the archaeologically attested 9th-11th c. settlement of Ogo and neighboring Cubalel."
+      }
+    },
+    "d_bijagos": {
+      "tier": "d",
+      "parent": "k_kasa",
+      "capital": "c_bijagos",
+      "english_name": "Bijagós",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_bijagos"
+        ],
+        "historical_entity": "Bijagós Archipelago",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Brooks 1993 (Landlords and Strangers)"
+        ],
+        "notes": "Split from d_kasa as an authentic 1-barony island archipelago county (isolated in spatial adjacency graph) with settled tribal capital at c_bijagos."
+      }
+    }
+  },
+  "reparent": {
+    "c_dagana": "d_podor",
+    "c_ogo": "d_ogo",
+    "c_cubalel": "d_ogo",
+    "c_ngoppugu": "d_silla",
+    "c_kaniana": "d_bindugu",
+    "c_bijagos": "d_bijagos",
+    "c_pakao": "d_jame"
+  },
+  "set_capital": {
+    "d_kukiya": "c_kukiya"
+  },
+  "update_titles": {
+    "k_futa_jalon": {
+      "english_name": "Jalon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jalon Highlands (Jalonke/Susu chiefdoms)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Renamed from anachronistic 'Futa Jalon' (18th-c. Fulani Imamate) to indigenous pre-Fulani highland name 'Jalon', matching capital c_labe."
+      }
+    },
+    "d_futa_jalon": {
+      "english_name": "Jalon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jalon",
+        "historical_type": "kafu",
+        "notes": "Aligned with pre-Fulani indigenous highland name 'Jalon' and capital c_labe."
+      }
+    },
+    "d_gao": {
+      "english_name": "Kawkaw",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kawkaw",
+        "historical_type": "city",
+        "notes": "Aligned county name with 9th-c. attested name 'Kawkaw' (al-Ya'qubi 872 CE), matching capital c_gao and k_kawkaw."
+      }
+    },
+    "d_jolof": {
+      "english_name": "Tyeng",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tyeng (pre-Jolof Wolof heartland)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced anachronistic 'Jolof' (empire founded c. 1350) with capital settlement 'Tyeng' under k_kayor."
+      }
+    },
+    "d_yatenga": {
+      "english_name": "Giti",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Giti (pre-Mossi Kurumba/Kibsi territory)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced anachronistic 'Yatenga' (16th-c. Mossi kingdom) with capital 'Giti' under k_bandiagara."
+      }
+    },
+    "d_kaabu": {
+      "english_name": "Gabou",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gabou (pre-Kaabu Bainuk/Mandinka kafu)",
+        "historical_type": "kafu",
+        "notes": "Aligned county name with capital c_gabou ('Gabou') and parent k_gabou, avoiding 16th-c. Kaabu Empire anachronism."
+      }
+    },
+    "d_trarza": {
+      "english_name": "Godala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Godala (Sanhaja confederation)",
+        "historical_type": "qabila",
+        "notes": "Replaced 17th-c. Hassaniya Arab emirate 'Trarza' with 9th-c. Sanhaja coastal tribe 'Godala' (al-Ya'qubi, al-Bakri)."
+      }
+    },
+    "d_brakna": {
+      "english_name": "Gorgol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gorgol Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Hassaniya Arab emirate 'Brakna' with the regional river basin 'Gorgol'."
+      }
+    },
+    "c_ogo": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ogo",
+        "historical_type": "settlement",
+        "notes": "Promoted to settled tribal_holding as capital of newly split contiguous county d_ogo (archaeologically attested 9th-11th c. Middle Senegal settlement)."
+      }
+    },
+    "c_bijagos": {
+      "english_name": "Bijagós",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Bijagós Archipelago",
+        "historical_type": "settlement",
+        "notes": "Promoted to settled tribal_holding as capital of isolated island archipelago county d_bijagos."
+      }
+    },
+    "c_kukiya": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Kukiya (Bentia)",
+        "historical_type": "settlement",
+        "notes": "Promoted to settled tribal_holding as authentic pre-867 Za Songhai capital of d_kukiya."
+      },
+      "historicity_867": {
+        "exception_reason": "867 capital exception: promoted to tribal_holding as the pre-867 Za Songhai capital of d_kukiya."
+      }
+    },
+    "c_ayorou": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ayorou",
+        "historical_type": "unsettled_slot",
+        "notes": "Demoted to unsettled_holding after restoring ancient Za capital c_kukiya as capital of d_kukiya."
+      }
+    },
+    "c_ghana": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ghana (Awkar slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_shoma": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Shoma",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_kaarta": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kaarta",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_figuira": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Figuira",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_keita": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Keita",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_naghira": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Naghira",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_trarza": {
+      "english_name": "Aftout",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Aftout coastal depression",
+        "historical_type": "topographic",
+        "notes": "Replaced 17th-c. 'Trarza' with local landform 'Aftout' and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_mbane": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mbane",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_mederdra": {
+      "english_name": "Aftout es-Sahel",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Aftout es-Sahel",
+        "historical_type": "topographic",
+        "notes": "Replaced 19th-c. post 'Mederdra' with coastal depression 'Aftout es-Sahel' and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_ndioum": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ndioum",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_bogue": {
+      "english_name": "Halaybe",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Halaybe (Middle Senegal floodplain)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 19th-c. town 'Bogué' with traditional Middle Senegal province/community name 'Halaybe' and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_diander": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Diander",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_baol": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Baol",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; set to unsettled_holding."
+      }
+    },
+    "c_rosso": {
+      "english_name": "Godala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Godala",
+        "historical_type": "qabila",
+        "notes": "Replaced 19th-20th c. colonial ferry town 'Rosso' with 9th-c. Sanhaja tribe 'Godala', aligned with d_trarza."
+      }
+    },
+    "c_aleg": {
+      "english_name": "Gorgol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gorgol Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1903 French colonial post 'Aleg' with local hydronym 'Gorgol', aligned with d_brakna."
+      }
+    },
+    "c_brakna": {
+      "english_name": "Upper Gorgol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Gorgol",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Arab emirate 'Brakna' with directional river reach 'Upper Gorgol'."
+      }
+    },
+    "c_timbuktu": {
+      "english_name": "Issa Ber",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Issa Ber (Niger Bend)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 'Timbuktu' (founded c. 1100 CE) with Songhai hydronym 'Issa Ber' (Great River)."
+      }
+    },
+    "c_sankore": {
+      "english_name": "Erg Azaouad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Erg Azaouad",
+        "historical_type": "topographic",
+        "notes": "Replaced 14th-15th c. Sankoré mosque/madrasah with local Saharan landform 'Erg Azaouad'."
+      }
+    },
+    "c_arawan_road": {
+      "english_name": "Azaouad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Azaouad Basin",
+        "historical_type": "topographic",
+        "notes": "Replaced MPE route placeholder 'Arawan Road' with natural Saharan basin 'Azaouad'."
+      }
+    },
+    "c_mopti": {
+      "english_name": "Bani Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Niger-Bani Confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. town 'Mopti' with the Niger-Bani river confluence hydronym."
+      }
+    },
+    "c_segou": {
+      "english_name": "Dodugu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dodugu",
+        "historical_type": "kafu",
+        "notes": "Replaced 17th-c. Bambara capital 'Segou' with pre-867 Mandé kafu name 'Dodugu', aligned with d_dodugu."
+      }
+    },
+    "c_siguiri": {
+      "english_name": "Bure",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bure (Bouré goldfields)",
+        "historical_type": "kafu",
+        "notes": "Replaced 1888 French colonial fort 'Siguiri' with ancient Upper Niger goldfield kafu 'Bure', aligned with d_bure."
+      }
+    },
+    "c_banamba": {
+      "english_name": "Soso",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Soso",
+        "historical_type": "settlement",
+        "notes": "Replaced 19th-c. town 'Banamba' with early medieval Soninke/Soso center 'Soso', aligned with d_soso."
+      }
+    },
+    "c_nioro": {
+      "english_name": "Yéréré",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yéréré (Kingui)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-16th c. 'Nioro' (Nioro du Sahel) with historic Kingui Soninke seat 'Yéréré'."
+      }
+    },
+    "c_dori": {
+      "english_name": "Gorouol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gorouol River",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1810 Fulani Liptako capital 'Dori' with local Niger tributary 'Gorouol'."
+      }
+    },
+    "c_dosso": {
+      "english_name": "Dallol Bosso",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dallol Bosso fossil valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1750 Zarma town 'Dosso' with the major fossil river valley 'Dallol Bosso'."
+      }
+    },
+    "c_tillaberi": {
+      "english_name": "Goroubi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Goroubi River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. town 'Tillaberi' with local Niger tributary 'Goroubi'."
+      }
+    },
+    "c_timbo": {
+      "english_name": "Bafing Plateau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bafing Plateau",
+        "historical_type": "topographic",
+        "notes": "Replaced c. 1725 Fulani Imamate capital 'Timbo' with local highland landform 'Bafing Plateau'."
+      }
+    },
+    "c_gurma-west": {
+      "english_name": "Kompienga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kompienga River",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional MPE placeholder 'Gurma-west' with local Gurma river 'Kompienga'."
+      }
+    },
+    "c_seno-south": {
+      "english_name": "Sourou",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sourou River",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional MPE placeholder 'Seno-South' with local river valley 'Sourou'."
+      }
+    },
+    "c_hodh_south": {
+      "english_name": "Lower Hodh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Hodh basin",
+        "historical_type": "topographic",
+        "notes": "Replaced hyphenated MPE placeholder 'Hodh-south' with natural basin name 'Lower Hodh'."
+      }
+    },
+    "c_hodh_west": {
+      "english_name": "Affolé",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Affolé massif",
+        "historical_type": "topographic",
+        "notes": "Replaced hyphenated MPE placeholder 'Hodh-west' with western Hodh sandstone massif 'Affolé'."
+      }
+    },
+    "c_tagant_west": {
+      "english_name": "Assaba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Assaba massif",
+        "historical_type": "topographic",
+        "notes": "Replaced hyphenated MPE placeholder 'Tagant-west' with adjacent Assaba plateau 'Assaba'."
+      }
+    },
+    "c_west_mema": {
+      "english_name": "Nara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nara trench / Sahelian plain",
+        "historical_type": "topographic",
+        "notes": "Replaced directional MPE placeholder 'West Mema' with regional Sahelian basin 'Nara'."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

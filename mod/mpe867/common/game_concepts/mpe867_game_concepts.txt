@@ -1,0 +1,7 @@
+﻿# MPE 867: Game Concept for unsettled_holding
+
+unsettled_holding = {
+	parent = holding_type
+	alias = { unsettled_holdings unsettled_land }
+	texture = "gfx/interface/icons/building_types/holding_type/herder.dds"
+}

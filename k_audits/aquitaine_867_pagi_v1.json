@@ -1,0 +1,1392 @@
+{
+  "target_kingdom": "k_aquitaine",
+  "description": "867 Carolingian Pagus regrouping for k_aquitaine v1 (Gascony & Gothia staged out; d_aquitaine -> d_saintonge; d_quercy folded into d_toulouse; d_berry + c_boussac + b_montlaur_velay integrated).",
+  "duchies": {
+    "d_bordeaux": {
+      "capital": "c_bordeaux",
+      "color": [
+        81,
+        30,
+        243
+      ],
+      "counties": {
+        "c_bordeaux": {
+          "pagus_name": "",
+          "color": [
+            81,
+            30,
+            243
+          ],
+          "baronies": [
+            "b_bordeaux",
+            "b_blanquefort",
+            "b_bourg_gironde",
+            "b_blaye",
+            "b_martillac",
+            "b_veyrines"
+          ]
+        },
+        "c_castillon": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_castillon",
+            "b_fronsac",
+            "b_coutras"
+          ]
+        },
+        "c_buch": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_buch",
+            "b_la_teste_de_buch",
+            "b_biganos"
+          ]
+        },
+        "c_benagues": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_benagues",
+            "b_cadillac",
+            "b_langon",
+            "b_saint_symphorien",
+            "b_villandraut",
+            "b_lormont",
+            "b_grande_sauve"
+          ]
+        },
+        "c_medoc": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_lesparre",
+            "b_medoc",
+            "b_saint_laurent_medoc",
+            "b_soulac"
+          ]
+        }
+      }
+    },
+    "d_saintonge": {
+      "capital": "c_saintonge",
+      "color": [
+        43,
+        24,
+        226
+      ],
+      "counties": {
+        "c_angouleme": {
+          "pagus_name": "",
+          "color": [
+            43,
+            24,
+            226
+          ],
+          "baronies": [
+            "b_angouleme",
+            "b_marthon",
+            "b_larochefoucauld",
+            "b_cognac",
+            "b_montmoreau",
+            "b_marcillac",
+            "b_ruffec",
+            "b_bouteville",
+            "b_merpins",
+            "b_jarnac",
+            "b_chalais"
+          ]
+        },
+        "c_saintonge": {
+          "pagus_name": "",
+          "color": [
+            60,
+            40,
+            250
+          ],
+          "baronies": [
+            "b_saintonge",
+            "b_jonzac",
+            "b_montendre",
+            "b_pons",
+            "b_marennes",
+            "b_royan",
+            "b_saintes",
+            "b_aulnay",
+            "b_talmond",
+            "b_mirambeau",
+            "b_archiac"
+          ]
+        },
+        "c_aunis": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            200
+          ],
+          "baronies": [
+            "b_la_rochelle",
+            "b_mauze",
+            "b_surgeres",
+            "b_chatelaillon",
+            "b_soubise",
+            "b_taillebourg",
+            "b_saint_jean_angely"
+          ]
+        },
+        "c_retais": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            200
+          ],
+          "baronies": [
+            "b_la_flotte",
+            "b_oleron",
+            "b_ile_de_ret"
+          ]
+        }
+      }
+    },
+    "d_agenais": {
+      "capital": "c_agenais",
+      "color": [
+        65,
+        15,
+        200
+      ],
+      "counties": {
+        "c_agenais": {
+          "pagus_name": "",
+          "color": [
+            65,
+            15,
+            200
+          ],
+          "baronies": [
+            "b_agen",
+            "b_aiguillon",
+            "b_agenais",
+            "b_casseneuil",
+            "b_puymirol",
+            "b_penne_agenais",
+            "b_tonneins",
+            "b_saint_livrade"
+          ]
+        },
+        "c_bezaume": {
+          "pagus_name": "",
+          "color": [
+            75,
+            15,
+            207
+          ],
+          "baronies": [
+            "b_duras",
+            "b_miramont",
+            "b_marmande",
+            "b_sainte_foy_agen",
+            "b_monsegur"
+          ]
+        },
+        "c_brulhois": {
+          "pagus_name": "",
+          "color": [
+            175,
+            55,
+            165
+          ],
+          "baronies": [
+            "b_laplume",
+            "b_brulhois"
+          ]
+        },
+        "c_queyran": {
+          "pagus_name": "",
+          "color": [
+            100,
+            35,
+            225
+          ],
+          "baronies": [
+            "b_casteljaloux",
+            "b_queyran"
+          ]
+        },
+        "c_condomois": {
+          "pagus_name": "",
+          "color": [
+            165,
+            45,
+            155
+          ],
+          "baronies": [
+            "b_condom",
+            "b_nerac"
+          ]
+        }
+      }
+    },
+    "d_perigord": {
+      "capital": "c_perigord",
+      "color": [
+        35,
+        10,
+        215
+      ],
+      "counties": {
+        "c_perigord": {
+          "pagus_name": "",
+          "color": [
+            35,
+            10,
+            215
+          ],
+          "baronies": [
+            "b_bergerac",
+            "b_perigueux",
+            "b_montignac",
+            "b_hautefort",
+            "b_grignols",
+            "b_mussidan",
+            "b_gurson"
+          ]
+        },
+        "c_bourdeilles": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            205
+          ],
+          "baronies": [
+            "b_bourdeilles",
+            "b_riberac"
+          ]
+        },
+        "c_mareuil": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            215
+          ],
+          "baronies": [
+            "b_mareuil",
+            "b_brantome"
+          ]
+        },
+        "c_beynac": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            205
+          ],
+          "baronies": [
+            "b_beynac",
+            "b_sarlat",
+            "b_paunat"
+          ]
+        },
+        "c_biron": {
+          "pagus_name": "",
+          "color": [
+            35,
+            20,
+            215
+          ],
+          "baronies": [
+            "b_biron",
+            "b_lauzun",
+            "b_cadouin",
+            "b_belves"
+          ]
+        }
+      }
+    },
+    "d_toulouse": {
+      "capital": "c_toulouse",
+      "color": [
+        95,
+        24,
+        226
+      ],
+      "counties": {
+        "c_toulouse": {
+          "pagus_name": "",
+          "color": [
+            95,
+            24,
+            226
+          ],
+          "baronies": [
+            "b_toulouse",
+            "b_montgiscard",
+            "b_lavaur",
+            "b_fronton",
+            "b_auterive",
+            "b_castelsarrasin",
+            "b_montech",
+            "b_caraman",
+            "b_venerque",
+            "b_beaumont_sur_leze",
+            "b_castagnac",
+            "b_puylaurens"
+          ]
+        },
+        "c_saves": {
+          "pagus_name": "",
+          "color": [
+            95,
+            34,
+            216
+          ],
+          "baronies": [
+            "b_samatan",
+            "b_vernose",
+            "b_lasalvetat",
+            "b_muret",
+            "b_lombez"
+          ]
+        },
+        "c_lauragais": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_castelnaudary",
+            "b_saint_felix",
+            "b_soreze",
+            "b_laurac",
+            "b_montferrand"
+          ]
+        },
+        "c_lisle_jourdain": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_lisle_jourdain",
+            "b_verdun_sur_garonne",
+            "b_grenade",
+            "b_cadours"
+          ]
+        },
+        "c_foix": {
+          "pagus_name": "",
+          "color": [
+            70,
+            60,
+            170
+          ],
+          "baronies": [
+            "b_foix",
+            "b_tarascon",
+            "b_saverdun",
+            "b_pamiers",
+            "b_calmont",
+            "b_saurat"
+          ]
+        },
+        "c_mirepoix": {
+          "pagus_name": "",
+          "color": [
+            85,
+            80,
+            160
+          ],
+          "baronies": [
+            "b_mirepoix",
+            "b_montsegur",
+            "b_montbel"
+          ]
+        },
+        "c_quercy": {
+          "pagus_name": "",
+          "color": [
+            110,
+            40,
+            225
+          ],
+          "baronies": [
+            "b_quercy",
+            "b_mondenard",
+            "b_fumel",
+            "b_cahors",
+            "b_figeac",
+            "b_cajarc",
+            "b_gourdon",
+            "b_carennac",
+            "b_albiac",
+            "b_rocamadour",
+            "b_montcucq",
+            "b_veraire"
+          ]
+        },
+        "c_caussade": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_caussade",
+            "b_montauban",
+            "b_moissac",
+            "b_villemur",
+            "b_saint_antonin",
+            "b_bruniquel",
+            "b_salvagnac"
+          ]
+        }
+      }
+    },
+    "d_albi": {
+      "capital": "c_albi",
+      "color": [
+        90,
+        85,
+        190
+      ],
+      "counties": {
+        "c_albi": {
+          "pagus_name": "",
+          "color": [
+            90,
+            85,
+            190
+          ],
+          "baronies": [
+            "b_albi",
+            "b_brens",
+            "b_gaillac",
+            "b_ambialet",
+            "b_carmaux"
+          ]
+        },
+        "c_lautrec": {
+          "pagus_name": "",
+          "color": [
+            85,
+            85,
+            150
+          ],
+          "baronies": [
+            "b_lautrec",
+            "b_lombers",
+            "b_graulhet",
+            "b_vielmur"
+          ]
+        },
+        "c_castres": {
+          "pagus_name": "",
+          "color": [
+            85,
+            80,
+            160
+          ],
+          "baronies": [
+            "b_castres",
+            "b_lacaune",
+            "b_hautpoul"
+          ]
+        }
+      }
+    },
+    "d_rouergue": {
+      "capital": "c_rouergue",
+      "color": [
+        115,
+        5,
+        210
+      ],
+      "counties": {
+        "c_rouergue": {
+          "pagus_name": "",
+          "color": [
+            115,
+            5,
+            210
+          ],
+          "baronies": [
+            "b_cadars",
+            "b_la_salle",
+            "b_la_peyrade",
+            "b_morlhon",
+            "b_cassagnes",
+            "b_conques",
+            "b_laguepie"
+          ]
+        },
+        "c_rodez": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_bourg_rodez",
+            "b_bozouls",
+            "b_rodez",
+            "b_severac",
+            "b_entraygues",
+            "b_orhlac",
+            "b_belcastel",
+            "b_espalion"
+          ]
+        },
+        "c_millau": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_millau",
+            "b_mostuejouls",
+            "b_levezou",
+            "b_ayssenes"
+          ]
+        },
+        "c_creyssels": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_creyssels",
+            "b_larzac",
+            "b_vabres",
+            "b_roquefeuil"
+          ]
+        }
+      }
+    },
+    "d_gevaudan": {
+      "capital": "c_gevaudan",
+      "color": [
+        85,
+        94,
+        206
+      ],
+      "counties": {
+        "c_gevaudan": {
+          "pagus_name": "",
+          "color": [
+            130,
+            55,
+            205
+          ],
+          "baronies": [
+            "b_grezes",
+            "b_mende",
+            "b_cenaret",
+            "b_marvejols"
+          ]
+        },
+        "c_randon": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_randon",
+            "b_langogne"
+          ]
+        },
+        "c_canilhac": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_canilhac",
+            "b_arpajon"
+          ]
+        },
+        "c_peyre": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_peyre",
+            "b_gevaudan",
+            "b_aubrac"
+          ]
+        },
+        "c_apchier": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_apchier",
+            "b_saugues",
+            "b_malzieu"
+          ]
+        },
+        "c_tournel": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_tournel",
+            "b_villefort"
+          ]
+        },
+        "c_florac": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_florac",
+            "b_deze"
+          ]
+        }
+      }
+    },
+    "d_limousin": {
+      "capital": "c_limousin",
+      "color": [
+        70,
+        55,
+        130
+      ],
+      "counties": {
+        "c_limousin": {
+          "pagus_name": "",
+          "color": [
+            35,
+            10,
+            255
+          ],
+          "baronies": [
+            "b_limoges",
+            "b_chamberet",
+            "b_nontron",
+            "b_thiviers",
+            "b_saint_yrieix",
+            "b_chalus",
+            "b_treignac",
+            "b_saint_junien",
+            "b_aixe",
+            "b_chalucet",
+            "b_solignac"
+          ]
+        },
+        "c_ventadour": {
+          "pagus_name": "",
+          "color": [
+            35,
+            10,
+            255
+          ],
+          "baronies": [
+            "b_ventadour",
+            "b_ussel",
+            "b_meymac",
+            "b_auriac",
+            "b_neuvic"
+          ]
+        },
+        "c_turenne": {
+          "pagus_name": "",
+          "color": [
+            35,
+            10,
+            255
+          ],
+          "baronies": [
+            "b_tulle",
+            "b_turenne",
+            "b_argentat",
+            "b_souillac",
+            "b_beaulieu"
+          ]
+        },
+        "c_comborn": {
+          "pagus_name": "",
+          "color": [
+            35,
+            10,
+            255
+          ],
+          "baronies": [
+            "b_comborn",
+            "b_chamboulive",
+            "b_uzerche",
+            "b_segur",
+            "b_donzenac"
+          ]
+        }
+      }
+    },
+    "d_poitou": {
+      "capital": "c_poitiers",
+      "color": [
+        50,
+        50,
+        130
+      ],
+      "counties": {
+        "c_poitiers": {
+          "pagus_name": "",
+          "color": [
+            50,
+            50,
+            130
+          ],
+          "baronies": [
+            "b_poitiers",
+            "b_maupertuis",
+            "b_mirebeau",
+            "b_gencay",
+            "b_chauvigny",
+            "b_haut_clairvaux",
+            "b_montmorillon",
+            "b_montreuil_bonnin"
+          ]
+        },
+        "c_chatellerault": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_chatellerault",
+            "b_nouatre",
+            "b_faye_la_vineuse"
+          ]
+        },
+        "c_charroux": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_civray",
+            "b_charroux",
+            "b_nanteuil",
+            "b_civaux",
+            "b_messignac"
+          ]
+        },
+        "c_rochechouart": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_rochechouart",
+            "b_chabanais",
+            "b_confolens"
+          ]
+        },
+        "c_loudun": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_richelieu",
+            "b_loudun",
+            "b_fontevraud"
+          ]
+        },
+        "c_lusignan": {
+          "pagus_name": "",
+          "color": [
+            30,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_lusignan",
+            "b_chize",
+            "b_melle",
+            "b_brioux",
+            "b_saint_maixent",
+            "b_couhe",
+            "b_londigny"
+          ]
+        },
+        "c_niort": {
+          "pagus_name": "",
+          "color": [
+            30,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_germond",
+            "b_niort",
+            "b_chatelliers",
+            "b_maillezais"
+          ]
+        },
+        "c_montaigu": {
+          "pagus_name": "",
+          "color": [
+            55,
+            60,
+            150
+          ],
+          "baronies": [
+            "b_saint_philbert",
+            "b_bouin",
+            "b_yeu"
+          ]
+        },
+        "c_tiffauges": {
+          "pagus_name": "",
+          "color": [
+            55,
+            60,
+            150
+          ],
+          "baronies": [
+            "b_montaigu",
+            "b_maulevrier",
+            "b_montfaucon_vendee",
+            "b_tiffauges",
+            "b_clisson"
+          ]
+        },
+        "c_thouars": {
+          "pagus_name": "",
+          "color": [
+            35,
+            35,
+            130
+          ],
+          "baronies": [
+            "b_thouars",
+            "b_bressuire",
+            "b_argentonnay",
+            "b_montreuil_bellay",
+            "b_passavant",
+            "b_vihiers"
+          ]
+        },
+        "c_parthenay": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_parthenay",
+            "b_moncontour",
+            "b_moncoutant"
+          ]
+        },
+        "c_herbauges": {
+          "pagus_name": "",
+          "color": [
+            35,
+            35,
+            130
+          ],
+          "baronies": [
+            "b_talmont",
+            "b_olonne",
+            "b_la_roche_sur_yon",
+            "b_brem",
+            "b_achard",
+            "b_commequiers"
+          ]
+        },
+        "c_fontenay": {
+          "pagus_name": "",
+          "color": [
+            130,
+            30,
+            105
+          ],
+          "baronies": [
+            "b_fontenay",
+            "b_lucon",
+            "b_marans",
+            "b_chantonnay",
+            "b_chateaumur",
+            "b_moricq"
+          ]
+        }
+      }
+    },
+    "d_auvergne": {
+      "capital": "c_auvergne",
+      "color": [
+        54,
+        10,
+        243
+      ],
+      "counties": {
+        "c_auvergne": {
+          "pagus_name": "",
+          "color": [
+            54,
+            10,
+            243
+          ],
+          "baronies": [
+            "b_aurillac",
+            "b_carlat",
+            "b_mauriac",
+            "b_calvinet",
+            "b_maurs",
+            "b_apchon"
+          ]
+        },
+        "c_mercoeur": {
+          "pagus_name": "",
+          "color": [
+            65,
+            7,
+            225
+          ],
+          "baronies": [
+            "b_massiac",
+            "b_mercaeur",
+            "b_saint_flour"
+          ]
+        },
+        "c_clermont_sur_allier": {
+          "pagus_name": "",
+          "color": [
+            65,
+            7,
+            225
+          ],
+          "baronies": [
+            "b_montferrand_auvergne",
+            "b_clermont_sur_ailler",
+            "b_riom",
+            "b_menat",
+            "b_crocq",
+            "b_volvic"
+          ]
+        },
+        "c_montpensier": {
+          "pagus_name": "",
+          "color": [
+            80,
+            35,
+            255
+          ],
+          "baronies": [
+            "b_montpensier",
+            "b_randan",
+            "b_gannat"
+          ]
+        },
+        "c_thiers": {
+          "pagus_name": "",
+          "color": [
+            80,
+            35,
+            255
+          ],
+          "baronies": [
+            "b_thiers",
+            "b_le_mayet",
+            "b_ris",
+            "b_ravel"
+          ]
+        },
+        "c_turluron": {
+          "pagus_name": "",
+          "color": [
+            80,
+            35,
+            255
+          ],
+          "baronies": [
+            "b_turluron",
+            "b_olliergues",
+            "b_manglieu",
+            "b_cunlhat"
+          ]
+        },
+        "c_livradois": {
+          "pagus_name": "",
+          "color": [
+            80,
+            35,
+            255
+          ],
+          "baronies": [
+            "b_brioude",
+            "b_ambert",
+            "b_langeac",
+            "b_nonette"
+          ]
+        },
+        "c_velay": {
+          "pagus_name": "",
+          "color": [
+            70,
+            0,
+            215
+          ],
+          "baronies": [
+            "b_saint_paulien",
+            "b_arlempdes",
+            "b_beauzac",
+            "b_polignac",
+            "b_artias",
+            "b_allegre",
+            "b_le_puy",
+            "b_velay",
+            "b_chapteuil",
+            "b_montlaur_velay"
+          ]
+        },
+        "c_vodable": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_vodable",
+            "b_issoire",
+            "b_luget",
+            "b_la_tour",
+            "b_tallende"
+          ]
+        },
+        "c_murat": {
+          "pagus_name": "",
+          "color": [
+            130,
+            20,
+            195
+          ],
+          "baronies": [
+            "b_murat",
+            "b_pierrefort",
+            "b_chaudes_aigues"
+          ]
+        }
+      }
+    },
+    "d_bourbon": {
+      "capital": "c_bourbon",
+      "color": [
+        26,
+        10,
+        135
+      ],
+      "counties": {
+        "c_bourbon": {
+          "pagus_name": "",
+          "color": [
+            26,
+            10,
+            135
+          ],
+          "baronies": [
+            "b_bourbon",
+            "b_lurcy",
+            "b_cerilly",
+            "b_souvigny",
+            "b_moulins",
+            "b_torcy"
+          ]
+        },
+        "c_montlucon": {
+          "pagus_name": "",
+          "color": [
+            37,
+            10,
+            150
+          ],
+          "baronies": [
+            "b_montlucon",
+            "b_herisson",
+            "b_neris"
+          ]
+        },
+        "c_denobrensis": {
+          "pagus_name": "",
+          "color": [
+            37,
+            10,
+            150
+          ],
+          "baronies": [
+            "b_chatel_de_neuvre",
+            "b_saint_pourcain",
+            "b_cosnedallier"
+          ]
+        },
+        "c_jaligny": {
+          "pagus_name": "",
+          "color": [
+            37,
+            10,
+            150
+          ],
+          "baronies": [
+            "b_jaligny",
+            "b_saligny",
+            "b_vichy",
+            "b_lapalisse"
+          ]
+        }
+      }
+    },
+    "d_la_marche": {
+      "capital": "c_la_marche",
+      "color": [
+        26,
+        15,
+        130
+      ],
+      "counties": {
+        "c_la_marche": {
+          "pagus_name": "",
+          "color": [
+            20,
+            5,
+            150
+          ],
+          "baronies": [
+            "b_grandmont",
+            "b_gouzon",
+            "b_bridiers",
+            "b_gueret",
+            "b_bonnat",
+            "b_bourganouf"
+          ]
+        },
+        "c_combraille": {
+          "pagus_name": "",
+          "color": [
+            15,
+            5,
+            125
+          ],
+          "baronies": [
+            "b_chambon",
+            "b_lepaud",
+            "b_evaux",
+            "b_auzances",
+            "b_montaigut"
+          ]
+        },
+        "c_aubusson": {
+          "pagus_name": "",
+          "color": [
+            15,
+            5,
+            125
+          ],
+          "baronies": [
+            "b_aubusson",
+            "b_nigremont",
+            "b_eymoutiers"
+          ]
+        },
+        "c_bellac": {
+          "pagus_name": "",
+          "color": [
+            15,
+            5,
+            125
+          ],
+          "baronies": [
+            "b_bellac",
+            "b_la_tremouille",
+            "b_le_dorat",
+            "b_brosse",
+            "b_rancon"
+          ]
+        },
+        "c_boussac": {
+          "pagus_name": "Boussac / Marche-Berry Seam",
+          "color": [
+            180,
+            130,
+            110
+          ],
+          "baronies": [
+            "b_boussac",
+            "b_boussac_bourg",
+            "b_chateaumeillant"
+          ]
+        }
+      }
+    },
+    "d_berry": {
+      "capital": "c_bourges",
+      "color": [
+        30,
+        40,
+        220
+      ],
+      "counties": {
+        "c_berry": {
+          "pagus_name": "Berry West / Déols (Pagus Bituricensis)",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_deols",
+            "b_chateauroux",
+            "b_argenton_sur_creuse",
+            "b_levroux",
+            "b_vatan",
+            "b_lachatre",
+            "b_lignieres"
+          ]
+        },
+        "c_buzancais": {
+          "pagus_name": "Buzancais",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_buzancais",
+            "b_chatillon_sur_indre",
+            "b_preuilly",
+            "b_brenne"
+          ]
+        },
+        "c_issoudun": {
+          "pagus_name": "Issoudun",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_issoudun",
+            "b_valencay",
+            "b_massay",
+            "b_gracay",
+            "b_montresor",
+            "b_lury"
+          ]
+        },
+        "c_bourges": {
+          "pagus_name": "Bourges",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_bourges",
+            "b_dun_sur_auron",
+            "b_les_aix_angillon",
+            "b_baugy",
+            "b_sancergues",
+            "b_sancoins"
+          ]
+        },
+        "c_orval": {
+          "pagus_name": "Orval",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_orval",
+            "b_epineuil",
+            "b_chateauneuf_sur_cher"
+          ]
+        },
+        "c_vierzon": {
+          "pagus_name": "Vierzon",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_vierzon",
+            "b_salbris",
+            "b_vouzon"
+          ]
+        },
+        "c_sancerre": {
+          "pagus_name": "Sancerre",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_sancerre",
+            "b_saint_gondon",
+            "b_herry",
+            "b_chatillon_sur_loire"
+          ]
+        }
+      }
+    }
+  }
+}

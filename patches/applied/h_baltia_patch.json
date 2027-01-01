@@ -1,0 +1,674 @@
+{
+  "target_file": "central_northern_europe/h_baltia.json",
+  "summary": "Bottom-up 867 CE audit of h_baltia: removed 5 anachronistic pagan-era church_holdings; resolved unsettled capitals in d_talava, d_trakai, and d_zemigalians; replaced post-867/Teutonic/early-modern toponyms and cleared stale post-867 cultural_names; eliminated duplicate sibling names (Ridala, Truso, Selonia); merged 1-barony Estonian fragments (d_mohu, d_nurmekund); and split oversized counties (d_wiek, d_narva, d_malbork) into contiguous 867 tribal districts.",
+  "create_titles": {
+    "d_soontagana": {
+      "tier": "d",
+      "parent": "k_saare_laane",
+      "capital": "c_soontagana",
+      "english_name": "Soontagana",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": ["c_wiek"],
+        "historical_entity": "Soontagana (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "continuity_parent": null,
+        "sources": ["existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"],
+        "notes": "Split southern Läänemaa (Soontagana, Lihula, Virtsu, Tõstamaa) from oversized 8-barony d_wiek into an authentic Estonian bog-fortress kihelkond."
+      }
+    },
+    "d_tarvanpaa": {
+      "tier": "d",
+      "parent": "k_virumaa",
+      "capital": "c_wesenburg",
+      "english_name": "Tarvanpää",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": ["c_narva"],
+        "historical_entity": "Western Virumaa / Tarvanpää (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "continuity_parent": null,
+        "sources": ["existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"],
+        "notes": "Split western Virumaa (Tarvanpää, Mahu, Äntu, Agelinde) from oversized 7-barony d_narva, leaving eastern Alutaguse/Narva in d_narva."
+      }
+    },
+    "d_kwedis": {
+      "tier": "d",
+      "parent": "k_prussia",
+      "capital": "c_kwedis",
+      "english_name": "Kwedis",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": ["c_malbork"],
+        "historical_entity": "Southern Pomesania / Kwedis (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "continuity_parent": null,
+        "sources": ["existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"],
+        "notes": "Split southern Pomesania (Kwedis, Prabuth, Grudziądz) from oversized 7-barony d_malbork to separate the Vistula delta/Nogat from the southern Pomesanian uplands."
+      }
+    }
+  },
+  "reparent": {
+    "c_poltsamaa": "d_vaiga",
+    "c_nurmekund": "d_alempois",
+    "c_soontagana": "d_soontagana",
+    "c_leal": "d_soontagana",
+    "c_virtsu": "d_soontagana",
+    "c_testama": "d_soontagana",
+    "c_wesenburg": "d_tarvanpaa",
+    "c_maholm": "d_tarvanpaa",
+    "c_porkuni": "d_tarvanpaa",
+    "c_agelinde": "d_tarvanpaa",
+    "c_kwedis": "d_kwedis",
+    "c_prabuth": "d_kwedis",
+    "c_graudenz": "d_kwedis"
+  },
+  "set_capital": {
+    "d_zemigalians": "c_upmale",
+    "d_talava": "c_trikata",
+    "d_trakai": "c_merkine"
+  },
+  "update_titles": {
+    "c_barten": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Barten",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in Old Prussia (867); Christianization began only in the 13th century."
+      }
+    },
+    "c_kuldiga": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kuldīga",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in Curonia (867); Livonian Order castle Goldingen founded 1242."
+      }
+    },
+    "c_sabile": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sabile",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in Curonia (867)."
+      }
+    },
+    "c_upmale": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Upmale Semigallian Tribal Center (867)",
+        "historical_type": "settlement",
+        "notes": "Converted anachronistic pagan-era church_holding to tribal_holding to serve as the settled 867 capital of d_zemigalians (Upmale)."
+      }
+    },
+    "c_alempois": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Alempois",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in pagan Estonia (867)."
+      }
+    },
+    "c_trikata": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Trikāta Latgalian Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Ancient Latgalian hillfort center of Tālava; promoted to tribal_holding as the settled 867 capital of d_talava replacing unsettled Valmiera."
+      }
+    },
+    "c_merkine": {
+      "english_name": "Merkinė",
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Merkinė Nemunas–Merkys Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Early medieval hillfort at the Nemunas–Merkys confluence; promoted to tribal_holding as the settled 867 capital of d_trakai replacing 14th-century Trakai."
+      }
+    },
+    "c_soontagana": {
+      "holding_867": "tribal_holding",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Soontagana Bog-Island Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Major Iron Age Estonian bog-island stronghold; promoted to tribal_holding as capital of d_soontagana."
+      }
+    },
+    "c_wesenburg": {
+      "holding_867": "tribal_holding",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarvanpää Virumaa Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Primary Iron Age hillfort of western Virumaa; promoted to tribal_holding as capital of d_tarvanpaa and cleared post-867 German cn_wesenberg."
+      }
+    },
+    "c_kwedis": {
+      "holding_867": "tribal_holding",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kwedis Pomesanian Stronghold (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Old Prussian Pomesanian settlement predating 1233 Teutonic Marienwerder; promoted to tribal_holding as capital of d_kwedis and cleared post-867 cultural names."
+      }
+    },
+    "c_elblag": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Truso Old Prussian & Viking Emporium (867)",
+        "historical_type": "city",
+        "notes": "Cleared post-867 Teutonic/Polish cultural names (cn_elbing, cn_elblag, cn_elbingas) from 9th-century Truso."
+      }
+    },
+    "c_frombork": {
+      "english_name": "Bauda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bauda River Mouth",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Christian/episcopal Frombork (Frauenburg, founded 1278) with the local Old Prussian river hydronym Bauda."
+      }
+    },
+    "c_sirgune": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sirgune",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared anachronistic 1247 Teutonic cultural name cn_christburg."
+      }
+    },
+    "c_marienburg": {
+      "english_name": "Zantir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zantir Old Prussian–Pomerelian Stronghold (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Resolved duplicate 'Truso' naming with c_elblag; replaced with pre-Teutonic Nogat-Vistula stronghold Zantir (predating 1274 Marienburg) and cleared cn_marienburg."
+      }
+    },
+    "c_wormditt": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Warmia Old Prussian Tribal Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Cleared post-867 cultural names (cn_wormditt, cn_orneta) after 867 rename to Warmia."
+      }
+    },
+    "c_konigsberg": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Twangste Old Prussian Sambian Stronghold (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared post-867 Teutonic/Polish/Lithuanian cultural names (cn_konigsberg, cn_krolewiec, cn_karaliaucius) after 867 rename to Twangste."
+      }
+    },
+    "c_wiskiauten": {
+      "english_name": "Wiskiauten",
+      "based_on": {
+        "historical_entity": "Wiskiauten Sambian–Viking Emporium",
+        "historical_type": "unsettled_slot",
+        "notes": "Corrected spelling typo 'Wisikiauten' to 'Wiskiauten'."
+      }
+    },
+    "c_seeburg": {
+      "english_name": "Sajna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sajna River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1338 Teutonic town Seeburg (Jeziorany) with local river hydronym Sajna and cleared cn_zybork."
+      }
+    },
+    "c_lautenburg": {
+      "english_name": "Lēcbargs",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lēcbargs Old Prussian Stronghold (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced duplicate 'Alna' (shared with c_allenburg) with pre-Teutonic Old Prussian name Lēcbargs and cleared post-867 cultural names."
+      }
+    },
+    "c_rastenburg": {
+      "english_name": "Rast",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rast Old Prussian Settlement",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced overly broad classical ethnonym 'Aestia' with Old Prussian toponym Rast and cleared post-867 Teutonic cultural names."
+      }
+    },
+    "c_bartenstein": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lyna River",
+        "historical_type": "hydronym",
+        "notes": "Cleared post-867 Teutonic/Polish cultural names (cn_bartenstein, cn_bartoszyce, cn_barstynas) after rename to Lyna."
+      }
+    },
+    "c_trakai": {
+      "english_name": "Galvė",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Galvė",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-century foundation Trakai (1316) with pre-867 lake hydronym Galvė."
+      }
+    },
+    "d_trakai": {
+      "english_name": "Merkinė",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Merkinė (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name and capital with settled 867 stronghold Merkinė, replacing anachronistic 14th-century Trakai."
+      }
+    },
+    "c_jurbarkas": {
+      "english_name": "Mituva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mituva River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Jurbarkas (derived from 1259 Teutonic castle Georgenburg) with local Nemunas tributary Mituva and cleared post-867 cultural names."
+      }
+    },
+    "c_pilsotas": {
+      "english_name": "Minija",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Minija River",
+        "historical_type": "hydronym",
+        "notes": "Eliminated near-duplicate name with sibling capital c_memel ('Pilsāts') by using the local river hydronym Minija."
+      }
+    },
+    "d_memel": {
+      "english_name": "Pilsāts",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pilsāts (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Replaced 1252 Teutonic name Memel with Curonian tribal land Pilsāts matching capital c_memel."
+      }
+    },
+    "c_jekabpils": {
+      "english_name": "Asote",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Asote Latgalian Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1670 early-modern foundation Jēkabpils (Jakobstadt) with nearby 9th-century Latgalian hillfort Asote and cleared cn_jakobstadt."
+      }
+    },
+    "c_daugavpils": {
+      "english_name": "Līksna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Līksna River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1275 Livonian Order fortress Daugavpils (Dünaburg) with local Daugava tributary Līksna and cleared cn_dunaburg."
+      }
+    },
+    "c_vecpils": {
+      "english_name": "Naujene",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Naujene Daugava Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-medieval relative name Vecpils ('Old Castle') with local Latgalian hillfort toponym Naujene."
+      }
+    },
+    "c_daugavgriva": {
+      "english_name": "Buļļupe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Buļļupe Estuary Channel",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1205 Cistercian abbey Daugavgrīva (Dünamünde) with local Daugava–Lielupe estuary hydronym Buļļupe and cleared cn_dunamunde."
+      }
+    },
+    "c_mitau": {
+      "english_name": "Lielupe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lielupe River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1265 Livonian Order fortress Mitau (Jelgava) with the Lielupe river hydronym."
+      }
+    },
+    "c_jurmala": {
+      "english_name": "Sloka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sloka Coastal Tract",
+        "historical_type": "topographic",
+        "notes": "Replaced 20th-century resort city Jūrmala (1959) with historic coastal tract Sloka and cleared cn_riga_strand."
+      }
+    },
+    "c_jaunpils": {
+      "english_name": "Bikstupe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bikstupe River",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1301 Livonian Order castle Jaunpils (Neuenburg) with local river hydronym Bikstupe and cleared cn_neuenburg."
+      }
+    },
+    "d_zemigalians_west": {
+      "english_name": "Dobele",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dobele (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with its 867 capital Dobele instead of repeating the plural tribal ethnonym Zemigalians."
+      }
+    },
+    "c_bauska": {
+      "english_name": "Mežotne",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mežotne Semigallian Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1443 Livonian Order castle Bauska with the major pre-crusade Semigallian stronghold Mežotne and cleared cn_bauske."
+      }
+    },
+    "c_rahden": {
+      "english_name": "Iecava",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iecava River",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-medieval German manor name Rahden with the local river hydronym Iecava."
+      }
+    },
+    "d_selpils": {
+      "english_name": "Sēlpils",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sēlpils (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Eliminated duplicate 'Selonia' county name with sibling d_selonia by aligning with capital Sēlpils."
+      }
+    },
+    "c_valmiera": {
+      "english_name": "Beverīna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Beverīna Latgalian Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-13th-century Livonian Order town Valmiera (Wolmar) with the ancient Tālava hillfort Beverīna and cleared cn_wolmar."
+      }
+    },
+    "c_lennewarden": {
+      "english_name": "Lielvārde",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lielvārde Daugava Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced German exonym Lennewarden with native Livonian-Latgalian hillfort name Lielvārde."
+      }
+    },
+    "c_aluksne": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alūksne (Olyst) Hillfort (867)",
+        "historical_type": "settlement",
+        "notes": "Cleared post-867 1342 Livonian castle cultural name cn_marienburg."
+      }
+    },
+    "d_aluksne": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alūksne (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Cleared post-867 1342 Livonian castle cultural name cn_marienburg."
+      }
+    },
+    "c_kuressare": {
+      "english_name": "Kaarma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaarma Osilian Ringfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1381 episcopal castle Kuressaare (Arensburg) with nearby ancient Osilian stronghold Kaarma and cleared cn_arensburg/cn_arensborg."
+      }
+    },
+    "c_maasilinna": {
+      "english_name": "Pöide",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pöide Osilian Stronghold",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1518 Livonian Order castle Maasilinna (Soneburg) with ancient East Saaremaa stronghold Pöide."
+      }
+    },
+    "c_kielkond": {
+      "english_name": "Kihelkonna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kihelkonna",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Kielkond with Estonian endonym Kihelkonna."
+      }
+    },
+    "c_karris": {
+      "english_name": "Karja",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karja",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Karris with Estonian endonym Karja."
+      }
+    },
+    "c_hiiumaa_real": {
+      "english_name": "Hiiumaa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hiiumaa Island Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced Swedish exonym Dagö with Estonian endonym Hiiumaa."
+      }
+    },
+    "c_hiiumaa": {
+      "english_name": "Käina",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Käina",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Keinis with Estonian endonym Käina."
+      }
+    },
+    "c_roicks": {
+      "english_name": "Reigi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Reigi",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Roicks with Estonian endonym Reigi."
+      }
+    },
+    "c_ridala": {
+      "english_name": "Kasari",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kasari River",
+        "historical_type": "hydronym",
+        "notes": "Eliminated duplicate sibling name 'Ridala' with capital c_hapsal by using the local river hydronym Kasari."
+      }
+    },
+    "c_leal": {
+      "english_name": "Lihula",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lihula Estonian Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced German exonym Leal with Estonian endonym Lihula."
+      }
+    },
+    "c_testama": {
+      "english_name": "Tõstamaa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tõstamaa",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Testama with Estonian endonym Tõstamaa."
+      }
+    },
+    "d_wiek": {
+      "english_name": "Rotalia",
+      "based_on": {
+        "historical_entity": "Rotalia / Ridala (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Replaced German exonym Wiek with ancient Estonian county name Rotalia after splitting off southern d_soontagana."
+      }
+    },
+    "c_reval": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lindanise / Rävala Stronghold (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared post-867 1219 Danish/German cultural name cn_reval after 867 rename to Lindanise."
+      }
+    },
+    "d_reval": {
+      "english_name": "Rävala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rävala (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Replaced post-1219 Latinized Revalia with ancient Estonian maakond name Rävala and cleared cn_reval."
+      }
+    },
+    "c_paide": {
+      "english_name": "Kareda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kareda Järvamaa Center (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1265 Livonian Order castle Paide (Weissenstein) with chief ancient Järvamaa village Kareda and cleared cn_weissenstein."
+      }
+    },
+    "c_porkuni": {
+      "english_name": "Äntu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Äntu Punamägi Hillfort",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1479 episcopal castle Porkuni (Borkholm) with nearby Iron Age Estonian hillfort Äntu and cleared cn_borkholm."
+      }
+    },
+    "c_maholm": {
+      "english_name": "Mahu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mahu",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Maholm with Estonian kihelkond endonym Mahu."
+      }
+    },
+    "d_narva": {
+      "english_name": "Alutaguse",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alutaguse / Narva (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Scoped d_narva to eastern Virumaa (Alutaguse, Jõhvi, Narva) after splitting western Virumaa into d_tarvanpaa."
+      }
+    },
+    "c_riga": {
+      "english_name": "Rīdzene",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rīdzene Livonian Daugava Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1201 episcopal foundation Riga with the pre-crusade Livonian settlement and stream Rīdzene."
+      }
+    },
+    "c_bukult": {
+      "english_name": "Jugla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jugla River & Lake",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1287 Livonian Order castle Bukult (Neuermühlen) with local hydronym Jugla."
+      }
+    },
+    "c_uxkull2": {
+      "english_name": "Ikšķile",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ikšķile Livonian Settlement",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Uxkull with native Livonian-Latvian name Ikšķile."
+      }
+    },
+    "d_riga": {
+      "english_name": "Rīdzene",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rīdzene / Daugava Livs (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Aligned county name with pre-1201 Livonian settlement Rīdzene."
+      }
+    },
+    "c_lemisele": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gauja / Metsepole Livonian Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Cleared post-867 German cultural name cn_lemsal after 867 rename to Gauja."
+      }
+    },
+    "c_tartu": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarbata Estonian Ugandi Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared post-867 German/Norse cultural name cn_dorpat after 867 rename to Tarbata."
+      }
+    },
+    "c_vastseliina": {
+      "english_name": "Piusa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Piusa River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1342 episcopal border castle Vastseliina ('New Castle') with local river hydronym Piusa."
+      }
+    },
+    "d_dorpat": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ugandi (kihelkond, 867)",
+        "historical_type": "kihelkond",
+        "notes": "Cleared post-867 episcopal cultural name cn_dorpat."
+      }
+    },
+    "c_karkus": {
+      "english_name": "Karksi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karksi",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Germanized spelling Karkus with Estonian endonym Karksi."
+      }
+    },
+    "k_esthonia": {
+      "english_name": "Harju & Rävala",
+      "based_on": {
+        "historical_entity": "Rävala, Harju & Järva Estonians (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Updated name and entity after Virumaa was split into continuity subdivision k_virumaa."
+      }
+    },
+    "k_livonia": {
+      "based_on": {
+        "historical_entity": "Daugava & Gauja Livonians (Livs, 867)",
+        "historical_type": "tribal_territory",
+        "notes": "Updated historical_entity after Ugandi and Sakala were split into continuity subdivision k_ugandi."
+      }
+    }
+  },
+  "retire_titles": ["d_mohu", "d_nurmekund"],
+  "cross_file_requests": []
+}

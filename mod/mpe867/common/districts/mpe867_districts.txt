@@ -1,0 +1,12 @@
+﻿# MPE 867: Minimal Primary District for unsettled_holding
+
+unsettled_holding_district = {
+	primary_building = unsettled_holding_01
+	type = holding
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/ep3_campfire.dds"
+	}
+	can_construct_potential = { always = no }
+	can_construct = { always = no }
+	show_disabled = no
+}

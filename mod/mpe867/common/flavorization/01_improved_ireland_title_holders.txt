@@ -1,0 +1,259 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/01_improved_ireland_title_holders.txt)
+#Feudal#
+
+baron_feudal_irish = {
+	type = title
+	tier = county
+	priority = 7
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+baron_feudal_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+baron_feudal_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_feudal_irish = {
+	type = title
+	tier = duchy
+	priority = 18
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_feudal_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_feudal_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_feudal_irish = {
+	type = title
+	tier = kingdom
+	priority = 29
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_feudal_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 29
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_feudal_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 29
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_fifth_irish = {
+	type = title
+	tier = empire
+	priority = 130
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	titles = { e_connacht e_ulster e_munster e_leinster e_meath }
+	flavourization_rules = { top_liege = no }
+}
+duke_fifth_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 130
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	titles = { e_connacht e_ulster e_munster e_leinster e_meath }
+	flavourization_rules = { top_liege = no }
+}
+duke_fifth_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 130
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	titles = { e_connacht e_ulster e_munster e_leinster e_meath }
+	flavourization_rules = { top_liege = no }
+}
+king_feudal_irish = {
+	type = title
+	tier = hegemony
+	priority = 147
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+empire_feudal_irish = {
+	type = title
+	tier = hegemony
+	priority = 102
+	governments = { feudal_government clan_government tribal_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+empire_feudal_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = hegemony
+	priority = 102
+	governments = { feudal_government }
+	name_lists = { name_list_irish }
+}
+empire_feudal_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = hegemony
+	priority = 102
+	governments = { feudal_government }
+	name_lists = { name_list_irish }
+}
+
+#Republic#
+
+baron_republic_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 8
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+baron_republic_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 8
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_republic_irish = {
+	type = title
+	tier = duchy
+	priority = 18
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_republic_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+count_republic_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_republic_irish = {
+	type = title
+	tier = kingdom
+	priority = 29
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_republic_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 29
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+duke_republic_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 29
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+king_republic_irish = {
+	type = title
+	tier = empire
+	priority = 47
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+king_republic_male_irish = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 47
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}
+king_republic_female_irish = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 47
+	governments = { republic_government }
+	name_lists = { name_list_irish }
+	flavourization_rules = { top_liege = no }
+}

@@ -1,0 +1,3178 @@
+﻿found_duchy_of_krk_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_krk_decision_desc
+	selection_tooltip = found_duchy_of_krk_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:italian
+					culture = culture:cisalpine
+					culture = culture:greek
+					culture = culture:croatian
+				}
+				capital_county = {
+					OR = {
+						this = title:d_krk
+					}
+				}
+			}
+			has_title = title:e_croatia
+		}
+		NOT = { exists = title:d_krk.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_krk
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_krk_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0001
+		}
+		found_duchy_of_krk_decision_scripted_effect = yes
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_siena_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_siena_decision_desc
+	selection_tooltip = found_duchy_of_siena_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:italian
+					culture = culture:cisalpine
+				}
+				capital_county = {
+					OR = {
+						this = title:d_siena
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_italy
+			has_title = title:k_tuscany
+		}
+		NOT = { exists = title:d_siena.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_siena
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_siena_decision_scripted_effect = yes }
+		
+		#Notify other players.
+		
+		trigger_event = {
+			id = MPE_decision_title.0002
+		}
+		found_duchy_of_siena_decision_scripted_effect = yes
+	}
+	
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_hainaut_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_hainaut_decision_desc
+	selection_tooltip = found_duchy_of_hainaut_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:french
+					culture = culture:dutch
+					culture = culture:franconian
+				}
+				capital_county = {
+					OR = {
+						this = title:d_hainaut
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_lotharingia
+		}
+		NOT = { exists = title:d_hainaut.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_hainaut
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_hainaut_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0003
+		}
+		found_duchy_of_hainaut_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_nevers_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_nevers_decision_desc
+	selection_tooltip = found_duchy_of_nevers_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:french
+					culture = culture:dutch
+					culture = culture:franconian
+				}
+				capital_county = {
+					OR = {
+						this = title:d_nevers
+					}
+				}
+			}
+			has_title = title:e_france
+		}
+		NOT = { exists = title:k_nevers.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_nevers
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_nevers_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0004
+		}
+		found_duchy_of_nevers_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_provence_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_provence_decision_desc
+	selection_tooltip = found_duchy_of_provence_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:french
+					culture = culture:occitan
+					culture = culture:catalan
+				}
+				capital_county = {
+					OR = {
+						this = title:d_venaissin
+						this = title:d_valentinois
+						this = title:d_montalbon
+						this = title:d_diois
+						this = title:d_toulouse
+						this = title:d_barcelona
+						this = title:d_viennois
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_italy
+			has_title = title:e_provence
+			has_title = title:e_upper_burgundy
+			has_title = title:e_lower_burgundy
+		}
+		NOT = { exists = title:k_provence_march.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_venaissin
+		has_title = title:d_valentinois
+		has_title = title:d_montalbon
+		has_title = title:d_diois
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_provence_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0005
+		}
+		found_duchy_of_provence_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_forcalquier_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_forcalquier_decision_desc
+	selection_tooltip = found_duchy_of_forcalquier_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					culture = culture:french
+					culture = culture:occitan
+					culture = culture:catalan
+					culture = culture:cisalpine
+				}
+				capital_county = {
+					OR = {
+						this = title:d_forcalquier
+						this = title:d_toulouse
+						this = title:d_barcelona
+						this = title:d_arles
+						this = title:d_provence
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_italy
+			has_title = title:e_provence
+			has_title = title:e_upper_burgundy
+			has_title = title:e_lower_burgundy
+		}
+		NOT = { exists = title:k_forcalquier.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_forcalquier
+		has_title = title:d_embrun
+		has_title = title:d_gap
+		has_title = title:d_briancon
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_forcalquier_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0006
+		}
+		found_duchy_of_forcalquier_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_savona_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_savona_decision_desc
+	selection_tooltip = found_duchy_of_savona_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					culture = culture:italian
+					culture = culture:occitan
+					culture = culture:catalan
+					culture = culture:cisalpine
+				}
+				capital_county = {
+					OR = {
+						this = title:d_savona
+						this = title:d_ventimiglia
+						this = title:d_genoa
+						this = title:d_pisa
+						this = title:d_monferrato
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_italy
+			has_title = title:k_tuscany
+		}
+		NOT = { exists = title:d_savona.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_savona
+		has_title = title:d_ventimiglia
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_savona_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0007
+		}
+		found_duchy_of_savona_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_lucca_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_lucca_decision_desc
+	selection_tooltip = found_duchy_of_lucca_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_lucca
+						this = title:d_luni
+						this = title:d_genoa
+						this = title:d_firenze
+						this = title:d_nievole
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_italy
+			has_title = title:k_tuscany
+		}
+		NOT = { exists = title:d_lucca.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_lucca
+		has_title = title:d_luni
+		has_title = title:d_nievole
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_lucca_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0008
+		}
+		found_duchy_of_lucca_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_mantua_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_mantua_decision_desc
+	selection_tooltip = found_duchy_of_mantua_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_mantua
+						this = title:d_reggio
+						this = title:d_gonzaga
+						this = title:d_firenze
+						this = title:d_reggio
+					}
+				}
+			}
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_tuscany
+		}
+		NOT = { exists = title:d_mantua.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_mantua
+		has_title = title:d_gonzaga
+		has_title = title:d_reggio
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_mantua_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0009
+		}
+		found_duchy_of_mantua_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_urbino_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_urbino_decision_desc
+	selection_tooltip = found_duchy_of_urbino_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_urbino
+						this = title:d_montefeltro
+						this = title:d_carpegna
+						this = title:d_firenze
+						this = title:d_reggio
+					}
+				}
+			}
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_tuscany
+			has_title = title:k_papal_state
+		}
+		NOT = { exists = title:d_urbino.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_urbino
+		has_title = title:d_montefeltro
+		has_title = title:d_carpegna
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_urbino_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0010
+		}
+		found_duchy_of_urbino_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_ferrara_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_ferrara_decision_desc
+	selection_tooltip = found_duchy_of_ferrara_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_ferrara
+						this = title:d_este
+						this = title:d_polesine
+						this = title:d_verona
+						this = title:d_friuli
+					}
+				}
+			}
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_tuscany
+			has_title = title:k_papal_state
+		}
+		NOT = { exists = title:d_ferrara.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_ferrara
+		has_title = title:d_este
+		has_title = title:d_polesine
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_ferrara_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0011
+		}
+		found_duchy_of_ferrara_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_parma_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_parma_decision_desc
+	selection_tooltip = found_duchy_of_parma_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_parma
+						this = title:d_fidentia
+						this = title:d_piacenza
+						this = title:d_lombardia
+						this = title:d_reggio
+					}
+				}
+			}
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_tuscany
+			has_title = title:k_lombardia
+		}
+		NOT = { exists = title:d_parma.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_fidentia
+		has_title = title:d_piacenza
+		has_title = title:d_parma
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_parma_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0012
+		}
+		found_duchy_of_parma_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_nuremberg_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_nuremberg_decision_desc
+	selection_tooltip = found_duchy_of_nuremberg_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_nurnberg
+						this = title:d_ansbach
+						this = title:d_bayreuth
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:k_east_franconia
+		}
+		NOT = { exists = title:d_nuremberg.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_nurnberg
+				has_title = title:d_ansbach
+				has_title = title:d_bayreuth
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_nuremberg_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0013
+		}
+		found_duchy_of_nuremberg_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_fermo_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_fermo_decision_desc
+	selection_tooltip = found_duchy_of_fermo_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_fermo
+						this = title:d_camerino
+						this = title:d_piceno
+						this = title:d_teramo
+						this = title:d_spoleto
+					}
+				}
+			}
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_spoleto
+		}
+		NOT = { exists = title:d_fermo.holder }
+	}
+
+	is_valid = {
+
+		#You must control the kingdom's heartlands.
+		has_title = title:d_fermo
+		has_title = title:d_camerino
+		has_title = title:d_piceno
+		has_title = title:d_teramo
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_fermo_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0014
+		}
+		found_duchy_of_fermo_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_thurgau_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_thurgau_decision_desc
+	selection_tooltip = found_duchy_of_thurgau_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_thurgau
+						this = title:d_kyburg
+						this = title:d_clettgau
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+		}
+		NOT = { exists = title:k_thurgau.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_thurgau
+				has_title = title:d_kyburg
+				has_title = title:d_zurich
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_thurgau_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0015
+		}
+		found_duchy_of_thurgau_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_tubingen_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_tubingen_decision_desc
+	selection_tooltip = found_duchy_of_tubingen_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_thurgau
+						this = title:d_kyburg
+						this = title:d_clettgau
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+		}
+		NOT = { exists = title:d_tubingen.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_tubingen
+				has_title = title:d_nagoldgau
+				has_title = title:d_urach
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_tubingen_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0016
+		}
+		found_duchy_of_tubingen_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_baden_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_baden_decision_desc
+	selection_tooltip = found_duchy_of_tubingen_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_baden
+						this = title:d_ortenau
+						this = title:d_wurmgau
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:e_carinthia
+		}
+		NOT = { exists = title:d_baden.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_baden
+				has_title = title:d_ortenau
+				has_title = title:d_wurmgau
+				has_title = title:e_carinthia
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_baden_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0017
+		}
+		found_duchy_of_baden_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_wurttemberg_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_wurttemberg_decision_desc
+	selection_tooltip = found_duchy_of_wurttemberg_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_wurttemberg
+						this = title:d_vaihingen
+						this = title:d_murrgau
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+		}
+		NOT = { exists = title:d_wurttemberg.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_wurttemberg
+				has_title = title:d_vaihingen
+				has_title = title:d_murrgau
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_wurttemberg_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0018
+		}
+		found_duchy_of_wurttemberg_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+found_duchy_of_pfalz_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_pfalz_decision_desc
+	selection_tooltip = found_duchy_of_pfalz_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_wurttemberg
+						this = title:d_vaihingen
+						this = title:d_murrgau
+					}
+				}
+			}
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			has_title = title:k_swabia
+		}
+		NOT = { exists = title:d_pfalz.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_franconia
+			has_title = title:e_alemania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_lobdengau
+				has_title = title:d_speyer
+				has_title = title:d_worms
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_pfalz_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0019
+		}
+		found_duchy_of_pfalz_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_chester_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_chester_decision_desc
+	selection_tooltip = found_duchy_of_chester_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		has_title = title:e_england
+		NOT = { exists = title:d_chester.holder }
+	}
+
+	is_valid = {
+		has_title = title:e_england
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_chester_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0020
+		}
+		found_duchy_of_chester_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_sandomiersk_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_sandomiersk_decision_desc
+	selection_tooltip = found_duchy_of_sandomiersk_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_west_slavic }
+					root.culture = { has_cultural_pillar = heritage_east_slavic }
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_sandomierska
+						this = title:d_lubelska
+						this = title:d_tarnowska
+					}
+				}
+			}
+			has_title = title:e_polania
+			has_title = title:k_vistulania
+		}
+		NOT = { exists = title:d_sandomiersk.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_polania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_sandomierska
+				has_title = title:d_lubelska
+				has_title = title:d_tarnowska
+				has_title = title:k_vistulania
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_sandomiersk_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0021
+		}
+		found_duchy_of_sandomiersk_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_sieradz_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_sieradz_decision_desc
+	selection_tooltip = found_duchy_of_sieradz_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_west_slavic }
+					root.culture = { has_cultural_pillar = heritage_east_slavic }
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_sieradzka
+						this = title:d_radomsko
+						this = title:d_wielunska
+					}
+				}
+			}
+			has_title = title:e_polania
+			has_title = title:k_kuyavia
+		}
+		NOT = { exists = title:d_sieradz.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_polania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_sieradzka
+				has_title = title:d_radomsko
+				has_title = title:d_wielunska
+				has_title = title:k_kuyavia
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_sieradz_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0022
+		}
+		found_duchy_of_sieradz_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_lecz_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_lecz_decision_desc
+	selection_tooltip = found_duchy_of_lecz_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_west_slavic }
+					root.culture = { has_cultural_pillar = heritage_east_slavic }
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_leczycka
+					}
+				}
+			}
+			has_title = title:e_polania
+			has_title = title:k_kuyavia
+		}
+		NOT = { exists = title:d_lecz.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_polania
+			AND = {
+				#You must control the kingdom's heartlands.
+				has_title = title:d_leczycka
+				has_title = title:k_kuyavia
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_lecz_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0023
+		}
+		found_duchy_of_lecz_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_szekelyfold_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_szekelyfold_decision_desc
+	selection_tooltip = found_duchy_of_szekelyfold_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			has_title = title:e_pannonia
+			has_title = title:k_transylvania
+		}
+		NOT = { exists = title:k_szekelyfold.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_pannonia
+			has_title = title:k_transylvania
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_szekelyfold_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0024
+		}
+		found_duchy_of_szekelyfold_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_siebenburgen_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_siebenburgen_decision_desc
+	selection_tooltip = found_duchy_of_siebenburgen_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			has_title = title:e_pannonia
+			has_title = title:k_transylvania
+		}
+		NOT = { exists = title:d_siebenburgen.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_pannonia
+			has_title = title:k_transylvania
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_siebenburgen_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0025
+		}
+		found_duchy_of_siebenburgen_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+partition_bavaria_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = partition_bavaria_decision_desc
+	selection_tooltip = partition_bavaria_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			has_title = title:e_bavaria_herzog
+			has_title = title:e_bavaria
+			has_title = title:k_bavaria
+			has_title = title:h_hre
+		}
+		NOT = { exists = title:d_oberbayern.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_bavaria
+			has_title = title:e_bavaria_herzog
+			has_title = title:k_bavaria
+		}
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { partition_bavaria_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0026
+		}
+		partition_bavaria_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+partition_upper_bavaria_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = partition_upper_bavaria_decision_desc
+	selection_tooltip = partition_upper_bavaria_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:d_oberbayern.holder
+		OR = {
+			has_title = title:e_bavaria_herzog
+			has_title = title:e_bavaria
+			has_title = title:d_oberbayern
+			has_title = title:h_hre
+		}
+		NOT = { exists = title:d_ingolstadt.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_bavaria
+			has_title = title:e_bavaria_herzog
+			has_title = title:d_oberbayern
+		}
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { partition_upper_bavaria_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0027
+		}
+		partition_upper_bavaria_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+partition_lower_bavaria_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = partition_lower_bavaria_decision_desc
+	selection_tooltip = partition_lower_bavaria_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:d_oberbayern.holder
+		OR = {
+			has_title = title:e_bavaria_herzog
+			has_title = title:e_bavaria
+			has_title = title:k_bavaria
+			has_title = title:h_hre
+		}
+		NOT = { exists = title:d_landshut.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_bavaria
+			has_title = title:e_bavaria_herzog
+			has_title = title:k_bavaria
+		}
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { partition_lower_bavaria_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0028
+		}
+		partition_lower_bavaria_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_villena_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_villena_decision_desc
+	selection_tooltip = found_duchy_of_villena_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_villena
+				completely_controls = title:d_chinchilla
+				completely_controls = title:d_iniesta
+				completely_controls = title:d_utiel
+			
+			}
+			has_title = title:k_murcia
+			has_title = title:k_valencia
+			has_title = title:e_valencia
+		}
+		NOT = { exists = title:d_villena.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:e_valencia
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_villena
+				completely_controls = title:d_chinchilla
+				completely_controls = title:d_iniesta
+				completely_controls = title:d_utiel
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		##show_as_tooltip = { found_duchy_of_villena_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0029
+		}
+		found_duchy_of_villena_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_teruel_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_teruel_decision_desc
+	selection_tooltip = found_duchy_of_teruel_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_teruel
+				completely_controls = title:d_alpuente
+				completely_controls = title:d_maestrazgo
+				completely_controls = title:d_albarracin
+			
+			}
+			has_title = title:k_zaragoza
+			has_title = title:k_valencia
+			has_title = title:e_valencia
+			has_title = title:e_upper_march
+		}
+		NOT = { exists = title:d_teruel.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_teruel
+				completely_controls = title:d_alpuente
+				completely_controls = title:d_maestrazgo
+				completely_controls = title:d_albarracin
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_teruel_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0030
+		}
+		found_duchy_of_teruel_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_la_mancha_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_la_mancha_decision_desc
+	selection_tooltip = found_duchy_of_la_mancha_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_calatrava
+				completely_controls = title:d_alcaraz
+				completely_controls = title:d_mora
+				completely_controls = title:d_alarcon
+				completely_controls = title:d_consuegra
+			
+			}
+			has_title = title:k_toledo
+			has_title = title:k_cordoba
+			has_title = title:e_andalusia
+			has_title = title:e_toledo
+		}
+		NOT = { exists = title:d_la_mancha.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_calatrava
+				completely_controls = title:d_alcaraz
+				completely_controls = title:d_mora
+				completely_controls = title:d_alarcon
+				completely_controls = title:d_consuegra
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_la_mancha_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0031
+		}
+		found_duchy_of_la_mancha_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_salamanca_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_salamanca_decision_desc
+	selection_tooltip = found_duchy_of_salamanca_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_salamanca
+				completely_controls = title:d_ciudad_rodrigo
+				completely_controls = title:d_ledesma
+				completely_controls = title:d_alba_de_tormes
+				completely_controls = title:d_bejar
+			
+			}
+			has_title = title:k_leon
+			has_title = title:e_asturias
+		}
+		NOT = { exists = title:d_salamanca.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_salamanca
+				completely_controls = title:d_ciudad_rodrigo
+				completely_controls = title:d_ledesma
+				completely_controls = title:d_alba_de_tormes
+				completely_controls = title:d_bejar
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_salamanca_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0032
+		}
+		found_duchy_of_salamanca_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_segovia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_segovia_decision_desc
+	selection_tooltip = found_duchy_of_segovia_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_salamanca
+				completely_controls = title:d_ciudad_rodrigo
+				completely_controls = title:d_ledesma
+				completely_controls = title:d_alba_de_tormes
+				completely_controls = title:d_bejar
+			
+			}
+			has_title = title:k_castilla
+			has_title = title:e_asturias
+		}
+		NOT = { exists = title:d_segovia.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_segovia
+				completely_controls = title:d_cuellar
+				completely_controls = title:d_avila
+				completely_controls = title:d_arevalo
+				completely_controls = title:d_olmedo
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_segovia_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0033
+		}
+		found_duchy_of_segovia_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_abruzzi_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_abruzzi_decision_desc
+	selection_tooltip = found_duchy_of_abruzzi_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_marsi
+				completely_controls = title:d_abruzzi
+				completely_controls = title:d_chieti
+				completely_controls = title:d_lanciano
+			
+			}
+			has_title = title:k_spoleto
+			has_title = title:e_italy
+			has_title = title:h_hre
+			has_title = title:k_tuscany
+		}
+		NOT = { exists = title:d_atri.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_marsi
+				completely_controls = title:d_abruzzi
+				completely_controls = title:d_chieti
+				completely_controls = title:d_lanciano
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_abruzzi_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0034
+		}
+		found_duchy_of_abruzzi_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_plzen_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_plzen_decision_desc
+	selection_tooltip = found_duchy_of_plzen_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_plzen
+				completely_controls = title:d_tachov
+				completely_controls = title:d_tuhost			
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:k_plzen.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_plzen
+				completely_controls = title:d_tachov
+				completely_controls = title:d_tuhost
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_plzen_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0035
+		}
+		found_duchy_of_plzen_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_bechyne_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_bechyne_decision_desc
+	selection_tooltip = found_duchy_of_bechyne_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_bechyne
+				completely_controls = title:d_doudleby
+				completely_controls = title:d_krumlov
+				completely_controls = title:d_vitoraz
+				completely_controls = title:d_landstein			
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_bechyne.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_bechyne
+				completely_controls = title:d_doudleby
+				completely_controls = title:d_krumlov
+				completely_controls = title:d_vitoraz
+				completely_controls = title:d_landstein
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_bechyne_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0036
+		}
+		found_duchy_of_bechyne_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_prachen_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_prachen_decision_desc
+	selection_tooltip = found_duchy_of_prachen_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_prachen
+				completely_controls = title:d_pisek	
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_prachen.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_bechyne
+				completely_controls = title:d_pisek
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_prachen_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0037
+		}
+		found_duchy_of_prachen_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_litomerice_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_litomerice_decision_desc
+	selection_tooltip = found_duchy_of_litomerice_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_litomerice
+				completely_controls = title:d_zatec
+				completely_controls = title:d_loket
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_litomerice.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_litomerice
+				completely_controls = title:d_zatec
+				completely_controls = title:d_loket
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_litomerice_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0038
+		}
+		found_duchy_of_litomerice_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_boleslav_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_boleslav_decision_desc
+	selection_tooltip = found_duchy_of_boleslav_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_boleslav
+				completely_controls = title:d_psov
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_boleslav.holder }
+		NOT = { exists = title:d_psov.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_boleslav
+				completely_controls = title:d_psov
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_boleslav_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0039
+		}
+		found_duchy_of_boleslav_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_hradec_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_hradec_decision_desc
+	selection_tooltip = found_duchy_of_hradec_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_boleslav
+				completely_controls = title:d_psov
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_hradec.holder }
+		NOT = { exists = title:k_libice.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_hradec
+				completely_controls = title:d_libice
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_hradec_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0040
+		}
+		found_duchy_of_hradec_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_chrudim_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_chrudim_decision_desc
+	selection_tooltip = found_duchy_of_chrudim_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_chrudim
+				completely_controls = title:d_kladsko
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_chrudim.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_chrudim
+				completely_controls = title:d_kladsko
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_chrudim_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0041
+		}
+		found_duchy_of_chrudim_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_caslav_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_caslav_decision_desc
+	selection_tooltip = found_duchy_of_caslav_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_caslav
+				completely_controls = title:d_chynov
+			}
+			has_title = title:k_bohemia
+			has_title = title:e_bohemia
+		}
+		NOT = { exists = title:d_caslav.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_caslav
+				completely_controls = title:d_chynov
+			}
+		}
+		exists = title:e_bohemia.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_caslav_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0042
+		}
+		found_duchy_of_caslav_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_muzaka_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_muzaka_decision_desc
+	selection_tooltip = found_duchy_of_muzaka_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_muzaka
+				completely_controls = title:d_dryinopolis
+				completely_controls = title:d_antipatreia
+				completely_controls = title:d_koloneia
+			}
+			has_title = title:k_dyrrachion
+			has_title = title:e_epirus
+			has_title = title:h_byzantium
+		}
+		NOT = { exists = title:d_muzaka.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_muzaka
+				completely_controls = title:d_dryinopolis
+				completely_controls = title:d_antipatreia
+				completely_controls = title:d_koloneia
+			}
+		}
+		exists = title:e_albania.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_muzaka_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0043
+		}
+		found_duchy_of_muzaka_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_duchy_of_arbanon_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_duchy_of_arbanon_decision_desc
+	selection_tooltip = found_duchy_of_arbanon_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:d_arbanon
+				completely_controls = title:d_hiskampis
+				completely_controls = title:d_mat
+				completely_controls = title:d_debar
+				completely_controls = title:d_dagnum
+			}
+			has_title = title:k_dyrrachion
+			has_title = title:e_epirus
+			has_title = title:h_byzantium
+		}
+		NOT = { exists = title:d_arbanon.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_arbanon
+				completely_controls = title:d_hiskampis
+				completely_controls = title:d_mat
+				completely_controls = title:d_debar
+			}
+		}
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_duchy_of_arbanon_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0044
+		}
+		found_duchy_of_arbanon_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+justify_england_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = justify_england_decision_desc
+	selection_tooltip = justify_england_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		has_title = title:e_england
+		NOT = { has_title = title:h_england_king }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:justify_england_decision
+			}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:k_wessex
+		#completely_controls = title:d_hereford
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { historic_danelaw_decision_scripted_effect = yes }
+		trigger_event = {
+			id = MPE_decision_title.0045
+		}
+		historic_danelaw_decision_scripted_effect = yes
+		#Notify other players.
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:justify_england_decision
+			}
+		}
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+

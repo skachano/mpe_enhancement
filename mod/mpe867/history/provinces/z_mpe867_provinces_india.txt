@@ -1,0 +1,8241 @@
+﻿# MPE 867: Province History (867.1.1) — india
+
+808 = { # c_tinsukia
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+809 = { # c_ghuguha_dol
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+810 = { # c_charaideo
+	culture = assamese
+	rite = theravada
+	holding = tribal_holding
+}
+811 = { # c_carguya
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+812 = { # c_narayanpur
+	culture = assamese
+	rite = theravada
+	holding = church_holding
+}
+813 = { # c_numaligarh
+	culture = assamese
+	rite = theravada
+	holding = city_holding
+}
+814 = { # c_manikuta
+	culture = assamese
+	rite = vajrayana
+	holding = church_holding
+}
+815 = { # c_kajali
+	culture = assamese
+	rite = vajrayana
+	holding = city_holding
+}
+816 = { # c_bongaigaon
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+817 = { # c_nalrajar_garh
+	culture = assamese
+	rite = vajrayana
+	holding = city_holding
+}
+818 = { # c_bhitagarh
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+819 = { # c_sri_surya_pahar
+	culture = assamese
+	rite = vajrayana
+	holding = church_holding
+}
+820 = { # c_kamakhya
+	culture = assamese
+	rite = vajrayana
+	holding = church_holding
+}
+821 = { # c_herombial
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+822 = { # c_maibong
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+823 = { # c_oddiyana2
+	culture = assamese
+	rite = theravada
+	holding = church_holding
+}
+824 = { # c_jangalbari
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+825 = { # c_nabiganj
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+826 = { # c_manipur
+	culture = assamese
+	rite = sedism
+	holding = tribal_holding
+}
+827 = { # c_khoupum
+	culture = assamese
+	rite = sedism
+	holding = tribal_holding
+}
+828 = { # c_chatigama
+	culture = bengali
+	rite = theravada
+	holding = city_holding
+}
+829 = { # c_candranatha
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+830 = { # c_pattikera
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+831 = { # c_tripura
+	culture = bengali
+	rite = theravada
+	holding = tribal_holding
+}
+832 = { # c_mainamati
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+833 = { # c_ekdala
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+834 = { # c_chandpur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+835 = { # c_barguna
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+836 = { # c_ishwaripur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+837 = { # c_gaur
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+838 = { # c_hazrat_pandua
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+839 = { # c_rampur_boalia
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+840 = { # c_ramavati
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+841 = { # c_devkot
+	culture = bengali
+	rite = vajrayana
+	holding = city_holding
+}
+842 = { # c_raktamrittika
+	culture = bengali
+	rite = mahayana
+	holding = church_holding
+}
+843 = { # c_agmahl
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+844 = { # c_kalyaneshwari
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+845 = { # c_gopbhum
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+846 = { # c_mahasthangarh
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+847 = { # c_ghoraghat
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+848 = { # c_somapur
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+850 = { # c_bokainagar
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+851 = { # c_dhakeshwari_jatiya_mandir
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+852 = { # c_nasirabad
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+853 = { # c_unakoti
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+854 = { # c_lushai
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+855 = { # c_attahasa
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+856 = { # c_santipura
+	culture = bengali
+	rite = theravada
+	holding = city_holding
+}
+857 = { # c_pandua
+	culture = bengali
+	rite = theravada
+	holding = city_holding
+}
+858 = { # c_kumarhati
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+859 = { # c_visnupura
+	culture = bengali
+	rite = theravada
+	holding = city_holding
+}
+860 = { # c_umardan
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+861 = { # c_pabna
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+862 = { # c_sagardwip
+	culture = bengali
+	rite = theravada
+	holding = church_holding
+}
+863 = { # c_chatrabhog
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+864 = { # c_chandraketugarh
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+865 = { # c_dantan
+	culture = oriya
+	rite = theravada
+	holding = unsettled_holding
+}
+866 = { # c_baghmundi
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+867 = { # c_odantapuri
+	culture = bengali
+	rite = vajrayana
+	holding = city_holding
+}
+868 = { # c_rajagrha
+	culture = bengali
+	rite = vajrayana
+	holding = church_holding
+}
+869 = { # c_maner
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+870 = { # c_bihar_sharif
+	culture = bengali
+	rite = vajrayana
+	holding = church_holding
+}
+871 = { # c_campa
+	culture = bengali
+	rite = vajrayana
+	holding = city_holding
+}
+872 = { # c_vikramasila
+	culture = bengali
+	rite = vajrayana
+	holding = church_holding
+}
+873 = { # c_bodh_gaya
+	culture = bengali
+	rite = mahayana
+	holding = church_holding
+}
+874 = { # c_kukkutapada
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+875 = { # c_chandauli
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+876 = { # c_arrah
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+877 = { # c_samastipur
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+878 = { # c_darbhanga
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+879 = { # c_hajipur
+	culture = bengali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+880 = { # c_vesali
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+881 = { # c_malla
+	culture = bengali
+	rite = vajrayana
+	holding = church_holding
+}
+882 = { # c_chapra
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+883 = { # c_gadhipuri
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+884 = { # c_haldi2
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+885 = { # c_gopiganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+904 = { # c_koliya
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+905 = { # c_kantit
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+906 = { # c_ambikapur
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+907 = { # c_chandrehi
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+908 = { # c_betla
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+909 = { # c_palamau
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+910 = { # c_kenduli
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+911 = { # c_khukhragarh
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+912 = { # c_shikarji
+	culture = bengali
+	rite = mahayana
+	holding = church_holding
+}
+913 = { # c_kashipur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+914 = { # c_mandla
+	culture = gond
+	rite = vaishnavism
+	holding = city_holding
+}
+915 = { # c_banjar
+	culture = gond
+	rite = vaishnavism
+	holding = church_holding
+}
+916 = { # c_bohani
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+917 = { # c_tendukheda
+	culture = gond
+	rite = vaishnavism
+	holding = church_holding
+}
+918 = { # c_hoshangabad
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+919 = { # c_handia
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+920 = { # c_gawilgarh
+	culture = gond
+	rite = shaivism
+	holding = unsettled_holding
+}
+921 = { # c_savarinarayana
+	culture = gond
+	rite = vaishnavism
+	holding = church_holding
+}
+922 = { # c_pali
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+923 = { # c_amarkantak
+	culture = gond
+	rite = vaishnavism
+	holding = church_holding
+}
+924 = { # c_moti_mahal
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+925 = { # c_bahoriband
+	culture = gond
+	rite = mahayana
+	holding = church_holding
+}
+926 = { # c_soubhagyapura
+	culture = gond
+	rite = mahayana
+	holding = unsettled_holding
+}
+927 = { # c_bhubaneswar
+	culture = oriya
+	rite = mahayana
+	holding = church_holding
+}
+928 = { # c_konarak
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+929 = { # c_dhauli
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+930 = { # c_sakshigopal
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+931 = { # c_athgarh
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+932 = { # c_ratnagiri
+	culture = oriya
+	rite = mahayana
+	holding = church_holding
+}
+1112 = { # c_madurai
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1113 = { # c_kaushambi
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+1114 = { # c_mahoyadapuram
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1115 = { # c_tanjavur
+	culture = tamil
+	rite = shaivism
+	holding = castle_holding
+}
+1116 = { # c_tenkasi
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+1117 = { # c_calicut
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1118 = { # c_manyapura
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = castle_holding
+}
+1119 = { # c_pallavaram
+	culture = tamil
+	rite = smartism
+	holding = castle_holding
+}
+1120 = { # c_tagadur
+	culture = tamil
+	rite = shaivism
+	holding = castle_holding
+}
+1121 = { # c_uchangidurga
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+1122 = { # c_udayagiri
+	culture = telugu
+	rite = mahayana
+	holding = castle_holding
+}
+1123 = { # c_vengipura
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+1124 = { # c_honnore
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+1125 = { # c_thana
+	culture = marathi
+	rite = mahayana
+	holding = castle_holding
+}
+1126 = { # c_daman
+	culture = parsi
+	rite = svetambara
+	rite = mazdayasna
+	rite = digambara
+	holding = castle_holding
+}
+1127 = { # c_akruresvara
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1128 = { # c_vizagipatam
+	culture = telugu
+	rite = mahayana
+	holding = castle_holding
+}
+1129 = { # c_katak
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+1130 = { # c_mandavyapura
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1131 = { # c_karmanta
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1133 = { # c_vadodara
+	culture = gujarati
+	rite = shaivism
+	holding = castle_holding
+}
+1134 = { # c_vamanasthali
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1135 = { # c_valabhi
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1136 = { # c_dvaraka
+	culture = gujarati
+	rite = smartism
+	holding = castle_holding
+}
+1137 = { # c_mansura
+	culture = sindhi
+	rite = ismaili
+	holding = castle_holding
+}
+1138 = { # c_bhakkar
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = castle_holding
+}
+1139 = { # c_musanagar
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+1140 = { # c_vaijayanti
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+1141 = { # c_kol
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1142 = { # c_pratishthana
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1143 = { # c_kalyani
+	culture = kannada
+	rite = digambara
+	holding = castle_holding
+}
+1144 = { # c_kollipake
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+1145 = { # c_devagiri
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1146 = { # c_naldurg
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1147 = { # c_mandapika
+	culture = malvi
+	rite = digambara
+	holding = castle_holding
+}
+1148 = { # c_dasapura
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1149 = { # c_dhara
+	culture = malvi
+	rite = digambara
+	holding = castle_holding
+}
+1150 = { # c_sarangpur
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1151 = { # c_laksmanavati
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+1152 = { # c_mudgagiri
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1153 = { # c_kotivarsa
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1154 = { # c_pataliputra
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1155 = { # c_sripuri
+	culture = oriya
+	rite = vaishnavism
+	holding = castle_holding
+}
+1156 = { # c_kodalaka
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+1157 = { # c_basar
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+1158 = { # c_bidar
+	culture = kannada
+	rite = digambara
+	holding = city_holding
+}
+1159 = { # c_ramagiri
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = tribal_holding
+}
+1160 = { # c_rayapura
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1161 = { # c_srinagara
+	culture = kashmiri
+	rite = vajrayana
+	holding = castle_holding
+}
+1162 = { # c_kusinagara
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1163 = { # c_varanasi
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1164 = { # c_chauragarh
+	culture = gond
+	rite = vaishnavism
+	holding = castle_holding
+}
+1165 = { # c_bandhugadha
+	culture = gond
+	rite = mahayana
+	holding = tribal_holding
+}
+1166 = { # c_jaunpur
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1167 = { # c_lakhnau
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1168 = { # c_mandawar
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1169 = { # c_kalpi
+	culture = hindustani
+	rite = vaishnavism
+	holding = castle_holding
+}
+1170 = { # c_vidisa
+	culture = malvi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1171 = { # c_kalinjar
+	culture = hindustani
+	rite = mahayana
+	holding = castle_holding
+}
+1172 = { # c_gwalior
+	culture = hindustani
+	rite = shaivism
+	holding = castle_holding
+}
+1173 = { # c_sambhal
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1174 = { # c_candravati
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1175 = { # c_aror
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = castle_holding
+}
+1176 = { # c_medantaka
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1177 = { # c_kundina
+	culture = assamese
+	rite = theravada
+	holding = castle_holding
+}
+1178 = { # c_karur
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = castle_holding
+}
+1179 = { # c_sakala
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1180 = { # c_udabhanda
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1182 = { # c_bawangaja
+	culture = malvi
+	rite = digambara
+	holding = city_holding
+}
+1183 = { # c_borgarh
+	culture = malvi
+	rite = digambara
+	holding = church_holding
+}
+1184 = { # c_khargone
+	culture = marathi
+	rite = svetambara
+	holding = city_holding
+}
+1185 = { # c_khandwa
+	culture = marathi
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+1187 = { # c_changdev
+	culture = marathi
+	rite = vaishnavism
+	holding = city_holding
+}
+1188 = { # c_erandol
+	culture = marathi
+	rite = vaishnavism
+	holding = church_holding
+}
+1189 = { # c_amalner
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+1190 = { # c_gurjaratra
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1191 = { # c_bannu
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1192 = { # c_sargodha
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+1193 = { # c_prasthala
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1194 = { # c_sindkheda
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+1195 = { # c_bhamer
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+1196 = { # c_srirangapatna
+	culture = kannada
+	rite = yapaniya
+	holding = city_holding
+}
+1197 = { # c_dwarasamudra
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = castle_holding
+}
+1198 = { # c_vatapi
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+1199 = { # c_penugonda
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+1200 = { # c_udayavara
+	culture = kannada
+	rite = yapaniya
+	holding = city_holding
+}
+1201 = { # c_karavur
+	culture = tamil
+	rite = digambara
+	holding = castle_holding
+}
+1202 = { # c_kudalasangama
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+1203 = { # c_mudgal
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+1204 = { # c_nellore
+	culture = telugu
+	rite = vaishnavism
+	holding = castle_holding
+}
+1206 = { # c_taradavadi
+	culture = kannada
+	rite = digambara
+	holding = castle_holding
+}
+1207 = { # c_amaravati
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+1208 = { # c_kambampet
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+1209 = { # c_jangaon
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+1210 = { # c_manyakheta
+	culture = kannada
+	rite = digambara
+	holding = castle_holding
+}
+1211 = { # c_pannagallu
+	culture = telugu
+	rite = yapaniya
+	rite = digambara
+	holding = castle_holding
+}
+1212 = { # c_qandhar
+	culture = marathi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1213 = { # c_kondana
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1214 = { # c_tirunelveli
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+1215 = { # c_etawah
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+1216 = { # c_talakad
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = castle_holding
+}
+1217 = { # c_nandagiri
+	culture = kannada
+	rite = yapaniya
+	holding = church_holding
+}
+1218 = { # c_alampur
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+1219 = { # c_potapi
+	culture = telugu
+	rite = vaishnavism
+	holding = city_holding
+}
+1220 = { # c_gopakapattana
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+1221 = { # c_masulipatnam
+	culture = telugu
+	rite = digambara
+	holding = city_holding
+}
+1222 = { # c_rajamahendravaram
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+1224 = { # c_mandasa
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+1225 = { # c_puri
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+1226 = { # c_vijayanagaram
+	culture = telugu
+	rite = mahayana
+	holding = unsettled_holding
+}
+1227 = { # c_cakrakuta
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1228 = { # c_swetakapura
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+1229 = { # c_khinjali
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1230 = { # c_suvarnapura
+	culture = oriya
+	rite = vaishnavism
+	holding = castle_holding
+}
+1231 = { # c_viraja
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+1232 = { # c_midnapore
+	culture = oriya
+	rite = theravada
+	holding = castle_holding
+}
+1233 = { # c_saptagrama
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1234 = { # c_deogarh2
+	culture = bengali
+	rite = mahayana
+	holding = tribal_holding
+}
+1235 = { # c_tamralipti
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1236 = { # c_candradvipa
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1237 = { # c_rajrappa
+	culture = bengali
+	rite = mahayana
+	holding = church_holding
+}
+1238 = { # c_bishnupur
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1239 = { # c_vijayapura
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+1240 = { # c_fathabad
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+1241 = { # c_koriya
+	culture = bengali
+	rite = mahayana
+	holding = tribal_holding
+}
+1242 = { # c_lakhnor
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1243 = { # c_karnasubarna
+	culture = bengali
+	rite = mahayana
+	holding = castle_holding
+}
+1244 = { # c_kamatapur
+	culture = assamese
+	rite = vajrayana
+	holding = castle_holding
+}
+1245 = { # c_srihatta
+	culture = assamese
+	rite = theravada
+	holding = castle_holding
+}
+1246 = { # c_goalpara
+	culture = assamese
+	rite = vajrayana
+	holding = castle_holding
+}
+1247 = { # c_khijjinga
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+1248 = { # c_chutia
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+1249 = { # c_sambalpur
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1250 = { # c_ayodhya
+	culture = hindustani
+	rite = vaishnavism
+	holding = castle_holding
+}
+1251 = { # c_sasaram
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1252 = { # c_barasuru
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1253 = { # c_nilagiri
+	culture = telugu
+	rite = mahayana
+	holding = city_holding
+}
+1254 = { # c_vairagara
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = tribal_holding
+}
+1255 = { # c_kotilingala
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+1256 = { # c_warangal
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+1257 = { # c_medak
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+1258 = { # c_nanded
+	culture = marathi
+	rite = vaishnavism
+	holding = city_holding
+}
+1259 = { # c_vatsagulma
+	culture = marathi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1260 = { # c_nasikya
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1261 = { # c_parnakheta
+	culture = marathi
+	rite = vaishnavism
+	holding = city_holding
+}
+1262 = { # c_thalner
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1263 = { # c_yawal
+	culture = marathi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1264 = { # c_lata
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+1265 = { # c_sagar
+	culture = kannada
+	rite = smartism
+	holding = castle_holding
+}
+1266 = { # c_somnath
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1267 = { # c_vardhamana
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1268 = { # c_dhamalpur
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1269 = { # c_canda
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = tribal_holding
+}
+1270 = { # c_kiranapura
+	culture = gond
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1271 = { # c_tripuri
+	culture = gond
+	rite = vaishnavism
+	holding = castle_holding
+}
+1272 = { # c_ratanpur
+	culture = gond
+	rite = vaishnavism
+	holding = castle_holding
+}
+1274 = { # c_damoh
+	culture = malvi
+	rite = smartism
+	holding = castle_holding
+}
+1275 = { # c_jajmau
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+1276 = { # c_gaya
+	culture = bengali
+	rite = mahayana
+	holding = castle_holding
+}
+1277 = { # c_tummana
+	culture = gond
+	rite = vaishnavism
+	holding = tribal_holding
+}
+1278 = { # c_gurgi
+	culture = hindustani
+	rite = mahayana
+	holding = castle_holding
+}
+1279 = { # c_hardoi
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+1281 = { # c_chunar
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1282 = { # c_lalganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+1283 = { # c_asni
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1284 = { # c_manikpur
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1285 = { # c_acalapura
+	culture = gond
+	rite = shaivism
+	holding = castle_holding
+}
+1286 = { # c_kherla
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+1287 = { # c_asirgarh
+	culture = marathi
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1288 = { # c_ujjayini
+	culture = malvi
+	rite = shaivism
+	holding = castle_holding
+}
+1289 = { # c_dadhipadra
+	culture = malvi
+	rite = digambara
+	holding = castle_holding
+}
+1290 = { # c_khetaka
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1291 = { # c_mohadavasaka
+	culture = rajput
+	rite = svetambara
+	holding = castle_holding
+}
+1292 = { # c_anahilapataka
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+1294 = { # c_satyapura
+	culture = rajput
+	rite = digambara
+	holding = castle_holding
+}
+1295 = { # c_kanthakota
+	culture = gujarati
+	rite = shaivism
+	holding = castle_holding
+}
+1296 = { # c_dimapur
+	culture = assamese
+	rite = theravada
+	holding = tribal_holding
+}
+1297 = { # c_debul
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = castle_holding
+}
+1298 = { # c_chanderi
+	culture = malvi
+	rite = smartism
+	holding = castle_holding
+}
+1299 = { # c_candhoba
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1300 = { # c_kota
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1301 = { # c_mahoba
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1302 = { # c_chitrakut
+	culture = rajput
+	rite = vaishnavism
+	holding = castle_holding
+}
+1303 = { # c_ranikot
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = castle_holding
+}
+1304 = { # c_ludrava
+	culture = rajput
+	rite = digambara
+	holding = castle_holding
+}
+1318 = { # c_devaparvata
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1319 = { # c_bikrampur
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1321 = { # c_kamarupanagara
+	culture = assamese
+	rite = vajrayana
+	holding = castle_holding
+}
+1323 = { # c_nabadwipa
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+1324 = { # c_suvarnagram
+	culture = assamese
+	rite = theravada
+	holding = castle_holding
+}
+1325 = { # c_madhupur
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1327 = { # c_rohtas
+	culture = bengali
+	rite = mahayana
+	holding = castle_holding
+}
+1328 = { # c_prayaga
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1331 = { # c_sonda
+	culture = sindhi
+	rite = smartism
+	holding = castle_holding
+}
+1333 = { # c_siwistan
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = castle_holding
+}
+1336 = { # c_vijnot
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = castle_holding
+}
+1337 = { # c_uch
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = castle_holding
+}
+1338 = { # c_malava
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = castle_holding
+}
+1339 = { # c_rajanpur
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+1340 = { # c_layyah
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = castle_holding
+}
+1341 = { # c_nandana
+	culture = punjabi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1342 = { # c_purushapura
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+1345 = { # c_aghata
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1346 = { # c_shakambhari
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1349 = { # c_vikramapura
+	culture = rajput
+	rite = digambara
+	holding = castle_holding
+}
+1350 = { # c_reni
+	culture = rajput
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1351 = { # c_gilgit
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+1352 = { # c_sarasvati
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1353 = { # c_harshnath
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = castle_holding
+}
+1354 = { # c_nagauda
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1355 = { # c_ranthambore
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1356 = { # c_kanyakubja
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1357 = { # c_sripatha
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1358 = { # c_vodamayutja
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1359 = { # c_mathura
+	culture = hindustani
+	rite = krishnaism
+	holding = castle_holding
+}
+1360 = { # c_mahal
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+1361 = { # c_shorkot
+	culture = punjabi
+	rite = vaishnavism
+	holding = city_holding
+}
+1362 = { # c_lahur
+	culture = punjabi
+	rite = vaishnavism
+	holding = castle_holding
+}
+1363 = { # c_dipalpur
+	culture = punjabi
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+1364 = { # c_tribandapura
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+1365 = { # c_indraprastha
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1366 = { # c_asigarh
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+1367 = { # c_saharanpur
+	culture = hindustani
+	rite = shaivism
+	holding = castle_holding
+}
+1368 = { # c_hastinapura
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1370 = { # c_mehar
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+1371 = { # c_larkana
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+1372 = { # c_badah
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+1374 = { # c_rojhan
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = church_holding
+}
+1375 = { # c_kafirkot
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = castle_holding
+}
+1376 = { # c_daraban
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = castle_holding
+}
+1377 = { # c_jasnaul
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+1381 = { # c_pundravardhana
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+1413 = { # c_vizhinjam
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+1414 = { # c_kora
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+1415 = { # c_pithapuram
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+1416 = { # c_kolhapur
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+1418 = { # c_haruppeswara
+	culture = assamese
+	rite = theravada
+	holding = castle_holding
+}
+1419 = { # c_mithila
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1420 = { # c_simaramapura
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+1421 = { # c_sravasti
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+1422 = { # c_naimisa
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+3266 = { # c_magampura
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3267 = { # c_katargama
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3268 = { # c_godawaya
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+3269 = { # c_mahiyangana
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3270 = { # c_dighavapi
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+3271 = { # c_rayigama
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3272 = { # c_anuradhapura
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3273 = { # c_polonnaruwa
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3274 = { # c_dambadeniya
+	culture = sinhala
+	rite = theravada
+	holding = city_holding
+}
+3275 = { # c_nagadipa
+	culture = tamil
+	rite = theravada
+	holding = castle_holding
+}
+3276 = { # c_kotte
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+3277 = { # c_bhimatittha
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+3278 = { # c_senkadagalapura
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+3279 = { # c_dhamballai
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+3280 = { # c_batticaloa
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3281 = { # c_kantale
+	culture = sinhala
+	rite = theravada
+	holding = city_holding
+}
+3282 = { # c_maradankadawala
+	culture = sinhala
+	rite = theravada
+	holding = city_holding
+}
+3283 = { # c_puttalam
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3284 = { # c_maha_viharaya
+	culture = sinhala
+	rite = theravada
+	holding = city_holding
+}
+3285 = { # c_vavuniya
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+3286 = { # c_mannar
+	culture = tamil
+	rite = theravada
+	holding = church_holding
+}
+3287 = { # c_mullaitivu
+	culture = tamil
+	rite = theravada
+	holding = city_holding
+}
+3288 = { # c_malaya_rata
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+3315 = { # c_jhansi
+	culture = malvi
+	rite = smartism
+	holding = city_holding
+}
+3316 = { # c_luacchagiri
+	culture = malvi
+	rite = smartism
+	holding = church_holding
+}
+3317 = { # c_guna
+	culture = malvi
+	rite = svetambara
+	holding = city_holding
+}
+3318 = { # c_garh_kundar
+	culture = malvi
+	rite = smartism
+	holding = unsettled_holding
+}
+3319 = { # c_jarai_ka_math
+	culture = malvi
+	rite = smartism
+	holding = unsettled_holding
+}
+3320 = { # c_kadwaya
+	culture = malvi
+	rite = svetambara
+	holding = church_holding
+}
+3321 = { # c_raisin
+	culture = malvi
+	rite = vaishnavism
+	holding = city_holding
+}
+3322 = { # c_sironj
+	culture = malvi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3323 = { # c_sanchi
+	culture = malvi
+	rite = vaishnavism
+	holding = church_holding
+}
+3324 = { # c_bhojpal
+	culture = malvi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3325 = { # c_bhojpur
+	culture = malvi
+	rite = svetambara
+	holding = city_holding
+}
+3326 = { # c_jhalawar
+	culture = malvi
+	rite = digambara
+	rite = svetambara
+	holding = church_holding
+}
+3327 = { # c_gagraun
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3328 = { # c_dharmrajeshwar
+	culture = malvi
+	rite = svetambara
+	holding = church_holding
+}
+3329 = { # c_vatapadraka
+	culture = malvi
+	rite = digambara
+	holding = city_holding
+}
+3330 = { # c_betma
+	culture = malvi
+	rite = digambara
+	holding = city_holding
+}
+3331 = { # c_depalpur
+	culture = malvi
+	rite = digambara
+	holding = church_holding
+}
+3332 = { # c_dharampuri
+	culture = malvi
+	rite = digambara
+	holding = unsettled_holding
+}
+3333 = { # c_narukot
+	culture = malvi
+	rite = digambara
+	holding = city_holding
+}
+3334 = { # c_dewas
+	culture = malvi
+	rite = shaivism
+	holding = church_holding
+}
+3335 = { # c_maksi
+	culture = malvi
+	rite = shaivism
+	holding = city_holding
+}
+3336 = { # c_mehidpur
+	culture = malvi
+	rite = shaivism
+	holding = unsettled_holding
+}
+3337 = { # c_agar
+	culture = malvi
+	rite = shaivism
+	holding = unsettled_holding
+}
+3338 = { # c_sheopur
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = city_holding
+}
+3339 = { # c_narwar
+	culture = rajput
+	rite = shaivism
+	holding = city_holding
+}
+3340 = { # c_sabalgarh
+	culture = rajput
+	rite = shaivism
+	holding = church_holding
+}
+3341 = { # c_dabra
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+3342 = { # c_naddula
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = castle_holding
+}
+3343 = { # c_ranakpur
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3344 = { # c_gangapur
+	culture = rajput
+	rite = svetambara
+	holding = church_holding
+}
+3345 = { # c_bhilwara
+	culture = rajput
+	rite = svetambara
+	holding = city_holding
+}
+3346 = { # c_mandrael
+	culture = rajput
+	rite = svetambara
+	holding = unsettled_holding
+}
+3347 = { # c_ajayameru
+	culture = rajput
+	rite = shaivism
+	holding = unsettled_holding
+}
+3348 = { # c_dhanop
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3349 = { # c_pushkar
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3350 = { # c_naliya
+	culture = gujarati
+	rite = digambara
+	holding = church_holding
+}
+3351 = { # c_mandvi
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+3352 = { # c_lalpur
+	culture = gujarati
+	rite = smartism
+	holding = city_holding
+}
+3353 = { # c_bhanvad
+	culture = gujarati
+	rite = smartism
+	holding = church_holding
+}
+3354 = { # c_lakhota
+	culture = gujarati
+	rite = svetambara
+	holding = city_holding
+}
+3355 = { # c_morvi
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3356 = { # c_halvad
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3357 = { # c_ranpur
+	culture = gujarati
+	rite = svetambara
+	holding = city_holding
+}
+3358 = { # c_amarvalli
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3359 = { # c_uperkot
+	culture = gujarati
+	rite = svetambara
+	holding = city_holding
+}
+3360 = { # c_bhumilka
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3361 = { # c_shrinagar
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3362 = { # c_mangrol
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3363 = { # c_saymur
+	culture = gujarati
+	rite = shaivism
+	holding = city_holding
+}
+3364 = { # c_delvada
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3365 = { # c_moherak
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3366 = { # c_shatrunjaya
+	culture = gujarati
+	rite = shaivism
+	holding = city_holding
+}
+3367 = { # c_dhandhuka
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3368 = { # c_sihor
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3369 = { # c_kamboika
+	culture = gujarati
+	rite = shaivism
+	holding = city_holding
+}
+3370 = { # c_modhera
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3371 = { # c_vadnagar
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3372 = { # c_siddhapura
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3373 = { # c_idar
+	culture = rajput
+	rite = saura
+	holding = city_holding
+}
+3374 = { # c_jhalod
+	culture = rajput
+	rite = svetambara
+	holding = church_holding
+}
+3375 = { # c_khambhat
+	culture = gujarati
+	rite = svetambara
+	holding = city_holding
+}
+3376 = { # c_ashaval
+	culture = gujarati
+	rite = svetambara
+	holding = church_holding
+}
+3377 = { # c_dholka
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3378 = { # c_darbhavati
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+3379 = { # c_kayavarohan
+	culture = gujarati
+	rite = shaivism
+	holding = church_holding
+}
+3380 = { # c_bharuch
+	culture = gujarati
+	rite = shaivism
+	holding = church_holding
+}
+3381 = { # c_tadkeshwar
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3382 = { # c_rajpipla
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+3383 = { # c_rander
+	culture = gujarati
+	rite = svetambara
+	holding = city_holding
+}
+3384 = { # c_sanjan
+	culture = parsi
+	rite = shaivism
+	holding = city_holding
+}
+3385 = { # c_kasara
+	culture = rajput
+	rite = digambara
+	holding = city_holding
+}
+3386 = { # c_kiratakupa
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+3387 = { # c_jaisalmer
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+3388 = { # c_balotra
+	culture = rajput
+	rite = digambara
+	holding = city_holding
+}
+3389 = { # c_juna_barmer
+	culture = rajput
+	rite = digambara
+	holding = church_holding
+}
+3391 = { # c_bhatiya
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3392 = { # c_siraj_ji_takri
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3393 = { # c_ghotki
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = church_holding
+}
+3394 = { # c_mir_rukan
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3395 = { # c_mirpur_khas
+	culture = sindhi
+	rite = hanafi
+	holding = city_holding
+}
+3396 = { # c_nasarpur
+	culture = sindhi
+	rite = ismaili
+	holding = church_holding
+}
+3397 = { # c_matiari
+	culture = sindhi
+	rite = ismaili
+	holding = unsettled_holding
+}
+3398 = { # c_mithi
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+3399 = { # c_badin
+	culture = sindhi
+	rite = smartism
+	holding = city_holding
+}
+3400 = { # c_shahbandar
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+3401 = { # c_jhimm
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3402 = { # c_thatta
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3403 = { # c_kolachi
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+3404 = { # c_sharusan
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = city_holding
+}
+3405 = { # c_khudabad
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+3406 = { # c_shikarpur
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+3407 = { # c_dajal
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+3408 = { # c_chachran
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = city_holding
+}
+3409 = { # c_derawar
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = church_holding
+}
+3410 = { # c_askhanda
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = city_holding
+}
+3411 = { # c_vehari
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = church_holding
+}
+3412 = { # c_tulamba
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = city_holding
+}
+3413 = { # c_kabirwala
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = church_holding
+}
+3414 = { # c_alipur
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = unsettled_holding
+}
+3415 = { # c_bhakkar2
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = city_holding
+}
+3416 = { # c_wan_bhachran
+	culture = punjabi
+	rite = vaishnavism
+	rite = shafii
+	holding = church_holding
+}
+3417 = { # c_dera_ghazi_khan
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+3418 = { # c_kasur
+	culture = punjabi
+	rite = vaishnavism
+	holding = city_holding
+}
+3419 = { # c_chunian
+	culture = punjabi
+	rite = vaishnavism
+	holding = church_holding
+}
+3420 = { # c_sangla
+	culture = punjabi
+	rite = vaishnavism
+	holding = castle_holding
+}
+3421 = { # c_pancapura
+	culture = punjabi
+	rite = vaishnavism
+	rite = kalikula_shaktism
+	holding = castle_holding
+}
+3422 = { # c_satghara
+	culture = punjabi
+	rite = vaishnavism
+	rite = kalikula_shaktism
+	holding = church_holding
+}
+3423 = { # c_abohar
+	culture = punjabi
+	rite = vaishnavism
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+3424 = { # c_ajodhan
+	culture = punjabi
+	rite = vaishnavism
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+3425 = { # c_phalia
+	culture = punjabi
+	rite = vaishnavism
+	holding = city_holding
+}
+3426 = { # c_kamalia
+	culture = punjabi
+	rite = vaishnavism
+	holding = church_holding
+}
+3427 = { # c_bhirr
+	culture = punjabi
+	rite = vaishnavism
+	holding = castle_holding
+}
+3428 = { # c_katasraj
+	culture = punjabi
+	rite = vaishnavism
+	holding = church_holding
+}
+3429 = { # c_bhuttar
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3430 = { # c_jammu
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3431 = { # c_mahilpur
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3432 = { # c_kalanaur
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3433 = { # c_kahlur
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+3434 = { # c_hoshiarpur
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3435 = { # c_jhelum
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3436 = { # c_kunjah
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3437 = { # c_attak
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3438 = { # c_charsadda
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3439 = { # c_mankiala
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3440 = { # c_hashtnagar
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3441 = { # c_kohat
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3442 = { # c_lund_nandana
+	culture = punjabi
+	rite = vaishnavism
+	holding = city_holding
+}
+3443 = { # c_kalabagh
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+3444 = { # c_hangu
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+3445 = { # c_amaresvara
+	culture = kashmiri
+	rite = vajrayana
+	holding = city_holding
+}
+3446 = { # c_karnah
+	culture = kashmiri
+	rite = vajrayana
+	holding = church_holding
+}
+3447 = { # c_dhilika
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+3448 = { # c_jahanpanah
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3449 = { # c_mirath
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3450 = { # c_indrasthana
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3451 = { # c_hapur
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+3452 = { # c_sirhind
+	culture = hindustani
+	rite = shaivism
+	holding = city_holding
+}
+3453 = { # c_sthanisvara
+	culture = hindustani
+	rite = shaivism
+	holding = church_holding
+}
+3454 = { # c_samana
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+3455 = { # c_asika
+	culture = hindustani
+	rite = svetambara
+	holding = city_holding
+}
+3456 = { # c_narabhata
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3457 = { # c_sunam
+	culture = hindustani
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+3458 = { # c_jajjanir
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = church_holding
+}
+3459 = { # c_bhatnir
+	culture = hindustani
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+3460 = { # c_krishnajanmabhoomi
+	culture = hindustani
+	rite = krishnaism
+	holding = church_holding
+}
+3461 = { # c_govardhan
+	culture = hindustani
+	rite = krishnaism
+	holding = city_holding
+}
+3462 = { # c_agra
+	culture = hindustani
+	rite = krishnaism
+	holding = unsettled_holding
+}
+3463 = { # c_kaimganj
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3464 = { # c_firozabad
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3465 = { # c_asni_doab
+	culture = hindustani
+	rite = svetambara
+	holding = city_holding
+}
+3466 = { # c_bayana
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3467 = { # c_bareily
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3468 = { # c_kampilya
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3469 = { # c_ahichatra
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3470 = { # c_ujhani
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3471 = { # c_amroha
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3472 = { # c_bachhraon
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3473 = { # c_gangadvara
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3474 = { # c_bijnor
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3475 = { # c_rohtak
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3476 = { # c_kolayat
+	culture = rajput
+	rite = digambara
+	holding = city_holding
+}
+3477 = { # c_dadrewa
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+3478 = { # c_ladnu
+	culture = rajput
+	rite = shaivism
+	holding = city_holding
+}
+3479 = { # c_kuchaman
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3480 = { # c_makrana
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3481 = { # c_vairata
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+3482 = { # c_sanganer
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = church_holding
+}
+3483 = { # c_amer
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+3484 = { # c_osian
+	culture = rajput
+	rite = shaivism
+	holding = city_holding
+}
+3485 = { # c_sanderaka
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3486 = { # c_siwana
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3487 = { # c_purnatallakapura
+	culture = rajput
+	rite = svetambara
+	holding = city_holding
+}
+3488 = { # c_jalor
+	culture = rajput
+	rite = svetambara
+	holding = city_holding
+}
+3489 = { # c_bhillamala
+	culture = rajput
+	rite = svetambara
+	holding = church_holding
+}
+3490 = { # c_achalgarh
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3491 = { # c_eklingji
+	culture = rajput
+	rite = shaivism
+	holding = city_holding
+}
+3492 = { # c_nagahrada
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3493 = { # c_rishabhdeo
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3494 = { # c_jagadamba
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3495 = { # c_rampura
+	culture = rajput
+	rite = vaishnavism
+	holding = city_holding
+}
+3496 = { # c_baroli
+	culture = rajput
+	rite = vaishnavism
+	holding = church_holding
+}
+3497 = { # c_bhainsrorgarh
+	culture = rajput
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3498 = { # c_baran_raj
+	culture = malvi
+	rite = svetambara
+	holding = city_holding
+}
+3499 = { # c_bundi
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = church_holding
+}
+3953 = { # c_dariyabad
+	culture = hindustani
+	rite = vaishnavism
+	holding = city_holding
+}
+3954 = { # c_amorha
+	culture = hindustani
+	rite = vaishnavism
+	holding = church_holding
+}
+3955 = { # c_bahraich
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3956 = { # c_puranpur
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+3957 = { # c_barohiya
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+3958 = { # c_gorakhpur
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+3959 = { # c_ajaigarh
+	culture = hindustani
+	rite = svetambara
+	holding = city_holding
+}
+3960 = { # c_chitrakuta
+	culture = hindustani
+	rite = svetambara
+	holding = church_holding
+}
+3961 = { # c_rath
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+3962 = { # c_khajuraho
+	culture = hindustani
+	rite = mahayana
+	holding = city_holding
+}
+3963 = { # c_bhatta
+	culture = hindustani
+	rite = mahayana
+	holding = church_holding
+}
+3964 = { # c_umri
+	culture = hindustani
+	rite = mahayana
+	holding = unsettled_holding
+}
+3965 = { # c_dhamoni
+	culture = malvi
+	rite = smartism
+	holding = city_holding
+}
+3966 = { # c_nohta
+	culture = malvi
+	rite = smartism
+	holding = church_holding
+}
+3967 = { # c_rewa
+	culture = hindustani
+	rite = mahayana
+	holding = unsettled_holding
+}
+3968 = { # c_sakarai
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = castle_holding
+}
+3969 = { # c_khaluvana
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = city_holding
+}
+3971 = { # c_karoonjar
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+3972 = { # c_jalaun
+	culture = hindustani
+	rite = vaishnavism
+	holding = city_holding
+}
+3980 = { # c_bhadrak
+	culture = oriya
+	rite = mahayana
+	holding = city_holding
+}
+3981 = { # c_baleshvara
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3982 = { # c_raibania
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3983 = { # c_asanapat
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3984 = { # c_chaibasa
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3985 = { # c_ghatagaon
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3986 = { # c_malayagiri
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3987 = { # c_bamur
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3988 = { # c_deogarh
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3989 = { # c_nilamadhav
+	culture = oriya
+	rite = mahayana
+	holding = church_holding
+}
+3990 = { # c_nayagarh
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3991 = { # c_shivapura
+	culture = oriya
+	rite = srikula_shaktism
+	holding = church_holding
+}
+3992 = { # c_camparanya
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3993 = { # c_rajiva_lochana
+	culture = oriya
+	rite = srikula_shaktism
+	holding = church_holding
+}
+3994 = { # c_yajatinagara
+	culture = oriya
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+3995 = { # c_vinitapura
+	culture = oriya
+	rite = vaishnavism
+	holding = church_holding
+}
+3996 = { # c_ranipur
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3997 = { # c_rajgangpur
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+3998 = { # c_sundargarh
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+3999 = { # c_umerkote
+	culture = oriya
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+7788 = { # c_suraparaka
+	culture = marathi
+	rite = mahayana
+	holding = city_holding
+}
+7789 = { # c_ambaranatha
+	culture = marathi
+	rite = mahayana
+	holding = church_holding
+}
+7790 = { # c_chaul
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+7791 = { # c_dabhol
+	culture = marathi
+	rite = shaivism
+	holding = city_holding
+}
+7792 = { # c_chiplun
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7793 = { # c_kollapura
+	culture = marathi
+	rite = shaivism
+	holding = unsettled_holding
+}
+7794 = { # c_panaji
+	culture = marathi
+	rite = shaivism
+	holding = castle_holding
+}
+7795 = { # c_hinawr
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+7797 = { # c_mangalur
+	culture = kannada
+	rite = vaishnavism
+	holding = church_holding
+}
+7798 = { # c_kannanur
+	culture = tamil
+	rite = yapaniya
+	rite = vaishnavism
+	holding = castle_holding
+}
+7799 = { # c_malappuram
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+7800 = { # c_ayirur
+	culture = tamil
+	rite = srikula_shaktism
+	holding = church_holding
+}
+7801 = { # c_kunjakari
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+7802 = { # c_kottayam
+	culture = tamil
+	rite = srikula_shaktism
+	holding = church_holding
+}
+7803 = { # c_kollam
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+7804 = { # c_kovai
+	culture = tamil
+	rite = digambara
+	holding = church_holding
+}
+7805 = { # c_tiruppur
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7806 = { # c_dindigul
+	culture = tamil
+	rite = vaishnavism
+	holding = city_holding
+}
+7807 = { # c_uraiyur
+	culture = tamil
+	rite = vaishnavism
+	holding = castle_holding
+}
+7808 = { # c_tiruppattur
+	culture = tamil
+	rite = svetambara
+	holding = church_holding
+}
+7809 = { # c_ramnadhapuram
+	culture = tamil
+	rite = digambara
+	holding = church_holding
+}
+7810 = { # c_virudhukkalvetti
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+7811 = { # c_sivakasi
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+7812 = { # c_korkai
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+7813 = { # c_uvari
+	culture = tamil
+	rite = srikula_shaktism
+	holding = city_holding
+}
+7814 = { # c_kottar
+	culture = tamil
+	rite = vaishnavism
+	holding = church_holding
+}
+7815 = { # c_togarakunta
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+7816 = { # c_anantapur
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+7817 = { # c_puspagiri
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7818 = { # c_vallurapura
+	culture = telugu
+	rite = vaishnavism
+	holding = church_holding
+}
+7819 = { # c_mangalavada
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7820 = { # c_puligundu
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+7821 = { # c_kalahasti
+	culture = telugu
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7822 = { # c_nandi
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7823 = { # c_nangali
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7824 = { # c_muluvagil
+	culture = tamil
+	rite = shaivism
+	holding = castle_holding
+}
+7825 = { # c_melpadi
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+7826 = { # c_kailasanathar
+	culture = tamil
+	rite = smartism
+	holding = city_holding
+}
+7827 = { # c_kanchipuram
+	culture = tamil
+	rite = smartism
+	holding = church_holding
+}
+7828 = { # c_kuvalala
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+7829 = { # c_kudalasangama_bis
+	culture = tamil
+	rite = shaivism
+	holding = church_holding
+}
+7830 = { # c_tiruvannamalai
+	culture = tamil
+	rite = shaivism
+	holding = castle_holding
+}
+7831 = { # c_uttaramerur
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+7832 = { # c_arikamedu
+	culture = tamil
+	rite = shaivism
+	holding = church_holding
+}
+7833 = { # c_kelrayan
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+7834 = { # c_srirangam
+	culture = tamil
+	rite = svetambara
+	holding = church_holding
+}
+7835 = { # c_tirukoilur
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+7836 = { # c_ariyalur
+	culture = tamil
+	rite = svetambara
+	holding = church_holding
+}
+7837 = { # c_gangaikondacolapuram
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+7838 = { # c_nagapattinam
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+7839 = { # c_pondugala
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+7840 = { # c_ittagi
+	culture = telugu
+	rite = vaishnavism
+	holding = castle_holding
+}
+7841 = { # c_sriparvata
+	culture = telugu
+	rite = vaishnavism
+	holding = city_holding
+}
+7842 = { # c_addanki
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7843 = { # c_mudivemu
+	culture = telugu
+	rite = vaishnavism
+	holding = church_holding
+}
+7844 = { # c_ahobalam
+	culture = telugu
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7845 = { # c_bhairavunikonda
+	culture = telugu
+	rite = mahayana
+	holding = church_holding
+}
+7846 = { # c_mutfili
+	culture = telugu
+	rite = mahayana
+	holding = unsettled_holding
+}
+7847 = { # c_triparvata
+	culture = kannada
+	rite = yapaniya
+	holding = city_holding
+}
+7848 = { # c_moyar
+	culture = kannada
+	rite = yapaniya
+	holding = church_holding
+}
+7849 = { # c_kitthipura
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+7850 = { # c_banavasi
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+7851 = { # c_shringeri
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7852 = { # c_arka
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7853 = { # c_kudala
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+7854 = { # c_kandanavolu
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+7855 = { # c_alur_adoni
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+7856 = { # c_uravakonda
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7857 = { # c_gutti
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+7858 = { # c_hirekerur
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7859 = { # c_kampili
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7860 = { # c_molakalmuru
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7861 = { # c_basavapattana
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7862 = { # c_hemavati
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7863 = { # c_honnavalli
+	culture = kannada
+	rite = digambara
+	holding = church_holding
+}
+7864 = { # c_parivi
+	culture = kannada
+	rite = digambara
+	holding = castle_holding
+}
+7865 = { # c_tumakuru
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+7866 = { # c_shravana_belgola
+	culture = kannada
+	rite = yapaniya
+	holding = city_holding
+}
+7867 = { # c_kodava
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = church_holding
+}
+7868 = { # c_kurundaka
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7869 = { # c_pranala
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7870 = { # c_belgaum
+	culture = kannada
+	rite = digambara
+	holding = church_holding
+}
+7871 = { # c_bagalkot
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+7872 = { # c_hubli
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7873 = { # c_hangal
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7874 = { # c_koppam
+	culture = kannada
+	rite = shaivism
+	holding = castle_holding
+}
+7875 = { # c_vankapura
+	culture = kannada
+	rite = shaivism
+	holding = city_holding
+}
+7876 = { # c_anegandi
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7877 = { # c_mushangi
+	culture = kannada
+	rite = digambara
+	holding = church_holding
+}
+7878 = { # c_idatarainadu
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+7879 = { # c_karahataka
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+7880 = { # c_bhimashankara
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7881 = { # c_pundarika
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7882 = { # c_karhada
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7883 = { # c_miraj
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7884 = { # c_hastikundi
+	culture = kannada
+	rite = digambara
+	holding = city_holding
+}
+7885 = { # c_vijayapura_bis
+	culture = kannada
+	rite = shaivism
+	holding = church_holding
+}
+7886 = { # c_talikot
+	culture = kannada
+	rite = smartism
+	holding = city_holding
+}
+7887 = { # c_kembavi
+	culture = kannada
+	rite = smartism
+	holding = church_holding
+}
+7888 = { # c_jirnanagara
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7889 = { # c_patkapur
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7890 = { # c_sholapur
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7891 = { # c_purnagiri
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7892 = { # c_ausa
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7893 = { # c_ahmadnagar
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7894 = { # c_bhid
+	culture = marathi
+	rite = vaishnavism
+	holding = church_holding
+}
+7895 = { # c_ashmaka
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7896 = { # c_lattalura
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7897 = { # c_seunapura
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7898 = { # c_ankai
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7899 = { # c_valkha
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7900 = { # c_pitalkhora
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7901 = { # c_gulbarga
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+7902 = { # c_yetagiri
+	culture = telugu
+	rite = yapaniya
+	holding = city_holding
+}
+7903 = { # c_golkonda
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+7904 = { # c_nalgonda
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7905 = { # c_devarakonda
+	culture = telugu
+	rite = yapaniya
+	holding = church_holding
+}
+7906 = { # c_indur
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7907 = { # c_molangur
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+7908 = { # c_palampet
+	culture = telugu
+	rite = shaivism
+	holding = city_holding
+}
+7909 = { # c_vinukonda
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7910 = { # c_palwancha
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+7911 = { # c_polavaram
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7912 = { # c_ellur
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+7913 = { # c_bhadracala
+	culture = telugu
+	rite = srikula_shaktism
+	holding = church_holding
+}
+7914 = { # c_malkangiri
+	culture = oriya
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+7915 = { # c_chutur
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7916 = { # c_draksharama
+	culture = telugu
+	rite = shaivism
+	holding = church_holding
+}
+7917 = { # c_jalna
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+7918 = { # c_sindkhed
+	culture = marathi
+	rite = digambara
+	holding = city_holding
+}
+7919 = { # c_bhainsa
+	culture = marathi
+	rite = digambara
+	holding = church_holding
+}
+7920 = { # c_nirmal
+	culture = gond
+	rite = digambara
+	holding = unsettled_holding
+}
+7921 = { # c_mahur
+	culture = gond
+	rite = digambara
+	holding = castle_holding
+}
+7922 = { # c_kerimeri
+	culture = gond
+	rite = digambara
+	holding = unsettled_holding
+}
+7923 = { # c_mancherial
+	culture = gond
+	rite = shaivism
+	holding = tribal_holding
+}
+7924 = { # c_mekhar
+	culture = marathi
+	rite = vaishnavism
+	holding = church_holding
+}
+7925 = { # c_amraoti
+	culture = gond
+	rite = shaivism
+	holding = church_holding
+}
+7926 = { # c_kelapur
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+7927 = { # c_wun
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+7928 = { # c_nandivardhana
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+7929 = { # c_nagpur
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+7930 = { # c_bhandara
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+7931 = { # c_seoni
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+7932 = { # c_lanjika
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7933 = { # c_mungeli
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7934 = { # c_nandgram
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+7935 = { # c_gondia
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+7944 = { # c_sadhaura
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+7945 = { # c_brahmapura
+	culture = punjabi
+	rite = vajrayana
+	holding = city_holding
+}
+7946 = { # c_campa2
+	culture = punjabi
+	rite = vajrayana
+	holding = church_holding
+}
+7947 = { # c_mochikot
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7948 = { # c_allai
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+7949 = { # c_kaghan
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7950 = { # c_chilas
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7951 = { # c_kalam_TARIM
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7952 = { # c_shandur
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7953 = { # c_golaghmuli
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+7954 = { # c_yasin
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+7955 = { # c_naltar
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+7956 = { # c_baltit
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+8712 = { # c_thiladhunmathi
+	culture = sinhala
+	rite = theravada
+	holding = church_holding
+}
+8722 = { # c_karnaphuli
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+9024 = { # c_astore
+	culture = kashmiri
+	rite = lamaism
+	rite = old_bon
+	rite = vajrayana
+	holding = castle_holding
+}
+9025 = { # c_minimarg
+	culture = kashmiri
+	rite = lamaism
+	rite = old_bon
+	rite = vajrayana
+	holding = church_holding
+}
+9087 = { # c_dehradun
+	culture = nepali
+	rite = vaishnavism
+	holding = city_holding
+}
+9088 = { # c_uttarkashi
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9089 = { # c_srinagar
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9090 = { # c_devalgarh
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9091 = { # c_kartikeyapura
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9092 = { # c_champawat
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9093 = { # c_almora
+	culture = nepali
+	rite = vaishnavism
+	holding = city_holding
+}
+9094 = { # c_bhimtal
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9095 = { # c_doti
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9096 = { # c_godawari
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9097 = { # c_askot
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9098 = { # c_baitadi
+	culture = nepali
+	rite = vaishnavism
+	holding = church_holding
+}
+9099 = { # c_bajura
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9100 = { # c_simikot
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9101 = { # c_sinja
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9102 = { # c_jumla
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9103 = { # c_dullu
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9104 = { # c_jagatipur
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9105 = { # c_gautamkot
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9106 = { # c_rukum
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9107 = { # c_gulariya
+	culture = nepali
+	rite = vaishnavism
+	holding = church_holding
+}
+9108 = { # c_dang
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9109 = { # c_lumbini
+	culture = nepali
+	rite = mahayana
+	holding = church_holding
+}
+9110 = { # c_gulmi
+	culture = nepali
+	rite = mahayana
+	holding = castle_holding
+}
+9111 = { # c_kaski
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9112 = { # c_tanahun
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9113 = { # c_gorkha
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9114 = { # c_dolakha
+	culture = kirati
+	rite = kiratism
+	holding = city_holding
+}
+9115 = { # c_hetauda
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9116 = { # c_kathmandu
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9117 = { # c_bhaktapur
+	culture = nepali
+	rite = shaivism
+	holding = castle_holding
+}
+9118 = { # c_janakpur
+	culture = nepali
+	rite = vaishnavism
+	holding = castle_holding
+}
+9119 = { # c_okhaldhunga
+	culture = kirati
+	rite = kiratism
+	holding = unsettled_holding
+}
+9120 = { # c_khotang
+	culture = kirati
+	rite = kiratism
+	holding = castle_holding
+}
+9121 = { # c_bhojpur_tibet
+	culture = kirati
+	rite = kiratism
+	holding = unsettled_holding
+}
+9122 = { # c_rajbiraj
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+9123 = { # c_bharatpur
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9124 = { # c_gograha
+	culture = kirati
+	rite = krishnaism
+	holding = church_holding
+}
+9125 = { # c_ilam
+	culture = kirati
+	rite = kiratism
+	rite = krishnaism
+	holding = castle_holding
+}
+9126 = { # c_dhankuta
+	culture = kirati
+	rite = kiratism
+	holding = city_holding
+}
+9127 = { # c_panchthar
+	culture = kirati
+	rite = kiratism
+	holding = city_holding
+}
+9130 = { # c_kirtipur
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9131 = { # c_lalitpur
+	culture = nepali
+	rite = shaivism
+	holding = city_holding
+}
+9132 = { # c_dhulikhel
+	culture = nepali
+	rite = shaivism
+	holding = church_holding
+}
+9136 = { # c_yangwarok
+	culture = kirati
+	rite = kiratism
+	holding = castle_holding
+}
+9648 = { # c_kalinganagara
+	culture = oriya
+	rite = mahayana
+	holding = city_holding
+}
+9649 = { # c_srikakulam
+	culture = oriya
+	rite = mahayana
+	holding = church_holding
+}
+9650 = { # c_ganjam
+	culture = oriya
+	rite = mahayana
+	holding = city_holding
+}
+9651 = { # c_gopalpur
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+9652 = { # c_rayagada
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+9653 = { # c_mahakantara
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+9654 = { # c_bangaon
+	culture = bengali
+	rite = vajrayana
+	holding = castle_holding
+}
+9655 = { # c_jalalghar
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+9656 = { # c_burhi_gandak
+	culture = bengali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+9657 = { # c_udaipur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+9659 = { # c_kanker
+	culture = oriya
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+10488 = { # c_patkai
+	culture = kachin
+	rite = satsana_phi
+	holding = unsettled_holding
+}
+23926 = { # c_nirun
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23927 = { # c_malir
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23928 = { # c_umarkot
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+23929 = { # c_digri
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+23930 = { # c_thari
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+23931 = { # c_naukot
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+23932 = { # c_nagarparkar
+	culture = sindhi
+	rite = smartism
+	holding = castle_holding
+}
+23933 = { # c_diplo
+	culture = sindhi
+	rite = smartism
+	holding = unsettled_holding
+}
+23934 = { # c_hala
+	culture = sindhi
+	rite = ismaili
+	holding = unsettled_holding
+}
+23935 = { # c_bahror
+	culture = sindhi
+	rite = ismaili
+	holding = unsettled_holding
+}
+23936 = { # c_rawar_sindh
+	culture = sindhi
+	rite = ismaili
+	holding = unsettled_holding
+}
+23937 = { # c_sann
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23938 = { # c_sehwan
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23939 = { # c_kirthar
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23940 = { # c_amri
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23941 = { # c_daur
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23942 = { # c_sirnikot
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23943 = { # c_savindri
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23944 = { # c_ratodero
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23945 = { # c_kandhkot
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23946 = { # c_kalhora
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23947 = { # c_qambar
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = castle_holding
+}
+23948 = { # c_mohenjo_daro
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23949 = { # c_burahan
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23950 = { # c_sardargarh
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23951 = { # c_kot_diji
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23952 = { # c_kashmor
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23953 = { # c_sui_rajanpur
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23954 = { # c_khetran
+	culture = sindhi
+	rite = smartism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23955 = { # c_budahah
+	culture = sindhi
+	rite = shafii
+	holding = castle_holding
+}
+23956 = { # c_bugti
+	culture = sindhi
+	rite = shafii
+	holding = unsettled_holding
+}
+23957 = { # c_marri
+	culture = sindhi
+	rite = shafii
+	holding = unsettled_holding
+}
+23958 = { # c_kahan
+	culture = sindhi
+	rite = shafii
+	holding = unsettled_holding
+}
+23959 = { # c_tanot
+	culture = sindhi
+	rite = smartism
+	rite = ismaili
+	holding = unsettled_holding
+}
+23960 = { # c_multan
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = castle_holding
+}
+23961 = { # c_sikkah
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = unsettled_holding
+}
+23962 = { # c_kalapani
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = unsettled_holding
+}
+23963 = { # c_sitpur
+	culture = punjabi
+	rite = vaishnavism
+	rite = saura
+	holding = unsettled_holding
+}
+23964 = { # c_kurram
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23965 = { # c_derajat
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23966 = { # c_tank
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23967 = { # c_jandola
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23968 = { # c_darazinda
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = church_holding
+}
+23969 = { # c_taunsa
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = city_holding
+}
+23970 = { # c_zarkani
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23971 = { # c_khairpur
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23972 = { # c_dingarh
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23973 = { # c_rohi
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23974 = { # c_bahawalpur
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23975 = { # c_hasilpur
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23976 = { # c_bahawalnagar
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23977 = { # c_marot
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23978 = { # c_chugher
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23979 = { # c_karor
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23980 = { # c_munda
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23981 = { # c_dhingana
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23982 = { # c_kot_addu
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23983 = { # c_fatehpur
+	culture = punjabi
+	rite = vaishnavism
+	rite = hanafi
+	holding = unsettled_holding
+}
+23984 = { # c_mankera
+	culture = punjabi
+	rite = vaishnavism
+	rite = shafii
+	holding = castle_holding
+}
+23985 = { # c_khushab
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23986 = { # c_khatwan
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23987 = { # c_janjua
+	culture = punjabi
+	rite = vaishnavism
+	rite = shafii
+	holding = unsettled_holding
+}
+23988 = { # c_warcha
+	culture = punjabi
+	rite = vaishnavism
+	rite = shafii
+	holding = unsettled_holding
+}
+23989 = { # c_kallurkot
+	culture = punjabi
+	rite = vaishnavism
+	rite = shafii
+	holding = unsettled_holding
+}
+23990 = { # c_amritsar
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23991 = { # c_lavapuri
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23992 = { # c_raiwind
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23993 = { # c_ajnala
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23994 = { # c_shahkot
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23995 = { # c_eminabad
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23996 = { # c_chandaniot
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23997 = { # c_bhattian
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+23998 = { # c_bhati
+	culture = punjabi
+	rite = vaishnavism
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+23999 = { # c_bhera
+	culture = punjabi
+	rite = vaishnavism
+	holding = castle_holding
+}
+24000 = { # c_mong
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24001 = { # c_jhang
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24002 = { # c_bhawana
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24003 = { # c_dijkot
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24004 = { # c_jaranwala
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24005 = { # c_sialkot
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24006 = { # c_gujjar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24007 = { # c_ramnagar
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24008 = { # c_hiranagar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24009 = { # c_babbapura
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24010 = { # c_mangla
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24011 = { # c_naoshera
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24012 = { # c_trikuta
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24013 = { # c_khokhar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24014 = { # c_batala
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24015 = { # c_jalandhar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24016 = { # c_nakodar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24017 = { # c_pathankot
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24018 = { # c_dasuya
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24019 = { # c_nurpur
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24020 = { # c_phulnagar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24021 = { # c_rahon
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24022 = { # c_bilaspur
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24023 = { # c_kangra
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24024 = { # c_nagarkot
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24025 = { # c_kishtwar
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24026 = { # c_vallapura
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24027 = { # c_durgara
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24028 = { # c_malakand
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24029 = { # c_mardan
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24030 = { # c_buner
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24031 = { # c_shergarh
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24032 = { # c_butkara
+	culture = kashmiri
+	rite = vajrayana
+	holding = castle_holding
+}
+24033 = { # c_swat
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24034 = { # c_amluk_dara
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24035 = { # c_oddiyana
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24036 = { # c_rawalpindi
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24037 = { # c_takshashila
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24038 = { # c_jand
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24039 = { # c_waihind
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24040 = { # c_chach
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24041 = { # c_dhund
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24042 = { # c_sirsukh
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24043 = { # c_urasa
+	culture = kashmiri
+	rite = vajrayana
+	holding = castle_holding
+}
+24044 = { # c_amb
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24045 = { # c_nowshera
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24046 = { # c_bajaur
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24047 = { # c_pothohar
+	culture = punjabi
+	rite = vajrayana
+	holding = castle_holding
+}
+24048 = { # c_dina
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24049 = { # c_kahut
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24050 = { # c_chakwal
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24051 = { # c_nandnu
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24052 = { # c_khewra
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24053 = { # c_dinkot
+	culture = punjabi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24054 = { # c_darsamand
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24055 = { # c_dawar
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24056 = { # c_karak
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24057 = { # c_kallur
+	culture = punjabi
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24058 = { # c_lal_kot
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24059 = { # c_apelava
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+24060 = { # c_anangpur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24061 = { # c_sonipat
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24062 = { # c_panipat
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24063 = { # c_ahir
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24064 = { # c_gohana
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24065 = { # c_shamli
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24066 = { # c_jansath
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24067 = { # c_baghpat
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24068 = { # c_varana
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24069 = { # c_karnal
+	culture = hindustani
+	rite = shaivism
+	holding = castle_holding
+}
+24070 = { # c_ludhiana
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24071 = { # c_kapisthal
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24072 = { # c_prthudaka
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24073 = { # c_malerkotla
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24074 = { # c_ambala
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24075 = { # c_sarva
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24076 = { # c_ropar
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24077 = { # c_kuninda
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24078 = { # c_solan
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+24079 = { # c_raikot
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24080 = { # c_haritanaka
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24081 = { # c_khidrana
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24082 = { # c_punwar
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24083 = { # c_hisar
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24084 = { # c_jayantapuri
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24085 = { # c_kalibangan
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24086 = { # c_sirsa
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24087 = { # c_kharial
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24088 = { # c_sodhal
+	culture = hindustani
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24089 = { # c_tilpat
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24090 = { # c_sadabad
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24091 = { # c_soron
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24092 = { # c_etah
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24093 = { # c_kasganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24094 = { # c_dhavalapuri
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24095 = { # c_budaun
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24096 = { # c_tilokpur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24097 = { # c_pilibhit
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24098 = { # c_chaupala
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24099 = { # c_kotdwar
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24100 = { # c_dhampur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24101 = { # c_chaneti
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24102 = { # c_kanakhala
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24103 = { # c_godhra
+	culture = rajput
+	rite = svetambara
+	holding = unsettled_holding
+}
+24104 = { # c_modasa
+	culture = rajput
+	rite = svetambara
+	holding = unsettled_holding
+}
+24105 = { # c_khambhalia
+	culture = gujarati
+	rite = smartism
+	holding = unsettled_holding
+}
+24106 = { # c_kalyanpur
+	culture = gujarati
+	rite = smartism
+	holding = unsettled_holding
+}
+24107 = { # c_wankaner
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+24108 = { # c_ambran
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+24109 = { # c_jodiya
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+24110 = { # c_dholavira
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24111 = { # c_bhadresar
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24112 = { # c_anjar_kutch
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24113 = { # c_pachham
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24114 = { # c_kandla
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24115 = { # c_adesar
+	culture = gujarati
+	rite = shaivism
+	holding = unsettled_holding
+}
+24116 = { # c_bhuj
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+24117 = { # c_kothara
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+24118 = { # c_lakhpat
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+24119 = { # c_koteshwar
+	culture = gujarati
+	rite = digambara
+	holding = castle_holding
+}
+24120 = { # c_banni
+	culture = gujarati
+	rite = digambara
+	holding = unsettled_holding
+}
+24121 = { # c_savar
+	culture = gujarati
+	rite = svetambara
+	holding = unsettled_holding
+}
+24122 = { # c_navasarika
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+24123 = { # c_bansda
+	culture = parsi
+	rite = svetambara
+	rite = mazdayasna
+	rite = digambara
+	holding = unsettled_holding
+}
+24124 = { # c_dharampur
+	culture = parsi
+	rite = svetambara
+	rite = mazdayasna
+	rite = digambara
+	holding = unsettled_holding
+}
+24125 = { # c_jambusar
+	culture = gujarati
+	rite = svetambara
+	holding = castle_holding
+}
+24126 = { # c_marwar
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24127 = { # c_bapini
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24128 = { # c_prahaladanapura
+	culture = rajput
+	rite = svetambara
+	holding = unsettled_holding
+}
+24129 = { # c_sirohi
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24130 = { # c_dhanera
+	culture = rajput
+	rite = svetambara
+	holding = unsettled_holding
+}
+24131 = { # c_khari
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24132 = { # c_bikampur
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24133 = { # c_pugal
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24134 = { # c_barsalpur
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24135 = { # c_bhadra
+	culture = rajput
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24136 = { # c_churu
+	culture = rajput
+	rite = kalikula_shaktism
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24137 = { # c_ramgarh_ludrava
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24138 = { # c_kiradu
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24139 = { # c_stravani
+	culture = rajput
+	rite = digambara
+	holding = castle_holding
+}
+24140 = { # c_phalavardhika
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24141 = { # c_pokhran
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24142 = { # c_malani
+	culture = rajput
+	rite = digambara
+	holding = castle_holding
+}
+24143 = { # c_kotra
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24144 = { # c_viratra
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24145 = { # c_satyapura2
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24146 = { # c_kasara2
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24147 = { # c_panchapur
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24148 = { # c_gudamalani
+	culture = rajput
+	rite = digambara
+	holding = unsettled_holding
+}
+24149 = { # c_devgarh
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24150 = { # c_ratangarh
+	culture = rajput
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24151 = { # c_mandalgarh
+	culture = rajput
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24152 = { # c_jahazpur
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24153 = { # c_nimola
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24154 = { # c_chambal
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24155 = { # c_lawah
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24156 = { # c_nainwah
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24157 = { # c_tonk
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24158 = { # c_deoli
+	culture = rajput
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24159 = { # c_alwar
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+24160 = { # c_bhind
+	culture = hindustani
+	rite = shaivism
+	holding = unsettled_holding
+}
+24161 = { # c_simhapaniya
+	culture = rajput
+	rite = shaivism
+	holding = unsettled_holding
+}
+24162 = { # c_bhitarwar
+	culture = rajput
+	rite = shaivism
+	holding = unsettled_holding
+}
+24163 = { # c_jhajjar
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+24164 = { # c_rewari
+	culture = rajput
+	rite = kalikula_shaktism
+	holding = unsettled_holding
+}
+24165 = { # c_jirapur
+	culture = malvi
+	rite = digambara
+	rite = svetambara
+	holding = castle_holding
+}
+24166 = { # c_champaner
+	culture = malvi
+	rite = digambara
+	holding = unsettled_holding
+}
+24167 = { # c_jhabua
+	culture = malvi
+	rite = digambara
+	holding = unsettled_holding
+}
+24168 = { # c_mandu
+	culture = malvi
+	rite = digambara
+	holding = unsettled_holding
+}
+24169 = { # c_banswara
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24170 = { # c_mewar
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24171 = { # c_besnagar
+	culture = malvi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24172 = { # c_ashta
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24173 = { # c_suthaliya
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24174 = { # c_kumbhraj
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24175 = { # c_ramgarh
+	culture = malvi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24176 = { # c_shirpur
+	culture = malvi
+	rite = digambara
+	holding = unsettled_holding
+}
+24177 = { # c_nimar
+	culture = marathi
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24178 = { # c_burhanpur
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24179 = { # c_jalgaon
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24180 = { # c_nandurbar
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24181 = { # c_laling
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24182 = { # c_samkasya
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24183 = { # c_mahodaya
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24184 = { # c_tirwa
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24185 = { # c_waneshwar
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24186 = { # c_karhal
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24187 = { # c_auriya
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+24188 = { # c_bateshwar
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24189 = { # c_ugu
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24190 = { # c_kuthond
+	culture = hindustani
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24191 = { # c_gauriganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24192 = { # c_pratapgarh
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24193 = { # c_raniganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24194 = { # c_bighapur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24195 = { # c_bhitaura
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24196 = { # c_kara
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24197 = { # c_gonda
+	culture = hindustani
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24198 = { # c_amethi
+	culture = hindustani
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24199 = { # c_faizabad
+	culture = hindustani
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24200 = { # c_jagdishpur
+	culture = hindustani
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24201 = { # c_sitapur
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24202 = { # c_khairabad
+	culture = hindustani
+	rite = vajrayana
+	holding = city_holding
+}
+24203 = { # c_lakhimpur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24204 = { # c_saryupara
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24205 = { # c_nanpara
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+24206 = { # c_sakya
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24207 = { # c_kapilavatthu
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24208 = { # c_ramagama
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24209 = { # c_tulsipur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24210 = { # c_basti
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24211 = { # c_balrampur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24212 = { # c_vatsa
+	culture = hindustani
+	rite = svetambara
+	holding = unsettled_holding
+}
+24213 = { # c_bhuragarh
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24214 = { # c_hamirpur
+	culture = hindustani
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24215 = { # c_baraundha
+	culture = hindustani
+	rite = mahayana
+	holding = unsettled_holding
+}
+24216 = { # c_suktimati
+	culture = malvi
+	rite = smartism
+	holding = unsettled_holding
+}
+24217 = { # c_hateshwarnath
+	culture = hindustani
+	rite = mahayana
+	holding = unsettled_holding
+}
+24218 = { # c_bharhut
+	culture = hindustani
+	rite = mahayana
+	holding = unsettled_holding
+}
+24219 = { # c_badrinath
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24220 = { # c_chandpur_garhi
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24221 = { # c_garwhal
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24222 = { # c_tanakpur
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24223 = { # c_kaliali
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24224 = { # c_tikapur
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24225 = { # c_dhorpatan
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24226 = { # c_bardiya
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24227 = { # c_kanchanpur
+	culture = nepali
+	rite = shaivism
+	holding = unsettled_holding
+}
+24228 = { # c_piprahawa
+	culture = nepali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24229 = { # c_parasi
+	culture = nepali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24230 = { # c_sarlahi
+	culture = nepali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24231 = { # c_avantipur
+	culture = kashmiri
+	rite = vajrayana
+	holding = church_holding
+}
+24232 = { # c_sonamarg
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24233 = { # c_parihasapura
+	culture = kashmiri
+	rite = vajrayana
+	holding = church_holding
+}
+24234 = { # c_gulmarg
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24235 = { # c_martanda
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24236 = { # c_magam
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24237 = { # c_varahamula
+	culture = kashmiri
+	rite = vajrayana
+	holding = castle_holding
+}
+24238 = { # c_suyyapur
+	culture = kashmiri
+	rite = vajrayana
+	holding = church_holding
+}
+24239 = { # c_kupwara
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24240 = { # c_huviskapura
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24241 = { # c_lohara
+	culture = kashmiri
+	rite = vajrayana
+	holding = castle_holding
+}
+24242 = { # c_bomba
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24243 = { # c_punch
+	culture = kashmiri
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24244 = { # c_balakot
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24245 = { # c_sazin
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24246 = { # c_shingshal
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24247 = { # c_brokpa
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24248 = { # c_misgar
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24249 = { # c_gojal
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24252 = { # c_kanjut
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24253 = { # c_mastuj
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24254 = { # c_khik
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24255 = { # c_kohistan
+	culture = kashmiri
+	rite = bon
+	holding = castle_holding
+}
+24256 = { # c_broghil
+	culture = kashmiri
+	rite = bon
+	holding = unsettled_holding
+}
+24258 = { # c_jakhu
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24262 = { # c_rohanpur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24263 = { # c_kishanganj
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24264 = { # c_ikdala
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24265 = { # c_kushtia
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24266 = { # c_nadia
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24267 = { # c_bhairab
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24268 = { # c_kishoreganj
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+24269 = { # c_netrokona
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24270 = { # c_bakshiganj
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24271 = { # c_jamalpur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24272 = { # c_rajbari
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24273 = { # c_harikela
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24274 = { # c_bhola
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24275 = { # c_patuakhali
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24276 = { # c_kotalipara
+	culture = bengali
+	rite = theravada
+	holding = castle_holding
+}
+24277 = { # c_bagerhat
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24278 = { # c_gopalganj
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24279 = { # c_khulna
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24280 = { # c_kamalanka
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24281 = { # c_nangalkot
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24282 = { # c_samatata
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24283 = { # c_sagarnaiya
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24284 = { # c_kaptai
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24285 = { # c_lunglei
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24286 = { # c_agartala
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24287 = { # c_rangamati
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24288 = { # c_kailashahar
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24289 = { # c_kuki
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24290 = { # c_mizoram
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24291 = { # c_tlawng
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24292 = { # c_sairang
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24293 = { # c_kotchandpur
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24294 = { # c_jashore
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24295 = { # c_laugram
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24296 = { # c_gokul
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24297 = { # c_kapilmuni
+	culture = bengali
+	rite = theravada
+	holding = unsettled_holding
+}
+24298 = { # c_dimarua
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24299 = { # c_durjaya
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24300 = { # c_samdhara
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24301 = { # c_kaliabar
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24302 = { # c_pragyotisapura
+	culture = assamese
+	rite = vajrayana
+	holding = castle_holding
+}
+24303 = { # c_lakhipur
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24304 = { # c_kokrajhar
+	culture = assamese
+	rite = vajrayana
+	holding = tribal_holding
+}
+24305 = { # c_dhubri
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24306 = { # c_bijni
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24307 = { # c_barnagar
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24308 = { # c_koch_bihar
+	culture = assamese
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24309 = { # c_salagarh
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24310 = { # c_jorhat
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24311 = { # c_rangpur_assam
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24312 = { # c_solaguri
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24313 = { # c_garhgaon
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24314 = { # c_sadiya
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24315 = { # c_matak
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24316 = { # c_dibrugarh
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24317 = { # c_lakhimpur_assam
+	culture = assamese
+	rite = theravada
+	holding = tribal_holding
+}
+24318 = { # c_ratnapur
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24319 = { # c_dhemaji
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24320 = { # c_dabaka
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24321 = { # c_karbi
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24322 = { # c_cachar
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24323 = { # c_silchar
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24324 = { # c_ao
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24325 = { # c_changlang
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24326 = { # c_tirap
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24327 = { # c_lhota
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24328 = { # c_doyang
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24329 = { # c_kacha
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24330 = { # c_zeme
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24331 = { # c_kohima
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24332 = { # c_jaintiapur
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24333 = { # c_jaintia
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24334 = { # c_jowai
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24335 = { # c_habiganj
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24336 = { # c_kanihati
+	culture = assamese
+	rite = theravada
+	holding = unsettled_holding
+}
+24337 = { # c_garo
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24338 = { # c_asibra
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24339 = { # c_khasi
+	culture = lhomon
+	rite = sedism
+	holding = tribal_holding
+}
+24340 = { # c_mairang
+	culture = lhomon
+	rite = sedism
+	holding = unsettled_holding
+}
+24341 = { # c_imphal
+	culture = assamese
+	rite = sedism
+	holding = unsettled_holding
+}
+24342 = { # c_mayang_imphal
+	culture = assamese
+	rite = sedism
+	holding = unsettled_holding
+}
+24343 = { # c_moirang
+	culture = assamese
+	rite = sedism
+	holding = unsettled_holding
+}
+24344 = { # c_mangang
+	culture = assamese
+	rite = sedism
+	holding = unsettled_holding
+}
+24345 = { # c_luwang
+	culture = assamese
+	rite = sedism
+	holding = unsettled_holding
+}
+24346 = { # c_jamui
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24347 = { # c_jaund
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24348 = { # c_bikramganj
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24349 = { # c_videha
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24350 = { # c_sugauna
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24351 = { # c_tirabhukti
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24352 = { # c_licchavi
+	culture = bengali
+	rite = vaishnavism
+	holding = castle_holding
+}
+24353 = { # c_kotigama
+	culture = bengali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24354 = { # c_nadikagama
+	culture = bengali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24355 = { # c_vajji
+	culture = bengali
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24356 = { # c_kundagama
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24357 = { # c_kesaria
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24358 = { # c_naya
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24359 = { # c_pava
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24360 = { # c_gokulaghatta
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24361 = { # c_mirganj
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24362 = { # c_pipphalivana
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24363 = { # c_purania
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24364 = { # c_supaul
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24365 = { # c_koshi_bangaon
+	culture = bengali
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24366 = { # c_kathiraon
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24367 = { # c_azamgarh
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24368 = { # c_jalalpur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24369 = { # c_badlapur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24370 = { # c_maunath
+	culture = hindustani
+	rite = vajrayana
+	holding = castle_holding
+}
+24371 = { # c_kesaputta
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24372 = { # c_kalama
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24373 = { # c_sarnath
+	culture = hindustani
+	rite = vajrayana
+	holding = church_holding
+}
+24374 = { # c_bhadohi
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24375 = { # c_babatpur
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24376 = { # c_durgaganj
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24377 = { # c_vindhyachal
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24378 = { # c_sonbhadra
+	culture = hindustani
+	rite = vajrayana
+	holding = unsettled_holding
+}
+24379 = { # c_ratu
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24380 = { # c_sabar_munda
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24381 = { # c_kharia_munda
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+24382 = { # c_ramkola
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24383 = { # c_sonhat
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24384 = { # c_thagaon
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24385 = { # c_surguja
+	culture = bengali
+	rite = mahayana
+	holding = castle_holding
+}
+24386 = { # c_partabpur
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24387 = { # c_beohari
+	culture = bengali
+	rite = mahayana
+	holding = castle_holding
+}
+24388 = { # c_singrauli
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24389 = { # c_dudhinagar
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24390 = { # c_anga
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24391 = { # c_paharia
+	culture = bengali
+	rite = mahayana
+	holding = unsettled_holding
+}
+24392 = { # c_barman
+	culture = gond
+	rite = svetambara
+	holding = castle_holding
+}
+24393 = { # c_bareli
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+24394 = { # c_narmadapuram
+	culture = gond
+	rite = svetambara
+	holding = castle_holding
+}
+24395 = { # c_nimad
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+24396 = { # c_harda
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+24397 = { # c_gourigarh
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24398 = { # c_raigarh
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24399 = { # c_achanakmar
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24400 = { # c_katni
+	culture = gond
+	rite = mahayana
+	holding = unsettled_holding
+}
+24401 = { # c_caritra
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24402 = { # c_pattamundai
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24403 = { # c_anandapur
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24404 = { # c_jajpur
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24405 = { # c_utkala
+	culture = oriya
+	rite = mahayana
+	holding = castle_holding
+}
+24406 = { # c_baripada
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24407 = { # c_baudhgarh
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24408 = { # c_bajrakot
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24409 = { # c_rairakhol
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24410 = { # c_keonjhar
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+24411 = { # c_kamakhyanagar
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24412 = { # c_pal_lahara
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24413 = { # c_bahalda
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24414 = { # c_haripurgarh
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24415 = { # c_porahat
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+24416 = { # c_bonaigarh
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+24417 = { # c_kumritar
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24418 = { # c_jashpurnagar
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24419 = { # c_gangpur
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+24420 = { # c_bamra
+	culture = oriya
+	rite = mahayana
+	holding = tribal_holding
+}
+24421 = { # c_mahanadi
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24422 = { # c_bhilai
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24423 = { # c_barnawapara
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24424 = { # c_sarangarh
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24425 = { # c_jonk
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24426 = { # c_padmapur
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24427 = { # c_balangir
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24428 = { # c_terasinga
+	culture = oriya
+	rite = vaishnavism
+	holding = castle_holding
+}
+24429 = { # c_bikramkhol
+	culture = oriya
+	rite = vaishnavism
+	holding = castle_holding
+}
+24430 = { # c_kharligarh
+	culture = oriya
+	rite = vaishnavism
+	holding = castle_holding
+}
+24431 = { # c_kalahandi
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24432 = { # c_kalingapatnam
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24433 = { # c_asurgarh
+	culture = oriya
+	rite = mahayana
+	holding = unsettled_holding
+}
+24434 = { # c_pavurallakonda
+	culture = telugu
+	rite = mahayana
+	holding = unsettled_holding
+}
+24435 = { # c_junagarh
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24436 = { # c_bastar
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24437 = { # c_pushkari
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24438 = { # c_jagdalpur
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24439 = { # c_sukma
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24440 = { # c_nandapur
+	culture = oriya
+	rite = vaishnavism
+	holding = tribal_holding
+}
+24441 = { # c_jeypore
+	culture = oriya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24442 = { # c_chindaka
+	culture = gond
+	rite = vaishnavism
+	holding = tribal_holding
+}
+24443 = { # c_indravati
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24444 = { # c_wainganga
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24445 = { # c_venkatapuram
+	culture = gond
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24446 = { # c_khuldabad
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24447 = { # c_jhodga
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24448 = { # c_elapura
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24449 = { # c_yadava
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+24450 = { # c_ajanta
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24451 = { # c_prabhavati
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24452 = { # c_pishtapura
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24453 = { # c_mulaka
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24454 = { # c_akola
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24455 = { # c_vakataka
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24456 = { # c_wardha
+	culture = gond
+	rite = shaivism
+	holding = unsettled_holding
+}
+24457 = { # c_kundina_SOUTHINDIA
+	culture = gond
+	rite = svetambara
+	holding = castle_holding
+}
+24458 = { # c_kalam
+	culture = gond
+	rite = svetambara
+	holding = unsettled_holding
+}
+24459 = { # c_pauni
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24460 = { # c_panar
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24461 = { # c_sundarnagar
+	culture = gond
+	rite = svetambara
+	rite = digambara
+	holding = unsettled_holding
+}
+24462 = { # c_dahanu
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+24463 = { # c_mahikavati
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+24464 = { # c_jawhar
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+24465 = { # c_sondai
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+24466 = { # c_kalyan
+	culture = marathi
+	rite = mahayana
+	holding = unsettled_holding
+}
+24467 = { # c_ratnagiri_konkana
+	culture = marathi
+	rite = shaivism
+	holding = unsettled_holding
+}
+24468 = { # c_ramgad
+	culture = marathi
+	rite = shaivism
+	holding = unsettled_holding
+}
+24469 = { # c_jayagada
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+24470 = { # c_janjira
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24471 = { # c_punaka
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24472 = { # c_chakan
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24473 = { # c_harishchandragad
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+24474 = { # c_pawar
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24475 = { # c_malegaon
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24476 = { # c_baglana
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24477 = { # c_kaulas
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24478 = { # c_udgir
+	culture = marathi
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24479 = { # c_darur
+	culture = marathi
+	rite = digambara
+	holding = castle_holding
+}
+24480 = { # c_jamkhed
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24481 = { # c_tagara
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24482 = { # c_akkalkot
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24483 = { # c_tuljapur
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24484 = { # c_barshi
+	culture = marathi
+	rite = digambara
+	holding = unsettled_holding
+}
+24485 = { # c_kundapura
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24486 = { # c_gokarna
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24487 = { # c_murdeshwar
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24488 = { # c_chandor
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24489 = { # c_panaji_goa
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24490 = { # c_alupa
+	culture = kannada
+	rite = yapaniya
+	holding = castle_holding
+}
+24491 = { # c_puttur
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24492 = { # c_udyavara
+	culture = kannada
+	rite = yapaniya
+	holding = castle_holding
+}
+24493 = { # c_barkur
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24494 = { # c_nilanga
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+24495 = { # c_omerga
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+24496 = { # c_bammakuru
+	culture = kannada
+	rite = smartism
+	holding = castle_holding
+}
+24497 = { # c_hedimba
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+24498 = { # c_bagavi
+	culture = kannada
+	rite = smartism
+	holding = unsettled_holding
+}
+24499 = { # c_sannati
+	culture = kannada
+	rite = smartism
+	holding = unsettled_holding
+}
+24500 = { # c_gangavadi
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24501 = { # c_begur
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24502 = { # c_magadi
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24503 = { # c_belapura
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24504 = { # c_sendraka
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24505 = { # c_sosavur
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24506 = { # c_belur
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24507 = { # c_arikottara
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24508 = { # c_seringapatam
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24509 = { # c_nilgiri
+	culture = kannada
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24510 = { # c_punnad
+	culture = kannada
+	rite = yapaniya
+	holding = castle_holding
+}
+24511 = { # c_bayalnad
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24512 = { # c_mercara
+	culture = kannada
+	rite = yapaniya
+	holding = unsettled_holding
+}
+24513 = { # c_chitradurga
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24514 = { # c_masur
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24515 = { # c_kudligi
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24516 = { # c_adavani
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24517 = { # c_belum_gutti
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24518 = { # c_atmakur
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24519 = { # c_ballari
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+24520 = { # c_nidugallu
+	culture = kannada
+	rite = digambara
+	holding = unsettled_holding
+}
+24521 = { # c_vijayanagara
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24522 = { # c_adoni
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24523 = { # c_sandur_gutti
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24524 = { # c_kurugodu
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24525 = { # c_ikkeri
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24526 = { # c_keladi
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24527 = { # c_kardikal
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24528 = { # c_raichur
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24529 = { # c_pattadakal
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24530 = { # c_dharwad
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24531 = { # c_sonda_vaijayanti
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24532 = { # c_gadag
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24533 = { # c_kadapa
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24534 = { # c_renandu
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24535 = { # c_suragiri
+	culture = kannada
+	rite = shaivism
+	holding = unsettled_holding
+}
+24536 = { # c_sivaganga
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24537 = { # c_usilampatti
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24538 = { # c_virudhunagar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24539 = { # c_kamuthi
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24540 = { # c_kambam
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24541 = { # c_periyar
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24542 = { # c_palani
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24543 = { # c_rameshvaram
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24544 = { # c_periyapattinam
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24545 = { # c_devipattinam
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24546 = { # c_kovilpatti
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+24547 = { # c_tenkasi2
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24548 = { # c_kayathar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24549 = { # c_thoothukudi
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24550 = { # c_kayal
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+24551 = { # c_kadayam
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24552 = { # c_thiruchendur
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24553 = { # c_kottaiyur
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24554 = { # c_thondi
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24555 = { # c_alagar
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24556 = { # c_kondarangi
+	culture = tamil
+	rite = digambara
+	holding = castle_holding
+}
+24557 = { # c_ayyalur
+	culture = tamil
+	rite = digambara
+	holding = unsettled_holding
+}
+24558 = { # c_vanchipuram
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24559 = { # c_kongu
+	culture = tamil
+	rite = digambara
+	holding = unsettled_holding
+}
+24560 = { # c_kodiveri
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24561 = { # c_erode
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24562 = { # c_karamadai
+	culture = tamil
+	rite = digambara
+	holding = unsettled_holding
+}
+24563 = { # c_maruthamalai
+	culture = tamil
+	rite = digambara
+	holding = castle_holding
+}
+24564 = { # c_pozhil_vaitchi
+	culture = tamil
+	rite = digambara
+	holding = unsettled_holding
+}
+24565 = { # c_sugavaneshwarar
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24566 = { # c_krishnagiri
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24567 = { # c_thirukodimada
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24568 = { # c_mazhavarnadu
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24569 = { # c_namakkal
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24570 = { # c_puhar
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24571 = { # c_nagapattinam2
+	culture = tamil
+	rite = shaivism
+	holding = city_holding
+}
+24572 = { # c_thiruvarur
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24573 = { # c_pattukkottai
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24574 = { # c_venni
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24575 = { # c_kumbakonam
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24576 = { # c_vedaranyam
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24577 = { # c_malaikottai
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24578 = { # c_padukkottai
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24579 = { # c_kottaipattinam
+	culture = tamil
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24580 = { # c_kannanur_3
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24581 = { # c_thuraiyur
+	culture = tamil
+	rite = svetambara
+	holding = church_holding
+}
+24582 = { # c_kannanur_2
+	culture = tamil
+	rite = svetambara
+	holding = unsettled_holding
+}
+24583 = { # c_kadalur
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24584 = { # c_sankarapuram
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24585 = { # c_aathur
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24586 = { # c_chidambaram
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24587 = { # c_virudhachalam
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24588 = { # c_viluppuram
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24589 = { # c_aarani
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24590 = { # c_chengalpattu
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24591 = { # c_jambai
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24592 = { # c_jinji
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24593 = { # c_kalavai
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24594 = { # c_cochin
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24595 = { # c_kaliyar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24596 = { # c_sholayar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24597 = { # c_kuttanad
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+24598 = { # c_kuzhumur
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24599 = { # c_ezhimala
+	culture = tamil
+	rite = yapaniya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24600 = { # c_kasaragod
+	culture = tamil
+	rite = yapaniya
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24601 = { # c_trichur
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24602 = { # c_vatakara
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24603 = { # c_parappanad
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24604 = { # c_chaliyar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24605 = { # c_angadipuram
+	culture = tamil
+	rite = srikula_shaktism
+	holding = castle_holding
+}
+24606 = { # c_palakkad
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24607 = { # c_attappadi
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24608 = { # c_thiruvananthapuram
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24609 = { # c_neyyar
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24610 = { # c_thenmala
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24611 = { # c_pathanapuram
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24612 = { # c_venadu
+	culture = tamil
+	rite = srikula_shaktism
+	holding = unsettled_holding
+}
+24613 = { # c_kanyakumari
+	culture = tamil
+	rite = svetambara
+	holding = castle_holding
+}
+24614 = { # c_mylapore
+	culture = tamil
+	rite = smartism
+	holding = unsettled_holding
+}
+24615 = { # c_mamallapuram
+	culture = tamil
+	rite = smartism
+	holding = unsettled_holding
+}
+24616 = { # c_takkaloma
+	culture = tamil
+	rite = smartism
+	holding = unsettled_holding
+}
+24617 = { # c_padaividu
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24618 = { # c_vellore
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24619 = { # c_kolar
+	culture = tamil
+	rite = shaivism
+	holding = unsettled_holding
+}
+24620 = { # c_indukurupeta
+	culture = telugu
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24621 = { # c_pulicat
+	culture = telugu
+	rite = svetambara
+	holding = castle_holding
+}
+24622 = { # c_krishnaputinam
+	culture = telugu
+	rite = svetambara
+	holding = unsettled_holding
+}
+24623 = { # c_allur
+	culture = telugu
+	rite = mahayana
+	holding = unsettled_holding
+}
+24624 = { # c_kandukura
+	culture = telugu
+	rite = mahayana
+	holding = unsettled_holding
+}
+24625 = { # c_kondavidu
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24626 = { # c_tenali
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24627 = { # c_ongole
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24628 = { # c_guntur
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24629 = { # c_cumbum
+	culture = telugu
+	rite = vaishnavism
+	holding = unsettled_holding
+}
+24630 = { # c_nallamala
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24631 = { # c_dhanyakataka
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24632 = { # c_denduluru
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24633 = { # c_vijayawada
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24634 = { # c_nagayalanka
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24635 = { # c_eluru
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24636 = { # c_yanaon
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24637 = { # c_koringa
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24638 = { # c_mosala
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24639 = { # c_hanumakonda
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24640 = { # c_kakatiya
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24641 = { # c_sirpur
+	culture = gond
+	rite = digambara
+	holding = church_holding
+}
+24642 = { # c_manikdrug
+	culture = gond
+	rite = shaivism
+	holding = church_holding
+}
+24643 = { # c_kondapalli
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24644 = { # c_ambapuram
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24645 = { # c_sthambadri
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24646 = { # c_narsampet
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24647 = { # c_konasamudram
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24648 = { # c_vemulavada
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24649 = { # c_balkonda
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24650 = { # c_kotgiri
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24651 = { # c_laknavaram
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24652 = { # c_cherla
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24653 = { # c_katukuru
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24654 = { # c_racakonda
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24655 = { # c_bhonagir
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24656 = { # c_wargal
+	culture = telugu
+	rite = shaivism
+	holding = castle_holding
+}
+24657 = { # c_narsapuram
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24658 = { # c_alvanpalli
+	culture = telugu
+	rite = shaivism
+	holding = unsettled_holding
+}
+24659 = { # c_amangal
+	culture = telugu
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24660 = { # c_kovilakonda
+	culture = telugu
+	rite = yapaniya
+	rite = digambara
+	holding = unsettled_holding
+}
+24661 = { # c_gimhathiththa
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24662 = { # c_padukka
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24663 = { # c_deniyaya
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24664 = { # c_mathara
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24665 = { # c_panadura
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24666 = { # c_gampola
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24667 = { # c_kandy
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24668 = { # c_ramboda
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24669 = { # c_matale
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+24670 = { # c_ratnapura
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24671 = { # c_vapinagara
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24672 = { # c_munneswaram
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24673 = { # c_kolamba
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+24674 = { # c_sitawaka
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24675 = { # c_dedigama
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24676 = { # c_buttala
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24677 = { # c_bodhivala
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24678 = { # c_siyambalanduwa
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24679 = { # c_chiththala
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24680 = { # c_godawaya2
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24681 = { # c_udawalawa
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24682 = { # c_tangalle
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24683 = { # c_serunuwara
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24684 = { # c_kalkudah
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24685 = { # c_sandunpura
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24686 = { # c_badulla
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24687 = { # c_kurunagala2
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24688 = { # c_jetavanaramaya
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24689 = { # c_marichchukkaddi
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24690 = { # c_abhayagiri
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24691 = { # c_yapahuwa
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24692 = { # c_udappuwa
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24693 = { # c_andigama
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24694 = { # c_rajanganaya
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24695 = { # c_kurunagala
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24696 = { # c_kalpitiya
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24697 = { # c_sigiriya
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+24698 = { # c_bakamuna
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24699 = { # c_yakalla
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24700 = { # c_trincomalee
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24701 = { # c_thiriyai
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24702 = { # c_pankulam
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24703 = { # c_sukaratittha
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24704 = { # c_yapanaya
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24705 = { # c_chundikkulam
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24706 = { # c_thalayadi
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24707 = { # c_mankulam
+	culture = tamil
+	rite = theravada
+	holding = castle_holding
+}
+24708 = { # c_puliyankulam
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24709 = { # c_periyamadu
+	culture = tamil
+	rite = theravada
+	holding = castle_holding
+}
+24710 = { # c_vellankulam
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24711 = { # c_talaimannar
+	culture = tamil
+	rite = theravada
+	holding = unsettled_holding
+}
+24712 = { # c_lhaviyani
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24713 = { # c_eydhafushi
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24714 = { # c_thulusdhoo
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24715 = { # c_ariadhoo
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24716 = { # c_alifushi
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24717 = { # c_utheemu
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+24718 = { # c_uligan
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24719 = { # c_shaviyani
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24720 = { # c_makunudhoo
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24721 = { # c_huvadhu
+	culture = sinhala
+	rite = theravada
+	holding = castle_holding
+}
+24722 = { # c_kolhumaduva
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24723 = { # c_kudahuvadhu
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}
+24724 = { # c_mulak
+	culture = sinhala
+	rite = theravada
+	holding = unsettled_holding
+}

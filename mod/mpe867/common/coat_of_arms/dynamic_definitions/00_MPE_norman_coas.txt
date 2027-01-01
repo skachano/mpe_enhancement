@@ -1,0 +1,141 @@
+﻿h_england_king = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+			coa_england_switches_to_france_coa_trigger = yes
+		}
+		coat_of_arms = k_england_france
+	}
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = k_england_norman
+	}
+}
+d_hampton = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_hampton_norman
+	}
+}
+d_leicestershire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_leicestershire_norman
+	}
+}
+d_northamptonshire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_northamptonshire_norman
+	}
+}
+d_east_riding = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_east_riding_norman
+	}
+	item = {
+		trigger = {
+			coa_switch_to_norse_trigger = yes
+		}
+		coat_of_arms = c_east_riding_norse
+	}
+}
+d_warwickshire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_warwickshire_norman
+	}
+}
+d_gloucestershire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_gloucestershire_norman
+	}
+}
+d_wiltshire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_wiltshire_norman
+	}
+}
+d_norfolk = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_norfolk_norman
+	}
+}
+d_north_riding = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_north_riding_norman
+	}
+}
+k_norfolk = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = d_norfolk_norman
+	}
+}
+k_lancaster = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = d_lancaster_norman
+	}
+}
+k_canterbury = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = d_canterbury_norman
+	}
+}
+d_pembrokeshire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_pembrokeshire_norman
+	}
+}
+k_morgannwg = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_glamorgan_norman
+	}
+}
+d_monmouthshire = {
+	item = {
+		trigger = {
+			coa_switch_to_norman_trigger = yes
+		}
+		coat_of_arms = c_monmouthshire_norman
+	}
+}

@@ -1,0 +1,434 @@
+{
+  "target_kingdom": "k_gothia",
+  "description": "867 Carolingian Gothia / Marca Gothica v1: split d_languedoc into d_septimania (7c) + d_narbonne (4c), and integrated d_barcelona and d_urgell from 00_landed_titles_2.txt.",
+  "duchies": {
+    "d_septimania": {
+      "capital": "c_nimes",
+      "color": [
+        125,
+        95,
+        195
+      ],
+      "counties": {
+        "c_nimes": {
+          "pagus_name": "",
+          "color": [
+            85,
+            80,
+            160
+          ],
+          "baronies": [
+            "b_beaucaire",
+            "b_nimes",
+            "b_aiguesmortes",
+            "b_saintgilles",
+            "b_ratis",
+            "b_lunel"
+          ]
+        },
+        "c_melgueil": {
+          "pagus_name": "Melgueil & Montpellier (Pagus Substantionensis)",
+          "color": [
+            75,
+            70,
+            167
+          ],
+          "baronies": [
+            "b_melgueil",
+            "b_maguelone",
+            "b_sommiers",
+            "b_substantion",
+            "b_montpellier"
+          ]
+        },
+        "c_uses": {
+          "pagus_name": "",
+          "color": [
+            130,
+            120,
+            230
+          ],
+          "baronies": [
+            "b_uzege",
+            "b_uzes",
+            "b_navacelles",
+            "b_bagnols_sur_ceze",
+            "b_barjac",
+            "b_roquemaure",
+            "b_sabran"
+          ]
+        },
+        "c_alais": {
+          "pagus_name": "",
+          "color": [
+            130,
+            120,
+            230
+          ],
+          "baronies": [
+            "b_cevennes",
+            "b_alais",
+            "b_sauve",
+            "b_bricac",
+            "b_meyrueis"
+          ]
+        },
+        "c_agde": {
+          "pagus_name": "",
+          "color": [
+            115,
+            100,
+            220
+          ],
+          "baronies": [
+            "b_meze",
+            "b_agde",
+            "b_aumelas",
+            "b_bessan"
+          ]
+        },
+        "c_lodeve": {
+          "pagus_name": "",
+          "color": [
+            115,
+            100,
+            220
+          ],
+          "baronies": [
+            "b_lodeve",
+            "b_pezenas",
+            "b_clermontlodeve",
+            "b_vissec"
+          ]
+        },
+        "c_beziers": {
+          "pagus_name": "",
+          "color": [
+            115,
+            100,
+            220
+          ],
+          "baronies": [
+            "b_cervian",
+            "b_beziers",
+            "b_olargues",
+            "b_puisserguier",
+            "b_stponsdethomieres",
+            "b_bedarieux"
+          ]
+        }
+      }
+    },
+    "d_narbonne": {
+      "capital": "c_narbonne",
+      "color": [
+        185,
+        85,
+        115
+      ],
+      "counties": {
+        "c_narbonne": {
+          "pagus_name": "",
+          "color": [
+            110,
+            100,
+            155
+          ],
+          "baronies": [
+            "b_montseret",
+            "b_gruissan",
+            "b_narbonne",
+            "b_leucate",
+            "b_termes"
+          ]
+        },
+        "c_carcassonne": {
+          "pagus_name": "",
+          "color": [
+            110,
+            100,
+            155
+          ],
+          "baronies": [
+            "b_carcassonne",
+            "b_cabardes",
+            "b_alzonne",
+            "b_montlaur",
+            "b_lagrasse"
+          ]
+        },
+        "c_razes": {
+          "pagus_name": "",
+          "color": [
+            110,
+            100,
+            155
+          ],
+          "baronies": [
+            "b_razes",
+            "b_quillan",
+            "b_limoux",
+            "b_fanjeaux"
+          ]
+        },
+        "c_minervois": {
+          "pagus_name": "",
+          "color": [
+            110,
+            100,
+            155
+          ],
+          "baronies": [
+            "b_minerve",
+            "b_lezignan",
+            "b_caunes"
+          ]
+        }
+      }
+    },
+    "d_barcelona": {
+      "capital": "c_barcelona",
+      "color": [
+        166,
+        100,
+        72
+      ],
+      "counties": {
+        "c_barcelona": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            166,
+            100,
+            72
+          ],
+          "baronies": [
+            "b_barcelona",
+            "b_mataro",
+            "b_terrassa",
+            "b_granollers",
+            "b_castelldefels",
+            "b_cervello",
+            "b_sant_cugat",
+            "b_montcada"
+          ]
+        },
+        "c_berga": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            166,
+            100,
+            72
+          ],
+          "baronies": [
+            "b_berga",
+            "b_cardona",
+            "b_pinos",
+            "b_puig_reig",
+            "b_lluca",
+            "b_baga"
+          ]
+        },
+        "c_manresa": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            166,
+            100,
+            72
+          ],
+          "baronies": [
+            "b_calaf",
+            "b_manresa",
+            "b_odena"
+          ]
+        },
+        "c_osona": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            145,
+            105,
+            90
+          ],
+          "baronies": [
+            "b_vic",
+            "b_moia",
+            "b_ripoll",
+            "b_torello",
+            "b_centelles",
+            "b_artes"
+          ]
+        },
+        "c_penedes": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            145,
+            105,
+            90
+          ],
+          "baronies": [
+            "b_olerdola",
+            "b_claramunt",
+            "b_sitges",
+            "b_calafell"
+          ]
+        },
+        "c_besalu": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            145,
+            105,
+            90
+          ],
+          "baronies": [
+            "b_besalu",
+            "b_olot",
+            "b_santa_pau",
+            "b_montagut",
+            "b_figueres",
+            "b_setcases"
+          ]
+        },
+        "c_girona": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            170,
+            115,
+            110
+          ],
+          "baronies": [
+            "b_guixols",
+            "b_girona",
+            "b_farners",
+            "b_loredo",
+            "b_pallafols",
+            "b_banyoles",
+            "b_palamos",
+            "b_llagostera",
+            "b_caldes"
+          ]
+        },
+        "c_rossello": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            170,
+            115,
+            110
+          ],
+          "baronies": [
+            "b_perpignan",
+            "b_peyrepertuse",
+            "b_toulouges",
+            "b_aguilar_perpignan",
+            "b_elne",
+            "b_callioure",
+            "b_vallespir"
+          ]
+        },
+        "c_conflent": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            170,
+            115,
+            110
+          ],
+          "baronies": [
+            "b_prades_rossello",
+            "b_rodenis",
+            "b_fenouillet"
+          ]
+        },
+        "c_ampurias": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_barcelona)",
+          "color": [
+            170,
+            115,
+            110
+          ],
+          "baronies": [
+            "b_ampurias",
+            "b_roses",
+            "b_peralada",
+            "b_ullastret"
+          ]
+        }
+      }
+    },
+    "d_urgell": {
+      "capital": "c_urgell",
+      "color": [
+        166,
+        150,
+        72
+      ],
+      "counties": {
+        "c_urgell": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_urgell)",
+          "color": [
+            170,
+            97,
+            92
+          ],
+          "baronies": [
+            "b_castellciutat",
+            "b_seu_d_urgell",
+            "b_santa_cecilia_elins",
+            "b_urgell",
+            "b_organya",
+            "b_solsona",
+            "b_andorra",
+            "b_gualter",
+            "b_bassella",
+            "b_piteus"
+          ]
+        },
+        "c_balaguer": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_urgell)",
+          "color": [
+            180,
+            97,
+            92
+          ],
+          "baronies": [
+            "b_balaguer",
+            "b_agramunt",
+            "b_meia",
+            "b_ager",
+            "b_cubells",
+            "b_camarasa"
+          ]
+        },
+        "c_pallas": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_urgell)",
+          "color": [
+            170,
+            97,
+            92
+          ],
+          "baronies": [
+            "b_sort",
+            "b_vielha",
+            "b_lladorre",
+            "b_talarn",
+            "b_sarroca",
+            "b_tremp"
+          ]
+        },
+        "c_puigcerda": {
+          "pagus_name": "Imported from 00_landed_titles_2.txt (d_urgell)",
+          "color": [
+            145,
+            105,
+            90
+          ],
+          "baronies": [
+            "b_puigcerda",
+            "b_capcir",
+            "b_llivia",
+            "b_ribes",
+            "b_barida",
+            "b_formigueres"
+          ]
+        }
+      }
+    }
+  }
+}

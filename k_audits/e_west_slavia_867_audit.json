@@ -1,0 +1,201 @@
+{
+  "empire": "e_west_slavia",
+  "start_date": "867-01-01",
+  "kingdoms": {
+    "k_bohemia": {
+      "capital": "c_praha",
+      "duchies": 12,
+      "counties": 37,
+      "baronies": 230,
+      "matched_barony_pids": 0,
+      "duchy_breakdown": [
+        {
+          "duchy": "d_libice",
+          "capital": "c_libice",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_psov",
+          "capital": "c_psov",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_plzen",
+          "capital": "c_plzen",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_bechyne",
+          "capital": "c_bechyne",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_prachen",
+          "capital": "c_prachen",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_litomerice",
+          "capital": "c_litomerice",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_boleslav",
+          "capital": "c_boleslav",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_hradec",
+          "capital": "c_hradec",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_chrudim",
+          "capital": "c_chrudim",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_caslav",
+          "capital": "c_caslav",
+          "counties": 0,
+          "baronies": 0,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_bohemia",
+          "capital": "c_praha",
+          "counties": 28,
+          "baronies": 162,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_moravia",
+          "capital": "c_olomouc",
+          "counties": 9,
+          "baronies": 68,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        }
+      ]
+    },
+    "k_moravia": {
+      "capital": "c_brno",
+      "duchies": 0,
+      "counties": 0,
+      "baronies": 0,
+      "matched_barony_pids": 0,
+      "duchy_breakdown": []
+    },
+    "k_poland": {
+      "capital": "c_krakowska",
+      "duchies": 6,
+      "counties": 66,
+      "baronies": 336,
+      "matched_barony_pids": 0,
+      "duchy_breakdown": [
+        {
+          "duchy": "d_lesser_poland",
+          "capital": "c_krakowska",
+          "counties": 12,
+          "baronies": 84,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_wielkopolska",
+          "capital": "c_poznanska",
+          "counties": 8,
+          "baronies": 48,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_mazovia",
+          "capital": "c_plocka",
+          "counties": 14,
+          "baronies": 48,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_upper_silesia",
+          "capital": "c_opole",
+          "counties": 11,
+          "baronies": 48,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_lower_silesia",
+          "capital": "c_breslau",
+          "counties": 13,
+          "baronies": 53,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_kuyavia",
+          "capital": "c_kujawy",
+          "counties": 8,
+          "baronies": 55,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        }
+      ]
+    },
+    "k_sorbia": {
+      "capital": "c_meissen",
+      "duchies": 2,
+      "counties": 18,
+      "baronies": 88,
+      "matched_barony_pids": 0,
+      "duchy_breakdown": [
+        {
+          "duchy": "d_meissen",
+          "capital": "c_meissen",
+          "counties": 11,
+          "baronies": 55,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        },
+        {
+          "duchy": "d_lausitz",
+          "capital": "c_juterbog",
+          "counties": 7,
+          "baronies": 33,
+          "matched_barony_pids": 0,
+          "pid_range": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,828 @@
+{
+  "target_file": "africa/h_kanem.json",
+  "summary": "Bottom-up 867 CE audit of h_kanem: removed all 19 anachronistic pagan-era church_holding slots (promoting authentic pre-867 seats c_kagha and c_pindiga to tribal_holding and setting minor slots to unsettled_holding); replaced post-867, early-modern, colonial, and directional MPE toponyms across Darfur, Kordofan, Wadai, Hausaland, Kanem, Komadugu, Kagha, Tibesti, and Sao; fixed discontiguous d_mser (moving c_mser to d_lagwan) and d_kaduna (splitting c_birnin_kogo into new d_yandoto, uniting c_turunku/c_fatika with d_zaria renamed Zazzau, and isolating border exclave d_kaduna/Kogin Kada with a cross_file_request to africa/h_guinea.json); and split oversized 7-barony counties d_katsina, d_bornu, and d_zamfara into contiguous 867 cells (d_marandi, d_garingada, d_anka).",
+  "create_titles": {
+    "d_marandi": {
+      "tier": "d",
+      "parent": "k_katsina",
+      "capital": "c_marandi",
+      "english_name": "Marandi",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_katsina"
+        ],
+        "historical_entity": "Marandi & Ruma Northern Katsina March (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized 7-barony d_katsina to form a contiguous northwestern Katsina-Maradi frontier county under k_katsina."
+      }
+    },
+    "d_yandoto": {
+      "tier": "d",
+      "parent": "k_zazzau",
+      "capital": "c_birnin_kogo",
+      "english_name": "Yandoto",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_zaria",
+          "c_kaduna"
+        ],
+        "historical_entity": "Yandoto & Birnin Kogo Hausa-Katsina Laka Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Created to resolve discontiguous d_kaduna and separate northwestern Yandoto/Birnin Kogo/Zurmi from the Turunku-Zazzau core."
+      }
+    },
+    "d_garingada": {
+      "tier": "d",
+      "parent": "k_komadugu",
+      "capital": "c_garingada",
+      "english_name": "Garingada",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_bornu"
+        ],
+        "historical_entity": "Garingada & Western Komadugu Gana March (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized 7-barony d_bornu into a contiguous western Komadugu-Yobe territorial cell under k_komadugu."
+      }
+    },
+    "d_anka": {
+      "tier": "d",
+      "parent": "k_kebbi",
+      "capital": "c_anka",
+      "english_name": "Anka",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_zamfara"
+        ],
+        "historical_entity": "Anka, Zuru & Kwiambana Southern Zamfara Uplands (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized 7-barony d_zamfara to separate southern Anka-Zuru-Kwiambana uplands from northern Dutsi-Kiawa Zamfara."
+      }
+    }
+  },
+  "reparent": {
+    "c_mser": "d_lagwan",
+    "c_turunku": "d_zaria",
+    "c_fatika": "d_zaria",
+    "c_birnin_kogo": "d_yandoto",
+    "c_yandoto": "d_yandoto",
+    "c_gusau": "d_yandoto",
+    "c_zurmi": "d_yandoto",
+    "c_marandi": "d_marandi",
+    "c_kornaka": "d_marandi",
+    "c_ruma_hausa": "d_marandi",
+    "c_garingada": "d_garingada",
+    "c_gumsa": "d_garingada",
+    "c_diakam": "d_garingada",
+    "c_anka": "d_anka",
+    "c_wasagu": "d_anka",
+    "c_zuru": "d_anka",
+    "c_kwiambana": "d_anka"
+  },
+  "set_capital": {
+    "d_zaria": "c_turunku",
+    "k_zazzau": "c_turunku",
+    "d_kaduna": "c_kaduna",
+    "d_zamfara": "c_dutsi",
+    "d_biram": "c_biram",
+    "d_kagha": "c_kagha",
+    "k_kagha": "c_kagha",
+    "d_gombe": "c_pindiga",
+    "d_kadzell": "c_kadzell"
+  },
+  "update_titles": {
+    "c_beri": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Beri",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kanem; set to unsettled_holding."
+      }
+    },
+    "c_ririkmi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ririkmi",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kanem; set to unsettled_holding."
+      }
+    },
+    "c_jimi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jimi (Early Njimi Site, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding; Njimi rose as Sayfawa capital only after 867 (Duguwa capital was Manan)."
+      }
+    },
+    "c_ikima": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ikima",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kawal; set to unsettled_holding."
+      }
+    },
+    "c_kiyayaka": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kiyayaka",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Madan; set to unsettled_holding."
+      }
+    },
+    "c_dagambi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dagambi",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Komadugu; set to unsettled_holding."
+      }
+    },
+    "c_lada": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lada",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kadzell; set to unsettled_holding."
+      }
+    },
+    "c_damasak": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Damasak",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Yau; set to unsettled_holding."
+      }
+    },
+    "c_marte": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Marte",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Sao-Tatala; set to unsettled_holding."
+      }
+    },
+    "c_yamia": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yamia",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Munio; set to unsettled_holding."
+      }
+    },
+    "c_ruwaya": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ruwaya",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Mangari; set to unsettled_holding."
+      }
+    },
+    "c_kagha": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Kagha Chiefdom Seat (867)",
+        "historical_type": "settlement",
+        "notes": "Converted anachronistic pagan-era church_holding to tribal_holding; made authentic pre-867 capital of d_kagha and k_kagha (replacing 1907 Yerwa)."
+      }
+    },
+    "c_kogu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kogu",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Biu; set to unsettled_holding."
+      }
+    },
+    "c_pindiga": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Pindiga (Pre-Jihad Jukun-Kwararafa Seat, 867)",
+        "historical_type": "settlement",
+        "notes": "Converted anachronistic pagan-era church_holding to tribal_holding; made pre-1804 capital of d_gombe (renamed Pindiga) replacing 19th-c. Gombe."
+      }
+    },
+    "c_azare": {
+      "english_name": "Teshena",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Teshena (Pre-1916 Azare District, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding and replaced colonial/late name Azare with pre-jihad Shirawa-Hausa town Teshena."
+      }
+    },
+    "c_potiskum": {
+      "english_name": "Nangere",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nangere (Pre-1809 Potiskum District, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding and replaced 1809 foundation Potiskum with local Karekare/Ngizim district Nangere."
+      }
+    },
+    "c_ndufu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ndufu",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kotoko; set to unsettled_holding."
+      }
+    },
+    "c_afade": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Afade",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Kousseri; set to unsettled_holding."
+      }
+    },
+    "c_sao": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sao",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding in 867 Mandague; set to unsettled_holding."
+      }
+    },
+    "c_marandi": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Marandi Chiefdom Seat (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as capital of newly split d_marandi under k_katsina."
+      }
+    },
+    "c_garingada": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Garingada Chiefdom Seat (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as capital of newly split d_garingada under k_komadugu."
+      }
+    },
+    "c_dutsi": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Dutsi (Early Zamfara Capital, 867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as authentic early capital of northern d_zamfara after splitting southern d_anka."
+      }
+    },
+    "c_turunku": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Turunku (Pre-1536 Capital of Zazzau, 867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as the authentic pre-1536 Zazzau capital of d_zaria (Zazzau) and k_zazzau."
+      }
+    },
+    "c_biram": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Biram (Early Hausa Bakwai Seat, 867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as authentic pre-867 capital of d_biram (replacing 1808 Sokoto Jihad foundation Hadejia)."
+      }
+    },
+    "c_kadzell": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Kadzell Chiefdom Seat (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding as authentic pre-867 capital of d_kadzell (replacing modern administrative town Diffa)."
+      }
+    },
+    "c_abeche": {
+      "english_name": "Batha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi Batha Corridor (Pre-1850 Abeche, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1850 Wadai foundation Abeche with local seasonal river hydronym Batha."
+      }
+    },
+    "c_goz_beida": {
+      "english_name": "Sila",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sila (Daju Chiefdom Seat, 867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 19th-c. Chadian Arabic name Goz Beida with indigenous Daju polity name Sila."
+      }
+    },
+    "c_dar_sila": {
+      "english_name": "Wadi Kadja",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi Kadja Valley (Dar Sila, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced duplicate Sila slot name with local seasonal river hydronym Wadi Kadja."
+      }
+    },
+    "c_east_sila": {
+      "english_name": "Wadi Azum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi Azum Borderland (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional MPE placeholder East Sila with local hydronym Wadi Azum."
+      }
+    },
+    "c_kadam-west": {
+      "english_name": "Abu Telfan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abu Telfan / Guera Massif (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced hyphenated directional MPE placeholder Kadam-west with local granite massif Abu Telfan."
+      }
+    },
+    "c_kadam-south": {
+      "english_name": "Bahr Azoum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bahr Azoum River Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced hyphenated directional MPE placeholder Kadam-south with local hydronym Bahr Azoum."
+      }
+    },
+    "c_mao_darfur": {
+      "english_name": "Mao",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mao Highland Settlement (Northern Darfur, 867)",
+        "historical_type": "settlement",
+        "notes": "Cleaned MPE disambiguation suffix from Mao-Darfur to Mao (unique within d_dar-al-rih)."
+      }
+    },
+    "c_el-obeid": {
+      "english_name": "Jebel Kordofan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jebel Kordofan Highland Seat (Pre-1821 El-Obeid, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1821 Turco-Egyptian foundation El-Obeid with pre-1821 namesake hill Jebel Kordofan."
+      }
+    },
+    "c_east_kordofan": {
+      "english_name": "Khor Abu Habl",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khor Abu Habl Seasonal Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional MPE placeholder East Kordofan with local hydronym Khor Abu Habl."
+      }
+    },
+    "c_en-nahud": {
+      "english_name": "Wadi al-Ghalla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi al-Ghalla Settlement Zone (Pre-19th c. En Nahud, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. Hamar trade town En Nahud with local hydronym Wadi al-Ghalla."
+      }
+    },
+    "c_west_kordofan": {
+      "english_name": "Khor al-Sunut",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khor al-Sunut Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional MPE placeholder West Kordofan with local watercourse Khor al-Sunut."
+      }
+    },
+    "c_central_kordofan": {
+      "english_name": "Nuba Hills",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nuba Mountains / Jibal al-Nuba (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced directional MPE placeholder Central Kordofan with topographic name Nuba Hills."
+      }
+    },
+    "c_kazaure": {
+      "english_name": "Roni",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Roni (Pre-1819 Kazaure Borderland, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1819 Sokoto Jihad foundation Kazaure with older Kano-Daura border toponym Roni."
+      }
+    },
+    "c_hadejia": {
+      "english_name": "Kogin Hadejia",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hadejia River Floodplain (Pre-1808 Hadejia Emirate, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1808 Sokoto Jihad foundation Hadejia with river hydronym Kogin Hadejia and set to unsettled_holding (c_biram is now capital of d_biram)."
+      }
+    },
+    "c_damagaram": {
+      "english_name": "Korama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Korama Seasonal Basin (Pre-1731 Damagaram, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Damagaram Sultanate toponym with local Korama seasonal basin hydronym."
+      }
+    },
+    "c_gusau": {
+      "english_name": "Kotorkoshi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kotorkoshi Rock Settlement (Pre-1811 Gusau, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1811 Sokoto Jihad foundation Gusau with ancient nearby inselberg center Kotorkoshi."
+      }
+    },
+    "c_kaduna": {
+      "english_name": "Kogin Kada",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Kogin Kada / Kaduna River Basin (Pre-1913 Kaduna, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1913 British colonial foundation Kaduna with Hausa river hydronym Kogin Kada; set to tribal_holding as sole capital of border exclave d_kaduna (requested for transfer to africa/h_guinea.json)."
+      }
+    },
+    "c_argungu": {
+      "english_name": "Gulbin Kebbi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gulbin Kebbi Floodplain (Pre-1827 Argungu, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1827 Kebbi refuge capital Argungu with local river floodplain hydronym Gulbin Kebbi."
+      }
+    },
+    "c_gwandu": {
+      "english_name": "Gulbin Ka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gulbin Ka Valley (Pre-1805 Gwandu, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1805 Sokoto Jihad emirate foundation Gwandu with local river hydronym Gulbin Ka."
+      }
+    },
+    "c_talata_mafara": {
+      "english_name": "Mafara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mafara (Pre-Market Zamfara District, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Trimmed modern Hausa market prefix Talata from Talata Mafara to Mafara."
+      }
+    },
+    "c_sabon_birmi": {
+      "english_name": "Bunsuru",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bunsuru River Valley (Pre-19th c. Sabon Birni, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. post-Alkalawa foundation Sabon Birmi with local Rima tributary hydronym Bunsuru."
+      }
+    },
+    "c_rabah": {
+      "english_name": "Gagere",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gagere River Valley (Pre-19th c. Rabah, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early 19th-c. Sokoto Jihad settlement Rabah with local Rima tributary hydronym Gagere."
+      }
+    },
+    "c_gobir-east": {
+      "english_name": "Goulbi Maradi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Goulbi de Maradi Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced hyphenated directional MPE placeholder Gobir-east with local valley hydronym Goulbi Maradi."
+      }
+    },
+    "c_sokoto-north": {
+      "english_name": "Tarka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarka Valley (Pre-16th c. Surame, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early 16th-c. Kanta fortress Surame with pre-867 valley hydronym Tarka."
+      }
+    },
+    "c_diffa": {
+      "english_name": "Lower Komadugu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Komadugu Yobe Reach (Pre-Modern Diffa, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern administrative town Diffa with Lower Komadugu hydronym and set to unsettled_holding (c_kadzell is now capital of d_kadzell)."
+      }
+    },
+    "c_kukawa": {
+      "english_name": "Baga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Baga Lake Chad Western Shore (Pre-1814 Kukawa, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1814 al-Kanemi Bornu capital Kukawa with local Lake Chad shoreline toponym Baga."
+      }
+    },
+    "c_yerwa": {
+      "english_name": "Ngadda",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ngadda River Basin (Pre-1907 Yerwa/Maiduguri, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1907 British/Bornu foundation Yerwa with Ngadda River hydronym and set to unsettled_holding (c_kagha is now capital of d_kagha)."
+      }
+    },
+    "c_damaturu": {
+      "english_name": "Komadugu Gana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Komadugu Gana Valley (Pre-1813 Damaturu, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1813 Sokoto Jihad foundation Damaturu with local river hydronym Komadugu Gana."
+      }
+    },
+    "c_gombe": {
+      "english_name": "Gongola Bend",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Gongola Bend (Pre-1804 Gombe Emirate, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1804/1824 Fulani Jihad foundation Gombe with Gongola Bend hydronym and set to unsettled_holding (c_pindiga is now capital of d_gombe)."
+      }
+    },
+    "c_katagum": {
+      "english_name": "Shira",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shira (Pre-1807 Shirawa Walled Town, 867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1807 Sokoto Jihad emirate foundation Katagum with ancient pre-jihad Shirawa town Shira."
+      }
+    },
+    "c_misau": {
+      "english_name": "Kogin Misau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Misau River Valley (Pre-1827 Misau Emirate, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1827 Sokoto Jihad foundation Misau with local river hydronym Kogin Misau."
+      }
+    },
+    "c_jamaare": {
+      "english_name": "Kogin Jama'are",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jama'are River Valley (Pre-1811 Jama'are Emirate, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1811 Sokoto Jihad emirate foundation Jama'are with local river hydronym Kogin Jama'are."
+      }
+    },
+    "c_faya": {
+      "english_name": "Kirdimi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kirdimi Borkou Oasis (Pre-Colonial Faya, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 20th-c. French colonial outpost name Faya with indigenous Tubu/Daza Borkou palm oasis Kirdimi."
+      }
+    },
+    "c_bahr_el-ghazzal_route": {
+      "english_name": "Bahr el-Ghazal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bahr el-Ghazal Paleochannel (Chad, 867)",
+        "historical_type": "hydronym",
+        "notes": "Removed gamey MPE 'Route' suffix; retained authentic Saharan paleochannel hydronym Bahr el-Ghazal."
+      }
+    },
+    "c_tibesti-south": {
+      "english_name": "Emi Koussi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Emi Koussi Massif (Southern Tibesti, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced directional MPE placeholder South Tibesti with Tibesti's major southern volcanic massif Emi Koussi."
+      }
+    },
+    "c_tibesti-central": {
+      "english_name": "Tarso Tousside",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarso Tousside Massif (Central Tibesti, 867)",
+        "historical_type": "topographic",
+        "notes": "Replaced directional MPE placeholder Central Tibesti with local volcanic massif Tarso Tousside."
+      }
+    },
+    "c_tibesti_route": {
+      "english_name": "Enneri Zouarke",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Enneri Zouarke Pass (Northern Tibesti, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced gamey MPE 'Tibesti Route' placeholder with northern Tibesti wadi/pass Enneri Zouarke."
+      }
+    },
+    "c_massenya": {
+      "english_name": "Bahr Erguig",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bahr Erguig Chari Distributary (Pre-1512 Massenya, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1512 Baguirmi foundation Massenya with local Chari distributary hydronym Bahr Erguig."
+      }
+    },
+    "c_baguirmi-west": {
+      "english_name": "Lower Chari",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Chari Floodplain (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced hyphenated directional MPE placeholder Baguirmi-west with local hydronym Lower Chari."
+      }
+    },
+    "c_melfi_sao": {
+      "english_name": "Melfi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Melfi Hills (867)",
+        "historical_type": "topographic",
+        "notes": "Cleaned MPE disambiguation suffix from Melfi-Sao to Melfi (unique within d_dar_rashid)."
+      }
+    },
+    "c_garoua": {
+      "english_name": "Upper Benue",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Benue Riverine Chiefdoms (Pre-1830s Garoua, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1830s Fulani Adamawa foundation Garoua with Upper Benue river hydronym."
+      }
+    },
+    "d_el_fasher": {
+      "english_name": "Jebel Marra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jebel Marra Daju-Tora Highland Cell (867)",
+        "historical_type": "topographic",
+        "notes": "Aligned d_el_fasher name with its 867 capital Jebel Marra (removing 1792 El-Fasher)."
+      }
+    },
+    "d_east_darfur": {
+      "english_name": "Wadi al-Ku",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi al-Ku Eastern Darfur Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced directional MPE placeholder East Darfur with Wadi al-Ku."
+      }
+    },
+    "d_west_kordofan": {
+      "english_name": "Wadi al-Ghalla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wadi al-Ghalla Western Kordofan Cell (867)",
+        "historical_type": "dirah",
+        "notes": "Replaced directional MPE placeholder West Kordofan with Wadi al-Ghalla matching its 867 capital."
+      }
+    },
+    "d_south_kordofan": {
+      "english_name": "Shatt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shatt & Nuba Foothills (867)",
+        "historical_type": "dirah",
+        "notes": "Replaced directional MPE placeholder South Kordofan with Shatt matching its capital c_shatt."
+      }
+    },
+    "k_west_darfur": {
+      "english_name": "Ayn Farah",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ayn Farah, Qimr & Masalit Western Jebel Marra Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced directional MPE placeholder West Darfur with Ayn Farah matching its capital c_ain_farah."
+      }
+    },
+    "d_bornu": {
+      "english_name": "Komadugu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Komadugu Yobe Riverine Cell (Pre-Bornu, 867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced late-14th c. anachronism Bornu with Komadugu matching k_komadugu and capital c_gazargamo."
+      }
+    },
+    "d_damaturu": {
+      "english_name": "Komadugu Gana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Komadugu Gana & Karekare Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1813 foundation Damaturu with Komadugu Gana matching its 867 capital."
+      }
+    },
+    "d_gombe": {
+      "english_name": "Pindiga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pindiga, Bolewa & Upper Gongola Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 19th-c. Fulani emirate name Gombe with pre-jihad center Pindiga matching new capital c_pindiga."
+      }
+    },
+    "d_katagum": {
+      "english_name": "Shira",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shira & Shirawa Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1807 Sokoto Jihad foundation Katagum with ancient Shirawa seat Shira."
+      }
+    },
+    "d_zaria": {
+      "english_name": "Zazzau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zazzau Core (Capital Turunku, 867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1536 foundation name Zaria with authentic pre-1536 polity name Zazzau (capital c_turunku)."
+      }
+    },
+    "d_kaduna": {
+      "english_name": "Kogin Kada",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kogin Kada Border Exclave (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1913 colonial name Kaduna with Kogin Kada; isolated single-barony exclave with zero internal neighbors in h_kanem, requested for transfer to africa/h_guinea.json."
+      }
+    },
+    "d_sokoto": {
+      "english_name": "Rima",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rima River Valley (Pre-1809 Sokoto, 867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned d_sokoto name with its 867 capital c_sokoto (Rima), removing 1809 Sokoto."
+      }
+    },
+    "d_mser": {
+      "english_name": "Kousseri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kousseri & Afade Kotoko Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned d_mser name with capital c_kousseri after reparenting discontiguous c_mser to d_lagwan."
+      }
+    },
+    "d_garoua": {
+      "english_name": "Upper Benue",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Benue & Fali-Bata Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1830s Fulani foundation Garoua with Upper Benue matching its 867 capital."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_kaduna",
+      "target_file": "africa/h_guinea.json",
+      "target_parent": "k_nupe",
+      "rationale": "c_kaduna (Kogin Kada, province 6549) has zero internal neighbors or straits inside h_kanem_spatial.json; all four of its touching neighbors (c_gbagye, c_kagarko, c_kusheriki, c_minna) lie in africa/h_guinea.json. Moving d_kaduna (containing only c_kaduna) into africa/h_guinea.json restores full geographic contiguity to k_zazzau."
+    }
+  ]
+}

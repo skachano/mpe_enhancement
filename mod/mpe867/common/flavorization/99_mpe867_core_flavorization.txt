@@ -1,0 +1,122 @@
+﻿# MPE 867: Baseline +1 Tier-Shifted Flavorization (§2.1 & §4.8)
+
+mpe867_baron_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_baron_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_count_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_duke_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_king_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_king_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_emperor_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = hegemony
+	priority = 12
+	governments = { feudal_government }
+}
+
+mpe867_emperor_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = hegemony
+	priority = 12
+	governments = { feudal_government }
+}
+
+# Minimal barony-tier fallbacks (prevents landed_title_name_util.cpp:931 errors on b_* titles)
+mpe867_barony_title_fallback = {
+	type = title
+	tier = barony
+	priority = 4
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+mpe867_barony_title_top_fallback = {
+	type = title
+	tier = barony
+	priority = 3
+	flavourization_rules = {
+		ignore_top_liege_government = yes
+	}
+}
+
+mpe867_barony_holder_fallback = {
+	type = character
+	special = holder
+	tier = barony
+	priority = 4
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}

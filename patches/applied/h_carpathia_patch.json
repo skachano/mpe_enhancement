@@ -1,0 +1,627 @@
+{
+  "target_file": "eastern_europe_steppe/h_carpathia.json",
+  "summary": "Bottom-up 867 CE audit of h_carpathia: repaired all 5 internal disconnected counties (d_arad, d_bihar, d_szolnok, d_teleorman, d_temes), retired anachronistic Cuman d_teleorman, split oversized 11-barony d_somogy into d_somogy and d_drava_somogy, moved Subcarpathian k_transylvanian_alps to e_lower_danube to restore e_lower_danube contiguity, promoted 6 unsettled capitals (including new d_drava_somogy), removed all 4 anachronistic pagan-era church_holdings and 3 post-867 city/castle holdings, replaced 38 post-867/duplicate barony and county toponyms, cleared stale post-867 cultural_names, and filed cross_file_requests for the c_zlatna exclave and Bulgarian-held k_syrmia.",
+  "create_titles": {
+    "d_drava_somogy": {
+      "tier": "d",
+      "parent": "k_somogy",
+      "capital": "c_barcs",
+      "english_name": "Barč",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_barcs",
+          "c_babocsa",
+          "c_nagyatad",
+          "c_csurgo",
+          "c_zakany"
+        ],
+        "historical_entity": "Drava-basin southern Somogy Slavic zupa around Barč",
+        "historical_type": "zupa",
+        "continuity_parent": null,
+        "sources": [
+          "Conversio Bagoariorum et Carantanorum (870)",
+          "Pannonian Slavic zupa geography"
+        ],
+        "notes": "Split from oversized 11-barony d_somogy along the Kapos-Drava watershed into a contiguous 5-barony Drava-side county."
+      }
+    }
+  },
+  "reparent": {
+    "c_bulcs": "d_lugos",
+    "c_lippa": "d_lugos",
+    "c_vingai": "d_temes",
+    "c_mako": "d_arad",
+    "c_hodmezovasarhely": "d_arad",
+    "c_szeged": "d_arad",
+    "c_szegvar": "d_arad",
+    "c_cseri": "d_lugos",
+    "c_gyertyanos": "d_lugos",
+    "c_artand": "d_nagyvarad",
+    "c_keresszeg": "d_nagyvarad",
+    "c_zolonta": "d_nagyvarad",
+    "c_hatvan": "d_hewes",
+    "c_sar_hungary": "d_hewes",
+    "c_balaci": "d_turnu",
+    "c_rusii_de_vede": "d_turnu",
+    "c_vedea": "d_turnu",
+    "c_knjazlov": "d_giurgiu",
+    "c_barcs": "d_drava_somogy",
+    "c_babocsa": "d_drava_somogy",
+    "c_nagyatad": "d_drava_somogy",
+    "c_csurgo": "d_drava_somogy",
+    "c_zakany": "d_drava_somogy",
+    "k_transylvanian_alps": "e_lower_danube"
+  },
+  "set_capital": {},
+  "update_titles": {
+    "c_lapos": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Lapuh (Lăpuș Valley early medieval settlement)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding to serve as settled capital of d_lapos."
+      }
+    },
+    "c_lugos": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Lugoš (Timiș Valley Slavic-Vlach seat)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding to serve as settled capital of d_lugos."
+      }
+    },
+    "c_sebes": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Sebeš (Mureș-Sebeș valley settlement)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding to serve as settled capital of d_sebes."
+      }
+    },
+    "c_szolnok": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Solnok (Middle Tisza crossing and salt-route seat)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding to serve as settled capital of d_szolnok."
+      }
+    },
+    "c_turnu": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Turris / Turnu (Danube crossing near Olt confluence)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding (Roman Turris / Bulgarian Danube crossing) to serve as settled capital of d_turnu."
+      }
+    },
+    "c_barcs": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Barč (Drava crossing settlement in southern Somogy)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding to serve as settled capital of newly split d_drava_somogy."
+      }
+    },
+    "c_kercz": {
+      "english_name": "Olt Foothills",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Făgăraș / Olt Foothills (pre-1202 Cârța Abbey)",
+        "historical_type": "topographic",
+        "notes": "Cistercian abbey of Cârța (Kerz) was founded in 1202; replaced anachronistic church_holding and name with topographic landform."
+      }
+    },
+    "c_szentmarton": {
+      "english_name": "Mons Sacer",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mons Sacer Pannoniae (Sokoró hill ridge)",
+        "historical_type": "topographic",
+        "notes": "Pannonhalma Benedictine Abbey was founded in 996; removed anachronistic church_holding and Christian saint name."
+      }
+    },
+    "c_tihany": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tihanj (Lake Balaton promontory earthwork fort)",
+        "historical_type": "fortress_seat",
+        "notes": "Tihany Abbey was founded in 1055; converted from anachronistic church_holding to tribal_holding reflecting the early medieval promontory fort."
+      }
+    },
+    "c_zolonta": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zolonta (Crișul Negru plain slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "No monastery existed at Salonta in 867 (first attested 1214); removed anachronistic church_holding."
+      }
+    },
+    "c_abrudbanya": {
+      "english_name": "Alburnus",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Alburnus Maior / Abruttus (Roman Apuseni gold-mining district)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-895 Hungarian -bánya name and anachronistic castle_holding with Roman-era Alburnus."
+      }
+    },
+    "c_campulung": {
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dâmbovița Pass (Subcarpathian corridor)",
+        "historical_type": "topographic",
+        "notes": "Câmpulung Muscel was a 13th-century Saxon/Wallachian town, not an 867 city_holding; cleared stale cn_campulung."
+      }
+    },
+    "c_nagyvarad": {
+      "english_name": "Crișul Repede",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Crișul Repede (Fast Criș river settlement prior to 1090 Oradea)",
+        "historical_type": "hydronym",
+        "notes": "Fixed trailing whitespace in 'Nagyvárad ', replaced post-1090 Hungarian city_holding/name with pre-867 hydronym and tribal_holding."
+      }
+    },
+    "c_lycostomo": {
+      "english_name": "Danube Delta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Danube Delta channels (Chilia / Sulina mouth)",
+        "historical_type": "hydronym",
+        "notes": "Disambiguated near-duplicate sibling 'Lycostomo' next to capital c_chilia ('Lykostomo') inside d_chilia."
+      }
+    },
+    "c_zarand": {
+      "english_name": "White Criș",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Crișul Alb (White Criș valley)",
+        "historical_type": "hydronym",
+        "notes": "Resolved unfixed historicity_867 anachronism (first mention 1059) and near-duplicate with sibling c_gyula ('Zarand') in d_zarand."
+      }
+    },
+    "c_calafat": {
+      "english_name": "Lower Desnatui",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Desnățui and Danube bend opposite Bononia/Vidin",
+        "historical_type": "hydronym",
+        "notes": "Resolved unfixed historicity_867 anachronism (Calafat was a 14th-century Genoese colony, first attested 1350)."
+      }
+    },
+    "c_artsyz": {
+      "english_name": "Kohylnyk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kohylnyk River (Budjak steppe)",
+        "historical_type": "hydronym",
+        "notes": "Artsyz was founded in 1816 and named after the 1814 Battle of Arcis-sur-Aube; replaced with local river hydronym."
+      }
+    },
+    "c_chisinau": {
+      "english_name": "Byk",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Byk River valley",
+        "historical_type": "hydronym",
+        "notes": "Chișinău is first attested in 1436; replaced with local river hydronym Byk (Bîc)."
+      }
+    },
+    "c_targu_saratii": {
+      "english_name": "Sărata",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sărata stream",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval market-town name Târgu Sărații with local hydronym."
+      }
+    },
+    "c_stefanesti": {
+      "english_name": "Bașeu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bașeu River (Prut tributary)",
+        "historical_type": "hydronym",
+        "notes": "Ștefănești is a 15th-century Moldavian town; replaced with local tributary hydronym."
+      }
+    },
+    "c_targu_broastei": {
+      "english_name": "Upper Jijia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Jijia River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval market-town name Târgu Broaștei with directional river reach."
+      }
+    },
+    "c_campulung_moldovenesc": {
+      "english_name": "Upper Moldova",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Moldova River valley",
+        "historical_type": "hydronym",
+        "notes": "Câmpulung Moldovenesc is a 15th-century Moldavian name; replaced with directional river reach."
+      }
+    },
+    "c_vatra_dornei": {
+      "english_name": "Dorna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dorna River basin",
+        "historical_type": "hydronym",
+        "notes": "Vatra Dornei is a 16th-century settlement name; replaced with Dorna hydronym."
+      }
+    },
+    "c_focsani": {
+      "english_name": "Milcov",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Milcov River frontier",
+        "historical_type": "hydronym",
+        "notes": "Focșani is a 16th-century town; replaced with local river hydronym Milcov."
+      }
+    },
+    "c_targu_putnei": {
+      "english_name": "Lower Putna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Putna River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval market-town name Târgu Putnei with directional river reach."
+      }
+    },
+    "c_balti": {
+      "english_name": "Răut",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Răut River (Dniester tributary)",
+        "historical_type": "hydronym",
+        "notes": "Bălți is a 17th-century town; replaced with Răut river hydronym."
+      }
+    },
+    "c_ploiesti": {
+      "english_name": "Teleajen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Teleajen River plain",
+        "historical_type": "hydronym",
+        "notes": "Ploiești is a 16th-century town; replaced with local river hydronym Teleajen."
+      }
+    },
+    "c_slobozia": {
+      "english_name": "Lower Ialomita",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ialomița River plain",
+        "historical_type": "hydronym",
+        "notes": "Slobozia reflects early-modern Wallachian tax-exempt frontier villages (16th-17th c.); replaced with directional river reach."
+      }
+    },
+    "c_targsor": {
+      "english_name": "Prahova Plain",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Prahova alluvial plain",
+        "historical_type": "topographic",
+        "notes": "Târgșor is a 15th-century Wallachian market town; replaced with landform name."
+      }
+    },
+    "c_rusii_de_vede": {
+      "english_name": "Upper Vedea",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Vedea River valley",
+        "historical_type": "hydronym",
+        "notes": "Roșiorii de Vede (Rusii de Vede) is first attested in 1385; replaced with directional river reach."
+      }
+    },
+    "c_baia_de_arama": {
+      "english_name": "Upper Motru",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Motru River foothills",
+        "historical_type": "hydronym",
+        "notes": "Baia de Aramă is a late-medieval copper-mining town name; replaced with directional river reach."
+      }
+    },
+    "c_sepsiszentgyorgy": {
+      "english_name": "Upper Olt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Olt River bend in southeastern Transylvania",
+        "historical_type": "hydronym",
+        "notes": "Replaced anachronistic Christian saint name ('Sveti Georgi' / Sepsiszentgyörgy) in pagan 867 Transylvania with hydronym."
+      }
+    },
+    "c_aranyosbanya": {
+      "english_name": "Upper Arieș",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Arieș River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-895 Hungarian mining-town name Aranyosbánya with directional river reach."
+      }
+    },
+    "c_laposbanya": {
+      "english_name": "Lower Lăpuș",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Lăpuș River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-895 Hungarian mining-town name Láposbánya with directional river reach."
+      }
+    },
+    "c_nagybanya": {
+      "english_name": "Săsar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Săsar River valley",
+        "historical_type": "hydronym",
+        "notes": "Baia Mare / Nagybánya was a 14th-century royal mining town; replaced with local river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_banffyhunyad": {
+      "english_name": "Călata",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Călata stream and highland basin",
+        "historical_type": "hydronym",
+        "notes": "Bánffyhunyad is named after the 14th-century Bánffy family; replaced with local hydronym."
+      }
+    },
+    "c_sebesvar": {
+      "english_name": "Resculum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Resculum (Roman castra at Bologa on the Crișul Repede)",
+        "historical_type": "fortress_seat",
+        "notes": "Sebesvár is a 13th-century Hungarian castle name; replaced with Roman castra Resculum."
+      }
+    },
+    "c_marktschelken": {
+      "english_name": "Visa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Visa stream (Târnava Mare tributary)",
+        "historical_type": "hydronym",
+        "notes": "Replaced anachronistic 'Biserica' (Church) / Marktschelken with local hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_avasujvaros": {
+      "english_name": "Oaș",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oaș basin (Tur river foothills)",
+        "historical_type": "topographic",
+        "notes": "Avasújváros ('New Town') is a post-1200 Hungarian name; replaced with regional basin name."
+      }
+    },
+    "c_kisvarda": {
+      "english_name": "Rétköz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rétköz marshland along the Upper Tisza",
+        "historical_type": "topographic",
+        "notes": "Kisvárda is a post-895 Hungarian fortress name; replaced with local marshland landform."
+      }
+    },
+    "c_nyirbator": {
+      "english_name": "East Nyír",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Nyírség sandy ridges",
+        "historical_type": "topographic",
+        "notes": "Nyírbátor is named after the 13th-century Bátor/Báthory family; replaced with regional landform."
+      }
+    },
+    "c_vilagosvar": {
+      "english_name": "Mureș Foothills",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zărand / Mureș western foothills",
+        "historical_type": "topographic",
+        "notes": "Világosvár (Șiria castle) is a 13th-century fortress name; replaced with landform name."
+      }
+    },
+    "c_hodmezovasarhely": {
+      "english_name": "Hód",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hód marsh and Tisza floodplain",
+        "historical_type": "hydronym",
+        "notes": "Hódmezővásárhely is a 15th-century Hungarian market-town name; shortened to pre-market Hód marsh/watercourse."
+      }
+    },
+    "c_szentgotthard": {
+      "english_name": "Upper Rába",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Rába / Lapincs confluence",
+        "historical_type": "hydronym",
+        "notes": "Szentgotthárd Abbey was founded in 1183 (St. Gotthard canonized 1131); replaced with directional river reach and cleared cn_monoster."
+      }
+    },
+    "c_oberwart": {
+      "english_name": "Upper Pinka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Pinka River valley",
+        "historical_type": "hydronym",
+        "notes": "Oberwart / Felsőőr is a 13th-14th century border-guard settlement; replaced with directional river reach and cleared stale cultural_names."
+      }
+    },
+    "c_szombathely": {
+      "english_name": "Savaria",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Savaria / Sabaria (attested Carolingian Pannonian center, 860-870)",
+        "historical_type": "settlement",
+        "notes": "Szombathely ('Saturday market') is post-895 Hungarian; replaced with 9th-century attested Savaria and cleared stale cultural_names."
+      }
+    },
+    "c_vasarhely": {
+      "english_name": "Mogentiana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mogentiana (Roman-era settlement along the Marcal)",
+        "historical_type": "settlement",
+        "notes": "Vásárhely ('market place') is post-895 Hungarian; promoted pre-867 Mogentiana as primary name."
+      }
+    },
+    "c_palfalva": {
+      "english_name": "Sárvíz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sárvíz canal/marsh valley",
+        "historical_type": "hydronym",
+        "notes": "Pálfalva is a post-895 Hungarian village name; replaced with local river hydronym."
+      }
+    },
+    "c_simontornya": {
+      "english_name": "Sió",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sió River crossing",
+        "historical_type": "hydronym",
+        "notes": "Simontornya ('Simon's Tower') dates to 1277; replaced with Sió river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_petrovaradin": {
+      "english_name": "Cusum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cusum (Roman/early medieval Danube fortress rock opposite Novi Sad)",
+        "historical_type": "fortress_seat",
+        "notes": "Petrovaradin derives from the 13th-century Cistercian abbey Peturwarad; replaced with pre-867 Cusum and cleared stale cultural_names."
+      }
+    },
+    "c_brasso": {
+      "cultural_names": {}
+    },
+    "c_gyergyoszentmiklos": {
+      "cultural_names": {}
+    },
+    "c_fogaras": {
+      "cultural_names": {}
+    },
+    "c_marosvasarhely": {
+      "cultural_names": {}
+    },
+    "c_szekelyudvarhely": {
+      "cultural_names": {}
+    },
+    "c_tarnava": {
+      "cultural_names": {}
+    },
+    "c_tabla_butii": {
+      "cultural_names": {}
+    },
+    "c_braila": {
+      "cultural_names": {}
+    },
+    "c_calarasi": {
+      "cultural_names": {}
+    },
+    "c_targu_jiu": {
+      "cultural_names": {}
+    },
+    "c_bernstein": {
+      "cultural_names": {}
+    },
+    "c_csanad": {
+      "cultural_names": {}
+    },
+    "c_fehertemplom": {
+      "cultural_names": {}
+    },
+    "c_szekesfehervar": {
+      "cultural_names": {}
+    },
+    "d_szekelyfold": {
+      "english_name": "Tarnava Mare",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Târnava Mare upper valley zupa",
+        "historical_type": "zupa",
+        "notes": "Székelys settled Eastern Transylvania in the 12th-13th centuries, not 867; aligned d_ name with its capital c_szekelyudvarhely ('Tarnava Mare') and cleared stale cultural_names."
+      }
+    },
+    "d_nagyvarad": {
+      "english_name": "Crișul Repede",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Crișul Repede (Fast Criș valley subdivision)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Aligned d_ name with renamed capital c_nagyvarad ('Crișul Repede') prior to 1090 Oradea/Várad foundation."
+      }
+    },
+    "d_koszeg": {
+      "english_name": "Pinka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pinka Valley border zupa",
+        "historical_type": "zupa",
+        "notes": "Aligned d_ name with its settled capital c_bernstein ('Pinka') and cleared post-867 Kőszeg cultural_names."
+      }
+    },
+    "d_szekesfehervar": {
+      "cultural_names": {}
+    },
+    "d_csanad": {
+      "cultural_names": {}
+    },
+    "d_braila": {
+      "cultural_names": {}
+    },
+    "d_calarasi": {
+      "cultural_names": {}
+    },
+    "d_campulung": {
+      "cultural_names": {}
+    },
+    "d_fogaras": {
+      "cultural_names": {}
+    },
+    "d_haromszek": {
+      "cultural_names": {}
+    },
+    "d_jasz": {
+      "cultural_names": {}
+    },
+    "d_kiskun": {
+      "cultural_names": {}
+    },
+    "d_nagykun": {
+      "cultural_names": {}
+    },
+    "d_tabla_butii": {
+      "cultural_names": {}
+    },
+    "d_maros": {
+      "cultural_names": {}
+    }
+  },
+  "retire_titles": [
+    "d_teleorman"
+  ],
+  "cross_file_requests": [
+    {
+      "title_key": "c_zlatna",
+      "target_file": "central_northern_europe/h_west_slavia.json",
+      "target_parent": "k_nitra",
+      "rationale": "c_zlatna (Žitný ostrov / Rye Island) has zero internal neighbors in h_carpathia_spatial.json and touches only c_guta and c_streda in central_northern_europe/h_west_slavia.json; moving it resolves the sole remaining disconnected exclave in d_komarom and k_visegrad."
+    },
+    {
+      "title_key": "k_syrmia",
+      "target_file": "mediterranean_mena/h_byzantium.json",
+      "target_parent": "e_bulgaria",
+      "rationale": "In 867 CE Syrmia (Sirmium/Srem, Zemun, Ilok) was under the First Bulgarian Empire, and in h_carpathia_spatial.json its 13 baronies have zero land/strait links to the rest of e_pannonia while bordering c_beograd, c_vukovo, and c_alshan in mediterranean_mena/h_byzantium.json."
+    }
+  ]
+}

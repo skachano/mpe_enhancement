@@ -1,0 +1,1465 @@
+{
+  "schema_version": "1.0",
+  "macro_region": "central_northern_europe",
+  "start_date": "867-01-01",
+  "baseline_counts": {
+    "h": 4,
+    "e": 19,
+    "c": 3715
+  },
+  "revised_counts": {
+    "h": 4,
+    "e": 24,
+    "c": 3715
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_germany",
+      "tier": "h",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "East Francia & Lotharingia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_germany"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_osterreich -> k_marcha_orientalis (Bavarian Eastern March)",
+        "k_tyrol -> k_norital (Norital & Pustertal)",
+        "k_steyermark -> k_carantanian_march (Carantanian March)",
+        "k_anhalt -> k_nordthuringgau (Nordthüringgau & Hassegau)"
+      ],
+      "rationale_867": "East Francia (Louis the German) and Lotharingia (Lothar II) accurately frame the 867 East/Middle Frankish realms.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_alemania",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Alemania",
+      "disposition": "retained",
+      "target_keys": [
+        "e_alemania"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Stem Duchy of Alemania (Charles the Fat's 867 Alamannian sub-kingdom).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_bavaria",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Bavaria",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bavaria"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_osterreich -> k_marcha_orientalis (Bavarian Eastern March)",
+        "k_tyrol -> k_norital (Norital & Pustertal)"
+      ],
+      "rationale_867": "Regnum Bavariae under Carloman in 867; post-867 k_osterreich and k_tyrol scrubbed to 867 march/pagus names.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_carinthia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Carantania",
+      "disposition": "retained",
+      "target_keys": [
+        "e_carinthia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_steyermark -> k_carantanian_march (Carantanian March)"
+      ],
+      "rationale_867": "March/Duchy of Carantania in 867; post-1056 k_steyermark renamed k_carantanian_march.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_franconia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Franconia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_franconia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Stem Duchy of Franconia & Thuringia under Louis the Younger in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_lotharingia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Lotharingia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lotharingia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Kingdom of Lotharingia (855-869) under Lothar II, including Alsace and Frisia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_saxony",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_germany",
+      "baseline_english_name": "Saxony",
+      "disposition": "retained",
+      "target_keys": [
+        "e_saxony"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_anhalt -> k_nordthuringgau (Nordthüringgau & Hassegau)"
+      ],
+      "rationale_867": "Stem Duchy of Saxony in 867; 12th-century k_anhalt renamed k_nordthuringgau.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_scandinavia",
+      "tier": "h",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "Scandinavia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_scandinavia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_karelia split into k_karelia (Ladoga) and k_viena_karelia (White Sea & Olonets)"
+      ],
+      "rationale_867": "Retained as the 867 Norse, Sámi, and Finnic northern sphere.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_denmark",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_scandinavia",
+      "baseline_english_name": "Denmark",
+      "disposition": "retained",
+      "target_keys": [
+        "e_denmark"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Danish kingdom and petty realms (Zealand, Scania, Jutland, Slesvig/Hedeby, North Frisia) in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_finland",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_scandinavia",
+      "baseline_english_name": "Finland",
+      "disposition": "retained",
+      "target_keys": [
+        "e_finland"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_karelia split into k_karelia (Ladoga Karelia) and k_viena_karelia (Viena & Aunus Karelia)"
+      ],
+      "rationale_867": "Finnic, Tavastian, Kven, and Karelian tribal lands (Suomi & Karelia) in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_norway",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_scandinavia",
+      "baseline_english_name": "Norway",
+      "disposition": "retained",
+      "target_keys": [
+        "e_norway"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Norwegian fylki petty kingdoms and Norse North Atlantic islands in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_sapmi",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_scandinavia",
+      "baseline_english_name": "Sápmi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sapmi"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Sámi siida territories across northern Fennoscandia and Kola in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_sweden",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_scandinavia",
+      "baseline_english_name": "Sweden",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sweden"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Svear and Götar petty kingdoms centered on Uppland/Birka in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_wendish_empire",
+      "tier": "h",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "Baltic Empire",
+      "disposition": "retired",
+      "target_keys": [
+        "h_baltia",
+        "h_west_slavia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Polabian/Pomeranian lands (e_pomerania -> e_polabia + e_pomerania) transferred to h_west_slavia",
+        "Baltic & Estonian lands placed under new h_baltia"
+      ],
+      "rationale_867": "Retired late-medieval/fantasy 'Wendish/Baltic Empire' that conflated West Slavic Polabians/Pomeranians with Baltic and Finnic tribes.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_esthonia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_wendish_empire",
+      "baseline_english_name": "Estonia",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_esthonia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_osel_wiek -> k_saare_laane (Saare-Lääne)"
+      ],
+      "rationale_867": "Estonian (Eistland/Chud) and Livonian tribal sphere reparented from retired h_wendish_empire to h_baltia; scrubbed 1228 Bishopric k_osel_wiek.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_lithuania",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_wendish_empire",
+      "baseline_english_name": "Lithuania",
+      "disposition": "split",
+      "target_keys": [
+        "e_lithuania",
+        "e_prussia",
+        "e_curonia_latgalia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_prussia, k_masuria (-> k_galindia), k_sudovia moved to new e_prussia",
+        "k_courland, k_semigallia, k_selonia, k_latgalians, k_jersika moved to new e_curonia_latgalia",
+        "k_lithuanians, k_samogitia retained in e_lithuania (Aukštaitija & Samogitia)"
+      ],
+      "rationale_867": "Split post-1230s Grand Duchy scope into 867 Old Prussians (e_prussia), Lithuanians/Samogitians (e_lithuania), and Curonians/Latgalians (e_curonia_latgalia).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_pomerania",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_wendish_empire",
+      "baseline_english_name": "Pomerania",
+      "disposition": "split",
+      "target_keys": [
+        "e_pomerania",
+        "e_polabia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_wagria, k_lauenburg (-> k_polabia), k_nordmark (split -> k_obodritia + k_veletia), k_ostmark (-> k_hevellia), k_rugen moved to new e_polabia under h_west_slavia",
+        "k_pommerania, k_kolobrzeg, k_slawno, k_pomerelia, k_lubusz retained in e_pomerania under h_west_slavia"
+      ],
+      "rationale_867": "Split western Polabian confederations (Obodrites, Veleti, Hevelli, Rani) into e_polabia and reparented both under h_west_slavia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_west_slavia",
+      "tier": "h",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "West Slavia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_west_slavia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Absorbed e_polabia and e_pomerania from retired h_wendish_empire"
+      ],
+      "rationale_867": "Unified West Slavic macro-sphere in 867 uniting Polabians, Pomeranians, Sorbs, Bohemians, Great Moravia, Lekhitic tribes, and Volhynia/White Croatia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_bohemia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_west_slavia",
+      "baseline_english_name": "Bohemia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bohemia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Bohemian tribal dukes / early Přemyslid sphere in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_galicia-volhynia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_west_slavia",
+      "baseline_english_name": "Volhynia & Cherven",
+      "disposition": "retired",
+      "target_keys": [
+        "e_volhynia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_halych -> k_white_croatia (White Croatia)",
+        "e_galicia-volhynia replaced by e_volhynia (Volhynia & White Croatia)"
+      ],
+      "rationale_867": "Retired 1199 dynastic union anachronism e_galicia-volhynia; replaced with 867 Volhynians (Buzhane), Lendians (Cherven), and White Croats.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_moravia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_west_slavia",
+      "baseline_english_name": "Great Moravia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_moravia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Principality of Great Moravia under Rastislav in 867; cross-region proposal submitted to absorb e_nitra/k_nyitra from h_carpathia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_poland",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_west_slavia",
+      "baseline_english_name": "Poland",
+      "disposition": "split",
+      "target_keys": [
+        "e_polania",
+        "e_vistulania",
+        "e_silesia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_wielkopolska (-> k_polania), k_kuyavia, k_mazovia moved to e_polania",
+        "k_lesser_poland (-> k_vistulania) moved to e_vistulania",
+        "k_lower_silesia, k_upper_silesia moved to e_silesia"
+      ],
+      "rationale_867": "Split anachronistic Kingdom of Poland into 867 Lekhitic tribal spheres: Polania & Mazovia, Vistulania (Wiślanie), and Silesia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_sorbia",
+      "tier": "e",
+      "baseline_macro_region": "central_northern_europe",
+      "baseline_parent": "h_west_slavia",
+      "baseline_english_name": "Sorbia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sorbia"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe"
+      ],
+      "k_boundary_adjustments": [
+        "k_meissen -> k_daleminzia (Daleminzia & Milcenia)"
+      ],
+      "rationale_867": "Sorbian tribal confederation (Limes Sorabicus) in 867; renamed 929 German fortress k_meissen to Daleminzia & Milcenia.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "e_lithuania",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_baltia.json",
+      "parent": "h_baltia",
+      "capital": "c_kernave",
+      "english_name": "Aukštaitija & Samogitia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_lithuania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_lithuanians",
+        "k_samogitia"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 13,
+        "c": 49
+      },
+      "rationale_867": "Scoped to Aukštaitija and Samogitia-Scalovia in 867 after splitting Old Prussia and Curonia-Latgalia."
+    },
+    {
+      "key": "e_esthonia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_baltia.json",
+      "parent": "h_baltia",
+      "capital": "c_reval",
+      "english_name": "Eistland & Livs",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_esthonia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_saare_laane",
+        "k_esthonia",
+        "k_livonia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 17,
+        "c": 66
+      },
+      "rationale_867": "Reparented under h_baltia for Estonian (Eistland/Chud) and Livonian tribes; renamed k_osel_wiek -> k_saare_laane."
+    },
+    {
+      "key": "h_baltia",
+      "tier": "h",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_baltia.json",
+      "parent": null,
+      "capital": "c_kernave",
+      "english_name": "Baltia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "newly_composed",
+      "derived_from_baseline": [
+        "h_wendish_empire"
+      ],
+      "e_children": [
+        "e_prussia",
+        "e_lithuania",
+        "e_curonia_latgalia",
+        "e_esthonia"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 13,
+        "d": 65,
+        "c": 264
+      },
+      "rationale_867": "Replaces retired fantasy h_wendish_empire for the Baltic (Prussian, Lithuanian, Curonian, Latgalian) and East Baltic Finnic (Estonian, Livonian) tribal spheres in 867."
+    },
+    {
+      "key": "e_prussia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_baltia.json",
+      "parent": "h_baltia",
+      "capital": "c_elblag",
+      "english_name": "Prussia & Galindia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_lithuania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_prussia",
+        "k_galindia",
+        "k_sudovia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 16,
+        "c": 75
+      },
+      "rationale_867": "Split from e_lithuania to represent the Western Baltic Old Prussian (Bruzi), Galindian, and Sudovian/Yotvingian tribes in 867."
+    },
+    {
+      "key": "e_curonia_latgalia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_baltia.json",
+      "parent": "h_baltia",
+      "capital": "c_alsvanga",
+      "english_name": "Curonia & Latgalia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_lithuania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_courland",
+        "k_semigallia",
+        "k_selonia",
+        "k_latgalians",
+        "k_jersika"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 19,
+        "c": 74
+      },
+      "rationale_867": "Split from e_lithuania to represent Curonians (attested in Vita Anskarii), Semigallians, Selonians, and Latgalians in 867."
+    },
+    {
+      "key": "h_germany",
+      "tier": "h",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": null,
+      "capital": "c_frankfurt",
+      "english_name": "East Francia & Lotharingia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_germany"
+      ],
+      "e_children": [
+        "e_lotharingia",
+        "e_franconia",
+        "e_alemania",
+        "e_bavaria",
+        "e_carinthia",
+        "e_saxony"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 44,
+        "d": 368,
+        "c": 1613
+      },
+      "rationale_867": "East Francia (Louis the German) and Lotharingia (Lothar II) form the authentic 867 East/Middle Frankish macro-sphere."
+    },
+    {
+      "key": "e_lotharingia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_aachen",
+      "english_name": "Lotharingia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_lotharingia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_upper_lorraine",
+        "k_bar",
+        "k_luxembourg",
+        "k_trier",
+        "k_lower_lorraine",
+        "k_brabant",
+        "k_julich",
+        "k_cleves",
+        "k_koln",
+        "k_holland",
+        "k_utrecht",
+        "k_gelre",
+        "k_frisia",
+        "k_alsace"
+      ],
+      "counts": {
+        "k": 14,
+        "d": 95,
+        "c": 454
+      },
+      "rationale_867": "Kingdom of Lotharingia under Lothar II (855-869), including Alsace and Frisia."
+    },
+    {
+      "key": "e_franconia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_frankfurt",
+      "english_name": "Franconia & Thuringia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_franconia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_mainz",
+        "k_west_franconia",
+        "k_neckarfranken",
+        "k_east_franconia",
+        "k_rangau",
+        "k_hesse",
+        "k_thuringia"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 68,
+        "c": 263
+      },
+      "rationale_867": "Stem Duchy of Franconia & Thuringia under Louis the Younger in 867."
+    },
+    {
+      "key": "e_alemania",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_ulm",
+      "english_name": "Alemania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_alemania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_breisgau",
+        "k_swabia",
+        "k_ulm",
+        "k_thurgau",
+        "k_currezia"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 47,
+        "c": 188
+      },
+      "rationale_867": "Stem Duchy of Alemania (Charles the Fat's Alamannian regnum in East Francia, 867)."
+    },
+    {
+      "key": "e_bavaria",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_regensburg",
+      "english_name": "Bavaria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_bavaria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bavaria",
+        "k_bavaria_alpin",
+        "k_nordgau",
+        "k_salzburg",
+        "k_traungau",
+        "k_augsburg",
+        "k_norital",
+        "k_marcha_orientalis"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 67,
+        "c": 330
+      },
+      "rationale_867": "Regnum Bavariae under Carloman in 867; scrubbed post-867 k_osterreich -> k_marcha_orientalis and k_tyrol -> k_norital."
+    },
+    {
+      "key": "e_carinthia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_sankt_veit",
+      "english_name": "Carantania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_carinthia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_carinthia",
+        "k_carantanian_march",
+        "k_krain"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 23,
+        "c": 116
+      },
+      "rationale_867": "March/Duchy of Carantania in 867; scrubbed post-1056 k_steyermark -> k_carantanian_march."
+    },
+    {
+      "key": "e_saxony",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_germany.json",
+      "parent": "h_germany",
+      "capital": "c_minden",
+      "english_name": "Saxony",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_saxony"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_holstein",
+        "k_bremen",
+        "k_westfalen",
+        "k_angria",
+        "k_luneburg",
+        "k_ostfalen",
+        "k_nordthuringgau"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 68,
+        "c": 262
+      },
+      "rationale_867": "Stem Duchy of Saxony in 867; scrubbed 12th-c. k_anhalt -> k_nordthuringgau."
+    },
+    {
+      "key": "e_sweden",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": "h_scandinavia",
+      "capital": "c_vendel",
+      "english_name": "Sweden",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_sweden"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_svealand",
+        "k_sodermannaland",
+        "k_bergslagen",
+        "k_vastergotland",
+        "k_varmland",
+        "k_ostergotland",
+        "k_smaland",
+        "k_norrland",
+        "k_gotland"
+      ],
+      "counts": {
+        "k": 9,
+        "d": 41,
+        "c": 205
+      },
+      "rationale_867": "Svear and Götar petty kingdoms centered on Uppland/Birka in 867."
+    },
+    {
+      "key": "e_sapmi",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": "h_scandinavia",
+      "capital": "c_biton",
+      "english_name": "Sápmi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_sapmi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_aarjetje",
+        "k_vuovdisamieana",
+        "k_duortnoseatnu",
+        "k_giemajohka",
+        "k_guoldat"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 24,
+        "c": 79
+      },
+      "rationale_867": "Sámi siida territories across northern Fennoscandia and Kola in 867."
+    },
+    {
+      "key": "e_denmark",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": "h_scandinavia",
+      "capital": "c_lejre",
+      "english_name": "Denmark",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_denmark"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sjaelland",
+        "k_skane",
+        "k_jylland",
+        "k_slesvig",
+        "k_nordfriesland"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 33,
+        "c": 166
+      },
+      "rationale_867": "Danish kingdom and petty realms (Zealand, Scania, Jutland, Hedeby/Slesvig, North Frisia) in 867."
+    },
+    {
+      "key": "e_norway",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": "h_scandinavia",
+      "capital": "c_nidaros",
+      "english_name": "Norway",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_norway"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_trondelag",
+        "k_viken",
+        "k_agder",
+        "k_rogaland",
+        "k_hordalandi",
+        "k_vestlandi",
+        "k_trandalog",
+        "k_dalir",
+        "k_halogaland",
+        "k_iceland",
+        "k_northern_isles",
+        "k_jamtland"
+      ],
+      "counts": {
+        "k": 12,
+        "d": 68,
+        "c": 314
+      },
+      "rationale_867": "Norwegian fylki petty kingdoms and Norse North Atlantic sphere in 867."
+    },
+    {
+      "key": "e_finland",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": "h_scandinavia",
+      "capital": "c_turku",
+      "english_name": "Suomi & Karelia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_finland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_finland",
+        "k_savo",
+        "k_pohjanmaa",
+        "k_karelia",
+        "k_viena_karelia"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 21,
+        "c": 75
+      },
+      "rationale_867": "Suomi, Tavastian, Kven, and Karelian Finnic tribal lands in 867; split k_karelia into Ladoga Karelia and k_viena_karelia."
+    },
+    {
+      "key": "h_scandinavia",
+      "tier": "h",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_scandinavia.json",
+      "parent": null,
+      "capital": "c_lund",
+      "english_name": "Scandinavia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_scandinavia"
+      ],
+      "e_children": [
+        "e_sweden",
+        "e_sapmi",
+        "e_denmark",
+        "e_norway",
+        "e_finland"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 36,
+        "d": 187,
+        "c": 839
+      },
+      "rationale_867": "Norse, Sámi, and Finnic northern sphere in 867."
+    },
+    {
+      "key": "h_west_slavia",
+      "tier": "h",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": null,
+      "capital": "c_velingrad",
+      "english_name": "West Slavia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_west_slavia",
+        "h_wendish_empire"
+      ],
+      "e_children": [
+        "e_polabia",
+        "e_pomerania",
+        "e_sorbia",
+        "e_bohemia",
+        "e_moravia",
+        "e_polania",
+        "e_vistulania",
+        "e_silesia",
+        "e_volhynia"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 25,
+        "d": 195,
+        "c": 999
+      },
+      "rationale_867": "Unified 867 West Slavic macro-sphere absorbing Polabian and Pomeranian tribes from retired h_wendish_empire alongside Sorbia, Bohemia, Great Moravia, Lekhitic tribes, and Volhynia/White Croatia."
+    },
+    {
+      "key": "e_bohemia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_praha",
+      "english_name": "Bohemia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_bohemia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bohemia"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 28,
+        "c": 163
+      },
+      "rationale_867": "Bohemian tribal dukes / early Přemyslid sphere in 867."
+    },
+    {
+      "key": "e_moravia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_velingrad",
+      "english_name": "Great Moravia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_moravia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_moravia"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 9,
+        "c": 69
+      },
+      "rationale_867": "Principality of Great Moravia under Rastislav in 867 (proposed to absorb e_nitra/k_nyitra from h_carpathia)."
+    },
+    {
+      "key": "e_sorbia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_dresden",
+      "english_name": "Sorbia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sorbia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_daleminzia",
+        "k_lausitz",
+        "k_serimunt"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 23,
+        "c": 110
+      },
+      "rationale_867": "Sorbian tribal confederation (Limes Sorabicus) in 867; renamed 929 k_meissen -> k_daleminzia."
+    },
+    {
+      "key": "e_pomerania",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_szczecin",
+      "english_name": "Pomerania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_pomerania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_pommerania",
+        "k_kolobrzeg",
+        "k_slawno",
+        "k_pomerelia",
+        "k_lubusz"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 20,
+        "c": 105
+      },
+      "rationale_867": "Scoped to Pomeranian, Kashubian, and Leubuzzi tribes east of the Oder and reparented under h_west_slavia."
+    },
+    {
+      "key": "e_polabia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_mecklemburg",
+      "english_name": "Polabia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_pomerania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_wagria",
+        "k_polabia",
+        "k_obodritia",
+        "k_veletia",
+        "k_hevellia",
+        "k_rugen"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 27,
+        "c": 118
+      },
+      "rationale_867": "Split from e_pomerania and placed under h_west_slavia; represents 867 Obodrite, Veleti, Hevelli, and Rani confederations (scrubbing k_nordmark/k_ostmark/k_lauenburg)."
+    },
+    {
+      "key": "e_polania",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_gniezno",
+      "english_name": "Polania & Mazovia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_poland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_polania",
+        "k_kuyavia",
+        "k_mazovia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 30,
+        "c": 151
+      },
+      "rationale_867": "Split from anachronistic e_poland to represent the northern/central Lekhitic tribes (Polanie, Goplanie/Kuyavia, Mazowszanie) in 867."
+    },
+    {
+      "key": "e_vistulania",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_krakow",
+      "english_name": "Vistulania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_poland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_vistulania"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 12,
+        "c": 84
+      },
+      "rationale_867": "Split from anachronistic e_poland to represent the independent Vistulan (Wiślanie) realm in 867."
+    },
+    {
+      "key": "e_silesia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_breslau",
+      "english_name": "Silesia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_poland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_lower_silesia",
+        "k_upper_silesia"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 24,
+        "c": 101
+      },
+      "rationale_867": "Split from anachronistic e_poland to represent the Silesian tribes (Ślężanie, Dziadoszanie, Opolanie) in 867."
+    },
+    {
+      "key": "e_volhynia",
+      "tier": "e",
+      "macro_region": "central_northern_europe",
+      "file": "central_northern_europe/h_west_slavia.json",
+      "parent": "h_west_slavia",
+      "capital": "c_cherven_VOL",
+      "english_name": "Volhynia & White Croatia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "newly_composed",
+      "derived_from_baseline": [
+        "e_galicia-volhynia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_volhynia",
+        "k_white_croatia",
+        "k_cherven_cities"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 22,
+        "c": 98
+      },
+      "rationale_867": "Replaces 1199 anachronism e_galicia-volhynia with 867 Volhynians (Buzhane), Lendians (Cherven), and White Croats (proposed for M8 review with h_russia)."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "action": "rename",
+      "old_key": "k_osterreich",
+      "new_key": "k_marcha_orientalis",
+      "parent_e": "e_bavaria",
+      "rationale": "996 Ostarrichi anachronism -> 867 Bavarian Eastern March (Marcha Orientalis)."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_tyrol",
+      "new_key": "k_norital",
+      "parent_e": "e_bavaria",
+      "rationale": "12th-c. Castle Tyrol -> 867 Norital & Pustertal."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_steyermark",
+      "new_key": "k_carantanian_march",
+      "parent_e": "e_carinthia",
+      "rationale": "Post-1056 Steyermark -> 867 Carantanian March; scrubbed cn_stajerska."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_anhalt",
+      "new_key": "k_nordthuringgau",
+      "parent_e": "e_saxony",
+      "rationale": "12th-c. Castle Anhalt -> 867 Nordthüringgau & Hassegau."
+    },
+    {
+      "action": "split",
+      "old_key": "k_karelia",
+      "new_keys": [
+        "k_karelia",
+        "k_viena_karelia"
+      ],
+      "parent_e": "e_finland",
+      "rationale": "Separated Ladoga Karelia from White Sea (Viena) & Olonets (Aunus) Karelia."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_masuria",
+      "new_key": "k_galindia",
+      "parent_e": "e_prussia",
+      "rationale": "Post-medieval Masuria -> 867 Galindia & Kulm."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_osel_wiek",
+      "new_key": "k_saare_laane",
+      "parent_e": "e_esthonia",
+      "rationale": "1228 Prince-Bishopric Ösel-Wiek -> Estonian endonym Saare-Lääne."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_lauenburg",
+      "new_key": "k_polabia",
+      "parent_e": "e_polabia",
+      "rationale": "1182 Lauenburg castle -> 867 Polabi."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_ostmark",
+      "new_key": "k_hevellia",
+      "parent_e": "e_polabia",
+      "rationale": "10th-c. Ottonian Ostmark/Nordmark -> 867 Hevellia & Sprevania."
+    },
+    {
+      "action": "split_and_rename",
+      "old_key": "k_nordmark",
+      "new_keys": [
+        "k_obodritia",
+        "k_veletia"
+      ],
+      "parent_e": "e_polabia",
+      "rationale": "Scrubbed 10th-c. Ottonian Nordmark; separated Obodrites (d_mecklenburg, d_schwerin, d_warnabia) into k_obodritia and Veleti into k_veletia."
+    },
+    {
+      "action": "rename",
+      "old_key": "k_meissen",
+      "new_key": "k_daleminzia",
+      "parent_e": "e_sorbia",
+      "rationale": "929 German fortress Meissen -> 867 Daleminzi & Milceni."
+    },
+    {
+      "action": "rename_and_reparent",
+      "old_key": "k_wielkopolska",
+      "new_key": "k_polania",
+      "parent_e": "e_polania",
+      "rationale": "Post-medieval Wielkopolska -> 867 Polans (Polanie); scrubbed cn_grosspolen."
+    },
+    {
+      "action": "rename_and_reparent",
+      "old_key": "k_lesser_poland",
+      "new_key": "k_vistulania",
+      "parent_e": "e_vistulania",
+      "rationale": "15th-c. Lesser Poland -> 867 Vistulans (Wiślanie)."
+    },
+    {
+      "action": "rename_and_reparent",
+      "old_key": "k_halych",
+      "new_key": "k_white_croatia",
+      "parent_e": "e_volhynia",
+      "rationale": "12th-c. Galych -> 867 White Croatia & Tivertsi; scrubbed Galych cultural names."
+    }
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "eastern_europe_steppe",
+      "to_region": "central_northern_europe",
+      "title_keys": [
+        "e_nitra"
+      ],
+      "target_parent": "h_west_slavia",
+      "rationale_867": "In 867 CE, the Principality of Nitra (k_nyitra, 66c) was united with Great Moravia under Rastislav and administered as Svatopluk's eastern apanage decades before the Magyar conquest (895-900). Propose transferring e_nitra (or specifically k_nyitra into e_moravia, while M4 decides whether k_ungvar/k_transcarpathia stay in Carpathia)."
+    },
+    {
+      "from_region": "central_northern_europe",
+      "to_region": "eastern_europe_steppe",
+      "title_keys": [
+        "e_volhynia"
+      ],
+      "target_parent": "h_russia",
+      "rationale_867": "Replaced 1199 anachronism e_galicia-volhynia with e_volhynia (k_volhynia, k_white_croatia, k_cherven_cities). In 867, Volhynians (Buzhane) and White Croats/Tivertsi are East Slavic / Dniester-Bug tribes bordering h_russia::e_ruthenia (k_drevlians), whereas Lendians (k_cherven_cities) straddled the West/East Slavic frontier. Propose M8 reconciliation with M4 on whether e_volhynia (or k_volhynia + k_white_croatia) moves to h_russia."
+    }
+  ]
+}

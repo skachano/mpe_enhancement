@@ -1,0 +1,623 @@
+﻿found_kingdom_of_lower_burgundy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_lower_burgundy_decision_desc
+	selection_tooltip = found_kingdom_of_lower_burgundy_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			AND = {
+				OR = {
+					root.culture = { has_cultural_pillar = heritage_central_germanic }
+					root.culture = { has_cultural_pillar = heritage_frankish }
+					root.culture = { has_cultural_pillar = heritage_latin }
+					root.culture = { has_cultural_pillar = heritage_iberian }
+				}
+				capital_county = {
+					OR = {
+						this = title:d_provence
+						this = title:d_arles
+						this = title:d_valentinois
+						this = title:d_venaissin
+						this = title:d_forcalquier
+						this = title:d_lyon
+					}
+				}
+			}
+		}
+		NOT = { exists = title:e_lower_burgundy.holder }
+	}
+
+	is_valid = {
+		NOT = { exists = title:e_lower_burgundy.holder }
+		OR = {
+			AND = {
+				OR = {
+					has_title = title:k_provence
+					completely_controls = title:k_provence
+				}
+				OR = {
+					has_title = title:k_dauphine
+					completely_controls = title:k_dauphine
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_lower_burgundy_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0200 }
+		found_kingdom_of_lower_burgundy_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_kingdom_of_upper_burgundy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_upper_burgundy_decision_desc
+	selection_tooltip = found_kingdom_of_upper_burgundy_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			root.culture = { has_cultural_pillar = heritage_central_germanic }
+			root.culture = { has_cultural_pillar = heritage_frankish }
+			root.culture = { has_cultural_pillar = heritage_latin }
+		}
+		NOT = { exists = title:e_upper_burgundy.holder }
+	}
+
+	is_valid = {
+		NOT = { exists = title:e_upper_burgundy.holder }
+		OR = {
+			AND = {
+				OR = {
+					has_title = title:k_upper_burgundy
+					completely_controls = title:k_upper_burgundy
+				}
+				OR = {
+					has_title = title:k_savoie
+					completely_controls = title:k_savoie
+				}
+				OR = {
+					has_title = title:k_transjurania
+					completely_controls = title:k_transjurania
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_upper_burgundy_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0300 }
+		found_kingdom_of_upper_burgundy_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_kingdom_of_burgundy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_burgundy_decision_desc
+	selection_tooltip = found_kingdom_of_burgundy_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:e_lower_burgundy.holder
+		exists = title:e_upper_burgundy.holder
+		OR = {
+			root.culture = { has_cultural_pillar = heritage_central_germanic }
+			root.culture = { has_cultural_pillar = heritage_frankish }
+			root.culture = { has_cultural_pillar = heritage_latin }
+		}
+		NOT = { exists = title:h_hre.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				OR = {
+					has_title = title:e_upper_burgundy
+					completely_controls = title:e_upper_burgundy
+				}
+				OR = {
+					has_title = title:e_lower_burgundy
+					completely_controls = title:e_lower_burgundy
+				}
+			}
+		}
+		NOT = { exists = title:h_hre.holder }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_burgundy_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0400 }
+		found_kingdom_of_burgundy_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+partition_kingdom_of_lotharingia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = partition_kingdom_of_lotharingia_decision_desc
+	selection_tooltip = partition_kingdom_of_lotharingia_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:h_hre.holder
+		OR = {
+			root.culture = { has_cultural_pillar = heritage_central_germanic }
+			root.culture = { has_cultural_pillar = heritage_frankish }
+			root.culture = { has_cultural_pillar = heritage_latin }
+		}
+		NOT = { exists = title:e_upper_lorraine.holder }
+		NOT = { exists = title:e_lower_lorraine.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			has_title = title:e_lotharingia
+			completely_controls = title:e_lotharingia
+			AND = {
+				has_title = title:k_upper_lorraine
+				has_title = title:k_lower_lorraine
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { partition_kingdom_of_lotharingia_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0500 }
+		partition_kingdom_of_lotharingia_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_kingdom_of_carinthia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_carinthia_decision_desc
+	selection_tooltip = found_kingdom_of_carinthia_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:h_hre.holder
+		OR = {
+			root.culture = { has_cultural_pillar = heritage_central_germanic }
+			root.culture = { has_cultural_pillar = heritage_frankish }
+			root.culture = { has_cultural_pillar = heritage_latin }
+		}
+		NOT = { exists = title:e_carinthia_herzog.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			AND = {
+				OR = {
+					has_title = title:k_carinthia
+					completely_controls = title:k_carinthia
+				}
+				OR = {
+					has_title = title:k_carantanian_march
+					completely_controls = title:k_carantanian_march
+				}
+				OR = {
+					has_title = title:k_krain
+					completely_controls = title:k_krain
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_carinthia_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0600 }
+		found_kingdom_of_carinthia_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_kingdom_of_saxony_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_saxony_decision_desc
+	selection_tooltip = found_kingdom_of_saxony_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		exists = title:h_hre.holder
+		OR = {
+			root.culture = { has_cultural_pillar = heritage_central_germanic }
+			root.culture = { has_cultural_pillar = heritage_frankish }
+			root.culture = { has_cultural_pillar = heritage_latin }
+		}
+		NOT = { exists = title:e_saxony_herzog.holder }
+	}
+
+	is_valid = {
+		OR = {
+			has_title = title:h_hre
+			AND = {
+				OR = {
+					has_title = title:k_ostfalen
+					completely_controls = title:k_ostfalen
+				}
+				OR = {
+					has_title = title:k_westfalen
+					completely_controls = title:k_westfalen
+				}
+				OR = {
+					has_title = title:k_angria
+					completely_controls = title:k_angria
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_saxony_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0700 }
+		found_kingdom_of_saxony_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+
+
+found_kingdom_of_albania_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_albania_decision_desc
+	selection_tooltip = found_kingdom_of_albania_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			OR = {
+				completely_controls = title:k_dyrrachion
+				completely_controls = title:d_arbanon
+			}
+			has_title = title:k_dyrrachion
+			has_title = title:d_arbanon
+			has_title = title:e_epirus
+			has_title = title:h_byzantium
+		}
+		exists = title:d_arbanon.holder
+		NOT = { exists = title:e_albania.holder }
+	}
+
+	is_valid = {
+		OR = {
+			AND = {
+				#You must control the kingdom's heartlands.
+				completely_controls = title:d_arbanon
+				completely_controls = title:d_dyrrachion
+				completely_controls = title:d_avlonas
+			}
+		}
+		exists = title:d_arbanon.holder
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { found_kingdom_of_albania_decision_scripted_effect = yes }
+		trigger_event = { id = MPE_decision_title.0800 }
+		found_kingdom_of_albania_decision_scripted_effect = yes
+		#Notify other players.
+	}
+
+	cost = {
+		gold = 100
+		prestige = 100
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
+found_kingdom_of_england_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_england_decision_desc
+	selection_tooltip = found_kingdom_of_england_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		culture = { has_cultural_pillar = heritage_west_germanic }
+		OR = {
+			has_title = title:k_wessex
+			has_title = title:k_mercia
+			has_title = title:k_northumbria
+			has_title = title:k_east_anglia
+		}
+		NOT = { exists = title:e_england.holder }
+		NOT = {	#You can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_founded_kingdom_of_england
+			}
+		}
+	}
+
+	is_valid = {
+		#You must have sufficient clout.
+		is_independent_ruler = yes
+
+		#You must control the kingdom's heartlands.
+		completely_controls = title:k_york
+		completely_controls = title:k_mercia_west
+		completely_controls = title:k_norfolk
+		completely_controls = title:k_bedford
+		completely_controls = title:k_canterbury
+		completely_controls = title:k_sussex
+		completely_controls = title:k_somerset
+		NOT = { exists = title:e_england.holder }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { MEP_found_england_effect = yes }
+		MEP_found_england_effect = yes
+		trigger_event = { id = MPE_decision_title.0900 }
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_founded_kingdom_of_england
+			}
+		}
+	}
+
+	cost = {
+		gold = 300
+		prestige = 200
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+found_kingdom_of_ireland_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_ireland_decision_desc
+	selection_tooltip = found_kingdom_of_ireland_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			culture = culture:irish
+			culture = culture:gaelic
+		}
+		OR = {
+			has_title = title:e_meath
+			has_title = title:e_connacht
+			has_title = title:e_ulster
+			has_title = title:e_leinster
+			has_title = title:e_munster
+		}
+		NOT = { exists = title:e_ireland.holder }
+	}
+
+	is_valid = {
+		#You must have sufficient clout.
+		is_independent_ruler = yes
+		OR = {
+			culture = culture:irish
+			culture = culture:gaelic
+		}
+		OR = {
+			completely_controls = title:e_meath
+			has_title = title:e_meath
+		}
+		any_held_title = {
+				count >= 3
+				tier = tier_empire
+			}
+		NOT = { exists = title:e_ireland.holder }
+		
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		#show_as_tooltip = { MEP_found_ireland_effect = yes }
+		MEP_found_ireland_effect = yes
+		trigger_event = { id = MPE_decision_title.0990 }
+	}
+
+	cost = {
+		gold = 300
+		prestige = 200
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

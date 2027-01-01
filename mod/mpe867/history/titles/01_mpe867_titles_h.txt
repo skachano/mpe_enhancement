@@ -1,0 +1,1057 @@
+﻿# MPE 867: Title History (867.1.1) — Hegemonies
+
+h_arabia = {
+	661.2.28 = {
+		holder = 163029
+	}
+	680.5.6 = {
+		holder = 163030
+	}
+	683.1.1 = {
+		holder = 163031
+	}
+	684.12.1 = {
+		holder = 163003
+	}
+	685.5.7 = {
+		holder = 163002
+	}
+	705.1.1 = {
+		holder = 163032
+	}
+	715.1.1 = {
+		holder = 163033
+	}
+	717.10.1 = {
+		holder = 163035
+	}
+	720.2.10 = {
+		holder = 163036
+	}
+	724.1.1 = {
+		holder = 163001
+	}
+	743.2.6 = {
+		holder = 163037
+	}
+	744.6.16 = {
+		holder = 163038
+	}
+	744.10.3 = {
+		holder = 163039
+	}
+	744.11.3 = {
+		holder = 163041
+	}
+	750.1.1 = {
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	867.1.1 = {
+		holder = 34014
+	}
+}
+h_byzantium = {
+	3.1.27 = {
+		holder = 145290
+	}
+	24.8.19 = {
+		holder = 145075
+	}
+	37.3.16 = {
+		holder = 145289
+	}
+	41.1.24 = {
+		holder = 145288
+	}
+	54.10.13 = {
+		holder = 145287
+	}
+	68.6.9 = {
+		holder = 145286
+	}
+	69.1.15 = {
+		holder = 145285
+	}
+	69.4.16 = {
+		holder = 145284
+	}
+	69.12.20 = {
+		holder = 145281
+	}
+	79.6.23 = {
+		holder = 145282
+	}
+	81.9.13 = {
+		holder = 145283
+	}
+	96.9.18 = {
+		holder = 145280
+	}
+	98.1.27 = {
+		holder = 145279
+	}
+	117.8.9 = {
+		holder = 145278
+	}
+	138.7.10 = {
+		holder = 145277
+	}
+	161.3.7 = {
+		holder = 145276
+	}
+	169.2.1 = {
+		holder = 145274
+	}
+	180.3.17 = {
+		holder = 145275
+	}
+	193.1.1 = {
+		holder = 145273
+	}
+	193.3.29 = {
+		holder = 145272
+	}
+	193.6.1 = {
+		holder = 145269
+	}
+	211.2.4 = {
+		holder = 145271
+	}
+	211.12.19 = {
+		holder = 145270
+	}
+	217.4.8 = {
+		holder = 145268
+	}
+	218.6.8 = {
+		holder = 145267
+	}
+	222.3.11 = {
+		holder = 145266
+	}
+	235.3.19 = {
+		holder = 145265
+	}
+	238.3.22 = {
+		holder = 145259
+	}
+	238.4.1 = {
+		holder = 145260
+	}
+	238.4.12 = {
+		holder = 145264
+	}
+	238.6.1 = {
+		holder = 145263
+	}
+	238.7.29 = {
+		holder = 145262
+	}
+	244.2.11 = {
+		holder = 70526
+	}
+	249.9.1 = {
+		holder = 145258
+	}
+	251.6.1 = {
+		holder = 145257
+	}
+	253.7.1 = {
+		holder = 145256
+	}
+	253.8.1 = {
+		holder = 145254
+	}
+	260.6.1 = {
+		holder = 145255
+	}
+	268.8.1 = {
+		holder = 145252
+	}
+	270.1.15 = {
+		holder = 145253
+	}
+	270.5.1 = {
+		holder = 145250
+	}
+	275.7.1 = {
+		holder = 145249
+	}
+	275.9.25 = {
+		holder = 145247
+	}
+	276.6.1 = {
+		holder = 145248
+	}
+	276.9.1 = {
+		holder = 145245
+	}
+	282.10.1 = {
+		holder = 145242
+	}
+	283.8.1 = {
+		holder = 145243
+	}
+	284.11.1 = {
+		holder = 145244
+	}
+	285.7.1 = {
+		holder = 145241
+	}
+	305.4.1 = {
+		holder = 145293
+	}
+	305.5.1 = {
+		holder = 70524
+	}
+	306.7.25 = {
+		holder = 145240
+	}
+	311.5.5 = {
+		holder = 145294
+	}
+	311.6.5 = {
+		holder = 145239
+	}
+	313.8.1 = {
+		holder = 145238
+	}
+	324.9.19 = {
+		holder = 70523
+	}
+	337.5.22 = {
+		holder = 70520
+	}
+	340.4.1 = {
+		holder = 70522
+	}
+	350.2.1 = {
+		holder = 70521
+	}
+	361.11.3 = {
+		holder = 145237
+	}
+	363.6.26 = {
+		holder = 145235
+	}
+	364.2.17 = {
+		holder = 145231
+	}
+	364.3.28 = {
+		holder = 145232
+	}
+	378.8.9 = {
+		holder = 145233
+	}
+	378.12.19 = {
+		holder = 145234
+	}
+	379.1.19 = {
+		holder = 70534
+	}
+	395.1.17 = {
+		holder = 70519
+	}
+	408.5.1 = {
+		holder = 145227
+	}
+	421.2.8 = {
+		holder = 145228
+	}
+	421.9.2 = {
+		holder = 70533
+	}
+	450.7.28 = {
+		holder = 145229
+	}
+	450.8.25 = {
+		holder = 70518
+	}
+	457.1.27 = {
+		holder = 70517
+	}
+	474.1.18 = {
+		holder = 70516
+	}
+	474.11.17 = {
+		holder = 70515
+	}
+	475.1.9 = {
+		holder = 145226
+	}
+	476.8.15 = {
+		holder = 70515
+	}
+	491.4.9 = {
+		holder = 70514
+	}
+	518.7.9 = {
+		holder = 70513
+	}
+	527.8.1 = {
+		holder = 70512
+	}
+	565.11.14 = {
+		holder = 70511
+	}
+	578.10.5 = {
+		holder = 145073
+	}
+	582.8.14 = {
+		holder = 70510
+	}
+	602.11.27 = {
+		holder = 145072
+	}
+	610.10.5 = {
+		holder = 145071
+	}
+	641.2.11 = {
+		holder = 70509
+	}
+	641.4.20 = {
+		holder = 145070
+	}
+	641.10.1 = {
+		holder = 70508
+	}
+	668.7.15 = {
+		holder = 70507
+	}
+	685.9.14 = {
+		holder = 70506
+	}
+	695.11.1 = {
+		holder = 70505
+	}
+	698.11.1 = {
+		holder = 145069
+	}
+	705.8.21 = {
+		holder = 70506
+	}
+	711.11.24 = {
+		holder = 145068
+	}
+	713.6.3 = {
+		holder = 70504
+	}
+	715.11.1 = {
+		holder = 70532
+	}
+	717.3.25 = {
+		holder = 70502
+	}
+	741.6.18 = {
+		holder = 70501
+	}
+	742.7.1 = {
+		holder = 145225
+	}
+	743.11.2 = {
+		holder = 70501
+	}
+	775.9.14 = {
+		holder = 70500
+	}
+	780.9.8 = {
+		holder = 70499
+	}
+	797.8.15 = {
+		holder = 70498
+	}
+	802.10.31 = {
+		holder = 70497
+	}
+	811.7.26 = {
+		holder = 70496
+	}
+	811.10.2 = {
+		holder = 70494
+	}
+	813.7.11 = {
+		holder = 70493
+	}
+	820.12.27 = {
+		holder = 70492
+	}
+	829.10.2 = {
+		holder = 70491
+	}
+	842.1.20 = {
+		holder = 70490
+	}
+	866.1.1 = {
+		succession_laws = { acclamation_succession_law }
+	}
+	866.9.24 = {
+		holder = 1700
+	}
+	867.1.1 = {
+		holder = 1700
+		government = administrative_government
+	}
+}
+h_caspian-pontic_steppe = {
+	691.1.1 = {
+		holder = 74007
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	867.1.1 = {
+		holder = 74025
+		government = tribal_government
+	}
+}
+h_china = {
+	9.1.1 = {
+		holder = han_yuancheng_wang_1
+	}
+	25.8.5 = {
+		holder = imperial_han_1
+	}
+	57.3.29 = {
+		holder = imperial_han_2
+	}
+	75.9.5 = {
+		holder = imperial_han_3
+	}
+	88.4.9 = {
+		holder = imperial_han_4
+	}
+	106.2.13 = {
+		holder = imperial_han_5
+	}
+	106.9.23 = {
+		holder = imperial_han_7
+	}
+	125.12.16 = {
+		holder = imperial_han_8
+	}
+	144.9.20 = {
+		holder = imperial_han_9
+	}
+	145.3.6 = {
+		holder = imperial_han_12
+	}
+	146.8.1 = {
+		holder = imperial_han_15
+	}
+	168.2.17 = {
+		holder = imperial_han_18
+	}
+	189.5.15 = {
+		holder = imperial_han_19
+	}
+	189.9.28 = {
+		holder = imperial_han_20
+	}
+	220.12.11 = {
+		holder = 0
+	}
+	266.2.4 = {
+		holder = imperial_jin_1
+	}
+	290.5.16 = {
+		holder = imperial_jin_4
+	}
+	307.1.8 = {
+		holder = imperial_jin_5
+	}
+	313.6.7 = {
+		holder = imperial_jin_7
+	}
+	318.4.26 = {
+		holder = imperial_jin_9
+	}
+	323.1.4 = {
+		holder = imperial_jin_11
+	}
+	325.10.19 = {
+		holder = imperial_jin_12
+	}
+	342.7.27 = {
+		holder = imperial_jin_13
+	}
+	344.11.17 = {
+		holder = imperial_jin_14
+	}
+	361.7.10 = {
+		holder = imperial_jin_15
+	}
+	365.3.30 = {
+		holder = imperial_jin_20
+	}
+	372.1.6 = {
+		holder = imperial_jin_16
+	}
+	372.9.12 = {
+		holder = imperial_jin_17
+	}
+	396.11.6 = {
+		holder = imperial_jin_18
+	}
+	419.1.28 = {
+		holder = imperial_jin_19
+	}
+	420.7.10 = {
+		holder = 0
+	}
+	581.2.4 = {
+		holder = imperial_sui_1
+	}
+	604.8.13 = {
+		holder = imperial_sui_2
+	}
+	617.11.18 = {
+		holder = imperial_sui_4
+	}
+	618.6.18 = {
+		holder = han_268
+	}
+	626.9.4 = {
+		holder = han_377
+	}
+	649.7.10 = {
+		holder = han_538
+	}
+	683.12.27 = {
+		holder = han_694
+	}
+	684.2.27 = {
+		holder = han_736
+	}
+	690.10.16 = {
+		holder = han_518
+	}
+	705.2.23 = {
+		holder = han_694
+	}
+	710.7.8 = {
+		holder = han_1023
+	}
+	710.9.5 = {
+		holder = han_736
+	}
+	712.9.8 = {
+		holder = han_911
+	}
+	756.8.12 = {
+		holder = han_1149
+	}
+	762.5.16 = {
+		holder = han_1328
+	}
+	779.6.12 = {
+		holder = han_1528
+	}
+	805.2.25 = {
+		holder = han_1834
+	}
+	805.8.31 = {
+		holder = han_2028
+	}
+	820.2.14 = {
+		holder = han_2576
+	}
+	824.1.1 = {
+		holder = han_2956
+	}
+	827.1.13 = {
+		holder = han_2957
+	}
+	840.2.20 = {
+		holder = han_3139
+	}
+	846.4.25 = {
+		holder = han_3026
+	}
+	859.9.13 = {
+		holder = han_3641
+	}
+	867.1.1 = {
+		holder = han_3641
+		government = celestial_government
+	}
+}
+h_france = {
+	751.11.1 = {
+		holder = 131722
+	}
+	768.9.24 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+h_gauda = {
+	320.1.1 = {
+		holder = gupta_3
+	}
+	350.1.1 = {
+		holder = gupta_2
+	}
+	375.1.1 = {
+		holder = gupta_1
+	}
+	415.1.1 = {
+		holder = gupta_6
+	}
+	455.1.1 = {
+		holder = gupta_9
+	}
+	468.1.1 = {
+		holder = gupta_10
+	}
+	473.1.1 = {
+		holder = gupta_11
+	}
+	476.1.1 = {
+		holder = gupta_12
+	}
+	495.1.1 = {
+		holder = gupta_13
+	}
+	530.1.1 = {
+		holder = gupta_14
+	}
+	540.1.1 = {
+		holder = gupta_15
+	}
+	550.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+h_japan = {
+	531.3.10 = {
+		holder = japanese_yamato_193
+	}
+	536.1.25 = {
+		holder = japanese_yamato_194
+	}
+	539.12.30 = {
+		holder = japanese_yamato_1
+	}
+	572.4.30 = {
+		holder = japanese_yamato_3
+	}
+	585.10.3 = {
+		holder = japanese_yamato_4
+	}
+	587.9.9 = {
+		holder = japanese_yamato_2
+	}
+	593.1.15 = {
+		holder = japanese_yamato_5
+	}
+	629.2.2 = {
+		holder = japanese_yamato_7
+	}
+	642.2.9 = {
+		holder = japanese_yamato_11
+	}
+	645.7.12 = {
+		holder = japanese_yamato_12
+	}
+	655.2.14 = {
+		holder = japanese_yamato_11
+	}
+	661.1.3 = {
+		holder = japanese_yamato_8
+	}
+	672.1.9 = {
+		holder = japanese_yamato_14
+	}
+	673.3.20 = {
+		holder = japanese_yamato_9
+	}
+	690.2.14 = {
+		holder = japanese_yamato_15
+	}
+	697.8.22 = {
+		holder = japanese_yamato_17
+	}
+	707.8.18 = {
+		holder = japanese_yamato_18
+	}
+	715.10.3 = {
+		holder = japanese_yamato_19
+	}
+	724.3.3 = {
+		holder = japanese_yamato_20
+	}
+	749.8.19 = {
+		holder = japanese_yamato_21
+	}
+	758.9.7 = {
+		holder = japanese_yamato_180
+	}
+	764.11.6 = {
+		holder = japanese_yamato_21
+	}
+	770.10.23 = {
+		holder = japanese_yamato_23
+	}
+	781.4.3 = {
+		holder = japanese_yamato_24
+	}
+	806.4.9 = {
+		holder = japanese_yamato_25
+	}
+	809.5.18 = {
+		holder = japanese_yamato_26
+	}
+	829.5.29 = {
+		holder = japanese_yamato_27
+	}
+	833.3.22 = {
+		holder = japanese_yamato_28
+	}
+	850.5.4 = {
+		holder = japanese_yamato_29
+	}
+	858.10.7 = {
+		holder = japanese_fujiwara_530
+	}
+	867.1.1 = {
+		holder = japanese_fujiwara_530
+		government = japan_administrative_government
+		effect = {
+			if = {
+				limit = { exists = holder has_dlc_feature = royal_court }
+				holder = { set_court_language = language_chinese }
+			}
+			if = {
+				limit = { has_tgp_dlc_trigger = yes }
+				set_variable = { name = administrative_ui_special_title value = title:k_chrysanthemum_throne }
+			}
+		}
+	}
+}
+h_mongolia = {
+	745.2.28 = {
+		holder = 188783
+	}
+	747.1.1 = {
+		holder = 188784
+	}
+	759.5.1 = {
+		holder = 188785
+	}
+	780.1.1 = {
+		holder = 188786
+	}
+	789.12.1 = {
+		holder = 188787
+	}
+	790.4.18 = {
+		holder = uyghur_yaghlakar_39
+	}
+	790.5.1 = {
+		holder = 188788
+	}
+	795.1.1 = {
+		holder = 194191
+	}
+	805.1.1 = {
+		holder = uyghur_ediz_2
+	}
+	808.1.1 = {
+		holder = 166758
+	}
+	821.1.1 = {
+		holder = 166759
+	}
+	824.1.1 = {
+		holder = 166760
+	}
+	833.1.1 = {
+		holder = 166761
+	}
+	839.1.1 = {
+		holder = uyghur_ediz_9
+	}
+	840.1.1 = {
+		holder = 166765
+	}
+	846.1.1 = {
+		holder = yaglakar_1
+	}
+	848.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+h_persia = {
+	226.1.1 = {
+		holder = 159601
+	}
+	241.1.1 = {
+		holder = 180605
+	}
+	272.1.1 = {
+		holder = 180606
+	}
+	273.1.1 = {
+		holder = 180607
+	}
+	276.1.1 = {
+		holder = 180608
+	}
+	293.1.1 = {
+		holder = 180609
+	}
+	293.4.1 = {
+		holder = 180610
+	}
+	302.1.1 = {
+		holder = 180611
+	}
+	309.1.1 = {
+		holder = 180617
+	}
+	379.1.1 = {
+		holder = 180614
+	}
+	383.1.1 = {
+		holder = 180616
+	}
+	388.1.1 = {
+		holder = 180618
+	}
+	399.1.1 = {
+		holder = 180619
+	}
+	421.1.1 = {
+		holder = 180620
+	}
+	438.1.1 = {
+		holder = 180621
+	}
+	457.1.1 = {
+		holder = 180622
+	}
+	459.1.1 = {
+		holder = 180624
+	}
+	484.6.1 = {
+		holder = 180623
+	}
+	488.1.1 = {
+		holder = 180627
+	}
+	496.1.1 = {
+		holder = 180625
+	}
+	498.1.1 = {
+		holder = 180627
+	}
+	531.9.1 = {
+		holder = 180628
+	}
+	579.1.1 = {
+		holder = 180630
+	}
+	590.1.1 = {
+		holder = 180645
+	}
+	592.1.1 = {
+		holder = 180631
+	}
+	628.2.28 = {
+		holder = 180632
+	}
+	628.6.1 = {
+		holder = 180633
+	}
+	630.4.27 = {
+		holder = 180634
+	}
+	631.5.1 = {
+		holder = 180635
+	}
+	631.9.1 = {
+		holder = 180637
+	}
+	651.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = clan_government
+	}
+}
+h_pratihara = {
+	733.8.14 = {
+		holder = 188377
+	}
+	736.1.1 = {
+		holder = 188378
+	}
+	737.1.1 = {
+		holder = 188379
+	}
+	744.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+h_srivijaya = {
+	671.1.1 = {
+		holder = malay_oldsrivijaya_01
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03
+	}
+	775.1.1 = {
+		holder = javanese_sailendra_05
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06
+	}
+	840.1.1 = {
+		holder = javanese_sanjaya_06
+	}
+	842.1.1 = {
+		holder = malay_soma_02
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07
+	}
+	867.1.1 = {
+		holder = javanese_sailendra_07
+		government = mandala_government
+	}
+}
+h_tibet = {
+	619.1.1 = {
+		holder = 247075
+	}
+	646.1.1 = {
+		holder = 247088
+	}
+	649.1.1 = {
+		holder = 247075
+	}
+	656.1.1 = {
+		holder = 247089
+	}
+	686.1.1 = {
+		holder = 247091
+	}
+	704.6.1 = {
+		holder = 247096
+	}
+	705.1.1 = {
+		holder = 247090
+	}
+	712.1.1 = {
+		holder = 247097
+	}
+	755.1.1 = {
+		holder = 247105
+	}
+	797.1.1 = {
+		holder = 247116
+	}
+	799.1.1 = {
+		holder = 247118
+	}
+	799.6.1 = {
+		holder = 247119
+	}
+	815.1.1 = {
+		holder = 247125
+	}
+	838.11.1 = {
+		holder = 247126
+	}
+	842.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}

@@ -1,0 +1,515 @@
+﻿# MPE 867: Tier-Shifted 867.1.1 Character Claims Bridge
+# Restores explicit history/characters claims onto their tier-shifted landed titles.
+
+mpe867_apply_867_claims_effect = {
+	character:175060 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_rukhaj NOT = { has_title = title:d_rukhaj } }
+			add_pressed_claim = title:d_rukhaj
+		}
+	}
+	character:175060 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_zamindawar NOT = { has_title = title:d_zamindawar } }
+			add_pressed_claim = title:d_zamindawar
+		}
+	}
+	character:73957 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_coimbra NOT = { has_title = title:d_coimbra } }
+			add_pressed_claim = title:d_coimbra
+		}
+	}
+	character:73957 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_beja NOT = { has_title = title:d_beja } }
+			add_pressed_claim = title:d_beja
+		}
+	}
+	character:146148 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_pannonia NOT = { has_title = title:e_pannonia } }
+			add_pressed_claim = title:e_pannonia
+		}
+	}
+	character:73813 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_toledo NOT = { has_title = title:k_toledo } }
+			add_pressed_claim = title:k_toledo
+		}
+	}
+	character:73813 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_calatayud NOT = { has_title = title:d_calatayud } }
+			add_unpressed_claim = title:d_calatayud
+		}
+	}
+	character:73813 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_zaragoza NOT = { has_title = title:d_zaragoza } }
+			add_unpressed_claim = title:d_zaragoza
+		}
+	}
+	character:73813 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_albarracin NOT = { has_title = title:d_albarracin } }
+			add_unpressed_claim = title:d_albarracin
+		}
+	}
+	character:73813 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_fraga NOT = { has_title = title:d_fraga } }
+			add_unpressed_claim = title:d_fraga
+		}
+	}
+	character:45108 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_gurgan NOT = { has_title = title:k_gurgan } }
+			add_unpressed_claim = title:k_gurgan
+		}
+	}
+	character:210014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_tripolitania NOT = { has_title = title:k_tripolitania } }
+			add_pressed_claim = title:k_tripolitania
+		}
+	}
+	character:1228761 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_bazin NOT = { has_title = title:k_bazin } }
+			add_pressed_claim = title:k_bazin
+		}
+	}
+	character:1228761 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_baqlin NOT = { has_title = title:k_baqlin } }
+			add_pressed_claim = title:k_baqlin
+		}
+	}
+	character:1228761 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_naqis NOT = { has_title = title:k_naqis } }
+			add_pressed_claim = title:k_naqis
+		}
+	}
+	character:danis0004 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_castelo_branco NOT = { has_title = title:d_castelo_branco } }
+			add_pressed_claim = title:d_castelo_branco
+		}
+	}
+	character:159646 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_rennes NOT = { has_title = title:d_rennes } }
+			add_pressed_claim = title:d_rennes
+		}
+	}
+	character:159685 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_nantes NOT = { has_title = title:d_nantes } }
+			add_pressed_claim = title:d_nantes
+		}
+	}
+	character:barcelona_00004 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_girona NOT = { has_title = title:d_girona } }
+			add_pressed_claim = title:d_girona
+		}
+	}
+	character:45107 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_mazandaran NOT = { has_title = title:d_mazandaran } }
+			add_pressed_claim = title:d_mazandaran
+		}
+	}
+	character:45107 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_baduspan NOT = { has_title = title:d_baduspan } }
+			add_pressed_claim = title:d_baduspan
+		}
+	}
+	character:6392 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_lotharingia NOT = { has_title = title:e_lotharingia } }
+			add_pressed_claim = title:e_lotharingia
+		}
+	}
+	character:144999 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_france NOT = { has_title = title:e_france } }
+			add_pressed_claim = title:e_france
+		}
+	}
+	character:73857 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_coimbra NOT = { has_title = title:d_coimbra } }
+			add_pressed_claim = title:d_coimbra
+		}
+	}
+	character:142006 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_porto NOT = { has_title = title:k_porto } }
+			add_pressed_claim = title:k_porto
+		}
+	}
+	character:142006 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_braganza NOT = { has_title = title:d_braganza } }
+			add_pressed_claim = title:d_braganza
+		}
+	}
+	character:142006 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_porto NOT = { has_title = title:d_porto } }
+			add_pressed_claim = title:d_porto
+		}
+	}
+	character:83016 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:83187 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:83417 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:83533 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:166024 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:83672 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_munster NOT = { has_title = title:k_munster } }
+			add_pressed_claim = title:k_munster
+		}
+	}
+	character:83707 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_meath NOT = { has_title = title:k_meath } }
+			add_pressed_claim = title:k_meath
+		}
+	}
+	character:83732 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_munster NOT = { has_title = title:k_munster } }
+			add_pressed_claim = title:k_munster
+		}
+	}
+	character:160261 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_thomond NOT = { has_title = title:d_thomond } }
+			add_pressed_claim = title:d_thomond
+		}
+	}
+	character:160261 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_munster NOT = { has_title = title:k_munster } }
+			add_pressed_claim = title:k_munster
+		}
+	}
+	character:korean_gim_silla_25 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_silla NOT = { has_title = title:e_silla } }
+			add_unpressed_claim = title:e_silla
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_egypt NOT = { has_title = title:e_egypt } }
+			add_pressed_claim = title:e_egypt
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_hamadan NOT = { has_title = title:k_hamadan } }
+			add_pressed_claim = title:k_hamadan
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_merv NOT = { has_title = title:k_merv } }
+			add_pressed_claim = title:k_merv
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_medina NOT = { has_title = title:k_medina } }
+			add_pressed_claim = title:k_medina
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_aleppo NOT = { has_title = title:k_aleppo } }
+			add_pressed_claim = title:k_aleppo
+		}
+	}
+	character:34014 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_azerbaijan NOT = { has_title = title:k_azerbaijan } }
+			add_pressed_claim = title:k_azerbaijan
+		}
+	}
+	character:azariqa_0009 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_herat NOT = { has_title = title:k_herat } }
+			add_unpressed_claim = title:k_herat
+		}
+	}
+	character:163101 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_kabul NOT = { has_title = title:k_kabul } }
+			add_unpressed_claim = title:k_kabul
+		}
+	}
+	character:163101 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_aror NOT = { has_title = title:k_aror } }
+			add_unpressed_claim = title:k_aror
+		}
+	}
+	character:163101 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_sauvira NOT = { has_title = title:k_sauvira } }
+			add_unpressed_claim = title:k_sauvira
+		}
+	}
+	character:163101 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_ghur NOT = { has_title = title:k_ghur } }
+			add_unpressed_claim = title:k_ghur
+		}
+	}
+	character:187003 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_bohemia NOT = { has_title = title:k_bohemia } }
+			add_pressed_claim = title:k_bohemia
+		}
+	}
+	character:248305 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_khuttal NOT = { has_title = title:d_khuttal } }
+			add_pressed_claim = title:d_khuttal
+		}
+	}
+	character:sogdian0109 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_soghd NOT = { has_title = title:k_soghd } }
+			add_pressed_claim = title:k_soghd
+		}
+	}
+	character:sogdian0109 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_bukhara NOT = { has_title = title:d_bukhara } }
+			add_pressed_claim = title:d_bukhara
+		}
+	}
+	character:247342 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_nagchu NOT = { has_title = title:d_nagchu } }
+			add_pressed_claim = title:d_nagchu
+		}
+	}
+	character:247342 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_amdo NOT = { has_title = title:d_amdo } }
+			add_pressed_claim = title:d_amdo
+		}
+	}
+	character:247342 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_lhunzhub NOT = { has_title = title:d_lhunzhub } }
+			add_pressed_claim = title:d_lhunzhub
+		}
+	}
+	character:247342 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_xainza NOT = { has_title = title:d_xainza } }
+			add_pressed_claim = title:d_xainza
+		}
+	}
+	character:247342 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_nagchu NOT = { has_title = title:k_nagchu } }
+			add_pressed_claim = title:k_nagchu
+		}
+	}
+	character:163058 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_barcelona NOT = { has_title = title:k_barcelona } }
+			add_unpressed_claim = title:k_barcelona
+		}
+	}
+	character:163058 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_barcelona NOT = { has_title = title:d_barcelona } }
+			add_unpressed_claim = title:d_barcelona
+		}
+	}
+	character:163058 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_girona NOT = { has_title = title:d_girona } }
+			add_unpressed_claim = title:d_girona
+		}
+	}
+	character:163058 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_rossello NOT = { has_title = title:d_rossello } }
+			add_unpressed_claim = title:d_rossello
+		}
+	}
+	character:163100 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_kirman NOT = { has_title = title:k_kirman } }
+			add_unpressed_claim = title:k_kirman
+		}
+	}
+	character:163100 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_zabulistan NOT = { has_title = title:k_zabulistan } }
+			add_unpressed_claim = title:k_zabulistan
+		}
+	}
+	character:163161 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_tabaristan NOT = { has_title = title:k_tabaristan } }
+			add_unpressed_claim = title:k_tabaristan
+		}
+	}
+	character:1000230509 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_zabulistan NOT = { has_title = title:k_zabulistan } }
+			add_unpressed_claim = title:k_zabulistan
+		}
+	}
+	character:163132 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_rayy NOT = { has_title = title:d_rayy } }
+			add_unpressed_claim = title:d_rayy
+		}
+	}
+	character:extra_turks_0002 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_rayy NOT = { has_title = title:d_rayy } }
+			add_unpressed_claim = title:d_rayy
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:e_ngari NOT = { has_title = title:e_ngari } }
+			add_pressed_claim = title:e_ngari
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_tsaparang NOT = { has_title = title:d_tsaparang } }
+			add_pressed_claim = title:d_tsaparang
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_kyunglung NOT = { has_title = title:d_kyunglung } }
+			add_pressed_claim = title:d_kyunglung
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_purang NOT = { has_title = title:d_purang } }
+			add_pressed_claim = title:d_purang
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_gegyai NOT = { has_title = title:d_gegyai } }
+			add_pressed_claim = title:d_gegyai
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_zhongba NOT = { has_title = title:d_zhongba } }
+			add_pressed_claim = title:d_zhongba
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_gar NOT = { has_title = title:d_gar } }
+			add_pressed_claim = title:d_gar
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_leh NOT = { has_title = title:d_leh } }
+			add_pressed_claim = title:d_leh
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_diskit NOT = { has_title = title:d_diskit } }
+			add_pressed_claim = title:d_diskit
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_purang NOT = { has_title = title:k_purang } }
+			add_pressed_claim = title:k_purang
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_ngari NOT = { has_title = title:k_ngari } }
+			add_pressed_claim = title:k_ngari
+		}
+	}
+	character:252005 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_ladakh NOT = { has_title = title:k_ladakh } }
+			add_pressed_claim = title:k_ladakh
+		}
+	}
+	character:5000257 = {
+		if = {
+			limit = { is_alive = yes exists = title:d_dal_riata NOT = { has_title = title:d_dal_riata } }
+			add_unpressed_claim = title:d_dal_riata
+		}
+	}
+	character:5000257 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_ulster NOT = { has_title = title:k_ulster } }
+			add_pressed_claim = title:k_ulster
+		}
+	}
+	character:5000459 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_connacht NOT = { has_title = title:k_connacht } }
+			add_pressed_claim = title:k_connacht
+		}
+	}
+	character:5001002 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_munster NOT = { has_title = title:k_munster } }
+			add_pressed_claim = title:k_munster
+		}
+	}
+	character:5001152 = {
+		if = {
+			limit = { is_alive = yes exists = title:k_munster NOT = { has_title = title:k_munster } }
+			add_pressed_claim = title:k_munster
+		}
+	}
+}

@@ -1,0 +1,1056 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Frankish_titles.txt)
+#MPE
+title_lord = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	de_jure_liege = { k_gevaudan k_maine k_bourbon k_tours k_anjou k_orleans }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+title_lord_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	de_jure_liege = { k_gevaudan k_maine k_bourbon k_tours k_anjou k_orleans }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+title_lordship = {
+	type = title
+	tier = duchy
+	de_jure_liege = { k_gevaudan k_maine k_bourbon k_tours k_anjou k_orleans }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+title_lord = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	titles = { d_bourbon d_sable d_rheingau d_montlhery c_montmorency d_herbauges d_laval d_mayenne d_craon d_segre d_vierzon d_romorantin d_combraille d_sully d_orval d_courtenay d_parthenay d_fontenay d_donzy d_nogent d_amboise d_loches c_mirandola d_stahleck d_mondovi d_montalbon d_boussac d_langenstein d_montlucon d_denobrensis d_castres d_randon d_tournel d_florac d_canilhac d_peyre d_apchier d_murat d_buzancais d_tournon d_montpensier d_niort d_glandeves d_mercoeur d_jersey c_monaco c_domfront d_creyssels d_beduer d_gramat d_retz d_clisson d_ancenis d_guerande d_la_mee d_guerchais d_vendelais d_coglais d_dol d_alet d_poutrocoet d_gouelou d_tregor d_achmensis d_faou d_quintin d_concarneau d_hennebont d_redon d_jaligny d_beaujeu d_dombes d_bresse d_roanne d_loudun c_mirebeau d_didonne d_pons d_aubeterre d_barbezieux d_retais }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+title_lord_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	titles = { d_bourbon d_sable d_rheingau d_montlhery c_montmorency d_herbauges d_laval d_mayenne d_craon d_segre d_vierzon d_romorantin d_combraille d_sully d_orval d_courtenay d_parthenay d_fontenay d_donzy d_nogent d_amboise d_loches c_mirandola d_stahleck d_mondovi d_montalbon d_boussac d_langenstein d_montlucon d_denobrensis d_castres d_randon d_tournel d_florac d_canilhac d_peyre d_apchier d_murat d_buzancais d_tournon d_montpensier d_niort d_glandeves d_mercoeur d_jersey c_monaco c_domfront d_creyssels d_beduer d_gramat d_retz d_clisson d_ancenis d_guerande d_la_mee d_guerchais d_vendelais d_coglais d_dol d_alet d_poutrocoet d_gouelou d_tregor d_achmensis d_faou d_quintin d_concarneau d_hennebont d_redon d_jaligny d_beaujeu d_dombes d_bresse d_roanne d_loudun c_mirebeau d_didonne d_pons d_aubeterre d_barbezieux d_retais }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+title_lordship = {
+	type = title
+	tier = duchy
+	titles = { d_bourbon d_sable d_rheingau d_montlhery c_montmorency d_herbauges d_laval d_mayenne d_craon d_segre d_vierzon d_romorantin d_combraille d_sully d_orval d_courtenay d_parthenay d_fontenay d_donzy d_nogent d_amboise d_loches c_mirandola d_stahleck d_mondovi d_montalbon d_boussac d_langenstein d_montlucon d_denobrensis d_castres d_randon d_tournel d_florac d_canilhac d_peyre d_apchier d_murat d_buzancais d_tournon d_montpensier d_niort d_glandeves d_mercoeur d_jersey c_monaco c_domfront d_creyssels d_beduer d_gramat d_retz d_clisson d_ancenis d_guerande d_la_mee d_guerchais d_vendelais d_coglais d_dol d_alet d_poutrocoet d_gouelou d_tregor d_achmensis d_faou d_quintin d_concarneau d_hennebont d_redon d_jaligny d_beaujeu d_dombes d_bresse d_roanne d_loudun c_mirebeau d_didonne d_pons d_aubeterre d_barbezieux d_retais }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscount = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	de_jure_liege = { e_catalonia e_aquitaine k_gascogne k_berry k_la_marche k_auvergne k_poitou d_herbauges k_limousin k_armagnac k_bigorre k_comminges k_toulouse k_foix k_perigord k_bordeaux k_quercy k_rouergue k_albi k_gevaudan k_agenais k_barcelona k_urgell k_provence }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscount_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	de_jure_liege = { e_catalonia e_aquitaine k_gascogne k_berry k_la_marche k_auvergne k_poitou d_herbauges k_limousin k_armagnac k_bigorre k_comminges k_toulouse k_foix k_perigord k_bordeaux k_quercy k_rouergue k_albi k_gevaudan k_agenais k_barcelona k_urgell k_provence }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscounty = {
+	type = title
+	tier = duchy
+	de_jure_liege = { e_catalonia e_aquitaine k_gascogne k_berry k_la_marche k_auvergne k_poitou d_herbauges k_limousin k_armagnac k_bigorre k_comminges k_toulouse k_foix k_perigord k_bordeaux k_quercy k_rouergue k_albi k_gevaudan k_agenais k_barcelona k_urgell k_provence }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscount_definite = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	titles = { d_carlat d_aubusson d_bellac d_issoudun d_beaumont_sarthe d_saumur d_poher d_porhoet d_french_leon d_rohan d_thiers d_turluron d_livradois d_vodable c_blaye d_castillon d_larochefoucauld d_aunis }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscount_female_definite = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	titles = { d_carlat d_aubusson d_bellac d_issoudun d_beaumont_sarthe d_saumur d_poher d_porhoet d_french_leon d_rohan d_thiers d_turluron d_livradois d_vodable c_blaye d_castillon d_larochefoucauld d_aunis }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+viscounty_definite = {
+	type = title
+	tier = duchy
+	titles = { d_carlat d_aubusson d_bellac d_issoudun d_beaumont_sarthe d_saumur d_poher d_porhoet d_french_leon d_rohan d_thiers d_turluron d_livradois d_vodable c_blaye d_castillon d_larochefoucauld d_aunis }
+	flavourization_rules = { top_liege = no }
+	priority = 19
+}
+count_france = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	titles = { d_saintonge d_quercy d_rouergue d_perigord d_angouleme d_agenais d_bordeaux d_velay d_foix d_couserans d_comminges d_bigorre d_forcalquier d_venaissin d_pallas d_urgell d_puigcerda d_osona d_barcelona d_besalu d_girona d_ampurias d_rossello d_anjou d_tourraine d_nevers }
+	flavourization_rules = { top_liege = no }
+	priority = 21
+}
+count_female_france = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	titles = { d_saintonge d_quercy d_rouergue d_perigord d_angouleme d_agenais d_bordeaux d_velay d_foix d_couserans d_comminges d_bigorre d_forcalquier d_venaissin d_pallas d_urgell d_puigcerda d_osona d_barcelona d_besalu d_girona d_ampurias d_rossello d_anjou d_tourraine d_nevers }
+	flavourization_rules = { top_liege = no }
+	priority = 21
+}
+county_france = {
+	type = title
+	tier = duchy
+	titles = { d_saintonge d_quercy d_rouergue d_perigord d_angouleme d_agenais d_bordeaux d_velay d_foix d_couserans d_comminges d_bigorre d_forcalquier d_venaissin d_pallas d_urgell d_puigcerda d_osona d_barcelona d_besalu d_girona d_ampurias d_rossello d_anjou d_tourraine d_nevers }
+	flavourization_rules = { top_liege = no }
+	priority = 21
+}
+captal_france = {
+	type = character
+	special = holder
+	tier = duchy
+	titles = { d_buch }
+	flavourization_rules = { top_liege = no }
+	priority = 20
+}
+captalat_france = {
+	type = title
+	tier = duchy
+	titles = { d_buch }
+	flavourization_rules = { top_liege = no }
+	priority = 20
+}
+duchy_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { e_aquitaine e_france }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+duchy_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { e_aquitaine e_france }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+duchy_county = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { e_aquitaine e_france }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+catalan_duchy_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_barcelona k_urgell k_provence k_forcalquier k_bar k_savoie k_berry k_blois k_limousin k_tours k_armagnac k_bigorre k_comminges k_gevaudan k_auvergne k_bourbon k_anjou k_orleans k_valois k_champagne d_hainaut k_artois k_flanders k_toulouse k_foix d_hasbania k_nevers k_bordeaux k_agenais k_quercy k_albi k_rouergue k_perigord k_nantes k_rennes k_cornouaille d_penthievre d_vannes k_dumnonia k_la_marche k_geneva k_valais k_poitou k_cleves k_gelre k_julich k_luxembourg k_holland d_lahngau }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+catalan_duchy_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_barcelona k_urgell k_provence k_forcalquier k_bar k_savoie k_berry k_blois k_limousin k_tours k_armagnac k_bigorre k_comminges k_gevaudan k_auvergne k_bourbon k_anjou k_orleans k_valois k_champagne d_hainaut k_artois k_flanders k_toulouse k_foix d_hasbania k_nevers k_bordeaux k_agenais k_quercy k_albi k_rouergue k_perigord k_nantes k_rennes k_cornouaille d_penthievre d_vannes k_dumnonia k_la_marche k_geneva k_valais k_poitou k_cleves k_gelre k_julich k_luxembourg k_holland d_lahngau }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+catalan_duchy_county = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_barcelona k_urgell k_provence k_forcalquier k_bar k_savoie k_berry k_blois k_limousin k_tours k_armagnac k_bigorre k_comminges k_gevaudan k_auvergne k_bourbon k_anjou k_orleans k_valois k_champagne d_hainaut k_artois k_flanders k_toulouse k_foix d_hasbania k_nevers k_bordeaux k_agenais k_quercy k_albi k_rouergue k_perigord k_nantes k_rennes k_cornouaille d_penthievre d_vannes k_dumnonia k_la_marche k_geneva k_valais k_poitou k_cleves k_gelre k_julich k_luxembourg k_holland d_lahngau }
+	priority = 39
+}
+france_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_burgundy k_gascogne k_amalfi k_napoli d_sorrento }
+	priority = 35
+}
+france_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_burgundy k_gascogne k_amalfi k_napoli d_sorrento }
+	priority = 35
+}
+france_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_burgundy k_gascogne k_amalfi k_napoli d_sorrento }
+	priority = 35
+}
+
+dauphin_male_french_MPE = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 42
+	titles = { k_dauphine }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+dauphin_female_french_MPE = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 42
+	titles = { k_dauphine }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+dauphinate_french_MPE = {
+	type = title
+	tier = kingdom
+	priority = 42
+	titles = { k_dauphine }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+
+########Germany
+
+dejure_prince_archbishop_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg k_trier k_mainz k_koln k_bremen k_archreims }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 2229
+}
+dejure_prince_archbishop_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg k_trier k_mainz k_koln k_bremen k_archreims }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 2229
+}
+dejure_prince_archbishop_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg k_trier k_mainz k_koln k_bremen k_archreims }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 2229
+}
+landgrave_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg d_tyrol k_augsburg k_currezia k_alsace k_traungau k_brabant k_westfalen k_ostfalen k_hesse k_thuringia k_holstein k_transjurania d_wurttemberg k_thurgau }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+landgrave_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg d_tyrol k_augsburg k_currezia k_alsace k_traungau k_brabant k_westfalen k_ostfalen k_hesse k_thuringia k_holstein k_transjurania d_wurttemberg k_thurgau }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 29
+}
+landgrave_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_salzburg d_tyrol k_augsburg k_currezia k_alsace k_traungau k_brabant k_westfalen k_ostfalen k_hesse k_thuringia k_holstein k_transjurania d_wurttemberg k_thurgau }
+	priority = 29
+}
+burgrave_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_nuremberg d_siebenburgen d_caslav d_chrudim d_hradec d_litomerice d_prachen d_bechyne k_plzen d_boleslav }
+	priority = 31
+}
+burgrave_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_nuremberg d_siebenburgen d_caslav d_chrudim d_hradec d_litomerice d_prachen d_bechyne k_plzen d_boleslav }
+	priority = 31
+}
+burgrave_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_nuremberg d_siebenburgen d_caslav d_chrudim d_hradec d_litomerice d_prachen d_bechyne k_plzen d_boleslav }
+	priority = 31
+}
+margrave_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_verona d_monferrato k_krain k_nordgau k_friuli k_istria k_genoa k_ancona k_provence_march k_toscana d_baden d_fermo k_piedmonte k_frisia }
+	priority = 31
+}
+margrave_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_verona d_monferrato k_krain k_nordgau k_friuli k_istria k_genoa k_ancona k_provence_march k_toscana d_baden d_fermo k_piedmonte k_frisia }
+	priority = 31
+}
+margrave_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_verona d_monferrato k_krain k_nordgau k_friuli k_istria k_genoa k_ancona k_provence_march k_toscana d_baden d_fermo k_piedmonte k_frisia }
+	priority = 31
+}
+palatine_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_west_franconia k_east_franconia d_chester d_pfalz d_tubingen k_upper_burgundy }
+	priority = 33
+}
+palatine_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_west_franconia k_east_franconia d_chester d_pfalz d_tubingen k_upper_burgundy }
+	priority = 33
+}
+palatine_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_west_franconia k_east_franconia d_chester d_pfalz d_tubingen k_upper_burgundy }
+	priority = 33
+}
+german_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_angria k_swabia k_bavaria k_carinthia k_upper_lorraine k_lower_lorraine }
+	priority = 35
+}
+german_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_angria k_swabia k_bavaria k_carinthia k_upper_lorraine k_lower_lorraine }
+	priority = 35
+}
+german_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_angria k_swabia k_bavaria k_carinthia k_upper_lorraine k_lower_lorraine }
+	priority = 35
+}
+# County
+county_lombard = { # Gastaldate
+	type = title
+	tier = duchy
+	priority = 20
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_lombard }
+}
+count_lombard = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	name_lists = { name_list_lombard }
+	flavourization_rules = { top_liege = no }
+	priority = 18
+}
+count_lombard_female = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	name_lists = { name_list_lombard }
+	flavourization_rules = { top_liege = no }
+	priority = 18
+}
+#########
+king_german_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_saxony_herzog e_bavaria_herzog e_swabia_herzog e_carinthia_herzog e_upper_lorraine e_lower_lorraine e_aquitaine_duchy e_brittany_duchy e_normandy_duchy e_burgundy_duchy e_gascogne_duchy }
+	priority = 47
+}
+king_german_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_saxony_herzog e_bavaria_herzog e_swabia_herzog e_carinthia_herzog e_upper_lorraine e_lower_lorraine e_aquitaine_duchy e_brittany_duchy e_normandy_duchy e_burgundy_duchy e_gascogne_duchy }
+	priority = 47
+}
+king_german_duchy = {
+	type = title
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_saxony_herzog e_bavaria_herzog e_swabia_herzog e_carinthia_herzog e_upper_lorraine e_lower_lorraine e_aquitaine_duchy e_brittany_duchy e_normandy_duchy e_burgundy_duchy e_gascogne_duchy }
+	priority = 47
+}
+king_france_higher = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_france e_aquitaine e_england k_burgundy e_brittany e_italy e_sicily e_navarra e_leon k_aragon e_scotland e_denmark e_sweden e_norway e_bulgaria }
+	priority = 62
+}
+king_france_higher_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_france e_aquitaine e_england k_burgundy e_brittany e_italy e_sicily e_navarra e_leon k_aragon e_scotland e_denmark e_sweden e_norway e_bulgaria }
+	priority = 62
+}
+kingdom_france_higher = {
+	type = title
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_france e_aquitaine e_england k_burgundy e_brittany e_italy e_sicily e_navarra e_leon k_aragon e_scotland e_denmark e_sweden e_norway e_bulgaria }
+	priority = 62
+}
+
+king_count_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_flanders_county e_champagne_county e_toulouse_county }
+	priority = 47
+}
+king_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_flanders_county e_champagne_county e_toulouse_county }
+	priority = 47
+}
+king_county = {
+	type = title
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_flanders_county e_champagne_county e_toulouse_county }
+	priority = 47
+}
+
+emperor_king_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_france_king h_england_king h_ireland_king h_scotland_king h_east_francia h_west_francia }
+	priority = 109
+}
+emperor_king_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_france_king h_england_king h_ireland_king h_scotland_king h_east_francia h_west_francia }
+	priority = 109
+}
+emperor_kingdom = {
+	type = title
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_france_king h_england_king h_ireland_king h_scotland_king h_east_francia h_west_francia }
+	priority = 109
+}
+
+emperor_crown_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_leon_crown h_aragon_crown }
+	priority = 109
+}
+emperor_crown_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_leon_crown h_aragon_crown }
+	priority = 109
+}
+emperor_crown = {
+	type = title
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_leon_crown h_aragon_crown }
+	priority = 109
+}
+
+universum_regnum_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_universum_regnum }
+	priority = 409
+}
+
+universum_regnum_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = hegemony
+	flavourization_rules = { top_liege = no }
+	titles = { h_universum_regnum }
+	priority = 409
+}
+
+####Abbey
+
+count_abbey_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_corvey c_corbie d_prum d_stavelot d_bobbio c_malmedy c_saint_denis d_fulda d_sankt_gallen d_saint_maurice }
+	#governments = { ecclesiastical_government theocracy_government }
+	priority = 50
+}
+count_abbey_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_corvey c_corbie d_prum d_stavelot d_bobbio c_malmedy c_saint_denis d_fulda d_sankt_gallen d_saint_maurice }
+	#governments = { ecclesiastical_government theocracy_government }
+	priority = 50
+}
+county_abbey = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_corvey c_corbie d_prum d_stavelot d_bobbio c_malmedy c_saint_denis d_fulda d_sankt_gallen d_saint_maurice }
+	#governments = { ecclesiastical_government theocracy_government }
+	priority = 50
+}
+barony_abbey = {
+	type = title
+	tier = county
+	flavourization_rules = { top_liege = no }
+	titles = { c_corvey c_corbie c_prum c_stavelot c_bobbio c_saint_denis c_novalesa c_romsey c_winchcombe c_saint_maurice c_andernach c_gorze c_lorsch c_fritzlar c_hersfeld c_saint_remi c_chelles c_benediktbeuern c_saint_claude c_disentis c_echternach c_ellwangen c_jumieges c_innichen c_ferrieres c_saint_benoit c_lobbes c_luxeuil c_marchtal c_marmoutier c_mondsee c_montstmichel c_orbais c_ochsenfurt c_nivelles c_peronne c_pfafers c_moutier c_remiremont c_saint_medard c_sankt_polten c_argonne c_weltenburg c_morimond c_clairvaux c_tegernsee c_chiemsee c_baume c_munchsmunster c_schwarzach c_schuttern c_feuchtwangen c_niederaltaich c_savigny c_cruas c_lerins c_schonau c_saint_maixent c_charroux c_brantome c_massay c_chatelliers c_maupertuis c_moissac c_saintgilles c_lagrasse c_soreze c_venerque c_simorre c_vezelay c_cassino c_obernaltach c_saint_andoche c_entrammes c_redon c_cadouin c_malmedy c_lorch c_bardney c_buckfast c_kornelimunster c_vabres c_lombez c_vielmur c_caunes c_grande_sauve c_lareole c_waasmunster c_hirsau c_mosbach c_alpirsbach c_maursmunster c_murbach c_nantua c_nonantola c_reichenau c_engelberg c_kremsmunster c_kaiserwerth c_kempten c_kitzingen c_landevennec c_cluny c_saint_jean_angely c_sackingen c_pirmasens c_gandersheim c_quedlinburg c_essen c_werden c_mont_saint_eloi c_centule c_seckau c_solignac c_saint_die c_sankt_blasien c_bourgueil c_fontevraud c_saint_evroult c_brugnato c_fruttuaria c_san_salvatore_brescia c_santeufemia c_sankt_gallen c_einsiedeln c_payerne c_chartreuse c_citeaux c_tournus c_aniane c_aulps c_saint_marcouf c_conques c_figeac c_souillac c_tulle c_marcilhac c_pohlde c_amorbach c_holzkirchen_wertheim c_mettlach_abbey c_tholey_abbey c_schwarzach_abbey c_ebersheim c_hesse_abbey c_herbitzheim c_saint_amand c_saint_victor_marseille c_saint_roman c_stponsdethomieres c_soulac }
+	religions = { christianity_religion }
+	priority = 250
+}
+baron_abbey_male = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	flavourization_rules = { top_liege = no }
+	titles = { c_corvey c_corbie c_prum c_stavelot c_bobbio c_saint_denis c_novalesa c_romsey c_winchcombe c_saint_maurice c_andernach c_gorze c_lorsch c_fritzlar c_hersfeld c_saint_remi c_chelles c_benediktbeuern c_saint_claude c_disentis c_echternach c_ellwangen c_jumieges c_innichen c_ferrieres c_saint_benoit c_lobbes c_luxeuil c_marchtal c_marmoutier c_mondsee c_montstmichel c_orbais c_ochsenfurt c_nivelles c_peronne c_pfafers c_moutier c_remiremont c_saint_medard c_sankt_polten c_argonne c_weltenburg c_morimond c_clairvaux c_tegernsee c_chiemsee c_baume c_munchsmunster c_schwarzach c_schuttern c_feuchtwangen c_niederaltaich c_savigny c_cruas c_lerins c_schonau c_saint_maixent c_charroux c_brantome c_massay c_chatelliers c_maupertuis c_moissac c_saintgilles c_lagrasse c_soreze c_venerque c_simorre c_vezelay c_cassino c_obernaltach c_saint_andoche c_entrammes c_redon c_cadouin c_malmedy c_lorch c_bardney c_buckfast c_kornelimunster c_vabres c_lombez c_vielmur c_caunes c_grande_sauve c_lareole c_waasmunster c_hirsau c_mosbach c_maursmunster c_murbach c_nantua c_nonantola c_reichenau c_engelberg c_kremsmunster c_kaiserwerth c_kempten c_kitzingen c_landevennec c_cluny c_saint_jean_angely c_sackingen c_pirmasens c_gandersheim c_quedlinburg c_essen c_werden c_mont_saint_eloi c_centule c_seckau c_solignac c_saint_die c_sankt_blasien c_bourgueil c_fontevraud c_brugnato c_fruttuaria c_san_salvatore_brescia c_santeufemia }
+	religions = { christianity_religion }
+	priority = 20
+}
+baron_abbey_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	flavourization_rules = { top_liege = no }
+	titles = { c_corvey c_corbie c_prum c_stavelot c_bobbio c_saint_denis c_novalesa c_romsey c_winchcombe c_saint_maurice c_andernach c_gorze c_lorsch c_fritzlar c_hersfeld c_saint_remi c_chelles c_benediktbeuern c_saint_claude c_disentis c_echternach c_ellwangen c_jumieges c_innichen c_ferrieres c_saint_benoit c_lobbes c_luxeuil c_marchtal c_marmoutier c_mondsee c_montstmichel c_orbais c_ochsenfurt c_nivelles c_peronne c_pfafers c_moutier c_remiremont c_saint_medard c_sankt_polten c_argonne c_weltenburg c_morimond c_clairvaux c_tegernsee c_chiemsee c_baume c_munchsmunster c_schwarzach c_schuttern c_feuchtwangen c_niederaltaich c_savigny c_cruas c_lerins c_schonau c_saint_maixent c_charroux c_brantome c_massay c_chatelliers c_maupertuis c_moissac c_saintgilles c_lagrasse c_soreze c_venerque c_simorre c_vezelay c_cassino c_obernaltach c_saint_andoche c_entrammes c_redon c_cadouin c_malmedy c_lorch c_bardney c_buckfast c_kornelimunster c_vabres c_lombez c_vielmur c_caunes c_grande_sauve c_lareole c_waasmunster c_hirsau c_mosbach c_maursmunster c_murbach c_nantua c_nonantola c_reichenau c_engelberg c_kremsmunster c_kaiserwerth c_kempten c_kitzingen c_landevennec c_cluny c_saint_jean_angely c_sackingen c_pirmasens c_gandersheim c_quedlinburg c_essen c_werden c_mont_saint_eloi c_centule c_seckau c_solignac c_saint_die c_sankt_blasien c_bourgueil c_fontevraud c_saint_victor_marseille c_brugnato c_fruttuaria c_san_salvatore_brescia c_santeufemia }
+	religions = { christianity_religion }
+	priority = 20
+}
+barony_archbishopric = {
+	type = title
+	tier = county
+	flavourization_rules = { top_liege = no }
+	titles = { c_trevirensis c_coloniensis c_mainz c_bremensis c_bisuntina c_turonensis c_senonensis c_rothomagensis c_remensis c_bituricensis c_burdigalensis c_auch c_narbonensis c_lugdunensis c_viennensis c_arelatensis c_aquensis c_embrun c_canterbury c_eboracensis c_glasgow c_st_andrews c_armagh c_emly c_tuam c_dublin c_mediolanensis c_genoa c_reggio_calabria c_bari c_ravenna c_aquileia c_split c_cagliari c_tarragona c_toledo c_sevilla c_merida c_braga c_tangiers }
+	#holding = church_holding
+	religions = { christianity_religion }
+	priority = 122
+}
+barony_bishopric = {
+	type = title
+	tier = county
+	flavourization_rules = { top_liege = no }
+	titles = { c_hamburg c_verdensis c_mindensis c_osnabrugensis c_monasteriensis c_paderbornensis c_hildesiensis c_halberstadt c_herbipolensis c_mainz c_bamberg c_vormatiensis c_spirensis c_basel c_argentoratensis c_konstanz c_chur c_augsburg_bishopric c_salisburgensis c_sabiona c_passau c_freising c_eystettensis c_ratisbonensis c_ultraiectensis c_liege c_metensis c_tullensis c_virodunensis c_sion c_augustana c_lausanne c_geneva c_corisopitensis c_st_pol_de_leon c_venetensis c_treguier c_dol c_saint_malo c_saint_brieuc c_nannetensis c_rhedonensis c_nicensis c_vence c_antibes c_glandeves c_senez c_riez c_digne c_sisteron c_vapincensis c_embrun c_frejus c_tolonensis c_marseille c_aquensis c_arelatensis c_cavaillon c_avignon c_carpentras c_vaison c_orange c_tricastin_bishop c_die c_valentinensis c_belley c_gratianopolitana c_tarentaise c_saint_michel_de_maurienne c_therouanne c_cambrai c_tornacensis c_ambianensis c_atrebatensis c_noyon c_beauvais c_meldensis c_ebroicensis c_suessionensis c_catalaunensis c_silvanectensis c_trecensis c_lingonensis c_paris c_lisieux c_baiocensis c_sees c_constantiensis c_abrincensis c_carnutensis c_cenomanensis c_andegavensis c_orleans c_autissiodorensis c_augustodunensis c_cabilonensis c_matisconensis c_nivernensis c_pictaviensis c_saintes c_engolismensis c_lemovicensis c_clermont_sur_ailler c_le_puy c_viviers c_mende c_uzes c_nemausensis c_maguelone c_lotevensis c_agde c_biterrensis c_tolosana c_carcassonensis c_albiensis c_rodez c_perigueux c_cadurcensis c_agennensis c_lectoure c_auch c_saint_lizier c_bertrand_de_comminges c_saint_lezer c_sainte_marie c_lescar c_aira c_dax c_bazadais c_eauze c_roma c_genoa c_ravenna c_aquileia c_grado c_pisa c_firenze c_siena c_capua c_napoli c_ivrea c_vercelli c_novara c_turin c_acqui c_asti c_mondovi c_alba_di_monferrato c_tortona c_savona c_naulensis c_albenga c_ventimiglia c_lodi c_olivolo c_reggio_emilia c_canterbury c_winchester c_chichester c_rochester c_london c_dorcester c_norwich c_ely c_lincoln c_lichfield c_chester c_coventry c_worcester c_hereford c_crediton c_wells c_sherborne c_durham c_carlisle c_glasgow c_st_andrews c_whithorn c_kirkwall c_lismore_scot c_iona c_rosemarkie c_dornoch c_elgin c_aberdeen c_brechin c_dunblane c_dunkeld c_saint_asaph c_bangor_fawr c_st_davids c_llandaff c_rosscarbery c_innisfallen c_ardfert c_cloyne c_lismore c_cork c_limerick c_emly c_killaloe c_kilfenora c_kilmacduagh c_kilkenny c_leighlin c_waterford c_ferns c_kildare c_trim c_adragh c_clonmacnoise c_clonfert c_elphin c_roscommon c_kilmore c_achonry c_mayo c_killala c_annaghdown c_ardstraw c_clogher c_raphoe c_derry c_connor c_dromore c_downpatrick c_squilluce c_gerace c_tropea c_cosenza c_san_marco_argentano c_santa_severina c_cotrone c_gallipoli c_orlanto c_matera c_cefalu c_patti c_monreale c_palermo c_mazara c_agricento c_syracusa c_messina c_catania c_tui c_ourense c_lugo c_mondonedo c_santiago c_astorga c_porto c_cadiz c_barcelona c_elne c_girona c_seu_d_urgell c_lleida c_tarragona c_tortosa c_huesca c_pamplona c_calahorra }
+	#holding = church_holding
+	religions = { christianity_religion }
+	priority = 120
+}
+
+baron_theocracy_male_catholic = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 7
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+baron_theocracy_female_catholic = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 7
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+barony_theocracy_catholic = {
+	type = title
+	tier = county
+	priority = 10
+	faiths = { christian_faith catholic }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+
+baron_theocracy_male_catholic_italy = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 12
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	name_lists = { name_list_cisalpine name_list_lombard 
+	name_list_italian name_list_sardinian name_list_sicilian }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+baron_theocracy_female_catholic_italy = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 12
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	name_lists = { name_list_cisalpine name_list_lombard 
+	name_list_italian name_list_sardinian name_list_sicilian }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+barony_theocracy_catholic_italy = {
+	type = title
+	tier = county
+	priority = 12
+	faiths = { christian_faith }
+	name_lists = { name_list_cisalpine name_list_lombard 
+	name_list_italian name_list_sardinian name_list_sicilian }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+
+duchy_princebishop_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_bamberg d_eichstadt d_freising d_basel d_osnabruck k_munster d_paderborn k_liege d_metz d_wurzburg k_utrecht }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 33
+}
+duchy_princebishop_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_bamberg d_eichstadt d_freising d_basel d_osnabruck k_munster d_paderborn k_liege d_metz d_wurzburg k_utrecht }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 33
+}
+duchy_princebishopric = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_bamberg d_eichstadt d_freising d_basel d_osnabruck k_munster d_paderborn k_liege d_metz d_wurzburg k_utrecht }
+	governments = { ecclesiastical_government theocracy_government }
+	priority = 33
+}
+
+###Venetia
+
+baron_admin_male_venice = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	governments = { administrative_government }
+	de_jure_liege = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+baron_admin_female_venice = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	governments = { administrative_government }
+	de_jure_liege = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 17
+}
+barony_admin_venice = {
+	type = title
+	tier = county
+	governments = { administrative_government republic_government }
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_cisalpine name_list_italian}
+	priority = 17
+}
+
+count_admin_male_venice = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	governments = { administrative_government }
+	#de_jure_liege = { k_venice k_istria }
+	titles = { d_metamauco d_veneto d_venezia d_pula d_istria }
+	flavourization_rules = { top_liege = no }
+	priority = 55
+}
+count_admin_female_venice = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	governments = { administrative_government }
+	#de_jure_liege = { k_venice }
+	titles = { d_metamauco d_veneto d_venezia d_pula d_istria }
+	flavourization_rules = { top_liege = no }
+	priority = 55
+}
+county_admin_venice = {
+	type = title
+	tier = duchy
+	governments = { administrative_government }
+	#de_jure_liege = { k_venice k_istria }
+	titles = { d_metamauco d_veneto d_venezia d_pula d_istria }
+	flavourization_rules = { top_liege = no }
+	priority = 55
+}
+
+duke_admin_male_venice = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	governments = { administrative_government }
+	de_jure_liege = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 50
+}
+duke_admin_female_venice = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	governments = { administrative_government }
+	de_jure_liege = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 50
+}
+duchy_admin_venice = {
+	type = title
+	tier = kingdom
+	governments = { administrative_government }
+	de_jure_liege = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 50
+}
+
+king_admin_male_venice = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	governments = { administrative_government }
+	#de_jure_liege = { e_venice }
+	titles = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 300
+}
+king_admin_female_venice = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	governments = { administrative_government }
+	#de_jure_liege = { e_venice }
+	titles = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 300
+}
+kingdom_admin_venice = {
+	type = title
+	tier = empire
+	governments = { administrative_government }
+	#de_jure_liege = { e_venice }
+	titles = { e_venice }
+	flavourization_rules = { top_liege = no }
+	priority = 300
+}
+
+count_male_anglo = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_anglo_saxon}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 55
+}
+count_female_anglo = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_anglo_saxon}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 55
+}
+county_anglo = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_anglo_saxon}
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 50
+}
+
+county_sussex_rape = {
+	type = title
+	tier = duchy
+	titles = { d_sussex d_chichester d_arun d_bramber d_pevensey d_hastings }
+	flavourization_rules = { top_liege = no }
+	priority = 52
+}
+
+count_feudal_male_k_wales = { # Lord
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 19
+	governments = { feudal_government }
+	de_jure_liege = { e_wales h_england_king }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+count_feudal_female_k_wales = { # Lady
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 19
+	governments = { feudal_government }
+	de_jure_liege = { e_wales h_england_king }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+county_feudal_k_wales = { # Lordship
+	type = title
+	tier = duchy
+	priority = 19
+	governments = { feudal_government tribal_government }
+	de_jure_liege = { e_wales h_england_king }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+
+duke_shire_england = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	governments = { feudal_government tribal_government }
+	de_jure_liege = { h_england_king }
+	flavourization_rules = { top_liege = no }
+	priority = 50
+}
+duke_shire_england_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	governments = { feudal_government tribal_government }
+	de_jure_liege = { h_england_king }
+	flavourization_rules = { top_liege = no }
+	priority = 50
+}
+duchy_shire_england = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_gloucestershire d_devon d_dorset d_wiltshire d_hampton d_surrey d_essex d_hertfordshire d_buckinghamshire d_oxfordshire d_worcestershire d_warwickshire d_northamptonshire d_huntingdonshire d_shropshire d_staffordshire d_derby d_nottinghamshire d_cheshire d_lincolnshire d_leicestershire d_cambridgeshire d_suffolk }
+	priority = 29
+}
+
+irish_baron_abbey_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 12
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	name_lists = { name_list_irish name_list_gaelic name_list_pictish }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+irish_baron_abbey_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 12
+	governments = { ecclesiastical_government theocracy_government }
+	faiths = { christian_faith }
+	name_lists = { name_list_irish name_list_gaelic name_list_pictish }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+irish_barony_abbey = {
+	type = title
+	tier = county
+	priority = 12
+	faiths = { christian_faith }
+	name_lists = { name_list_irish name_list_gaelic name_list_pictish }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+crusader_duchy_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	faiths = { christian_faith }
+	flavourization_rules = { top_liege = no }
+	titles = { d_edessa k_antioch k_lebanon k_sidon k_palestine k_urdunn k_damascus k_homs k_palmyra d_ascalon d_acre }
+	priority = 32
+}
+crusader_duchy_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	faiths = { christian_faith }
+	flavourization_rules = { top_liege = no }
+	titles = { d_edessa k_antioch k_lebanon k_sidon k_palestine k_urdunn k_damascus k_homs k_palmyra d_ascalon d_acre }
+	priority = 32
+}
+crusader_duchy_county = {
+	type = title
+	tier = kingdom
+	faiths = { christian_faith }
+	flavourization_rules = { top_liege = no }
+	titles = { d_edessa k_antioch k_lebanon k_sidon k_palestine k_urdunn k_damascus k_homs k_palmyra d_ascalon d_acre }
+	priority = 32
+}

@@ -1,0 +1,1217 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "macro_region": "western_europe",
+  "summary": {
+    "baseline_h": 4,
+    "baseline_e": 19,
+    "revised_h": 4,
+    "revised_e": 15,
+    "landable_provinces_total": 3535
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_britannia",
+      "tier": "h",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "Britannia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_britannia"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Scrubbed anachronistic cn_pictavia/cn_alba from h_britannia; retained Insular Britain & Ireland hierarchy."
+      ],
+      "rationale_867": "Insular macro-sphere of Great Britain and Ireland at 1 Jan 867 CE; all 4 constituent e_ realms retained with k_-level 867 refinements.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_britannia_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "h_carolingian",
+      "tier": "h",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "Carolingian Empire",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_carolingian"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Locked R3 decision-formed titular super-hegemony representing the Carolingian imperial claim after Verdun (843) and Prüm (855).",
+      "sources": [
+        "SPEC.md",
+        "tools/config.py"
+      ]
+    },
+    {
+      "baseline_key": "h_france",
+      "tier": "h",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "West Francia & Burgundy",
+      "disposition": "retained",
+      "target_keys": [
+        "h_france"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Split e_burgundy into e_provence and e_upper_burgundy (both proposed for M8 cross-region transfer to h_italy / h_germany); moved West-of-Saône d_beaujeu, d_forez, d_roanne to k_burgundy (e_france); moved k_berry to e_aquitaine; swapped d_balaguer/d_ribagorza with h_spain."
+      ],
+      "rationale_867": "West Frankish realm under Charles the Bald (Regnum Francorum Occidentalium, 867) plus temporarily retained Middle Frankish e_provence/e_upper_burgundy pending M8 cross-region transfer.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/west_francia_867_pagi_v6.json"
+      ]
+    },
+    {
+      "baseline_key": "h_spain",
+      "tier": "h",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": null,
+      "baseline_english_name": "Hispania",
+      "disposition": "retained",
+      "target_keys": [
+        "h_spain"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Consolidated post-867 Christian kingdoms (e_leon, e_castille, e_spanish_galicia, e_portugal) into Kingdom of Asturias (e_asturias); replaced post-1035 e_aragon with Umayyad Upper March (e_upper_march); aligned Duero, Mondego (Coimbra), and Ebro frontiers."
+      ],
+      "rationale_867": "Iberian Peninsula macro-sphere (Umayyad Emirate of Córdoba & Christian realms of Asturias and Pamplona on 1 Jan 867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_spain_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "e_england",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_britannia",
+      "baseline_english_name": "England",
+      "disposition": "retained",
+      "target_keys": [
+        "e_england"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_five_boroughs -> k_east_mercia (Five Boroughs is post-877/942 Danelaw).",
+        "Moved d_lincolnshire (Lindsey, 12c) from k_york to k_east_mercia.",
+        "Set k_canterbury capital from c_romney to c_canterbury; renamed k_lancaster display to 'Northwestern Mercia & Peak' and scrubbed non-Brythonic cn_rheged and k_norfolk cn_northfolc."
+      ],
+      "rationale_867": "Anglo-Saxon Heptarchy (Wessex, Mercia, East Anglia, Kent/Sussex) & Great Heathen Army frontier (Jórvík captured Nov 866) at 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_england_867_v2.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_ireland",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_britannia",
+      "baseline_english_name": "Ireland",
+      "disposition": "retained",
+      "target_keys": [
+        "e_ireland"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_munster/k_ormond/k_desmond display names and historical_entity to 867 Tuadmumu/Urmumu/Deasmumu under Éoganachta Cashel (pre-Dál gCais rise)."
+      ],
+      "rationale_867": "Ériu / High Kingship of Tara under Áed Findliath (Cenél nEógain) and Irish provincial overkingdoms plus coastal Norse enclaves on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_ireland_867_v2.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_scotland",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_britannia",
+      "baseline_english_name": "Alba / Scotland",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_scotland"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed display name 'Alba / Scotland' -> 'Pictland & Alba' (Constantine I Rex Pictorum, 867).",
+        "Scrubbed anachronistic cn_aberdeenshire from k_aberdeen and misplaced cn_katanes from k_moray."
+      ],
+      "rationale_867": "Kingdom of the Picts (Fortriu/Pictland) under Constantine I (862-876), British Alt Clut (Strathclyde), and Norse-Gaelic Suðreyjar at 1 Jan 867 CE, prior to post-900 Alba/Scotia terminology.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_scotland_867_v2.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_wales",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_britannia",
+      "baseline_english_name": "Wales",
+      "disposition": "retained",
+      "target_keys": [
+        "e_wales"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_morgannwg display name from 'Morgannwg & Gwent' to 'Glywysing & Gwent' (prior to Morgan Hen c. 930-974)."
+      ],
+      "rationale_867": "Welsh kingdoms of Gwynedd & Powys (Rhodri Mawr), Seisyllwg, Dyfed, Glywysing, and Gwent on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_wales_867_v2.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_aquitaine",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "Aquitaine",
+      "disposition": "retained",
+      "target_keys": [
+        "e_aquitaine"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Reparented k_berry (40 counties, Bourges / Aquitania Prima) from e_france into e_aquitaine."
+      ],
+      "rationale_867": "Carolingian Kingdom of Aquitaine (Regnum Aquitaniae, held by Charles the Bald / Louis the Stammerer in 867, including Berry/Bourges).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/aquitaine_867_pagi_v1.json"
+      ]
+    },
+    {
+      "baseline_key": "e_brittany",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "Brittany",
+      "disposition": "retained",
+      "target_keys": [
+        "e_brittany"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Independent Kingdom of Brittany under King Salomon (reigned 857-874, holding Rennes and Nantes since 851 Treaty of Angers) on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/west_francia_867_pagi_v6.json"
+      ]
+    },
+    {
+      "baseline_key": "e_burgundy",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "Burgundy & Provence",
+      "disposition": "split",
+      "target_keys": [
+        "e_provence",
+        "e_upper_burgundy"
+      ],
+      "target_macro_regions": [
+        "central_northern_europe",
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Split pre-933 Kingdom of Arles composite e_burgundy into e_provence (k_provence, k_provence_march, k_forcalquier, k_dauphine, k_lyon) and e_upper_burgundy (k_upper_burgundy, k_transjurania, k_geneva, k_savoie).",
+        "Transferred West-of-Saône d_beaujeu, d_forez, d_roanne (17c) from k_lyon to West Frankish k_burgundy (e_france)."
+      ],
+      "rationale_867": "On 1 Jan 867 CE the Kingdom of Arles (933) did not exist: Provence was ruled by Emperor Louis II of Italy (since 863), while Upper & Transjurane Burgundy and Lyon/Vienne were Middle Frankish lands under Lothair II.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/burgundy_867_pagi_v6.json"
+      ]
+    },
+    {
+      "baseline_key": "e_france",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "West Francia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_france"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed post-911 k_normandy -> k_neustria.",
+        "Fixed k_burgundy label from 'Lower Burgundy (West)' to 'Burgundy (Autun & Dijon)' and transferred d_beaujeu, d_forez, d_roanne from k_lyon into k_burgundy.",
+        "Reparented k_berry from e_france to e_aquitaine."
+      ],
+      "rationale_867": "Kingdom of West Francia under Charles the Bald (bounded by the Saône-Rhône on the east per 843 Treaty of Verdun) on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/west_francia_867_pagi_v6.json"
+      ]
+    },
+    {
+      "baseline_key": "e_gascony",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "Vasconia / Gascony",
+      "disposition": "retained",
+      "target_keys": [
+        "e_gascony"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Autonomous Duchy/Regnum of Vasconia (Gascony, Armagnac, Bigorre/Béarn, Comminges) under Sancho III Mitarra on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/gascony_867_staging_v1.json"
+      ]
+    },
+    {
+      "baseline_key": "e_gothia",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_france",
+      "baseline_english_name": "Gothia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_gothia",
+        "e_upper_march"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Moved Umayyad-held d_balaguer (6c) from k_urgell to k_larida (e_upper_march).",
+        "Moved Frankish Spanish March d_ribagorza (6c) from k_aragon into k_urgell."
+      ],
+      "rationale_867": "West Frankish March of Gothia (Septimania, Narbonne) and Marca Hispanica (Barcelona, Girona, Urgell, Cerdanya, Pallars-Ribagorza) on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/gothia_867_pagi_v1.json"
+      ]
+    },
+    {
+      "baseline_key": "e_andalusia",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Al-Andalus (Córdoba Core)",
+      "disposition": "retained",
+      "target_keys": [
+        "e_andalusia"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred Umayyad Middle March frontier duchy d_atienza (Gormaz/Atienza, 4c) from k_castilla to k_march_middle."
+      ],
+      "rationale_867": "Core and Middle March of the Umayyad Emirate of Córdoba under Emir Muhammad I (reigned 852-886) on 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_andalusia_867_v3.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_aragon",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Upper March & Aragon",
+      "disposition": "retired",
+      "target_keys": [
+        "e_upper_march",
+        "e_navarra",
+        "e_gothia"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Replaced e_aragon with e_upper_march (k_zaragoza + renamed k_larida [from k_catalunya_nova] + Banu Qasi k_najera).",
+        "Reparented Christian County of Aragon & Sobrarbe (k_aragon) to Pamplona (e_navarra).",
+        "Moved d_ribagorza from k_aragon to k_urgell (e_gothia)."
+      ],
+      "rationale_867": "Kingdom of Aragon did not exist until 1035; in 867 the Ebro basin (Zaragoza, Lleida, Tortosa, Tudela, Rioja) was the Banu Qasi / Umayyad Upper March (al-Thaghr al-A'la), while Aragon/Sobrarbe was a small county in Pamplona's orbit.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/aragon_867_pagi_v3.json"
+      ]
+    },
+    {
+      "baseline_key": "e_badajoz",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Lower March (Mérida & Badajoz)",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_marida"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed e_badajoz -> e_marida and k_badajoz -> k_marida (capital c_merida; scrubbed post-875 cn_batalyaws/cn_xenxir to cn_maridah).",
+        "Absorbed Umayyad-held k_coimbra (28c, Qulumriya) from retired e_portugal and d_bejar (3c) from k_leon."
+      ],
+      "rationale_867": "Umayyad Lower March (al-Thaghr al-Adna / Gharb al-Andalus) governed from Mérida (Māridah) on 1 Jan 867 CE prior to Ibn Marwan's 875 fortification of Badajoz and Alfonso III's 878 conquest of Coimbra.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_spain_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "e_castille",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Castile & Bardulia",
+      "disposition": "retired",
+      "target_keys": [
+        "e_asturias",
+        "e_andalusia"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Reparented k_castilla (minus d_atienza) and k_cantabria into unified e_asturias.",
+        "Transferred Umayyad frontier d_atienza (4c) to k_march_middle (e_andalusia)."
+      ],
+      "rationale_867": "Castile did not become a kingdom until 1035/1065; on 1 Jan 867 CE Count Rodrigo held Castile/Bardulia as the eastern march of the Kingdom of Asturias.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_spain_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "e_leon",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Asturias-León",
+      "disposition": "retired",
+      "target_keys": [
+        "e_asturias",
+        "e_marida"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Dissolved post-910 e_leon in favor of Kingdom of Asturias (e_asturias, cap c_oviedo), retaining k_asturias and k_leon.",
+        "Transferred trans-montane d_bejar (3c) to k_badajoz (e_badajoz)."
+      ],
+      "rationale_867": "Kingdom of León did not exist until the 910 partition of Alfonso III's realm; on 1 Jan 867 CE Alfonso III reigned from Oviedo as King of Asturias.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_asturias_titular_867.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_navarra",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Pamplona / Navarra",
+      "disposition": "retained",
+      "target_keys": [
+        "e_navarra",
+        "e_upper_march"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Moved Banu Qasi k_najera and Ebro-Rioja duchies d_tudela, d_tarazona, d_calahorra to e_upper_march.",
+        "Received Christian Pyrenean County of Aragon & Sobrarbe (k_aragon) from retired e_aragon."
+      ],
+      "rationale_867": "Kingdom of Pamplona under García Íñiguez (851-882) and allied County of Aragon on 1 Jan 867 CE (prior to 923 Rioja and 1119 Tudela conquests from the Banu Qasi).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/navarra_867_pagi_v1.json"
+      ]
+    },
+    {
+      "baseline_key": "e_portugal",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Portucale",
+      "disposition": "retired",
+      "target_keys": [
+        "e_asturias",
+        "e_marida"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Reparented k_porto (40c, Asturian Minho/Portucale frontier) to e_asturias.",
+        "Reparented Umayyad-held k_coimbra (28c, Qulumriya) to e_badajoz."
+      ],
+      "rationale_867": "Kingdom of Portugal did not exist until 1139; in 867 Porto/Braga was an Asturian frontier (repopulated 868 by Vímara Peres) while Coimbra remained under Umayyad Lower March rule until 878.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_spain_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "e_spanish_galicia",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Galicia",
+      "disposition": "merged",
+      "target_keys": [
+        "e_asturias"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Reparented k_galicia (69c) into unified Kingdom of Asturias (e_asturias)."
+      ],
+      "rationale_867": "Galicia was an integral province of the Kingdom of Asturias under Alfonso III on 1 Jan 867 CE (separate Kingdom of Galicia arose briefly only in 910-914 and 1065-1072).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/e_spain_867_manifest.json"
+      ]
+    },
+    {
+      "baseline_key": "e_valencia",
+      "tier": "e",
+      "baseline_macro_region": "western_europe",
+      "baseline_parent": "h_spain",
+      "baseline_english_name": "Sharq al-Andalus (Valencia & Tudmir)",
+      "disposition": "retained",
+      "target_keys": [
+        "e_valencia"
+      ],
+      "target_macro_regions": [
+        "western_europe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_mallorca display name to 'Balearic Islands (Insulae Baliares)' reflecting pre-902 autonomous/Byzantine-frontier status in 867."
+      ],
+      "rationale_867": "Sharq al-Andalus (Balansiya, Daniyya, Kura of Tudmir/Murcia, and Balearic maritime frontier) at 1 Jan 867 CE.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "k_audits/k_valencia_867_v1_2.txt"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "h_britannia",
+      "tier": "h",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_britannia.json",
+      "parent": null,
+      "capital": "c_london",
+      "english_name": "Britannia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_britannia"
+      ],
+      "e_children": [
+        "e_england",
+        "e_wales",
+        "e_scotland",
+        "e_ireland"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 40,
+        "d": 224,
+        "c": 1119
+      },
+      "rationale_867": "Retained insular Britain and Ireland hegemony-tier sphere at 867 CE with cleaned cultural_names."
+    },
+    {
+      "key": "h_carolingian",
+      "tier": "h",
+      "macro_region": "western_europe",
+      "file": "western_europe/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Carolingian Empire",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_carolingian"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Locked R3 titular super-hegemony."
+    },
+    {
+      "key": "h_france",
+      "tier": "h",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": null,
+      "capital": "c_paris",
+      "english_name": "West Francia & Burgundy",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_france"
+      ],
+      "e_children": [
+        "e_france",
+        "e_aquitaine",
+        "e_gascony",
+        "e_gothia",
+        "e_brittany"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 41,
+        "d": 260,
+        "c": 1455
+      },
+      "rationale_867": "West Frankish realm under Charles the Bald (867) after M8 cross-region transfer of Middle Frankish e_provence and e_upper_burgundy."
+    },
+    {
+      "key": "h_spain",
+      "tier": "h",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": null,
+      "capital": "c_toledo",
+      "english_name": "Hispania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_spain"
+      ],
+      "e_children": [
+        "e_andalusia",
+        "e_marida",
+        "e_valencia",
+        "e_navarra",
+        "e_asturias",
+        "e_upper_march"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 29,
+        "d": 169,
+        "c": 961
+      },
+      "rationale_867": "Hispania macro-sphere uniting Umayyad Al-Andalus and the Christian kingdoms of Asturias and Pamplona at 867 CE."
+    },
+    {
+      "key": "e_andalusia",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_cordoba",
+      "english_name": "Al-Andalus (Córdoba Core)",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_andalusia",
+        "e_castille"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_toledo",
+        "k_march_middle",
+        "k_cordoba",
+        "k_sevilla",
+        "k_jaen",
+        "k_granada",
+        "k_malaga",
+        "k_huelva"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 48,
+        "c": 250
+      },
+      "rationale_867": "Umayyad Emirate of Córdoba Core & Middle March (including d_atienza from e_castille) at 867 CE."
+    },
+    {
+      "key": "e_aquitaine",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": "h_france",
+      "capital": "c_bordeaux",
+      "english_name": "Aquitaine",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_aquitaine"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bordeaux",
+        "k_saintonge",
+        "k_agenais",
+        "k_perigord",
+        "k_toulouse",
+        "k_albi",
+        "k_rouergue",
+        "k_gevaudan",
+        "k_limousin",
+        "k_poitou",
+        "k_auvergne",
+        "k_bourbon",
+        "k_la_marche",
+        "k_berry"
+      ],
+      "counts": {
+        "k": 14,
+        "d": 84,
+        "c": 455
+      },
+      "rationale_867": "Carolingian Kingdom of Aquitaine including Berry/Bourges (Aquitania Prima) at 867 CE."
+    },
+    {
+      "key": "e_asturias",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_oviedo",
+      "english_name": "Asturias",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "newly_composed",
+      "derived_from_baseline": [
+        "e_leon",
+        "e_castille",
+        "e_spanish_galicia",
+        "e_portugal"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_asturias",
+        "k_leon",
+        "k_galicia",
+        "k_porto",
+        "k_cantabria",
+        "k_castilla"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 46,
+        "c": 268
+      },
+      "rationale_867": "Kingdom of Asturias (Regnum Asturorum under Alfonso III, capital Oviedo) uniting Asturias, León, Galicia, Portucale, and Castile/Bardulia at 867 CE."
+    },
+    {
+      "key": "e_brittany",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": "h_france",
+      "capital": "c_vannes",
+      "english_name": "Brittany",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_brittany"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_brittany",
+        "k_cornouaille",
+        "k_nantes",
+        "k_dumnonia",
+        "k_rennes"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 28,
+        "c": 119
+      },
+      "rationale_867": "Kingdom of Brittany under King Salomon at 867 CE."
+    },
+    {
+      "key": "e_england",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_britannia.json",
+      "parent": "h_britannia",
+      "capital": "c_london",
+      "english_name": "England",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_england"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bedford",
+        "k_northumberland",
+        "k_lancaster",
+        "k_york",
+        "k_norfolk",
+        "k_mercia_west",
+        "k_east_mercia",
+        "k_gloucester",
+        "k_canterbury",
+        "k_sussex",
+        "k_somerset",
+        "k_cornwall"
+      ],
+      "counts": {
+        "k": 12,
+        "d": 75,
+        "c": 505
+      },
+      "rationale_867": "Anglo-Saxon Heptarchy & Jórvík frontier (867); anachronistic k_five_boroughs replaced by k_east_mercia with Lindsey (d_lincolnshire)."
+    },
+    {
+      "key": "e_france",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": "h_france",
+      "capital": "c_paris",
+      "english_name": "West Francia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_france"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ile_de_france",
+        "k_valois",
+        "k_tours",
+        "k_blois",
+        "k_anjou",
+        "k_maine",
+        "k_neustria",
+        "k_orleans",
+        "k_archreims",
+        "k_champagne",
+        "k_burgundy",
+        "k_nevers",
+        "k_flanders",
+        "k_artois"
+      ],
+      "counts": {
+        "k": 14,
+        "d": 102,
+        "c": 633
+      },
+      "rationale_867": "Kingdom of West Francia (with k_neustria and West-of-Saône Duchy of Burgundy) at 867 CE."
+    },
+    {
+      "key": "e_gascony",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": "h_france",
+      "capital": "c_tursan",
+      "english_name": "Vasconia / Gascony",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gascony"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gascogne",
+        "k_armagnac",
+        "k_bigorre",
+        "k_comminges"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 98
+      },
+      "rationale_867": "Duchy/Regnum of Vasconia at 867 CE (settled capital c_tursan)."
+    },
+    {
+      "key": "e_gothia",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_france.json",
+      "parent": "h_france",
+      "capital": "c_montseret",
+      "english_name": "Gothia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gothia",
+        "e_aragon"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_septimania",
+        "k_narbonne",
+        "k_barcelona",
+        "k_urgell"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 25,
+        "c": 150
+      },
+      "rationale_867": "March of Gothia and Marca Hispanica (with Pallars-Ribagorza d_ribagorza from e_aragon) at 867 CE."
+    },
+    {
+      "key": "e_ireland",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_britannia.json",
+      "parent": "h_britannia",
+      "capital": "c_dublin",
+      "english_name": "Ireland",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_ireland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_meath",
+        "k_ulster",
+        "k_oriel",
+        "k_ailech",
+        "k_connacht",
+        "k_iar_connacht",
+        "k_breifne",
+        "k_leinster",
+        "k_ossory",
+        "k_munster",
+        "k_ormond",
+        "k_desmond"
+      ],
+      "counts": {
+        "k": 12,
+        "d": 62,
+        "c": 267
+      },
+      "rationale_867": "Ériu / High Kingship of Tara and provincial overkingdoms at 867 CE."
+    },
+    {
+      "key": "e_marida",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_merida",
+      "english_name": "Lower March (Mérida & Gharb)",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_badajoz",
+        "e_portugal",
+        "e_leon"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_beja",
+        "k_marida",
+        "k_algarve",
+        "k_ribatejo",
+        "k_coimbra"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 26,
+        "c": 154
+      },
+      "rationale_867": "Umayyad Lower March governed from Mérida (Māridah, 867, pre-875 Badajoz), including Umayyad Coimbra (Qulumriya) and d_bejar."
+    },
+    {
+      "key": "e_navarra",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_pamplona",
+      "english_name": "Pamplona",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_navarra",
+        "e_aragon"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_navarra",
+        "k_viscaya",
+        "k_aragon"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 9,
+        "c": 48
+      },
+      "rationale_867": "Kingdom of Pamplona under García Íñiguez & Pyrenean County of Aragon at 867 CE."
+    },
+    {
+      "key": "e_scotland",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_britannia.json",
+      "parent": "h_britannia",
+      "capital": "c_st_johnston",
+      "english_name": "Pictland & Alba",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_scotland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_albany",
+        "k_atholl",
+        "k_the_isles",
+        "k_strathclyde",
+        "k_galloway",
+        "k_western_isles",
+        "k_argyll",
+        "k_hebrides",
+        "k_lothian",
+        "k_moray",
+        "k_sutherland",
+        "k_aberdeen"
+      ],
+      "counts": {
+        "k": 12,
+        "d": 54,
+        "c": 244
+      },
+      "rationale_867": "Kingdom of the Picts (Pictland & Alba) under Constantine I, Alt Clut & Suðreyjar at 867 CE."
+    },
+    {
+      "key": "e_upper_march",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_zaragoza",
+      "english_name": "Upper March (Al-Thaghr al-A'la)",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "newly_composed",
+      "derived_from_baseline": [
+        "e_aragon",
+        "e_navarra",
+        "e_gothia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_zaragoza",
+        "k_larida",
+        "k_najera"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 19,
+        "c": 116
+      },
+      "rationale_867": "Umayyad Upper March (al-Thaghr al-A'la) & Banu Qasi Ebro realm (Zaragoza, Larida/Tortosa, Balaguer, Tudela, Rioja) at 867 CE."
+    },
+    {
+      "key": "e_valencia",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_spain.json",
+      "parent": "h_spain",
+      "capital": "c_valencia",
+      "english_name": "Sharq al-Andalus (Valencia & Tudmir)",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_valencia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_valencia",
+        "k_denia",
+        "k_murcia",
+        "k_mallorca"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 125
+      },
+      "rationale_867": "Sharq al-Andalus (Valencia, Dénia, Tudmir/Murcia & Balearic frontier) at 867 CE."
+    },
+    {
+      "key": "e_wales",
+      "tier": "e",
+      "macro_region": "western_europe",
+      "file": "western_europe/h_britannia.json",
+      "parent": "h_britannia",
+      "capital": "c_ceredigion",
+      "english_name": "Wales",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_wales"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gwynedd",
+        "k_powys",
+        "k_deheubarth",
+        "k_morgannwg"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 33,
+        "c": 103
+      },
+      "rationale_867": "Welsh kingdoms of Gwynedd, Powys, Seisyllwg/Dyfed, and Glywysing/Gwent at 867 CE."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "macro_region": "western_europe",
+      "title": "k_east_mercia",
+      "action": "renamed_key_and_transferred_duchy",
+      "details": "Renamed k_five_boroughs -> k_east_mercia (Five Boroughs is post-877/942 Danelaw) and moved d_lincolnshire (Lindsey, 12 counties) from k_york to k_east_mercia per Mercian control of Lindsey in 867."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "e_britannia_hygiene",
+      "action": "metadata_and_cultural_names_audit",
+      "details": "Set k_canterbury capital to c_canterbury; renamed e_scotland display to Pictland & Alba, k_lancaster to Northwestern Mercia & Peak, k_morgannwg to Glywysing & Gwent, k_munster/k_ormond/k_desmond to Tuadmumu/Urmumu/Deasmumu; scrubbed anachronistic cultural_names on h_britannia, k_lancaster, k_norfolk, k_aberdeen, k_moray."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "k_neustria",
+      "action": "renamed_key",
+      "details": "Renamed k_normandy -> k_neustria (Normandy did not exist until 911 CE)."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "k_burgundy",
+      "action": "transferred_duchies",
+      "details": "Moved West-of-Saône duchies d_beaujeu, d_forez, d_roanne (17 counties) from Middle Frankish k_lyon to West Frankish k_burgundy (e_france) per the 843 Verdun / 867 Saône-Rhône boundary."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "k_berry",
+      "action": "reparented_kingdom",
+      "details": "Reparented k_berry (40 counties, Archdiocese of Bourges / Aquitania Prima) from e_france to e_aquitaine, reflecting its 867 status inside the Carolingian Regnum Aquitaniae."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "e_burgundy",
+      "action": "split_e_title",
+      "details": "Split post-933 e_burgundy (Kingdom of Arles) into e_provence (k_provence, k_provence_march, k_forcalquier, k_dauphine, k_lyon; cap c_arles) and e_upper_burgundy (k_upper_burgundy, k_transjurania, k_geneva, k_savoie; cap c_besancon)."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "k_larida_k_urgell_swap",
+      "action": "cross_file_duchy_swap",
+      "details": "Moved Umayyad-held d_balaguer (6 counties) from Frankish k_urgell (e_gothia) to k_larida (e_upper_march), and moved Frankish March d_ribagorza (6 counties) from k_aragon to k_urgell (e_gothia)."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "e_asturias_frontier",
+      "action": "reparented_kingdom_and_duchies",
+      "details": "Consolidated k_asturias, k_leon, k_galicia, k_porto, k_cantabria, k_castilla under e_asturias (cap c_oviedo); moved Umayyad-held k_coimbra (28 counties) to e_marida, d_bejar (3 counties) from k_leon to k_marida, and d_atienza (4 counties) from k_castilla to k_march_middle (e_andalusia)."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "e_upper_march_e_navarra",
+      "action": "reorganized_ebro_basin",
+      "details": "Retired post-1035 e_aragon into e_upper_march (k_zaragoza, renamed k_larida, plus Banu Qasi k_najera with d_tudela/d_tarazona/d_calahorra from k_navarra); moved Christian k_aragon (minus d_ribagorza) to Pamplona (e_navarra)."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "gate2_settled_capitals_and_notes",
+      "action": "capital_and_notes_repair",
+      "details": "Replaced unsettled capitals on e_gascony/k_gascogne (c_montdemarsan -> c_tursan), k_la_marche (c_grandmont -> c_aubusson), k_rouergue (c_la_salle -> c_rodez), and 26 duchies with settled pre-867 capitals; updated stale k_berry/e_aquitaine notes."
+    },
+    {
+      "macro_region": "western_europe",
+      "title": "e_marida_k_marida_k_ribatejo",
+      "action": "renamed_key_and_scrubbed_cn",
+      "details": "Renamed post-875 e_badajoz -> e_marida and k_badajoz -> k_marida (cap c_merida, cn_maridah); scrubbed modern Portuguese cn_ribatejo from Arabic/Berber name_list_* keys on k_ribatejo."
+    }
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "western_europe",
+      "to_region": "central_northern_europe",
+      "title_keys": [
+        "e_upper_burgundy"
+      ],
+      "target_parent": "h_germany",
+      "rationale_867": "On 1 Jan 867 CE, Upper Burgundy (Franche-Comté/Besançon), Transjurane Burgundy, Geneva/Valais, and Sapaudia/Savoy were part of King Lothair II's Middle Frankish / Lotharingian realm (h_germany -> e_lotharingia / sister e_upper_burgundy), not West Francia (h_france). Note: d_aosta within k_savoie may alternatively transfer to mediterranean_mena (h_italy -> e_italy) per traditional Italian-side Alpine borders."
+    },
+    {
+      "from_region": "western_europe",
+      "to_region": "mediterranean_mena",
+      "title_keys": [
+        "e_provence"
+      ],
+      "target_parent": "h_italy",
+      "rationale_867": "On 1 Jan 867 CE, the Kingdom of Provence (k_provence, k_provence_march, k_forcalquier) was directly ruled by Emperor Louis II of Italy (inherited in 863 upon the death of Charles of Provence), while Middle Frankish k_lyon (east of Saône) and k_dauphine (Viennois/Vivarais) formed its northern Burgundian march contested between Louis II and Lothair II (alternatively k_lyon and k_dauphine may join e_upper_burgundy under h_germany)."
+    }
+  ]
+}

@@ -1,0 +1,2665 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "macro_region": "mediterranean_mena",
+  "baseline_counts": {
+    "h": 9,
+    "e": 38,
+    "c": 6088
+  },
+  "post_audit_counts": {
+    "h": 9,
+    "e": 41,
+    "c": 6088
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_arabia",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Arabian Empire",
+      "disposition": "retained",
+      "target_keys": [
+        "h_arabia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred e_thughur (formerly e_antioch) and k_lebanon from h_byzantium into h_arabia."
+      ],
+      "rationale_867": "Abbasid Caliphate Core, Bilad al-Sham, Egypt, and Arabian Peninsula in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_arabia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Arabia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_arabia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_al-hasa and k_bahrain to e_oman; renamed k_shammar -> k_tayy."
+      ],
+      "rationale_867": "Hijaz, Najd, and Bedouin tribes of interior Arabia (Banu Tayy', Medina, Mecca) in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_egypt",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Egypt",
+      "disposition": "retained",
+      "target_keys": [
+        "e_egypt"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_cairo -> k_fustat, set e_egypt/k_fustat capital to c_fustat (city_holding), and scrubbed cn_qahira."
+      ],
+      "rationale_867": "Abbasid Province of Misr (al-Fustat) and Barqa/Cyrenaica in 867 CE (prior to Ahmad ibn Tulun's 868 arrival).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_jerusalem",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Jerusalem",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_filastin"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_oultrejourdain -> k_sharat."
+      ],
+      "rationale_867": "Replaced Crusader Kingdom of Jerusalem (est. 1099) with 867 Abbasid Jund Filastin & Jund al-Urdunn (capital al-Ramla).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_oman",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Oman",
+      "disposition": "retained",
+      "target_keys": [
+        "e_oman"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Added k_al-hasa and k_bahrain from e_arabia."
+      ],
+      "rationale_867": "Second Ibadi Imamate of Oman (Imam al-Salt ibn Malik) grouped with al-Hajar and al-Bahrayn in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_syria",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Syria",
+      "disposition": "retained",
+      "target_keys": [
+        "e_syria"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Added k_lebanon (renamed Tarabulus) from e_antioch."
+      ],
+      "rationale_867": "Abbasid Bilad al-Sham (Junds of Dimashq, Hims, and Qinnasrin) including coastal Tarabulus in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_yemen",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_arabia",
+      "baseline_english_name": "Yemen",
+      "disposition": "retained",
+      "target_keys": [
+        "e_yemen"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Yu'firids of San'a', Ziyadids of Zabid, Hadramawt, Mahra, and Socotra in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_byzantium",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Byzantine Empire",
+      "disposition": "retained",
+      "target_keys": [
+        "h_byzantium"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Split e_thessalonika -> e_thrace/e_thessalonika, e_nikaea -> e_opsikion/e_thrakesion, e_sicily -> e_sicily/e_langobardia; renamed e_pontus -> e_armeniakon; reparented e_thughur (e_antioch) to h_arabia."
+      ],
+      "rationale_867": "Basileia Rhomaion (Byzantine Empire & Balkan-Caucasian Sphere) in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_anatolia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Anatolia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_anatolia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_cilicia to e_thughur; updated capital to Amorion (c_amorion)."
+      ],
+      "rationale_867": "Byzantine Themes of Anatolikon, Kappadokia, Charsianon, Seleukeia, and Kibyrrhaiotai in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_antioch",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Antioch",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_thughur"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_lebanon to e_syria.",
+        "Added k_cilicia from e_anatolia and k_melitene from e_armenia.",
+        "Reparented e_thughur from h_byzantium to h_arabia."
+      ],
+      "rationale_867": "Replaced Crusader Principality of Antioch (est. 1098) with 867 Abbasid frontier march al-Thughur wa-l-Awasim (Tarsus, Antioch, Malatya) under h_arabia.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_armenia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Armenia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_armenia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_melitene to e_thughur; updated capital from post-961 c_ani to c_dvin."
+      ],
+      "rationale_867": "Bagratid Principality of Armenia (Ashot I) and Abbasid Ostikanate of Dvin in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_bulgaria",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Bulgaria",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bulgaria"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from post-1185 c_turnovo to c_pliska."
+      ],
+      "rationale_867": "First Bulgarian Empire under Knyaz Boris I Michael centered at Pliska in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_croatia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Croatia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_croatia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital to Croatian ducal seat c_knin; updated k_ragusa display name to Ragusa."
+      ],
+      "rationale_867": "Duchy of Croatia (Duke Domagoj) and Byzantine Dalmatian cities in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_cyprus",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Cyprus",
+      "disposition": "retained",
+      "target_keys": [
+        "e_cyprus"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated historical_type to realm; scrubbed post-867 Turkish cultural name."
+      ],
+      "rationale_867": "Byzantine-Abbasid Condominium of Cyprus (688–965 CE) in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_epirus",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Epirus",
+      "disposition": "retained",
+      "target_keys": [
+        "e_epirus"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from post-1204 c_arta to c_dyracchion."
+      ],
+      "rationale_867": "Byzantine Themes of Dyrrhachion, Kephallenia, and Nikopolis in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_georgia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Georgia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_georgia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Kingdom of Abkhazia, Bagratid Tao-Klarjeti, Kakheti, and Emirate of Tbilisi in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hellas",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Hellas",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hellas"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_achaia display name from Crusader 'Achaia' to 'Peloponnesos'."
+      ],
+      "rationale_867": "Byzantine Themes of Hellas and Peloponnesos in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_krete",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Krete",
+      "disposition": "retained",
+      "target_keys": [
+        "e_krete"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Scrubbed post-1204 Venetian cultural_names entry cn_candia."
+      ],
+      "rationale_867": "Andalusi Emirate of Crete (Iqritish, est. c. 824) in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_nikaea",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Nikaea",
+      "disposition": "split",
+      "target_keys": [
+        "e_opsikion",
+        "e_thrakesion"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_thracesia and k_ephese (Samos) to newly composed e_thrakesion."
+      ],
+      "rationale_867": "Eliminated post-1204 Empire of Nicaea anachronism; split into 867 Byzantine thematic commands of Opsikion (Nikaea, Optimatoi, Boukellarion) and Thrakesion (Thrakesion, Samos).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_pontus",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Pontus",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_armeniakon"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from post-1204 Trebizond (c_trebizond) to Amaseia (c_amaseia)."
+      ],
+      "rationale_867": "Eliminated post-1204 Empire of Trebizond ('Pontus') anachronism; renamed to 867 Theme of Armeniakon (with Chaldia, Paphlagonia, Koloneia, and Cherson/Klimata).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_serbia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Serbia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_serbia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed post-1247 k_macva -> k_srem (Srem & Lower Sava)."
+      ],
+      "rationale_867": "Principality of Serbia (Mutimir Vlastimirovic) with Duklja and Travunia in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_sicily",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Sicilia",
+      "disposition": "split",
+      "target_keys": [
+        "e_sicily",
+        "e_langobardia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_benevento, k_salerno, k_capua, k_napoli, k_gaeta, k_amalfi, and k_apulia to newly composed e_langobardia."
+      ],
+      "rationale_867": "Split post-1130 Norman Kingdom of Sicily into island Sicily + Byzantine Calabria (Thema Sikelias & Aghlabid Siqilliya) and mainland e_langobardia in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_thessalonika",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Thessalonika",
+      "disposition": "split",
+      "target_keys": [
+        "e_thessalonika",
+        "e_thrace"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_thrace, k_makedonia, and k_aegean_islands to newly composed e_thrace.",
+        "Fixed e_thessalonika capital from c_constantinople to c_thessaloniki."
+      ],
+      "rationale_867": "Fixed baseline bug where e_thessalonika owned Constantinople; split imperial Thrace/Adrianopolitan Macedonia/Aegean Straits into e_thrace and kept Theme of Thessalonika/Strymon/Thessaly in e_thessalonika.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_venice",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_byzantium",
+      "baseline_english_name": "Venice",
+      "disposition": "retained",
+      "target_keys": [
+        "e_venice"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Autonomous Byzantine Duchy of Venice under Doge Orso I Participazio in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_dar_al_islam",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Dar Al Islam",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_dar_al_islam"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Locked R3 titular super-hegemony preserved intact.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_eastern_roman_empire",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Eastern Roman Empire",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_eastern_roman_empire"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Locked R3 titular super-hegemony preserved intact.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_italy",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Italia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_italy"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Carolingian Kingdom of Italy (Louis II), Patrimony of St. Peter, and Sardinian Giudicati in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_italy",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_italy",
+      "baseline_english_name": "Italia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_italy"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from c_milano to royal Carolingian capital c_pavia.",
+        "Renamed post-961 k_monferrato -> k_asti_tanaro (Asti & Tanaro, capital c_asti)."
+      ],
+      "rationale_867": "Carolingian Kingdom of Italy (Regnum Italiae) under Emperor Louis II at Pavia in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_romagna",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_italy",
+      "baseline_english_name": "Romagna",
+      "disposition": "retained",
+      "target_keys": [
+        "e_romagna"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Patrimony of St. Peter (Pope Nicholas I), Exarchate of Ravenna, and Duchy of Spoleto in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_sardinia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_italy",
+      "baseline_english_name": "Sardinia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sardinia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Emerging Sardinian Giudicati (Cagliari, Arborea, Logudoro, Gallura) and Tuscan-defended Corsica in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_maghreb",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Maghreb",
+      "disposition": "retained",
+      "target_keys": [
+        "h_maghreb"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Aghlabid Ifriqiya, Rustamid Tahert, Idrisid Maghreb, and Sanhaja-Saharan confederations in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_africa",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_maghreb",
+      "baseline_english_name": "Africa",
+      "disposition": "retained",
+      "target_keys": [
+        "e_africa"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated display name to 'Ifriqiya'; scrubbed post-867 Turkish cultural name on k_kroumerie."
+      ],
+      "rationale_867": "Aghlabid Emirate of Ifriqiya (Muhammad II ibn Ahmad) centered at Kairouan in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_anbiya",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_maghreb",
+      "baseline_english_name": "Anbiya",
+      "disposition": "retained",
+      "target_keys": [
+        "e_anbiya"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated display name to 'Sanhaja' and historical_type to 'qabila'."
+      ],
+      "rationale_867": "Sanhaja (Lamtuna/Gudala) western Saharan nomadic confederations in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_maghreb",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_maghreb",
+      "baseline_english_name": "Maghreb",
+      "disposition": "retained",
+      "target_keys": [
+        "e_maghreb"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from post-1070 c_marrakesh to Idrisid capital c_fes.",
+        "Renamed k_marrakesh -> k_tamasna (Tamasna & Aghmat)."
+      ],
+      "rationale_867": "Idrisid Emirate of Fes, Barghawata Confederacy, and Midrarid Sijilmasa in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_sahara",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_maghreb",
+      "baseline_english_name": "Sahara",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sahara"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital of e_sahara and k_fezzan from post-1310 c_murzuk to 9th-c. Ibadi entrepot c_zawila."
+      ],
+      "rationale_867": "Tuareg, Ibadi Fezzan (Zawila), Kawar, and Saharan oasis confederations in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_tahert",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_maghreb",
+      "baseline_english_name": "Tahert",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tahert"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed post-1067 k_bejaia -> k_kutama (Kutama & Satif)."
+      ],
+      "rationale_867": "Rustamid Ibadi Imamate of Tahert, Kutama Berbers, and Aghlabid Zab in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_persia",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Persian Empire",
+      "disposition": "retained",
+      "target_keys": [
+        "h_persia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Abbasid Iraq/Jibal/Jazira, Tahirid Khorasan, Saffarid Sistan, Alid Tabaristan, and Shirvanshah sphere in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_daylam",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Daylam",
+      "disposition": "retained",
+      "target_keys": [
+        "e_daylam"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Zaydi Alids of Tabaristan (al-Hasan ibn Zayd, est. 864), Daylamite highlands, and Abbasid Azerbaijan in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_jazira",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Jazira",
+      "disposition": "retained",
+      "target_keys": [
+        "e_jazira"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed post-867 Seljuk k_kurdistan -> k_shahrazur."
+      ],
+      "rationale_867": "Abbasid al-Jazira (Diyar Rabi'a, Diyar Mudar, Diyar Bakr) and Shahrazur Kurdish highlands in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_kabulistan",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Kabulistan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kabulistan"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Hindu Shahis of Kabulistan and Rutbil/Saffarid frontier in Zabulistan in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_khorasan",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Khorasan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_khorasan"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Tahirid Governorate of Khorasan centered at Nishapur in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_makran",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Sistan",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_sistan"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from c_bannajbur to Saffarid capital c_zaranj."
+      ],
+      "rationale_867": "Renamed key e_makran -> e_sistan and shifted capital to Zaranj to reflect Ya'qub ibn al-Layth al-Saffar's Sistan-centered emirate in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_mesopotamia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Mesopotamia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_mesopotamia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Updated capital from c_baghdad to active 867 Abbasid caliphal seat c_samarra."
+      ],
+      "rationale_867": "Abbasid Iraq (Sawad) and Samarra Caliphate core (836–892 CE) on 1 January 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_persia",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Persia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_persia"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Western and Southern Iran (Abbasid Jibal, Fars, Kirman, and Khuzestan) in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_shirvan",
+      "tier": "e",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": "h_persia",
+      "baseline_english_name": "Shirvan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_shirvan"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [
+        "Fixed invalid cultural_names 'd_albania' -> 'cn_albania'; updated capital to Shamakhi (c_shemakha)."
+      ],
+      "rationale_867": "Shirvanshah principality (est. 861 at Shamakhi) and Abbasid Arran in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_roman_empire",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Roman Empire",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_roman_empire"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Locked R3 titular super-hegemony preserved intact.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_roman_republic",
+      "tier": "h",
+      "baseline_macro_region": "mediterranean_mena",
+      "baseline_parent": null,
+      "baseline_english_name": "Roman Republic",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_roman_republic"
+      ],
+      "target_macro_regions": [
+        "mediterranean_mena"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Locked R3 titular super-hegemony preserved intact.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "patches/macro_h_e_skeleton.json"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "e_oman",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_nizwa",
+      "english_name": "Oman & al-Bahrayn",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_oman"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hajar",
+        "k_mazun",
+        "k_oman",
+        "k_al-hasa",
+        "k_bahrain"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 28,
+        "c": 107
+      },
+      "rationale_867": "Expanded 867 Gulf-Omani sphere to unite Ibadi Imamate of Oman (Imam al-Salt ibn Malik) with al-Hasa and al-Bahrayn."
+    },
+    {
+      "key": "e_arabia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_al-madina",
+      "english_name": "Arabia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_arabia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_jawf",
+        "k_amman",
+        "k_tayy",
+        "k_medina",
+        "k_mecca",
+        "k_asir",
+        "k_najd",
+        "k_yamama"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 39,
+        "c": 228
+      },
+      "rationale_867": "Abbasid-suzerain Hijaz sanctuaries and autonomous Bedouin tribal dirah confederations across Najd, Shammar, Yamama, and Al-Hasa in 867."
+    },
+    {
+      "key": "e_yemen",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_sanaa",
+      "english_name": "Yemen",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_yemen"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sanaa",
+        "k_jawf-al-yamani",
+        "k_taizz",
+        "k_hadramawt",
+        "k_mahra",
+        "k_socotra"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 28,
+        "c": 131
+      },
+      "rationale_867": "Yu'firid San'a', Ziyadid Zabid, and highland Qahtani/Hamdan tribal confederations in 867."
+    },
+    {
+      "key": "e_egypt",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_fustat",
+      "english_name": "Egypt",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_egypt"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_cyrenaica",
+        "k_alexandria",
+        "k_delta",
+        "k_fustat",
+        "k_al-wahat",
+        "k_al-said",
+        "k_eastern_desert",
+        "k_sinai"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 39,
+        "c": 219
+      },
+      "rationale_867": "Retained 867 Abbasid province of Misr with capital c_fustat (al-Fustat, founded 641 CE, prior to Ahmad ibn Tulun's 868 arrival) including Cyrenaica/Barqa."
+    },
+    {
+      "key": "e_syria",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_damascus",
+      "english_name": "Syria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_syria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_aleppo",
+        "k_edessa",
+        "k_homs",
+        "k_damascus",
+        "k_palmyra",
+        "k_lebanon"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 28,
+        "c": 148
+      },
+      "rationale_867": "Retained 867 Abbasid Bilad al-Sham core and integrated k_lebanon (Tarabulus & Mount Lebanon coast) from Crusader e_antioch."
+    },
+    {
+      "key": "h_arabia",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": null,
+      "capital": "c_damascus",
+      "english_name": "Arabian Empire",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_arabia"
+      ],
+      "e_children": [
+        "e_oman",
+        "e_arabia",
+        "e_yemen",
+        "e_egypt",
+        "e_filastin",
+        "e_syria",
+        "e_thughur"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 40,
+        "d": 198,
+        "c": 1005
+      },
+      "rationale_867": "Abbasid Egypt (pre-Tulunid 867 / Ahmad ibn Tulun 868), Bilad al-Sham, Yemen, Ibadi Oman, and Arabian Bedouin confederations in 867."
+    },
+    {
+      "key": "e_thughur",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_tarsus",
+      "english_name": "Al-Thughur & al-Awasim",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_antioch"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_antioch",
+        "k_cilicia",
+        "k_melitene"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 82
+      },
+      "rationale_867": "Replaced Crusader Principality of Antioch with 867 Abbasid al-Thughur wa-l-Awasim frontier sphere (Tarsus, Antioch, Malatya); reparented from h_byzantium to h_arabia."
+    },
+    {
+      "key": "e_filastin",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_arabia.json",
+      "parent": "h_arabia",
+      "capital": "c_ar-ramla",
+      "english_name": "Filastin",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_jerusalem"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sharat",
+        "k_sidon",
+        "k_palestine",
+        "k_urdunn"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 22,
+        "c": 90
+      },
+      "rationale_867": "Replaced Crusader Kingdom of Jerusalem anachronism with 867 Abbasid Jund Filastin & Jund al-Urdunn (administrative capital al-Ramla)."
+    },
+    {
+      "key": "e_thessalonika",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_thessaloniki",
+      "english_name": "Thessalonika",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_thessalonika"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_strymon",
+        "k_thessalonika",
+        "k_thessaly"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 16,
+        "c": 102
+      },
+      "rationale_867": "Retained Theme of Thessalonika (est. c. 800–836) with capital corrected from c_constantinople to c_thessaloniki after splitting Thrace/Macedonia/Aegean into e_thrace."
+    },
+    {
+      "key": "e_epirus",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_dyracchion",
+      "english_name": "Epirus",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_epirus"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_epirus",
+        "k_dyrrachion",
+        "k_cephalonia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 22,
+        "c": 103
+      },
+      "rationale_867": "Updated 867 capital from post-1204 Arta to Dyrrhachion (c_dyracchion), senior Byzantine theme capital on the Adriatic coast in 867."
+    },
+    {
+      "key": "e_hellas",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_athens",
+      "english_name": "Hellas",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_hellas"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_athens",
+        "k_achaia"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 22,
+        "c": 122
+      },
+      "rationale_867": "Themes of Hellas (Athens/Thebes) and Peloponnesos in 867."
+    },
+    {
+      "key": "e_krete",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_iraklio",
+      "english_name": "Krete",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_krete"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_krete"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 7,
+        "c": 32
+      },
+      "rationale_867": "Andalusi Emirate of Crete (est. c. 824) centered at Rabd al-Khandaq; scrubbed post-1204 Venetian cultural name cn_candia."
+    },
+    {
+      "key": "e_croatia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_knin",
+      "english_name": "Croatia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_croatia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dalmatia",
+        "k_croatia",
+        "k_slavonia",
+        "k_bosna",
+        "k_lower_bosna",
+        "k_realusora",
+        "k_usora",
+        "k_ragusa"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 71,
+        "c": 352
+      },
+      "rationale_867": "Retained 867 Croatian-Dalmatian sphere with Knin (c_knin) as Croatian ducal seat."
+    },
+    {
+      "key": "e_serbia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_raska",
+      "english_name": "Serbia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_serbia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_rashka",
+        "k_srem",
+        "k_duklja",
+        "k_travunia"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 30,
+        "c": 150
+      },
+      "rationale_867": "Serbian tribal principalities of Raška, Duklja, and Travunia under Vlastimirović rule in 867."
+    },
+    {
+      "key": "e_bulgaria",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_pliska",
+      "english_name": "Bulgaria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_bulgaria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_vidin",
+        "k_branicevo",
+        "k_turnovo",
+        "k_sredets",
+        "k_dobrudja",
+        "k_bulgaria",
+        "k_prilep",
+        "k_philippopolis"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 63,
+        "c": 317
+      },
+      "rationale_867": "Updated 867 capital from post-1185 Tarnovo (c_turnovo) to Pliska (c_pliska), capital of Boris I Michael in 867."
+    },
+    {
+      "key": "e_cyprus",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_larnaka",
+      "english_name": "Cyprus",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_cyprus"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_cyprus"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 7,
+        "c": 33
+      },
+      "rationale_867": "Byzantine-Abbasid Condominium of Cyprus (688–965 CE; pre-theme status in 867); scrubbed post-867 Turkish cultural name."
+    },
+    {
+      "key": "e_anatolia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_amorion",
+      "english_name": "Anatolia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_anatolia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_seleukeia",
+        "k_elbistan",
+        "k_cibyrrhaeot",
+        "k_anatolia",
+        "k_cappadocia",
+        "k_charsianon"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 34,
+        "c": 232
+      },
+      "rationale_867": "Retained central/southern Anatolian thematic group with Amorion (c_amorion) as Anatolikon seat; transferred Abbasid-held k_cilicia to e_thughur."
+    },
+    {
+      "key": "e_armenia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_dvin",
+      "english_name": "Armenia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_armenia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_mesopotamia",
+        "k_dzopk",
+        "k_vaspurakan",
+        "k_taron",
+        "k_greater_armenia",
+        "k_artsakh",
+        "k_suenik",
+        "k_tashir"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 43,
+        "c": 173
+      },
+      "rationale_867": "Updated 867 capital from post-961 Ani (c_ani) to Dvin (c_dvin), administrative seat of Arminiya in 867; transferred k_melitene to e_thughur."
+    },
+    {
+      "key": "e_georgia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_tbilisi",
+      "english_name": "Georgia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_georgia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tao-klarjeti",
+        "k_kartli",
+        "k_abkhazia",
+        "k_imeretia",
+        "k_racha",
+        "k_georgia",
+        "k_kakheti",
+        "k_hereti"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 27,
+        "c": 123
+      },
+      "rationale_867": "Kingdom of Abkhazia, Bagratid Tao-Klarjeti, Kakheti, Hereti, and Arab Emirate of Tbilisi in 867."
+    },
+    {
+      "key": "e_sicily",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_palermo",
+      "english_name": "Sicily",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sicily"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_val_di_mazara",
+        "k_val_demone",
+        "k_calabria"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 26,
+        "c": 123
+      },
+      "rationale_867": "Split mainland Mezzogiorno into e_langobardia; retained island Sicily (Aghlabid Val di Mazara & Byzantine Val Demone) with Byzantine Calabria (part of Thema Sikelias in 867)."
+    },
+    {
+      "key": "e_venice",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_venezia",
+      "english_name": "Venice",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_venice"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_venice"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 3,
+        "c": 14
+      },
+      "rationale_867": "Autonomous Byzantine-aligned Venetian lagoon duchy in 867."
+    },
+    {
+      "key": "h_byzantium",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": null,
+      "capital": "c_constantinople",
+      "english_name": "Byzantine Empire",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_byzantium"
+      ],
+      "e_children": [
+        "e_thrace",
+        "e_thessalonika",
+        "e_epirus",
+        "e_hellas",
+        "e_krete",
+        "e_croatia",
+        "e_serbia",
+        "e_bulgaria",
+        "e_cyprus",
+        "e_opsikion",
+        "e_thrakesion",
+        "e_anatolia",
+        "e_armeniakon",
+        "e_armenia",
+        "e_georgia",
+        "e_sicily",
+        "e_langobardia",
+        "e_venice"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 77,
+        "d": 500,
+        "c": 2552
+      },
+      "rationale_867": "Byzantine themes, South Slavic principalities, Caucasian realms, and Mezzogiorno/Sicily in 867."
+    },
+    {
+      "key": "e_thrace",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_constantinople",
+      "english_name": "Thrace",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_thessalonika"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_thrace",
+        "k_makedonia",
+        "k_aegean_islands"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 26,
+        "c": 136
+      },
+      "rationale_867": "Split from baseline e_thessalonika to restore Constantinople, Thrace, Adrianopolitan Macedonia, and the Propontis-Aegean Straits theme to their 867 imperial core."
+    },
+    {
+      "key": "e_opsikion",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_nikaea",
+      "english_name": "Opsikion",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_nikaea"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_opsikion",
+        "k_optimatoi",
+        "k_bucellaria"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 15,
+        "c": 108
+      },
+      "rationale_867": "Replaced post-1204 Empire of Nicaea anachronism with 867 Northwestern Anatolian thematic command of Opsikion (with Optimatoi and Boukellarion)."
+    },
+    {
+      "key": "e_thrakesion",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_smyrna",
+      "english_name": "Thrakesion",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_nikaea"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_thracesia",
+        "k_ephese"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 16,
+        "c": 107
+      },
+      "rationale_867": "Split from baseline post-1204 e_nikaea to represent the senior 867 Aegean Anatolian Themes of Thrakesion and Samos."
+    },
+    {
+      "key": "e_armeniakon",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_amaseia",
+      "english_name": "Armeniakon",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_pontus"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_paphlagonia",
+        "k_klimata",
+        "k_armeniac",
+        "k_sebasteia",
+        "k_chaldia",
+        "k_coloneia"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 32,
+        "c": 161
+      },
+      "rationale_867": "Replaced post-1204 Empire of Trebizond ('Pontus') framing with 867 senior Theme of Armeniakon (capital Amaseia) and its Pontic-Crimean thematic neighbors."
+    },
+    {
+      "key": "e_langobardia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_byzantium.json",
+      "parent": "h_byzantium",
+      "capital": "c_benevento",
+      "english_name": "Langobardia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "split_from_baseline",
+      "derived_from_baseline": [
+        "e_sicily"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_benevento",
+        "k_salerno",
+        "k_capua",
+        "k_napoli",
+        "k_gaeta",
+        "k_amalfi",
+        "k_apulia"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 40,
+        "c": 164
+      },
+      "rationale_867": "Split from baseline post-1130 Norman e_sicily to separate 867 mainland Langobardia Minor, Campanian duchies, and Apulia/Bari from Sicily-Calabria."
+    },
+    {
+      "key": "e_italy",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_italy.json",
+      "parent": "h_italy",
+      "capital": "c_pavia",
+      "english_name": "Italia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_italy"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_friuli",
+        "k_verona",
+        "k_trent",
+        "k_piedmonte",
+        "k_asti_tanaro",
+        "k_genoa",
+        "k_lombardia",
+        "k_cispadana",
+        "k_emilia",
+        "k_pisa",
+        "k_toscana",
+        "k_istria"
+      ],
+      "counts": {
+        "k": 12,
+        "d": 87,
+        "c": 426
+      },
+      "rationale_867": "Updated capital from Milano to Pavia (c_pavia), royal capital of Carolingian Regnum Italiae under Louis II in 867."
+    },
+    {
+      "key": "e_sardinia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_italy.json",
+      "parent": "h_italy",
+      "capital": "c_cagliari",
+      "english_name": "Sardinia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sardinia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_corsica",
+        "k_sardinia",
+        "k_arborea",
+        "k_logudoro",
+        "k_gallura"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 23,
+        "c": 98
+      },
+      "rationale_867": "Autonomous Byzantine-descended Sardinian giudicati and Carolingian march of Corsica in 867."
+    },
+    {
+      "key": "e_romagna",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_italy.json",
+      "parent": "h_italy",
+      "capital": "c_vaticano",
+      "english_name": "Romagna",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_romagna"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_romagna",
+        "k_ancona",
+        "k_spoleto",
+        "k_perugia",
+        "k_latium"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 49,
+        "c": 188
+      },
+      "rationale_867": "Papal Patrimony, Pentapolis, Exarchate, and Duchy of Spoleto as of 867 per k_audits/romagna_867_pagi_v1.json."
+    },
+    {
+      "key": "h_italy",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_italy.json",
+      "parent": null,
+      "capital": "c_roma",
+      "english_name": "Italia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_italy"
+      ],
+      "e_children": [
+        "e_italy",
+        "e_sardinia",
+        "e_romagna"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 22,
+        "d": 159,
+        "c": 712
+      },
+      "rationale_867": "Carolingian Kingdom of Italy (Louis II), Papal Patrimony, and Sardinia-Corsica as of 867."
+    },
+    {
+      "key": "e_maghreb",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": "h_maghreb",
+      "capital": "c_fes",
+      "english_name": "Maghreb",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_maghreb"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tamasna",
+        "k_sous",
+        "k_tafilalt",
+        "k_fes",
+        "k_rif",
+        "k_canarias"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 41,
+        "c": 152
+      },
+      "rationale_867": "Updated 867 capital from post-1070 Marrakesh (c_marrakesh) to Idrisid capital Fes (c_fes)."
+    },
+    {
+      "key": "e_tahert",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": "h_maghreb",
+      "capital": "c_tahart",
+      "english_name": "Tahert",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_tahert"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tlemcen",
+        "k_tahert",
+        "k_alger",
+        "k_kutama",
+        "k_zab",
+        "k_mzab"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 32,
+        "c": 139
+      },
+      "rationale_867": "Rustamid Imamate of Tahert (Aflah ibn Abd al-Wahhab) and Zanata/Ibadi oases in 867."
+    },
+    {
+      "key": "e_africa",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": "h_maghreb",
+      "capital": "c_kairouan",
+      "english_name": "Ifriqiya",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_africa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kairouan",
+        "k_tunis",
+        "k_kroumerie",
+        "k_gabes",
+        "k_jerid",
+        "k_tripolitania",
+        "k_syrte"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 34,
+        "c": 166
+      },
+      "rationale_867": "Updated display name to 867 contemporary Aghlabid Emirate of Ifriqiya (Muhammad II ibn Ahmad at Kairouan)."
+    },
+    {
+      "key": "e_anbiya",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": "h_maghreb",
+      "capital": "c_wadan",
+      "english_name": "Sanhaja",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_anbiya"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_zammour",
+        "k_adrar",
+        "k_touat",
+        "k_taghaza"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 10,
+        "c": 29
+      },
+      "rationale_867": "Veiled Sanhaja / Lamtuna desert camel-pastoralist confederations and caravan oases in 867."
+    },
+    {
+      "key": "e_sahara",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": "h_maghreb",
+      "capital": "c_zawila",
+      "english_name": "Sahara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sahara"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tadmekka",
+        "k_ghat",
+        "k_air",
+        "k_kawar",
+        "k_tibesti",
+        "k_fezzan"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 17,
+        "c": 55
+      },
+      "rationale_867": "Updated 867 capital from post-1310 Murzuk (c_murzuk) to 9th-century Ibadi trans-Saharan capital Zawila (c_zawila)."
+    },
+    {
+      "key": "h_maghreb",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_maghreb.json",
+      "parent": null,
+      "capital": "c_kairouan",
+      "english_name": "Maghreb",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_maghreb"
+      ],
+      "e_children": [
+        "e_maghreb",
+        "e_tahert",
+        "e_africa",
+        "e_anbiya",
+        "e_sahara"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 29,
+        "d": 134,
+        "c": 541
+      },
+      "rationale_867": "Aghlabid Ifriqiya, Rustamid Tahert, Idrisid Fes, Midrarid Sijilmasa, and Sanhaja/Tuareg Saharan confederations in 867."
+    },
+    {
+      "key": "e_persia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_isfahan",
+      "english_name": "Persia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_persia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_isfahan",
+        "k_kirman",
+        "k_yazd",
+        "k_rayy",
+        "k_hamadan",
+        "k_fars",
+        "k_hormuz",
+        "k_khuzestan",
+        "k_kermanshah"
+      ],
+      "counts": {
+        "k": 9,
+        "d": 63,
+        "c": 340
+      },
+      "rationale_867": "Abbasid & local autonomous Iranian provinces of Jibal, Fars, Khuzestan, and Kirman in 867."
+    },
+    {
+      "key": "e_khorasan",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_nishapur",
+      "english_name": "Khorasan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_khorasan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_nishapur",
+        "k_kumis",
+        "k_merv",
+        "k_guzgan",
+        "k_ghur",
+        "k_herat",
+        "k_balkh",
+        "k_nasa",
+        "k_kohestan"
+      ],
+      "counts": {
+        "k": 9,
+        "d": 40,
+        "c": 233
+      },
+      "rationale_867": "Tahirid Viceroyalty of Khorasan (Muhammad ibn Tahir, capital Nishapur) and Ghur/Guzgan marches in 867."
+    },
+    {
+      "key": "e_daylam",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_daylam",
+      "english_name": "Daylam",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_daylam"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_daylam",
+        "k_tabaristan",
+        "k_gurgan",
+        "k_azerbaijan",
+        "k_norshirakan"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 28,
+        "c": 132
+      },
+      "rationale_867": "Alid Zaydi Imamate of Tabaristan (al-Hasan ibn Zayd, est. 864), independent Daylamite clans, and Azerbaijan in 867."
+    },
+    {
+      "key": "e_shirvan",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_shemakha",
+      "english_name": "Shirvan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_shirvan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_shirvan",
+        "k_albania"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 10,
+        "c": 45
+      },
+      "rationale_867": "Shirvanshah (est. 861 at Shamakhi) & Abbasid Arran; fixed invalid cultural_names value 'd_albania' -> 'cn_albania' and set 867 capital to Shamakhi (c_shemakha)."
+    },
+    {
+      "key": "e_kabulistan",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_kabul",
+      "english_name": "Kabulistan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kabulistan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kabul",
+        "k_zabulistan",
+        "k_paradan"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 22,
+        "c": 108
+      },
+      "rationale_867": "Turki/Hindu Shahi & Zunbil frontier contested by Saffarid raids in 867."
+    },
+    {
+      "key": "e_mesopotamia",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_samarra",
+      "english_name": "Mesopotamia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_mesopotamia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_samarra",
+        "k_wasit",
+        "k_kufa",
+        "k_basra",
+        "k_baghdad"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 26,
+        "c": 153
+      },
+      "rationale_867": "Updated 867 capital from c_baghdad to Samarra (c_samarra), active seat of the Abbasid Caliphate (836–892 CE) on 1 Jan 867."
+    },
+    {
+      "key": "e_jazira",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_mosul",
+      "english_name": "Jazira",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_jazira"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_diyarrabia",
+        "k_diyarmudar",
+        "k_diyarbakr",
+        "k_korduk",
+        "k_euphrates",
+        "k_shahrazur"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 29,
+        "c": 156
+      },
+      "rationale_867": "Abbasid Diyar Rabi'a, Diyar Mudar, Diyar Bakr, and Kurdish/Hakkari pastoral uplands in 867."
+    },
+    {
+      "key": "h_persia",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": null,
+      "capital": "c_isfahan",
+      "english_name": "Persian Empire",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_persia"
+      ],
+      "e_children": [
+        "e_persia",
+        "e_khorasan",
+        "e_daylam",
+        "e_shirvan",
+        "e_sistan",
+        "e_kabulistan",
+        "e_mesopotamia",
+        "e_jazira"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 43,
+        "d": 239,
+        "c": 1278
+      },
+      "rationale_867": "Abbasid Iraq/Jazira/Jibal, Tahirid Khorasan, Saffarid Sistan, Zaydi Tabaristan, and Kurdish/Baloch/Daylamite zones in 867."
+    },
+    {
+      "key": "e_sistan",
+      "tier": "e",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/h_persia.json",
+      "parent": "h_persia",
+      "capital": "c_zaranj",
+      "english_name": "Sistan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_makran"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_makran",
+        "k_turan",
+        "k_jabal_kufs",
+        "k_sistan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 111
+      },
+      "rationale_867": "Renamed key e_makran -> e_sistan and updated capital from c_bannajbur to Zaranj (c_zaranj) to match Ya'qub ibn al-Layth al-Saffar's Sistan-centered emirate in 867."
+    },
+    {
+      "key": "h_dar_al_islam",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Dar Al Islam",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_dar_al_islam"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Decision-formed Caliphate super-hegemony uniting the Islamic world from Maghreb to Khorasan; titular, parent=null, children=[]."
+    },
+    {
+      "key": "h_eastern_roman_empire",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Eastern Roman Empire",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_eastern_roman_empire"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Decision-formed Eastern Mediterranean super-hegemony representing Justinianic Eastern Roman restoration; titular, parent=null, children=[]."
+    },
+    {
+      "key": "h_roman_empire",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Roman Empire",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_roman_empire"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Decision-formed Mediterranean super-hegemony representing restored Roman imperial sovereignty; titular, parent=null, children=[]."
+    },
+    {
+      "key": "h_roman_republic",
+      "tier": "h",
+      "macro_region": "mediterranean_mena",
+      "file": "mediterranean_mena/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Roman Republic",
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_roman_republic"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Decision-formed Mediterranean super-hegemony representing restored Roman republican sovereignty; titular, parent=null, children=[]."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "action": "reparented",
+      "title_key": "k_thrace",
+      "from_e": "e_thessalonika",
+      "to_e": "e_thrace",
+      "rationale_867": "Transferred k_thrace from baseline e_thessalonika into newly composed imperial Propontis-Thrace sphere e_thrace (867)."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_makedonia",
+      "from_e": "e_thessalonika",
+      "to_e": "e_thrace",
+      "rationale_867": "Transferred k_makedonia from baseline e_thessalonika into newly composed imperial Propontis-Thrace sphere e_thrace (867)."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_aegean_islands",
+      "from_e": "e_thessalonika",
+      "to_e": "e_thrace",
+      "rationale_867": "Transferred k_aegean_islands from baseline e_thessalonika into newly composed imperial Propontis-Thrace sphere e_thrace (867)."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_thracesia",
+      "from_e": "e_nikaea",
+      "to_e": "e_thrakesion",
+      "rationale_867": "Transferred k_thracesia from baseline e_nikaea into newly composed 867 Aegean Anatolian theme sphere e_thrakesion."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_ephese",
+      "from_e": "e_nikaea",
+      "to_e": "e_thrakesion",
+      "rationale_867": "Transferred k_ephese from baseline e_nikaea into newly composed 867 Aegean Anatolian theme sphere e_thrakesion."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_benevento",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_benevento from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_salerno",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_salerno from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_capua",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_capua from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_napoli",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_napoli from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_gaeta",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_gaeta from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_amalfi",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_amalfi from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_apulia",
+      "from_e": "e_sicily",
+      "to_e": "e_langobardia",
+      "rationale_867": "Separated mainland Mezzogiorno k_apulia from post-1130 Kingdom of Sicily into 867 e_langobardia."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_lebanon",
+      "from_e": "e_antioch",
+      "to_e": "e_syria",
+      "rationale_867": "Beirut, Tripoli, and Tortosa belonged to Abbasid Jund Hims / Jund Dimashq in 867 rather than a Crusader Principality of Antioch; scrubbed Crusader cultural_names."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_cilicia",
+      "from_e": "e_anatolia",
+      "to_e": "e_thughur",
+      "rationale_867": "In 867 Tarsus and Cilicia formed the Abbasid al-Thughur al-Shamiya frontier march rather than Byzantine Anatolikon."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_melitene",
+      "from_e": "e_armenia",
+      "to_e": "e_thughur",
+      "rationale_867": "Malatya (Melitene) functioned in 867 as the core Arab frontier emirate of al-Thughur al-Jazariya."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_oultrejourdain",
+      "new_key": "k_sharat",
+      "parent_e": "e_filastin",
+      "rationale_867": "Eliminated Crusader French 'Oultrejourdain' in favor of 867 Arabic al-Sharat."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_al-hasa",
+      "from_e": "e_arabia",
+      "to_e": "e_oman",
+      "rationale_867": "Grouped Eastern Arabian / Persian Gulf littoral k_al-hasa with Ibadi Oman in 867 (distinct from Hijaz-Najd interior)."
+    },
+    {
+      "action": "reparented",
+      "title_key": "k_bahrain",
+      "from_e": "e_arabia",
+      "to_e": "e_oman",
+      "rationale_867": "Grouped Eastern Arabian / Persian Gulf littoral k_bahrain with Ibadi Oman in 867 (distinct from Hijaz-Najd interior)."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_shammar",
+      "new_key": "k_tayy",
+      "parent_e": "e_arabia",
+      "rationale_867": "Shammar confederation emerged post-867 out of Banu Tayy'; renamed to k_tayy for 867."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_cairo",
+      "new_key": "k_fustat",
+      "parent_e": "e_egypt",
+      "rationale_867": "Cairo (al-Qahira) was founded in 969 CE; renamed to k_fustat with c_fustat (city_holding) as capital and scrubbed cn_qahira."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_marrakesh",
+      "new_key": "k_tamasna",
+      "parent_e": "e_maghreb",
+      "rationale_867": "Marrakesh was founded in 1070 CE; renamed to k_tamasna (Tamasna & Aghmat) for 867 Barghawata/Aghmat."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_bejaia",
+      "new_key": "k_kutama",
+      "parent_e": "e_tahert",
+      "rationale_867": "Bejaia rose in 1067 CE under the Hammadids; renamed to k_kutama (Kutama & Satif) for 867."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_kurdistan",
+      "new_key": "k_shahrazur",
+      "parent_e": "e_jazira",
+      "rationale_867": "Formal province name 'Kurdistan' dates to 12th-c. Seljuk Sultan Sanjar; renamed to 867 Shahrazur."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_macva",
+      "new_key": "k_srem",
+      "parent_e": "e_serbia",
+      "rationale_867": "Banate of Mačva dates to 1247 CE; renamed to k_srem (Srem & Lower Sava, capital c_macva/'Srem') for 867."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_monferrato",
+      "new_key": "k_asti_tanaro",
+      "parent_e": "e_italy",
+      "rationale_867": "Aleramici March of Monferrato dates to 961 CE; renamed to k_asti_tanaro (Asti & Tanaro, capital c_asti) for 867."
+    }
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "mediterranean_mena",
+      "to_region": "africa",
+      "title_keys": [
+        "k_tibesti"
+      ],
+      "target_parent": "e_kanem",
+      "rationale_867": "Supported transfer proposed by africa shard: k_tibesti (d_tibesti, d_bodele, d_ain_galakka) spans the Tubu/Teda Borkou-Bodele-Tibesti corridor linked to Duguwa Kanem and Zaghawa rather than Maghrebi Berbers. Preserved in mediterranean_mena during M3 for M8 sequential execution."
+    }
+  ]
+}

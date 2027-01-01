@@ -1,0 +1,365 @@
+{
+  "target_file": "eastern_europe_steppe/h_russia.json",
+  "summary": "Bottom-up 867 CE audit of h_russia: fixed all 4 discontiguous d_ counties (d_novgorod_seversky, d_sosnytsia, d_rusa, d_uglich) and all 4 discontiguous k_ duchies (k_novgorod_seversky, k_tver, k_murom, k_vepsia) against the exact spatial graph; settled all 5 unsettled d_ capitals (d_demyansk, d_porkhov, d_shelon, d_sosnytsia, d_vshchizh) and realigned k_novgorod_seversky (Posemye) and d_sosnytsia (Lower Seym) capitals/names; replaced 32 remaining post-867 Christian-eponym and early-modern/modern c_ barony names with pre-867 hydronyms/settlements and cleared stale cultural_names.",
+  "create_titles": {},
+  "reparent": {
+    "c_blystova": "d_novgorod_seversky",
+    "c_sosnica": "d_novgorod_seversky",
+    "c_shostka": "d_sosnytsia",
+    "c_vorgol": "d_sosnytsia",
+    "c_voronizh": "d_sosnytsia",
+    "c_opoki": "d_porkhov",
+    "c_myshkin": "d_mologa",
+    "c_sesa": "d_tver",
+    "d_novgorod_seversky": "k_chernigov",
+    "d_vyksa": "k_nizhny_novgorod",
+    "d_tikhvin": "k_novgorod"
+  },
+  "set_capital": {
+    "d_sosnytsia": "c_baturyn",
+    "k_novgorod_seversky": "c_putyvl"
+  },
+  "update_titles": {
+    "k_novgorod_seversky": {
+      "english_name": "Posemye",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Posemye (Seym-Basin Severian Appanage)",
+        "historical_type": "appanage",
+        "notes": "Realigned capital to c_putyvl and renamed from post-867 Novgorod-Seversky to Posemye after moving right-bank Desna (d_novgorod_seversky) to k_chernigov for exact spatial contiguity."
+      }
+    },
+    "d_sosnytsia": {
+      "english_name": "Lower Seym",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Seym Severian Opole (867)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Consolidated east-bank Desna / Lower Seym baronies (c_baturyn, c_borzna, c_vzevolozh, c_vorgol, c_voronizh, c_shostka) with settled capital at c_baturyn (Lower Seym) after moving west-bank c_sosnica and c_blystova to d_novgorod_seversky."
+      }
+    },
+    "c_baturyn": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Lower Seym Settlement Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Promoted to tribal_holding as the settled 867 capital of d_sosnytsia (Lower Seym)."
+      }
+    },
+    "c_demyansk": {
+      "english_name": "Dereva",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Dereva Ilmen-Slav Settlement District (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 15th-c. Demyansk (Demon) with medieval Dereva district name matching d_demyansk and promoted to tribal_holding as settled d_ capital."
+      }
+    },
+    "c_porkhov": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Upper Shelon Settlement (Porkhov Continuity Seat)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding so continuity_subdivision d_porkhov has a settled 867 capital."
+      }
+    },
+    "c_soltsy": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Shelon River Settlement (867)",
+        "historical_type": "hydronym",
+        "notes": "Promoted to tribal_holding so continuity_subdivision d_shelon has a settled 867 capital."
+      }
+    },
+    "c_vshchizh": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Vshchizh Desna Gorodishche (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted to tribal_holding reflecting the 9th-century Romny-culture fortified gorodishche at Vshchizh and giving d_vshchizh a settled 867 capital."
+      }
+    },
+    "c_pertominsk": {
+      "english_name": "Pertoma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pertoma River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-17th c. Pertominsk (monastery foundation) with the underlying Finnic/Karelian Pertoma river hydronym."
+      }
+    },
+    "c_soligalich": {
+      "english_name": "Upper Kostroma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kostroma River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Soligalich (Sol Galichskaya saltworks) with Upper Kostroma hydronym."
+      }
+    },
+    "c_dedovichi": {
+      "english_name": "Sudoma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sudoma River & Upland Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1901 railway settlement Dedovichi with the pre-867 Sudoma river/upland hydronym."
+      }
+    },
+    "c_kovrov": {
+      "english_name": "Middle Klyazma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Klyazma River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. princely eponym Kovrov (Princes Kovrov) with Middle Klyazma hydronym."
+      }
+    },
+    "c_pavlovo": {
+      "english_name": "Kishma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kishma River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Christian-eponym Pavlovo (est. 1566) with the local Kishma tributary hydronym."
+      }
+    },
+    "c_myshkin": {
+      "english_name": "Yukhot",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yukhot River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern/18th-c. Myshkin with the pre-867 Merya/Finnic Yukhot river hydronym."
+      }
+    },
+    "c_gavrilovskoye": {
+      "english_name": "Ustye",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ustye River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Christianization eponym Gavrilovskoye (Gabriel) with the local Ustye river hydronym."
+      }
+    },
+    "c_vaskina_polyana": {
+      "english_name": "Pra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pra River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Christian-eponym Vaskina Polyana (Vasily) with the local Pra river hydronym."
+      }
+    },
+    "c_fomin": {
+      "english_name": "Vazuza",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vazuza River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Christianization eponym Fomin (Thomas, attested 1216) with the Vazuza river hydronym."
+      }
+    },
+    "c_mikulin": {
+      "english_name": "Lama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lama River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Christianization eponym Mikulin (Nicholas) with the Lama river hydronym."
+      }
+    },
+    "c_vasilev_smolensk": {
+      "english_name": "Khmar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khmar River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Christianization eponym Vasilev (Basil) with the local Khmar river hydronym."
+      }
+    },
+    "c_klimavichy": {
+      "english_name": "Lobzhanka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lobzhanka River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Christian-eponym Klimavichy (Clement, attested 1581) with the local Lobzhanka river hydronym."
+      }
+    },
+    "c_knyszyn": {
+      "english_name": "Jaskra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jaskra River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. royal estate Knyszyn with the local Jaskra river hydronym."
+      }
+    },
+    "c_sokolka": {
+      "english_name": "Sokołda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sokołda River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. town Sokolka (est. 1524) with the Sokołda river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_tykocin": {
+      "english_name": "Middle Narew",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Narew River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Mazovian town Tykocin (attested 1425) with the Middle Narew hydronym."
+      }
+    },
+    "c_maladzyechna": {
+      "english_name": "Usha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usha River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Maladzyechna (attested 1388) with the Usha river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_budslau": {
+      "english_name": "Servach",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Servach River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. monastic settlement Budslau (attested 1504) with the local Servach river hydronym."
+      }
+    },
+    "c_kaidanava": {
+      "english_name": "Usa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usa River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Mongol-eponym Kaidanava (named after Koidan, 1249) with the local Usa river hydronym."
+      }
+    },
+    "c_luninets": {
+      "english_name": "Bobrik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bobrik River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c./modern railway town Luninets (attested 1449) with the Bobrik river hydronym and cleared stale cultural_names."
+      }
+    },
+    "c_khoyniki": {
+      "english_name": "Vits",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vits River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. settlement Khoyniki (attested 1512) with the local Vits river hydronym."
+      }
+    },
+    "c_ivankiv": {
+      "english_name": "Teteriv",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Teteriv River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Christian-eponym Ivankiv (Ivan/John, founded 1589) with the Teteriv river hydronym."
+      }
+    },
+    "c_vasilev": {
+      "english_name": "Stuhna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Stuhna River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 988 CE Christian-eponym Vasilev (named for Vladimir's baptismal name Vasily) with the Stuhna river hydronym."
+      }
+    },
+    "c_chvastiv": {
+      "english_name": "Unava",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Unava River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Chvastiv/Fastiv (attested 1390) with the local Unava river hydronym."
+      }
+    },
+    "c_boguslav": {
+      "english_name": "Upper Ros",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ros River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1032 Yaroslav-era fortress Boguslav with the Upper Ros river hydronym."
+      }
+    },
+    "c_gostomel": {
+      "english_name": "Lower Irpin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Irpin River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Gostomel (attested 1494) with the Lower Irpin river hydronym."
+      }
+    },
+    "c_boryspil": {
+      "english_name": "Alta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alta River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Saint-Boris eponym Boryspil (attested 1590) with the local Alta river hydronym."
+      }
+    },
+    "c_nedryhailiv": {
+      "english_name": "Upper Sula",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Sula River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1639 frontier fortress Nedryhailiv with the Upper Sula river hydronym."
+      }
+    },
+    "c_stepan": {
+      "english_name": "Middle Horyn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Horyn River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Christian-eponym Stepan (Stephen, attested 1290) with the Middle Horyn river hydronym."
+      }
+    },
+    "c_liubeshiv": {
+      "english_name": "Stokhid",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Stokhid River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Liubeshiv (attested 1484) with the Stokhid river hydronym."
+      }
+    },
+    "c_oboyan": {
+      "english_name": "Pena",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pena River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1639 Muscovite fortress Oboyan with the local Pena river hydronym."
+      }
+    },
+    "c_lokot": {
+      "english_name": "Nerussa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nerussa River Tract (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c./modern settlement Lokot with the local Nerussa river hydronym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

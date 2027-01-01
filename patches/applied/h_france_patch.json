@@ -1,0 +1,638 @@
+{
+  "target_file": "western_europe/h_france.json",
+  "summary": "Bottom-up 867 CE audit of h_france: resolves all 17 mainland county and 4 mainland duchy river-split contiguity breaks (creating d_langon, d_louhans, d_montmorillon, d_orbais, d_barbezieux, d_othe, and k_sens; retiring d_joigny and 1-barony d_corbie), fixes unsettled capitals in d_clisson and d_marsan and anachronistic capital in d_loudun, replaces 36 post-867 abbey/bastide/early-modern barony names and demotes anachronistic post-867 holdings, and flags east-of-Saone d_louhans for cross-file transfer.",
+  "create_titles": {
+    "k_sens": {
+      "tier": "k",
+      "parent": "e_france",
+      "capital": "c_sens",
+      "english_name": "Sens & Brie",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_sens",
+          "d_meaux",
+          "d_omois",
+          "d_nogent",
+          "d_coulommiers"
+        ],
+        "historical_entity": "Archdiocese and County of Sens and Brie (Pagus Senonensis & Meldensis)",
+        "historical_type": "diocese",
+        "continuity_parent": null,
+        "sources": [
+          "Carolingian pagi of Sens, Meaux, and Omois (867 CE)"
+        ],
+        "notes": "Separates the west-of-Seine Sénonais and Brie counties from east-of-Seine Troyes/Brienne, matching 867 jurisdictions prior to the 11th-century union of Champagne and restoring 100% spatial contiguity."
+      }
+    },
+    "d_langon": {
+      "tier": "d",
+      "parent": "k_bordeaux",
+      "capital": "c_langon",
+      "english_name": "Langonnais",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_langon",
+          "c_cadillac",
+          "c_landiras",
+          "c_saint_symphorien",
+          "c_villandraut"
+        ],
+        "historical_entity": "Pagus Alingonensis (Left-Bank Graves & Langonnais)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Early medieval Bordelais left-bank Garonne topography"
+        ],
+        "notes": "Splits the south-of-Garonne baronies of d_benagues into a contiguous left-bank county centered on Langon (Alingonis)."
+      }
+    },
+    "d_louhans": {
+      "tier": "d",
+      "parent": "k_burgundy",
+      "capital": "c_louhans",
+      "english_name": "Bresse Louhannaise",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_louhans",
+          "c_cuisery",
+          "c_neublans",
+          "c_ouroux"
+        ],
+        "historical_entity": "Chaunois d'Outre-Saône / Bresse Louhannaise",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Treaty of Verdun (843) Saône river boundary"
+        ],
+        "notes": "Separates the east-of-Saône baronies of d_chalon into their own contiguous county and requests cross-file transfer across the Saône border."
+      }
+    },
+    "d_montmorillon": {
+      "tier": "d",
+      "parent": "k_poitou",
+      "capital": "c_saint_savin",
+      "english_name": "Gartempe",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_saint_savin",
+          "c_chauvigny",
+          "c_montmorillon",
+          "c_civaux",
+          "c_messignac",
+          "c_confolens",
+          "c_lesterps"
+        ],
+        "historical_entity": "East-of-Vienne Poitou (Gartempe Valley & Abbey of Saint-Savin)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Carolingian Abbey of Saint-Savin-sur-Gartempe (founded c. 800)"
+        ],
+        "notes": "Unites the east-of-Vienne Poitevin baronies previously disconnected across the Vienne river from d_poitiers, d_charroux, and d_rochechouart."
+      }
+    },
+    "d_orbais": {
+      "tier": "d",
+      "parent": "k_sens",
+      "capital": "c_orbais",
+      "english_name": "Orbais",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_orbais",
+          "c_conde",
+          "c_dormans",
+          "c_montmirail",
+          "c_rebais"
+        ],
+        "historical_entity": "Southern Omois & Brie Champenoise (Abbey of Orbais)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Abbey of Saint-Pierre d'Orbais (founded c. 680 by St. Reolus of Reims)"
+        ],
+        "notes": "Splits the south-of-Marne baronies of d_omois into a contiguous county centered on the Carolingian abbey of Orbais."
+      }
+    },
+    "d_barbezieux": {
+      "tier": "d",
+      "parent": "k_saintonge",
+      "capital": "c_saintonge",
+      "english_name": "Barbezieux",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_saintonge",
+          "c_montendre",
+          "c_montlieu"
+        ],
+        "historical_entity": "Southern Saintonge (Barbezieux & Haute-Saintonge)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Early medieval Saintonge territorial divisions"
+        ],
+        "notes": "Separates the southern component of d_saintonge into a contiguous county so d_saintonge is centered on Saintes (Mediolanum Santonum)."
+      }
+    },
+    "d_othe": {
+      "tier": "d",
+      "parent": "k_sens",
+      "capital": "c_saint_florentin",
+      "english_name": "Pays d'Othe",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_saint_florentin",
+          "c_aix_en_othe",
+          "c_auxon",
+          "c_marigny"
+        ],
+        "historical_entity": "Pays d'Othe (Pagus Ottensis / Castellum Florentini)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Carolingian Pagus Ottensis and Diocese of Sens/Troyes border"
+        ],
+        "notes": "Separates the west-of-Seine baronies of d_troyes into a contiguous county under k_sens."
+      }
+    }
+  },
+  "reparent": {
+    "c_blere": "d_loches",
+    "c_montrichard": "d_loches",
+    "c_clamecy": "d_donzy",
+    "c_mailly": "d_donzy",
+    "c_toucy": "d_donzy",
+    "c_la_ferte_loupiere": "d_donzy",
+    "c_sepeaux": "d_donzy",
+    "c_joigny": "d_auxerre",
+    "d_auxerre": "k_burgundy",
+    "c_lareole": "d_benagues",
+    "c_pujols": "d_benagues",
+    "c_verdelais": "d_benagues",
+    "c_cadillac": "d_langon",
+    "c_landiras": "d_langon",
+    "c_langon": "d_langon",
+    "c_saint_symphorien": "d_langon",
+    "c_villandraut": "d_langon",
+    "c_cuisery": "d_louhans",
+    "c_louhans": "d_louhans",
+    "c_neublans": "d_louhans",
+    "c_ouroux": "d_louhans",
+    "c_chauvigny": "d_montmorillon",
+    "c_montmorillon": "d_montmorillon",
+    "c_saint_savin": "d_montmorillon",
+    "c_civaux": "d_montmorillon",
+    "c_messignac": "d_montmorillon",
+    "c_confolens": "d_montmorillon",
+    "c_lesterps": "d_montmorillon",
+    "c_faye_la_vineuse": "d_loudun",
+    "c_creteil": "d_brie_francaise",
+    "c_conde": "d_orbais",
+    "c_dormans": "d_orbais",
+    "c_montmirail": "d_orbais",
+    "c_orbais": "d_orbais",
+    "c_rebais": "d_orbais",
+    "c_jargeau": "d_sully",
+    "c_olivet": "d_sully",
+    "c_roucy": "d_tardenois",
+    "c_beaumont": "d_beauvais",
+    "c_nogent_sur_oise": "d_beauvais",
+    "c_saintonge": "d_barbezieux",
+    "c_montendre": "d_barbezieux",
+    "c_montlieu": "d_barbezieux",
+    "c_aix_en_othe": "d_othe",
+    "c_auxon": "d_othe",
+    "c_marigny": "d_othe",
+    "c_saint_florentin": "d_othe",
+    "d_sens": "k_sens",
+    "d_nogent": "k_sens",
+    "d_coulommiers": "k_sens",
+    "d_meaux": "k_sens",
+    "d_omois": "k_sens",
+    "c_clisson": "d_clisson",
+    "c_corbie": "d_amiens"
+  },
+  "set_capital": {
+    "d_amboise": "c_amboise",
+    "d_clisson": "c_clisson",
+    "d_loudun": "c_loudun",
+    "d_marsan": "c_marsan",
+    "d_roucy": "c_sissonne",
+    "d_saintonge": "c_saintes",
+    "k_nevers": "c_nevers"
+  },
+  "update_titles": {
+    "k_nevers": {
+      "english_name": "Nivernais",
+      "based_on": {
+        "historical_entity": "County of Nevers (Pagus Nivernensis)",
+        "historical_type": "county",
+        "notes": "Updated after Auxerrois moved to k_burgundy for east-of-Yonne contiguity and historical Burgundian alignment."
+      }
+    },
+    "k_champagne": {
+      "english_name": "Troyes & Brienne",
+      "based_on": {
+        "historical_entity": "Counties of Troyes and Brienne (Pagus Trecassinus & Breonensis)",
+        "historical_type": "county",
+        "notes": "Updated after west-of-Seine Sens & Brie counties moved to k_sens."
+      }
+    },
+    "d_roucy": {
+      "english_name": "Sissonnais",
+      "based_on": {
+        "historical_entity": "Sissonne & Craonne (north of the Aisne)",
+        "historical_type": "pagus",
+        "notes": "Aligned with settled capital c_sissonne after c_roucy moved south of the Aisne to d_tardenois."
+      }
+    },
+    "c_loudun": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Losdunum (Loudun)",
+        "historical_type": "fortress_seat",
+        "notes": "Pre-867 Roman/Carolingian castrum; replaces 1631 Richelieu as settled capital of d_loudun."
+      }
+    },
+    "c_marsan": {
+      "holding_867": "castle_holding",
+      "historicity_867": {
+        "exception_reason": "Early medieval Gascon pagus (Pagus Martianus) retained as settled capital of d_marsan to replace post-867 Mont-de-Marsan (1133)."
+      },
+      "based_on": {
+        "historical_entity": "Pagus Martianus (Marsan)",
+        "historical_type": "fortress_seat",
+        "notes": "Early medieval Gascon pagus seat; replaces 1133 Mont-de-Marsan as settled capital of d_marsan."
+      }
+    },
+    "c_saint_savin": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Abbey of Saint-Savin-sur-Gartempe",
+        "historical_type": "monastery",
+        "notes": "Major Carolingian abbey founded c. 800 under Charlemagne and Louis the Pious; settled capital of d_montmorillon."
+      }
+    },
+    "c_citeaux": {
+      "english_name": "Vouge",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Vouge marshlands (Cistercium reed-marsh)",
+        "historical_type": "hydronym",
+        "notes": "Cîteaux Abbey was founded in 1098; demoted to unsettled_holding and renamed after the local Vouge river."
+      }
+    },
+    "c_cluny": {
+      "english_name": "Grosne",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Grosne Valley (pre-910 villa Cluniacum hunting estate)",
+        "historical_type": "hydronym",
+        "notes": "Cluny Abbey was founded in 910 by William I of Aquitaine; demoted from church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_fontevraud": {
+      "english_name": "Candes",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Condate (Candes-Saint-Martin)",
+        "historical_type": "settlement",
+        "notes": "Fontevraud Abbey was founded in 1101; replaced with pre-867 Candes (Condate) and demoted to unsettled_holding."
+      }
+    },
+    "c_premontre": {
+      "english_name": "Voas",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Forest of Voas (Coucy-Saint-Gobain woodland)",
+        "historical_type": "topographic",
+        "notes": "Prémontré Abbey was founded in 1120 by St. Norbert; demoted from church_holding and renamed after the Carolingian Forest of Voas."
+      }
+    },
+    "c_richelieu": {
+      "english_name": "Mable",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mable River",
+        "historical_type": "hydronym",
+        "notes": "Town of Richelieu was founded in 1631 by Cardinal Richelieu; demoted from castle_holding and renamed after the Mable river."
+      }
+    },
+    "c_fontainebleau": {
+      "english_name": "Bière",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Forest of Bière (Bieria)",
+        "historical_type": "topographic",
+        "notes": "Fontainebleau royal residence dates to the 12th century; demoted from city_holding and renamed after the medieval Forest of Bière."
+      }
+    },
+    "c_chateauroux": {
+      "english_name": "Indre",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Indre Valley (pre-937)",
+        "historical_type": "hydronym",
+        "notes": "Châteauroux (Castrum Radulphi) was founded c. 937 by Raoul de Déols; demoted from church_holding (Déols already represents the 867 seat)."
+      }
+    },
+    "c_saint_etienne": {
+      "english_name": "Furan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Furan Valley (Furania)",
+        "historical_type": "hydronym",
+        "notes": "Saint-Étienne de Furan is first attested in the late 12th century; demoted from church_holding and renamed after the Furan river."
+      }
+    },
+    "c_chateaubriant": {
+      "english_name": "Béré",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Béré (Bereium)",
+        "historical_type": "fortress_seat",
+        "notes": "Châteaubriant was built in the early 11th century by Brient; renamed to its pre-867 Carolingian parish seat Béré."
+      }
+    },
+    "c_clairvaux": {
+      "english_name": "Val d'Absinthe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vallis Absinthialis",
+        "historical_type": "topographic",
+        "notes": "Clairvaux Abbey was founded in 1115; renamed to its pre-foundation valley name Val d'Absinthe."
+      }
+    },
+    "c_morimond": {
+      "english_name": "Flambart",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Flambart stream (Fresnoy-en-Bassigny)",
+        "historical_type": "hydronym",
+        "notes": "Morimond Abbey was founded in 1115; renamed after the local Flambart river."
+      }
+    },
+    "c_pontigny": {
+      "english_name": "Serein",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Serein River",
+        "historical_type": "hydronym",
+        "notes": "Pontigny Abbey was founded in 1114; renamed after the Serein river."
+      }
+    },
+    "c_reigny": {
+      "english_name": "Cure",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cure River (Cora)",
+        "historical_type": "hydronym",
+        "notes": "Reigny Abbey was founded in 1128; renamed after the Cure river."
+      }
+    },
+    "c_grandmont": {
+      "english_name": "Ambazac",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Monts d'Ambazac (Ambaciacus)",
+        "historical_type": "topographic",
+        "notes": "Grandmont Abbey was founded in 1124; renamed after the Monts d'Ambazac."
+      }
+    },
+    "c_grande_sauve": {
+      "english_name": "Silva Major",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Silva Major (Entre-Deux-Mers forest)",
+        "historical_type": "topographic",
+        "notes": "La Sauve-Majeure Abbey was founded in 1079; renamed to the pre-foundation forest name Silva Major."
+      }
+    },
+    "c_buzay": {
+      "english_name": "Acheneau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Acheneau River (marshlands of Retz)",
+        "historical_type": "hydronym",
+        "notes": "Buzay Abbey was founded in 1135; renamed after the Acheneau river."
+      }
+    },
+    "c_fontainejean": {
+      "english_name": "Ouanne",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ouanne River",
+        "historical_type": "hydronym",
+        "notes": "Fontainejean Abbey was founded in 1124; renamed after the Ouanne river."
+      }
+    },
+    "c_aiguesmortes": {
+      "english_name": "Psalmodi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbey and marshes of Psalmodi (founded 8th c.)",
+        "historical_type": "settlement",
+        "notes": "Aigues-Mortes was founded by Louis IX in 1240; replaced with pre-867 Psalmodi in the same coastal marsh."
+      }
+    },
+    "c_lorient": {
+      "english_name": "Blavet",
+      "cultural_names": {
+        "name_list_breton": "cn_blavezh"
+      },
+      "based_on": {
+        "historical_entity": "Blavet Estuary (Blavezh)",
+        "historical_type": "hydronym",
+        "notes": "Lorient was founded in 1666 by the French East India Company; renamed after the Blavet estuary."
+      }
+    },
+    "c_montauban": {
+      "english_name": "Montauriol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbey of Saint-Théodard de Montauriol (founded 820)",
+        "historical_type": "settlement",
+        "notes": "Montauban was founded in 1144 by Alfonso Jordan; replaced with pre-867 Montauriol on the same site."
+      }
+    },
+    "c_la_rochelle": {
+      "english_name": "Cougnes",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cougnes (pre-1130s coastal settlement in Aunis)",
+        "historical_type": "settlement",
+        "notes": "La Rochelle rose only in the 1130s; renamed to the pre-existing coastal settlement of Cougnes (c_chatelaillon already exists in d_aunis)."
+      }
+    },
+    "c_montpellier": {
+      "english_name": "Lez",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lez River (Ledum, beside Substantion)",
+        "historical_type": "hydronym",
+        "notes": "Montpellier is first attested in 985; renamed after the Lez river (c_substantion already exists in d_melgueil)."
+      }
+    },
+    "c_montdemarsan": {
+      "english_name": "Midouze",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Confluence of the Midou and Douze (Midouze)",
+        "historical_type": "hydronym",
+        "notes": "Mont-de-Marsan was founded in 1133 by Pierre de Marsan; renamed after the Midouze confluence."
+      }
+    },
+    "c_fleurance": {
+      "english_name": "Gers",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gers Valley (Gaure)",
+        "historical_type": "hydronym",
+        "notes": "Fleurance was founded as a bastide in 1274; renamed after the Gers river."
+      }
+    },
+    "c_marciac": {
+      "english_name": "Bouès",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bouès River",
+        "historical_type": "hydronym",
+        "notes": "Marciac was founded as a bastide in 1298; renamed after the Bouès river."
+      }
+    },
+    "c_grenade": {
+      "english_name": "Save",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Save Confluence",
+        "historical_type": "hydronym",
+        "notes": "Grenade-sur-Garonne was founded as a bastide in 1290; renamed after the Save river confluence."
+      }
+    },
+    "c_monsegur": {
+      "english_name": "Dropt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dropt River",
+        "historical_type": "hydronym",
+        "notes": "Monségur was founded as a bastide in 1265; renamed after the Dropt river."
+      }
+    },
+    "c_villeneuve_sur_yonne": {
+      "english_name": "Villefolle",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Villa Longa / Villefolle (pre-1163 settlement)",
+        "historical_type": "settlement",
+        "notes": "Villeneuve-le-Roi (Villeneuve-sur-Yonne) was founded by Louis VII in 1163 on the site of Villefolle."
+      }
+    },
+    "c_versailles": {
+      "english_name": "Val de Galie",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Val de Galie (Gally stream)",
+        "historical_type": "topographic",
+        "notes": "Versailles is unattested before 1038; renamed after the Val de Galie."
+      }
+    },
+    "c_chambord": {
+      "english_name": "Cosson",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cosson River (Sologne woodland)",
+        "historical_type": "hydronym",
+        "notes": "Chambord rose with Francis I's Renaissance château (1519); renamed after the Cosson river."
+      }
+    },
+    "c_moulins": {
+      "english_name": "Allier",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Allier crossing (Bourbonnais)",
+        "historical_type": "hydronym",
+        "notes": "Moulins is first attested in 990; renamed after the Allier river."
+      }
+    },
+    "c_sedan": {
+      "english_name": "Mouzon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mosomagus (Mouzon, Carolingian Meuse crossing)",
+        "historical_type": "settlement",
+        "notes": "Sedan fortress dates to 1424; replaced with nearby Carolingian Mouzon (Mosomagus)."
+      }
+    },
+    "c_la_charite": {
+      "english_name": "Seyr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Seyr (pre-1059 Merovingian/Carolingian settlement)",
+        "historical_type": "settlement",
+        "notes": "La Charité-sur-Loire dates to the Cluniac priory founded in 1059; restored to its earlier name Seyr."
+      }
+    },
+    "c_sainte_foy_agen": {
+      "english_name": "Pineuilh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pineuilh (pre-1255 parish)",
+        "historical_type": "settlement",
+        "notes": "Sainte-Foy-la-Grande was founded as a bastide in 1255 by Alphonse of Poitiers."
+      }
+    },
+    "c_puymirol": {
+      "english_name": "Séoune",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Séoune River",
+        "historical_type": "hydronym",
+        "notes": "Puymirol was founded as a bastide in 1246 by Raymond VII of Toulouse; renamed after the Séoune river."
+      }
+    },
+    "c_chateaugontier": {
+      "english_name": "Bazouges",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bazouges (Basilica, pre-1007 Carolingian estate)",
+        "historical_type": "settlement",
+        "notes": "Château-Gontier was founded in 1007 by Fulk Nerra on the estate of Bazouges."
+      }
+    },
+    "c_chateaurenault": {
+      "english_name": "Brenne",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Brenne River",
+        "historical_type": "hydronym",
+        "notes": "Château-Renault was built in the 11th century by Renaud; renamed after the Brenne river."
+      }
+    }
+  },
+  "retire_titles": [
+    "d_corbie",
+    "d_joigny"
+  ],
+  "cross_file_requests": [
+    {
+      "title_key": "d_louhans",
+      "target_file": "central_northern_europe/h_germany.json",
+      "target_parent": "k_upper_burgundy",
+      "rationale": "The four east-of-Saône baronies (c_louhans, c_cuisery, c_neublans, c_ouroux) have zero land/strait connections to h_france across the Saône river and border only Upper Burgundy/Bresse in h_germany/h_italy, lying east of the 843 Treaty of Verdun Saône boundary."
+    }
+  ]
+}

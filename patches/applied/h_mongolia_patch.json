@@ -1,0 +1,1041 @@
+{
+  "target_file": "eastern_europe_steppe/h_mongolia.json",
+  "summary": "Bottom-up 1 January 867 CE audit of h_mongolia (Ötüken-Kyrgyz Steppe): relocated imperial/Orkhon capitals from 1220-founded Karakorum to Ordu-Baliq (c_karabalgasun); split oversized 6-barony d_karakorum into Upper Orkhon (d_karakorum) and Longcheng (d_longcheng) and rebalanced d_karabalgasun/d_khanjargalant along the Orkhon-Tamir watershed; scrubbed 57 leaked MPE key prefixes (Em/Sw/Mong/Gobi) across e_otuken, e_khangai, and e_gobi; replaced post-867 Russian, Qing, Soviet, Buddhist-monastery, and 19th-century eponymous anachronisms (Karakorum, Shankh, Erdenet, Örgöö, Naushki, Dayan-Deerkhiin, Tövkhön, Ulaangom, Uliastai, Setsen Sarts, Stoyanka, Gosudar, Kuzbas/Kuznetsk, Sosno, Kropot/Tsagaan Kropot, Dauria, Frolikha, Kabans, Cherskogo, Ryty, Stolby, Shishina/Nemkina, Zima, Mori Kliringiin, Dorngovi, Maominggan, Abga, Abakhai/Abakhanar); and cleared stale 17th-century Russian ostrog cultural_names.",
+  "create_titles": {
+    "d_longcheng": {
+      "tier": "d",
+      "parent": "k_orkhon",
+      "capital": "c_longcheng",
+      "english_name": "Longcheng",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_longcheng",
+          "c_bayan_nuur",
+          "c_batkhaan"
+        ],
+        "historical_entity": "Longcheng / Eastern Orkhon-Tuul Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+          "Shiji / Book of Han (Xiongnu Longcheng assembly site on the eastern Orkhon-Tuul steppe)"
+        ],
+        "notes": "Split from oversized 6-barony d_karakorum into a contiguous 3-barony eastern Orkhon-Tuul county centered on pre-867 Longcheng."
+      }
+    }
+  },
+  "reparent": {
+    "c_longcheng": "d_longcheng",
+    "c_bayan_nuur": "d_longcheng",
+    "c_batkhaan": "d_longcheng",
+    "c_sharga_OTU": "d_khanjargalant"
+  },
+  "set_capital": {
+    "h_mongolia": "c_karabalgasun",
+    "e_otuken": "c_karabalgasun",
+    "k_orkhon": "c_karabalgasun"
+  },
+  "update_titles": {
+    "d_karakorum": {
+      "english_name": "Upper Orkhon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Orkhon Valley / Khöshöö Tsaidam Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 1220 Mongol Empire anachronism 'Karakorum' with Upper Orkhon after splitting eastern baronies into d_longcheng."
+      }
+    },
+    "c_karakorum": {
+      "english_name": "Khöshöö Tsaidam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khöshöö Tsaidam (Orkhon Inscriptions Memorial Complex, 732–735 CE)",
+        "historical_type": "settlement",
+        "notes": "Karakorum was founded in 1220 CE; replaced with the attested 8th-century Old Turkic Orkhon memorial site on the Upper Orkhon."
+      }
+    },
+    "c_shankh": {
+      "english_name": "Orkhon Bend",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Orkhon River Bend",
+        "historical_type": "hydronym",
+        "notes": "Shankh Monastery was founded in 1647 CE; replaced with Upper Orkhon hydronym."
+      }
+    },
+    "c_longcheng": {
+      "holding_867": "nomad_holding",
+      "based_on": {
+        "historical_entity": "Longcheng Steppe Seat",
+        "historical_type": "settlement",
+        "notes": "Promoted to nomad_holding as the settled 867 capital of newly split d_longcheng."
+      }
+    },
+    "d_karabalgasun": {
+      "english_name": "Ordu-Baliq",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ordu-Baliq (Uyghur Imperial Orkhon Seat, 744–840 CE, under Kyrgyz rule in 867)",
+        "historical_type": "ulus",
+        "notes": "Replaced later Mongolian ruin-name 'Karabalgasun' with historical 8th–9th century Old Turkic/Uyghur name 'Ordu-Baliq'."
+      }
+    },
+    "c_karabalgasun": {
+      "english_name": "Ordu-Baliq",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ordu-Baliq (Mubalik / Uyghur Imperial Capital)",
+        "historical_type": "city",
+        "notes": "Replaced later Mongolian name 'Karabalgasun' with historical 8th–9th century name 'Ordu-Baliq', serving as 867 capital of k_orkhon, e_otuken, and h_mongolia."
+      }
+    },
+    "c_otuken_city": {
+      "english_name": "Ötüken",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ötüken Yish (Sacred Mountain-Forest of the Turks and Uyghurs)",
+        "historical_type": "topographic",
+        "notes": "Removed anachronistic 'City' suffix; Ötüken was a sacred forested mountain refuge, not a walled city."
+      }
+    },
+    "c_erdenet": {
+      "english_name": "Bürengiin Nuruu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bürengiin Nuruu Range (Orkhon-Selenga Watershed)",
+        "historical_type": "topographic",
+        "notes": "Erdenet was founded in 1974 as a Soviet copper-mining town; replaced with the local Bürengiin Nuruu range."
+      }
+    },
+    "d_ulaanbaatar": {
+      "english_name": "Toghla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toghla (Tuul) River Valley Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Örgöö (Urga/Ulaanbaatar) was founded in 1639 CE; replaced with Old Turkic hydronym 'Toghla' (Tuul River, attested in 8th-century Orkhon inscriptions)."
+      }
+    },
+    "c_ulaanbaatar": {
+      "english_name": "Toghla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toghla (Tuul) River Steppe Camp",
+        "historical_type": "hydronym",
+        "notes": "Örgöö was founded in 1639 CE; replaced with Old Turkic hydronym 'Toghla' (Tuul River)."
+      }
+    },
+    "c_gorkhii_terelj": {
+      "english_name": "Terelj",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Terelj River",
+        "historical_type": "hydronym",
+        "notes": "Shortened modern national-park name 'Gorkhii-Terelj' to the local Terelj River hydronym."
+      }
+    },
+    "d_naushki": {
+      "english_name": "Lower Chikoy",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Chikoy-Selenga Confluence Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Naushki was founded in 1727 CE as a Russian-Qing border post; replaced with Lower Chikoy river corridor."
+      }
+    },
+    "c_naushki": {
+      "english_name": "Chikoy Mouth",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chikoy-Selenga Confluence",
+        "historical_type": "hydronym",
+        "notes": "Naushki was founded in 1727 CE; replaced with Chikoy Mouth (distinct from sibling 'Chikoy')."
+      }
+    },
+    "d_EM_khaldun": {
+      "english_name": "Burkhan Khaldun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Burkhan Khaldun Mountain-Forest Corridor (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE key prefix 'Em' and aligned with capital c_FIC_Mong_Khaldun."
+      }
+    },
+    "c_dayan_deerkhiin": {
+      "english_name": "Üür Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Üür River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th–18th century Dayan Deerkh cult/monastery name with the local Üür River hydronym."
+      }
+    },
+    "d_EM_jiangbian": {
+      "english_name": "Middle Onon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Onon Early Mongolic / Shiwei Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and Chinese placeholder 'Jiangbian' (Riverside)."
+      }
+    },
+    "c_Mong_Jiangbian": {
+      "english_name": "Onon Bend",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Onon River Bend",
+        "historical_type": "hydronym",
+        "notes": "Removed leaked MPE prefix 'Mong' and Chinese placeholder 'Jiangbian'."
+      }
+    },
+    "d_EM_ononum": {
+      "english_name": "Onon Steppe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Onon Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_FIC_Mong_Ononum."
+      }
+    },
+    "d_EM_kizilkhentii": {
+      "english_name": "Balj Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balj-Ingoda Forest-Steppe Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_FIC_Mong_Paljigol."
+      }
+    },
+    "d_EM_doodonon": {
+      "english_name": "Lower Onon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Onon River Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_FIC_Mong_Doodonon."
+      }
+    },
+    "d_EM_yujuelu": {
+      "english_name": "Argun Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Argun River / Yujuelu Shiwei Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_FIC_Mong_Ergunegol."
+      }
+    },
+    "d_EM_tsetsen": {
+      "english_name": "Shar Gazar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shar Gazar Steppe Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and Qing-era Setsen/Tsetsen aimag anachronism; aligned with capital c_FIC_Mong_Shargazar."
+      }
+    },
+    "d_EM_urtolgod": {
+      "english_name": "Urt Tolgod",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Urt Tolgod Steppe Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_FIC_Mong_Urtolgod."
+      }
+    },
+    "d_EM_shilka": {
+      "english_name": "Shilka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shilka-Argun Confluence Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em'."
+      }
+    },
+    "d_SW_talbai": {
+      "english_name": "Shiwei Talbai",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mengwa Shiwei Plain Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Sw' and aligned with capital c_FIC_Mong_Mongotalbai."
+      }
+    },
+    "d_EM_khiltsaiz": {
+      "english_name": "Khiltsaiz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khiltsaiz Shiwei Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em'."
+      }
+    },
+    "d_EM_khoyorgol": {
+      "english_name": "Khoyor Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khoyor Gol Shiwei Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em'."
+      }
+    },
+    "d_tovkhon": {
+      "english_name": "Shireet Ulaan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shireet Ulaan Khangai Upland Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Tövkhön Monastery was founded in 1653 CE by Zanabazar; replaced with its natural mountain Shireet Ulaan Uul."
+      }
+    },
+    "c_tovkhon": {
+      "english_name": "Shireet Ulaan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shireet Ulaan Uul (Khangai Mountain Pasture)",
+        "historical_type": "topographic",
+        "notes": "Tövkhön Monastery was founded in 1653 CE; replaced with Shireet Ulaan."
+      }
+    },
+    "d_gobi_gurvan_saikhan": {
+      "english_name": "Gurvan Saikhan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gurvan Saikhan Range Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_gashunn": {
+      "english_name": "Gashuun Nuur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gashuun Nuur (Salt Lake Oasis)",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix and normalized spelling to Gashuun Nuur."
+      }
+    },
+    "c_gobi_gurvan_saikhan": {
+      "english_name": "Gurvan Saikhan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gurvan Saikhan Mountains",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_khatan_suudal": {
+      "english_name": "Khatan Suudal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khatan Suudal Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_khan_huhiin": {
+      "english_name": "Züün Khökhii",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Khan Khökhii Range",
+        "historical_type": "topographic",
+        "notes": "Disambiguated from duplicate-spelling sibling c_khan_khokhii ('Khan Khokhii')."
+      }
+    },
+    "d_ulaangom": {
+      "english_name": "Kharkhiraa Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kharkhiraa River / Western Uvs Basin Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Ulaangom was founded in 1686 CE by Galdan Boshugtu Khan; replaced with the local Kharkhiraa River hydronym."
+      }
+    },
+    "c_ulaangom": {
+      "english_name": "Kharkhiraa Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kharkhiraa River (Uvs Basin)",
+        "historical_type": "hydronym",
+        "notes": "Ulaangom was founded in 1686 CE; replaced with the Kharkhiraa River."
+      }
+    },
+    "d_uliastai": {
+      "english_name": "Chigistei",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chigistei River / Otgontenger Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Uliastai was founded in 1733 CE as a Qing military garrison; replaced with the local Chigistei River."
+      }
+    },
+    "c_uliastai": {
+      "english_name": "Chigistei",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chigistei River",
+        "historical_type": "hydronym",
+        "notes": "Uliastai was founded in 1733 CE as a Qing garrison; replaced with the Chigistei River."
+      }
+    },
+    "c_setsen_sart": {
+      "english_name": "Zavkhan Steppe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Zavkhan Steppe",
+        "historical_type": "topographic",
+        "notes": "Setsen Sart is a 17th-century Khalkha/Qing banner ethnonym; replaced with Zavkhan Steppe."
+      }
+    },
+    "d_stoyanka": {
+      "english_name": "Ulug-Khem",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulug-Khem (Upper Yenisei) Kyrgyz-Tuba Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "'Stoyanka' is a modern Russian generic word for 'camp/site'; replaced with indigenous Tuvan/Turkic hydronym 'Ulug-Khem'."
+      }
+    },
+    "c_stoyanka": {
+      "english_name": "Ulug-Khem",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulug-Khem River Gorge",
+        "historical_type": "hydronym",
+        "notes": "'Stoyanka' is a modern Russian generic word; replaced with 'Ulug-Khem'."
+      }
+    },
+    "c_gosudar": {
+      "english_name": "Upper Kantegir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kantegir River",
+        "historical_type": "hydronym",
+        "notes": "'Gosudar' is a Muscovite/Tsarist Russian title; replaced with Upper Kantegir (distinct from sibling 'Kantegir')."
+      }
+    },
+    "c_sosno": {
+      "english_name": "Uybat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Uybat River & Kyrgyz Chaatas Complex",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian-derived 'Sosno' (Sosnovka) with pre-867 Kyrgyz archaeological/hydronymic site Uybat."
+      }
+    },
+    "c_bolsho_kyzylkul": {
+      "english_name": "Kyzylkul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyzylkul Lake",
+        "historical_type": "hydronym",
+        "notes": "Removed Russian prefix 'Bolsho' (Bolshoi)."
+      }
+    },
+    "d_kuzbas": {
+      "english_name": "Upper Tom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Tom / Aba-Tura Shor-Kyrgyz Ironworking Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "'Kuzbas' is a 19th/20th-century Russian/Soviet acronym for the Kuznetsk Coal Basin; replaced with Upper Tom."
+      }
+    },
+    "c_kuznetsk": {
+      "english_name": "Aba-Tura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aba-Tura (Pre-Russian Shor-Teleut Seat at Tom-Kondoma Confluence)",
+        "historical_type": "settlement",
+        "notes": "Kuznetsk ostrog was founded in 1618 CE; replaced with indigenous Shor/Teleut name 'Aba-Tura' and cleared stale cn_kuznetsk."
+      }
+    },
+    "c_kuztom": {
+      "english_name": "Tom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tom River",
+        "historical_type": "hydronym",
+        "notes": "Removed modern 'Kuz-' (Kuzbass) prefix from Tom River."
+      }
+    },
+    "c_kuzalatau": {
+      "english_name": "Alatau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alatau Range",
+        "historical_type": "topographic",
+        "notes": "Removed modern 'Kuz-' (Kuznetsk) prefix from Alatau."
+      }
+    },
+    "c_tsagaan_kropot": {
+      "english_name": "Tissa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tissa River (Eastern Sayan)",
+        "historical_type": "hydronym",
+        "notes": "Named after 19th-century geographer Peter Kropotkin; replaced with local Tissa River hydronym."
+      }
+    },
+    "d_kropot": {
+      "english_name": "Oka Sayan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oka-Urik Eastern Sayan Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Named after 19th-century geographer Peter Kropotkin; replaced with Oka Sayan."
+      }
+    },
+    "c_kropot": {
+      "english_name": "Oka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oka (Akha) River of the Eastern Sayan",
+        "historical_type": "hydronym",
+        "notes": "Named after 19th-century geographer Peter Kropotkin; replaced with the Oka River."
+      }
+    },
+    "d_ulan_ude": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Uda River Valley Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Cleared stale 1666 Russian ostrog cultural_name cn_udinsk."
+      }
+    },
+    "c_ulan_ude": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Uda River Mouth",
+        "historical_type": "hydronym",
+        "notes": "Cleared stale 1666 Russian ostrog cultural_name cn_udinsk."
+      }
+    },
+    "k_dauria": {
+      "english_name": "East Baikal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "East Baikal / Barguzin-Yeravna Bargut (Bayegu) Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "'Dauria' is a 17th-century Russian exonym from the Daurs; replaced with East Baikal."
+      }
+    },
+    "c_frolikha": {
+      "english_name": "Ayaya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ayaya Bay / Northeastern Baikal Shore",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian-era name 'Frolikha' with indigenous Evenki hydronym 'Ayaya'."
+      }
+    },
+    "c_kabans": {
+      "english_name": "Kudara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kudara Steppe (Selenga Delta)",
+        "historical_type": "topographic",
+        "notes": "Kabansk was founded as a Russian ostrog in 1678 CE; replaced with historic Buryat Kudara steppe."
+      }
+    },
+    "c_cherskogo": {
+      "english_name": "Rel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rel River (Northwestern Baikal Ridge)",
+        "historical_type": "hydronym",
+        "notes": "Chersky Peak/Range is named after 19th-century geologist Jan Czerski; replaced with local Rel River hydronym."
+      }
+    },
+    "d_irkutsk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Erhüü (Irkut-Angara) Kurykan Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Cleared stale 1661 Russian ostrog cultural_name cn_irkutsk."
+      }
+    },
+    "c_irkutsk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Erhüü (Irkut River Confluence)",
+        "historical_type": "hydronym",
+        "notes": "Cleared stale 1661 Russian ostrog cultural_name cn_irkutsk."
+      }
+    },
+    "d_ryty": {
+      "english_name": "Khir-Khushun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khir-Khushun (Western Baikal Shore) Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 17th-century Russian 'Ryty' (Cape Rytyy) with indigenous Buryat sacred cape name 'Khir-Khushun'."
+      }
+    },
+    "c_ryty": {
+      "english_name": "Khir-Khushun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khir-Khushun Cape (Western Baikal)",
+        "historical_type": "topographic",
+        "notes": "Replaced Russian 'Ryty' with indigenous Buryat name 'Khir-Khushun'."
+      }
+    },
+    "d_krasnoyarsk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyzyl Char (Middle Yenisei) Kyrgyz-Ket Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Cleared stale 1628 Russian ostrog cultural_name cn_krasnoyarsk."
+      }
+    },
+    "c_krasnoyarsk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyzyl Char (Red Cliff on the Yenisei)",
+        "historical_type": "topographic",
+        "notes": "Cleared stale 1628 Russian ostrog cultural_name cn_krasnoyarsk."
+      }
+    },
+    "c_stolby": {
+      "english_name": "Bazaikha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bazaikha River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Russian reserve name 'Stolby' with the local Bazaikha River hydronym."
+      }
+    },
+    "d_shishina": {
+      "english_name": "Taseyeva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taseyeva River Basin Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced post-17th-century Russian possessive village name 'Shishina' with the Taseyeva River basin."
+      }
+    },
+    "c_shishina": {
+      "english_name": "Lower Taseyeva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Taseyeva River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village name 'Shishina' with Lower Taseyeva (distinct from sibling 'Taseya')."
+      }
+    },
+    "c_nemkina": {
+      "english_name": "Usolka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usolka River",
+        "historical_type": "hydronym",
+        "notes": "Replaced Russian village name 'Nemkina' with local Usolka River hydronym."
+      }
+    },
+    "d_kansk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kankhot (Kan River) Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Cleared stale 1628/1636 Russian ostrog cultural_name cn_kansk."
+      }
+    },
+    "c_kansk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kankhot (Kan River Ford)",
+        "historical_type": "hydronym",
+        "notes": "Cleared stale 1628/1636 Russian ostrog cultural_name cn_kansk."
+      }
+    },
+    "d_bratsk": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bura (Angara-Oka) Kurykan Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Cleared stale 1631 Russian ostrog cultural_name cn_bratsk."
+      }
+    },
+    "c_zima_MON": {
+      "english_name": "Zeme",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zeme River (Oka-Angara Basin)",
+        "historical_type": "hydronym",
+        "notes": "Russian Zima was founded in 1743 CE; replaced with indigenous Buryat hydronym 'Zeme'."
+      }
+    },
+    "c_mori_kliringiin": {
+      "english_name": "Lower Oka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Oka River (Angara Tributary)",
+        "historical_type": "hydronym",
+        "notes": "Replaced mangled English-Mongolian loanword 'Mori Kliringiin' with Lower Oka hydronym."
+      }
+    },
+    "d_em_zhen": {
+      "english_name": "Upper Kherlen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kherlen Nine Tatars (Otuz-Tatar) Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and Chinese placeholder 'Zhen'."
+      }
+    },
+    "c_mong_zhen": {
+      "english_name": "Kherlen Bend",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kherlen River Bend",
+        "historical_type": "hydronym",
+        "notes": "Removed leaked MPE prefix 'Mong' and Chinese placeholder 'Zhen' (distinct from sibling 'Kherulen')."
+      }
+    },
+    "d_em_gobidada": {
+      "english_name": "Els Khol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Els Khol Tatar Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_fic_mong_elskhol."
+      }
+    },
+    "d_em_dutulun": {
+      "english_name": "Dutulun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dutulun Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em'."
+      }
+    },
+    "d_em_kherulendada": {
+      "english_name": "Lower Kherlen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Kherlen Tatar Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em'."
+      }
+    },
+    "k_em_wuguguo": {
+      "english_name": "Wugu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wugu (Ugu) Eastern Tatar-Shiwei Confederation (867)",
+        "historical_type": "ulus",
+        "notes": "Normalized Chinese 'Wuguguo' to steppe ethnonym 'Wugu'."
+      }
+    },
+    "d_em_hepung": {
+      "english_name": "Kherlen-Buir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kherlen-Buir Wugu Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and placeholder 'Hepung'."
+      }
+    },
+    "c_mong_hepung": {
+      "english_name": "Kherlen Steppe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Kherlen Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed leaked MPE prefix 'Mong' and placeholder 'Hepung'."
+      }
+    },
+    "d_em_karakopi": {
+      "english_name": "Kanchuku",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kanchuku Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_fic_mong_kanchuku."
+      }
+    },
+    "d_em_akhulun": {
+      "english_name": "Ulaan Khulud",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulaan Khulud / Western Hulun Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_fic_mong_ulanhulud."
+      }
+    },
+    "d_em_khartereg": {
+      "english_name": "Nuur Khoorond",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hulun-Buir Inter-Lake Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_fic_mong_nuurkhoorond."
+      }
+    },
+    "d_em_dadaels": {
+      "english_name": "Tarkhan Alin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tarkhan Alin Dada Tatar Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed leaked MPE prefix 'Em' and aligned with capital c_fic_mong_tarhanalin."
+      }
+    },
+    "d_gobi_ulaantatar": {
+      "english_name": "Ulaan Tatar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulaan Tatar Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_khulugur": {
+      "english_name": "Khulugur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khulugur Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_ikh_nart": {
+      "english_name": "Ikh Nart",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ikh Nart Rocky Uplands",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_burdene_bulag": {
+      "english_name": "Bürdene Bulag",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bürdene Bulag Spring",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_dorngovi": {
+      "english_name": "Iren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iren Salt-Basin Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Replaced 20th-century Mongolian aimag name 'Gobi Dorngovi' with historic Iren basin."
+      }
+    },
+    "c_gobi_miggan": {
+      "english_name": "Züün Govi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Gobi Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix and 13th-century decimal unit 'Minggan'."
+      }
+    },
+    "c_gobi_iren": {
+      "english_name": "Iren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iren Salt Lake Basin",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_sonkhot": {
+      "english_name": "Sishajiang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sishajiang Yinshan-Steppe Frontier Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed mechanical 'Gobi' prefix and later Sonid/Sonkhot banner anachronism; aligned with capital c_gobi_sishajiang."
+      }
+    },
+    "c_gobi_sishajiang": {
+      "english_name": "Sishajiang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sishajiang Steppe Frontier",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_liaoli": {
+      "english_name": "Liaoli",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Liaoli Frontier Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_maominggan": {
+      "english_name": "Aibakha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aibakha / Northern Yinshan Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Mu-Minggan (Maominggan) is a 16th–17th century banner; replaced with capital Aibakha."
+      }
+    },
+    "c_gobi_aibakha": {
+      "english_name": "Aibakha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aibakha Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_altan_uul": {
+      "english_name": "Altan Uul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Altan Uul Range",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_abga": {
+      "english_name": "Durma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Durma Steppe Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Abaga (Abga) is a 16th–17th century banner; replaced with capital Durma."
+      }
+    },
+    "c_gobi_durma": {
+      "english_name": "Durma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Durma Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_elsuul": {
+      "english_name": "Els Uul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Els Uul Sand Hills",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_abakhai": {
+      "english_name": "Kur Chagan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kur Chagan Steppe Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Abaganar/Abakhai is a 16th–17th century banner; replaced with capital Kur Chagan."
+      }
+    },
+    "c_gobi_kur_chagan": {
+      "english_name": "Kur Chagan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kur Chagan Lake Steppe",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_abakhanar": {
+      "english_name": "Chagan Steppe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chagan Nuur Steppe",
+        "historical_type": "topographic",
+        "notes": "Abakhanar is a 16th–17th century banner; replaced with Chagan Steppe."
+      }
+    },
+    "d_gobi_ongi_gol": {
+      "english_name": "Ongi Gol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ongi River Corridor Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_deed_ongi": {
+      "english_name": "Upper Ongi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ongi River",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix and normalized Deed Ongi to Upper Ongi."
+      }
+    },
+    "c_gobi_dood_ongi": {
+      "english_name": "Lower Ongi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Ongi River",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix and normalized Dood Ongi to Lower Ongi."
+      }
+    },
+    "d_gobi_ulaan_nuur": {
+      "english_name": "Ulaan Nuur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulaan Nuur Basin Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_ulaan_nuur": {
+      "english_name": "Ulaan Nuur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulaan Nuur (Red Lake)",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_bayanzag": {
+      "english_name": "Bayanzag",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bayanzag (Saxaul Cliffs)",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "d_gobi_ulaan_govi": {
+      "english_name": "Ulaan Govi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ulaan Govi Steppe Ulus (867)",
+        "historical_type": "ulus",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_ochikhi": {
+      "english_name": "Ochikhi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ochikhi Steppe",
+        "historical_type": "topographic",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    },
+    "c_gobi_burgasutai": {
+      "english_name": "Burgasutai",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Burgasutai Oasis",
+        "historical_type": "hydronym",
+        "notes": "Removed mechanical 'Gobi' prefix."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

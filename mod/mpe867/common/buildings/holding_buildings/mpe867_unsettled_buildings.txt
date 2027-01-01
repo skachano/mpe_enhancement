@@ -1,0 +1,20 @@
+﻿# MPE 867: Minimal Primary Building for unsettled_holding_district
+# Enabled for all landed governments; grants +1 domain_limit so unsettled counties have 0 net domain cost.
+# Clamps fort level to 0 (offsetting County Capital +1 and ruler modifiers) so unsettled land occupies immediately.
+
+unsettled_holding_01 = {
+	construction_time = 1
+	is_enabled = { always = yes }
+	can_construct_potential = { always = no }
+	can_construct = { always = no }
+	character_modifier = {
+		domain_limit = 1
+	}
+	province_modifier = {
+		additional_fort_level = -10
+		garrison_size = -1.0
+		levy_size = -1.0
+	}
+	type_icon = "holding_buildings/nomadic_settlement.dds"
+	ai_value = { base = 0 }
+}

@@ -1,0 +1,1857 @@
+{
+  "target_kingdom": "k_france",
+  "description": "867 Carolingian Pagus regrouping for MPE k_france (v6: d_champagne split along Reims/Sens divide into d_archreims; c_vierzon & c_sancerre to d_berry; c_vendome to d_blois; c_beaujeu/c_forez/c_roanne transferred to k_burgundy.d_lyon)",
+  "duchies": {
+    "d_ile_de_france": {
+      "capital": "c_ile_de_france",
+      "color": [
+        24,
+        52,
+        226
+      ],
+      "counties": {
+        "c_ile_de_france": {
+          "pagus_name": "Parisis (Pagus Parisiacus)",
+          "color": [
+            24,
+            52,
+            226
+          ],
+          "baronies": [
+            "b_paris",
+            "b_saint_denis",
+            "b_montmorency",
+            "b_montreuil",
+            "b_saint_cloud",
+            "b_vilcena",
+            "b_creteil"
+          ]
+        },
+        "c_montlhery": {
+          "pagus_name": "Châtrais / Josas (Pagus Castrensis)",
+          "color": [
+            34,
+            62,
+            226
+          ],
+          "baronies": [
+            "b_corbeil",
+            "b_montlhery",
+            "b_chevreuse",
+            "b_limours",
+            "b_athis",
+            "b_versailles",
+            "b_rochefort"
+          ]
+        },
+        "c_etampes": {
+          "pagus_name": "Étampois (Pagus Stampensis)",
+          "color": [
+            24,
+            72,
+            215
+          ],
+          "baronies": [
+            "b_etampes",
+            "b_dourdan",
+            "b_la_ferte_alais",
+            "b_boulancourt"
+          ]
+        },
+        "c_brie_francaise": {
+          "pagus_name": "Melunais (Pagus Melodunensis)",
+          "color": [
+            25,
+            80,
+            225
+          ],
+          "baronies": [
+            "b_melun",
+            "b_brie",
+            "b_fontainebleau",
+            "b_blandy",
+            "b_laval_en_brie"
+          ]
+        },
+        "c_meulan": {
+          "pagus_name": "Vexin (Pagus Vilcassinus)",
+          "color": [
+            35,
+            75,
+            230
+          ],
+          "baronies": [
+            "b_pontoise",
+            "b_magny_en_vexin",
+            "b_mantes",
+            "b_conflans",
+            "b_larocheguyon",
+            "b_andelys",
+            "b_gisors",
+            "b_vexin",
+            "b_brenneville"
+          ]
+        },
+        "c_montfort": {
+          "pagus_name": "Pinserais (Pagus Pinciacensis)",
+          "color": [
+            45,
+            70,
+            230
+          ],
+          "baronies": [
+            "b_marly",
+            "b_montfort",
+            "b_septeuil"
+          ]
+        },
+        "c_senlis": {
+          "pagus_name": "Senlisis & Chambly (Pagus Silvanectensis)",
+          "color": [
+            58,
+            58,
+            230
+          ],
+          "baronies": [
+            "b_senlis",
+            "b_verberie",
+            "b_creil",
+            "b_beaumont",
+            "b_nogent_sur_oise"
+          ]
+        },
+        "c_beauvais": {
+          "pagus_name": "Beauvaisis (Pagus Belvacensis)",
+          "color": [
+            65,
+            65,
+            230
+          ],
+          "baronies": [
+            "b_beauvais",
+            "b_gerberoy",
+            "b_meru_beauvais"
+          ]
+        }
+      }
+    },
+    "d_valois": {
+      "capital": "c_vermandois",
+      "color": [
+        15,
+        40,
+        210
+      ],
+      "counties": {
+        "c_valois": {
+          "pagus_name": "Valois / Compiègne (Pagus Vadensis)",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_compiegne",
+            "b_crepy",
+            "b_vez",
+            "b_pierrefonds"
+          ]
+        },
+        "c_laon": {
+          "pagus_name": "Laon",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_laon",
+            "b_chavignon",
+            "b_premontre"
+          ]
+        },
+        "c_soissons": {
+          "pagus_name": "Soissons",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_soissons",
+            "b_saint_medard",
+            "b_braine",
+            "b_crouy"
+          ]
+        },
+        "c_amiens": {
+          "pagus_name": "Amiens",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_amiens",
+            "b_doullens",
+            "b_breteuil",
+            "b_airaines",
+            "b_poix"
+          ]
+        },
+        "c_corbie": {
+          "pagus_name": "Corbie",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_corbie"
+          ]
+        },
+        "c_clermont": {
+          "pagus_name": "Clermont",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_clermont",
+            "b_montdidier",
+            "b_estrees"
+          ]
+        },
+        "c_noyon": {
+          "pagus_name": "Noyon",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_noyon",
+            "b_ham",
+            "b_quierzy",
+            "b_vic_sur_aisne"
+          ]
+        },
+        "c_laonnois": {
+          "pagus_name": "Laonnois (Pagus Laudunensis)",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_la_fere",
+            "b_coucy"
+          ]
+        },
+        "c_thierache": {
+          "pagus_name": "Thiérache (Pagus Theorascensis)",
+          "color": [
+            25,
+            50,
+            215
+          ],
+          "baronies": [
+            "b_thierache",
+            "b_vervins",
+            "b_guise",
+            "b_hirson",
+            "b_rozoy",
+            "b_marle"
+          ]
+        },
+        "c_vermandois": {
+          "pagus_name": "Vermandois (Pagus Veromandensis)",
+          "color": [
+            15,
+            40,
+            210
+          ],
+          "baronies": [
+            "b_vermand",
+            "b_saint_quentin",
+            "b_chauny",
+            "b_ribemont",
+            "b_fervaques"
+          ]
+        },
+        "c_santerre": {
+          "pagus_name": "Santerre / Péronne (Pagus Sancterensis)",
+          "color": [
+            22,
+            48,
+            220
+          ],
+          "baronies": [
+            "b_peronne",
+            "b_nesle",
+            "b_encre",
+            "b_oisy"
+          ]
+        }
+      }
+    },
+    "d_berry": {
+      "capital": "c_bourges",
+      "color": [
+        30,
+        40,
+        220
+      ],
+      "counties": {
+        "c_berry": {
+          "pagus_name": "Berry West / Déols (Pagus Bituricensis)",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_deols",
+            "b_chateauroux",
+            "b_argenton_sur_creuse",
+            "b_levroux",
+            "b_vatan",
+            "b_lachatre",
+            "b_lignieres"
+          ]
+        },
+        "c_buzancais": {
+          "pagus_name": "Buzancais",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_buzancais",
+            "b_chatillon_sur_indre",
+            "b_preuilly",
+            "b_brenne"
+          ]
+        },
+        "c_issoudun": {
+          "pagus_name": "Issoudun",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_issoudun",
+            "b_valencay",
+            "b_massay",
+            "b_gracay",
+            "b_montresor",
+            "b_lury"
+          ]
+        },
+        "c_bourges": {
+          "pagus_name": "Bourges",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_bourges",
+            "b_dun_sur_auron",
+            "b_les_aix_angillon",
+            "b_baugy",
+            "b_sancergues",
+            "b_sancoins"
+          ]
+        },
+        "c_orval": {
+          "pagus_name": "Orval",
+          "color": [
+            30,
+            40,
+            220
+          ],
+          "baronies": [
+            "b_orval",
+            "b_epineuil",
+            "b_chateauneuf_sur_cher"
+          ]
+        },
+        "c_vierzon": {
+          "pagus_name": "Vierzon",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_vierzon",
+            "b_salbris",
+            "b_vouzon"
+          ]
+        },
+        "c_sancerre": {
+          "pagus_name": "Sancerre",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_sancerre",
+            "b_saint_gondon",
+            "b_herry",
+            "b_chatillon_sur_loire"
+          ]
+        }
+      }
+    },
+    "d_tours": {
+      "capital": "c_tourraine",
+      "color": [
+        25,
+        65,
+        225
+      ],
+      "counties": {
+        "c_tourraine": {
+          "pagus_name": "Tourraine",
+          "color": [
+            25,
+            65,
+            225
+          ],
+          "baronies": [
+            "b_tours",
+            "b_chanceaux",
+            "b_chinon",
+            "b_tourraine",
+            "b_ile_bouchard",
+            "b_bourgueil",
+            "b_montbazon",
+            "b_bueil",
+            "b_gizeux",
+            "b_azay"
+          ]
+        },
+        "c_amboise": {
+          "pagus_name": "Amboise",
+          "color": [
+            25,
+            65,
+            225
+          ],
+          "baronies": [
+            "b_montrichard",
+            "b_amboise",
+            "b_marmoutier",
+            "b_chateaurenault"
+          ]
+        },
+        "c_loches": {
+          "pagus_name": "Loches",
+          "color": [
+            25,
+            65,
+            225
+          ],
+          "baronies": [
+            "b_loches",
+            "b_la_haye",
+            "b_cormery",
+            "b_cere",
+            "b_sainte_maure"
+          ]
+        }
+      }
+    },
+    "d_blois": {
+      "capital": "c_chartres",
+      "color": [
+        42,
+        65,
+        190
+      ],
+      "counties": {
+        "c_blois": {
+          "pagus_name": "Blois",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_blois",
+            "b_bracieux",
+            "b_contres",
+            "b_beaugency",
+            "b_meung",
+            "b_chambord",
+            "b_chaumontsurloire"
+          ]
+        },
+        "c_romorantin": {
+          "pagus_name": "Romorantin",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_selles",
+            "b_romorantin",
+            "b_saint_aignan",
+            "b_mennetou"
+          ]
+        },
+        "c_dunois": {
+          "pagus_name": "Dunois",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_chateaudun",
+            "b_patay",
+            "b_bonneval",
+            "b_freteval"
+          ]
+        },
+        "c_dreux": {
+          "pagus_name": "Dreux",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_dreux",
+            "b_septeuil2",
+            "b_nonancourt",
+            "b_nogent_le_roi",
+            "b_coulombs"
+          ]
+        },
+        "c_thymerais": {
+          "pagus_name": "Thymerais",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_thimert",
+            "b_brezolles",
+            "b_senonches"
+          ]
+        },
+        "c_chartres": {
+          "pagus_name": "Chartres",
+          "color": [
+            42,
+            65,
+            190
+          ],
+          "baronies": [
+            "b_chartres",
+            "b_lepuiset",
+            "b_epernon",
+            "b_maintenon",
+            "b_auneau",
+            "b_saint_eliph"
+          ]
+        },
+        "c_vendome": {
+          "pagus_name": "Vendome",
+          "color": [
+            15,
+            80,
+            205
+          ],
+          "baronies": [
+            "b_vendome",
+            "b_lavardin",
+            "b_mondoubleau"
+          ]
+        }
+      }
+    },
+    "d_anjou": {
+      "capital": "c_anjou",
+      "color": [
+        5,
+        95,
+        235
+      ],
+      "counties": {
+        "c_anjou": {
+          "pagus_name": "Anjou",
+          "color": [
+            5,
+            95,
+            235
+          ],
+          "baronies": [
+            "b_angers",
+            "b_bauge",
+            "b_durtal",
+            "b_chateauneufsursarthe",
+            "b_chateaugontier",
+            "b_le_lion_angers",
+            "b_la_fleche",
+            "b_le_lude",
+            "b_beaufort_anjou",
+            "b_champtoce",
+            "b_valliere",
+            "b_avoir"
+          ]
+        },
+        "c_segre": {
+          "pagus_name": "Segre",
+          "color": [
+            5,
+            95,
+            235
+          ],
+          "baronies": [
+            "b_segre",
+            "b_cande",
+            "b_ingrandes"
+          ]
+        },
+        "c_craon": {
+          "pagus_name": "Craon",
+          "color": [
+            5,
+            95,
+            235
+          ],
+          "baronies": [
+            "b_craon",
+            "b_renaze",
+            "b_chatelais"
+          ]
+        },
+        "c_saumur": {
+          "pagus_name": "Saumur",
+          "color": [
+            5,
+            95,
+            235
+          ],
+          "baronies": [
+            "b_saumur",
+            "b_luigne",
+            "b_brissac",
+            "b_treves",
+            "b_doue",
+            "b_montsoreau"
+          ]
+        },
+        "c_mauges": {
+          "pagus_name": "Mauges",
+          "color": [
+            5,
+            95,
+            235
+          ],
+          "baronies": [
+            "b_saint_florent",
+            "b_champtoceaux",
+            "b_melay",
+            "b_beaupreau",
+            "b_montjean_anjou",
+            "b_rochefort_sur_loire"
+          ]
+        }
+      }
+    },
+    "d_maine": {
+      "capital": "c_maine",
+      "color": [
+        15,
+        80,
+        205
+      ],
+      "counties": {
+        "c_perche": {
+          "pagus_name": "Corbonnais / Perche (Pagus Corbonensis)",
+          "color": [
+            15,
+            80,
+            205
+          ],
+          "baronies": [
+            "b_nogent_le_rotrou",
+            "b_brou",
+            "b_authon",
+            "b_perche",
+            "b_remelard",
+            "b_longny",
+            "b_belleme",
+            "b_saosnois"
+          ]
+        },
+        "c_maine": {
+          "pagus_name": "Maine (Pagus Cenomannicus)",
+          "color": [
+            15,
+            80,
+            205
+          ],
+          "baronies": [
+            "b_le_mans",
+            "b_mayet",
+            "b_lafertebernard",
+            "b_courcillon",
+            "b_chateau_du_loir",
+            "b_epau",
+            "b_pontvallain",
+            "b_sable",
+            "b_bree",
+            "b_noyen",
+            "b_brulon",
+            "b_silley",
+            "b_fresnay_sur_sarthe",
+            "b_saintesuzanne",
+            "b_sarthe",
+            "b_beaumont_sur_sarthe"
+          ]
+        },
+        "c_mayenne": {
+          "pagus_name": "Diablintes / Mayenne (Pagus Diablinticus)",
+          "color": [
+            20,
+            95,
+            215
+          ],
+          "baronies": [
+            "b_mayenne",
+            "b_ernee",
+            "b_gorron",
+            "b_ambrieres",
+            "b_villaines",
+            "b_evron",
+            "b_laval",
+            "b_entrammes",
+            "b_montjean",
+            "b_fresnay"
+          ]
+        }
+      }
+    },
+    "d_normandy": {
+      "capital": "c_rouen",
+      "color": [
+        7,
+        7,
+        145
+      ],
+      "counties": {
+        "c_rouen": {
+          "pagus_name": "Roumois (Pagus Rotomagensis)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_rouen",
+            "b_jumieges",
+            "b_saens",
+            "b_houlme",
+            "b_pitres",
+            "b_harcourt",
+            "b_pontaudemar",
+            "b_elbeuf",
+            "b_belmont"
+          ]
+        },
+        "c_bayeux": {
+          "pagus_name": "Bessin (Pagus Baiocassinus)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_bayeux",
+            "b_vire",
+            "b_neuilly",
+            "b_torigny",
+            "b_cerisy",
+            "b_tilly",
+            "b_argences",
+            "b_caen",
+            "b_creully",
+            "b_ouistreham"
+          ]
+        },
+        "c_avranches": {
+          "pagus_name": "Avranchin (Pagus Abrincatinus)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_avranches",
+            "b_montstmichel",
+            "b_argouges",
+            "b_carolles",
+            "b_brecey",
+            "b_mortain",
+            "b_tinchebray",
+            "b_saint_hillaire",
+            "b_le_teilleul"
+          ]
+        },
+        "c_coutances": {
+          "pagus_name": "Cotentin (Pagus Constantinus)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_coutances",
+            "b_percy",
+            "b_rouffigny",
+            "b_granville",
+            "b_lessay",
+            "b_hauteville",
+            "b_valognes",
+            "b_hague",
+            "b_barfleur",
+            "b_cherbourg",
+            "b_bricquebec",
+            "b_saint_marcouf",
+            "b_carentan",
+            "b_saintlo",
+            "b_plessis",
+            "b_saint_sauveur_normand",
+            "b_barneville",
+            "b_saint_mere_eglise"
+          ]
+        },
+        "c_lisieux": {
+          "pagus_name": "Lieuvin (Pagus Lexoviensis)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_lisieux",
+            "b_honfleur",
+            "b_touques",
+            "b_dives",
+            "b_brionne",
+            "b_conteville",
+            "b_montgomery",
+            "b_bernay",
+            "b_crevecoeur",
+            "b_orbec"
+          ]
+        },
+        "c_caux": {
+          "pagus_name": "Pays de Caux (Pagus Caletensis)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_fecamp",
+            "b_etretat",
+            "b_harfleur",
+            "b_tancarville",
+            "b_yvetot",
+            "b_saint_valery_caux",
+            "b_lillebonne"
+          ]
+        },
+        "c_jersey": {
+          "pagus_name": "Jersey",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_jersey",
+            "b_guernsey",
+            "b_gorey",
+            "b_alderney"
+          ]
+        },
+        "c_hiemois": {
+          "pagus_name": "Hiémois (Pagus Oximensis)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_hiesmes",
+            "b_falaise",
+            "b_flers",
+            "b_clecy",
+            "b_grantmesnil",
+            "b_argentan"
+          ]
+        },
+        "c_alencon": {
+          "pagus_name": "Sées / Passais (Pagus Sagiensis)",
+          "color": [
+            15,
+            15,
+            135
+          ],
+          "baronies": [
+            "b_sees",
+            "b_alencon",
+            "b_le_mele",
+            "b_braose",
+            "b_domfront",
+            "b_la_ferte_mace",
+            "b_carrouges"
+          ]
+        },
+        "c_evreux": {
+          "pagus_name": "Évrecin (Pagus Ebroicinus)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_evreux",
+            "b_tosny",
+            "b_vernon",
+            "b_ivry",
+            "b_toesny",
+            "b_vaudreuil",
+            "b_merey"
+          ]
+        },
+        "c_ouche": {
+          "pagus_name": "Ouche (Pagus Uticensis)",
+          "color": [
+            12,
+            20,
+            140
+          ],
+          "baronies": [
+            "b_laigle",
+            "b_verneuil",
+            "b_conches",
+            "b_lyre",
+            "b_saint_evroult",
+            "b_breteuil2"
+          ]
+        },
+        "c_talou": {
+          "pagus_name": "Talou (Pagus Tellau)",
+          "color": [
+            7,
+            7,
+            145
+          ],
+          "baronies": [
+            "b_arques",
+            "b_dieppe",
+            "b_saint_victor",
+            "b_bures",
+            "b_longueville",
+            "b_eu",
+            "b_treport",
+            "b_mortemer"
+          ]
+        },
+        "c_aumale": {
+          "pagus_name": "Pays de Bray / Vimeu (Pagus Bracius)",
+          "color": [
+            20,
+            20,
+            135
+          ],
+          "baronies": [
+            "b_aumale",
+            "b_gournay",
+            "b_drincourt",
+            "b_vimeu"
+          ]
+        }
+      }
+    },
+    "d_orleans": {
+      "capital": "c_orleans",
+      "color": [
+        10,
+        16,
+        243
+      ],
+      "counties": {
+        "c_orleans": {
+          "pagus_name": "Orleans",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_orleans",
+            "b_pithiviers",
+            "b_artenay",
+            "b_olivet",
+            "b_vitry_orleans",
+            "b_courci",
+            "b_saint_benoit",
+            "b_boigny",
+            "b_jargeau"
+          ]
+        },
+        "c_montargis": {
+          "pagus_name": "Montargis",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_montargis",
+            "b_chateaulandon",
+            "b_lorris",
+            "b_nemours",
+            "b_gien",
+            "b_coligny",
+            "b_ferrieres",
+            "b_puiseaux"
+          ]
+        },
+        "c_courtenay": {
+          "pagus_name": "Courtenay",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_courtenay",
+            "b_chateau_renard",
+            "b_fontainejean"
+          ]
+        },
+        "c_sully": {
+          "pagus_name": "Sully",
+          "color": [
+            10,
+            16,
+            243
+          ],
+          "baronies": [
+            "b_sully_sur_loire",
+            "b_boisbelle",
+            "b_aubigny"
+          ]
+        }
+      }
+    },
+    "d_archreims": {
+      "capital": "c_reims",
+      "color": [
+        27,
+        50,
+        130
+      ],
+      "counties": {
+        "c_reims": {
+          "pagus_name": "Reims",
+          "color": [
+            27,
+            50,
+            130
+          ],
+          "baronies": [
+            "b_reims",
+            "b_saint_remi",
+            "b_courcy",
+            "b_hautvillers",
+            "b_avenay"
+          ]
+        },
+        "c_tardenois": {
+          "pagus_name": "Tardenois",
+          "color": [
+            27,
+            50,
+            130
+          ],
+          "baronies": [
+            "b_fismes",
+            "b_chatillon",
+            "b_fere_en_tardenois",
+            "b_rosnay"
+          ]
+        },
+        "c_roucy": {
+          "pagus_name": "Roucy",
+          "color": [
+            27,
+            50,
+            130
+          ],
+          "baronies": [
+            "b_roucy",
+            "b_craonne",
+            "b_sissonne",
+            "b_evergnicourt"
+          ]
+        },
+        "c_chalons": {
+          "pagus_name": "Châlons (Pagus Catalaunensis)",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_chalons",
+            "b_vouziers",
+            "b_ambonnay",
+            "b_machault",
+            "b_saint_hilaire_grand",
+            "b_queudes",
+            "b_sezanne",
+            "b_mery",
+            "b_vertus",
+            "b_epernay",
+            "b_aulnay_sur_marne"
+          ]
+        },
+        "c_porcien": {
+          "pagus_name": "Porcien",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_rumigny",
+            "b_porcien",
+            "b_romigny",
+            "b_signy"
+          ]
+        },
+        "c_rethel": {
+          "pagus_name": "Voncq (Pagus Vongensis)",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_attigny",
+            "b_rethel",
+            "b_omont",
+            "b_mezieres",
+            "b_novion",
+            "b_bazancourt",
+            "b_avancon"
+          ]
+        },
+        "c_mouzon": {
+          "pagus_name": "Mouzonnais / Castrice (Pagus Mosomensis)",
+          "color": [
+            15,
+            70,
+            165
+          ],
+          "baronies": [
+            "b_mouzon",
+            "b_sedan"
+          ]
+        },
+        "c_grandpre": {
+          "pagus_name": "Grandpré / Argonne",
+          "color": [
+            20,
+            65,
+            155
+          ],
+          "baronies": [
+            "b_grandpre",
+            "b_buzancy"
+          ]
+        },
+        "c_atenois": {
+          "pagus_name": "Atenois",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_dampierre",
+            "b_saintemenehould",
+            "b_possesse"
+          ]
+        },
+        "c_perthois": {
+          "pagus_name": "Perthois",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_perthes",
+            "b_saint_dizier",
+            "b_vitry_en_perthois"
+          ]
+        }
+      }
+    },
+    "d_champagne": {
+      "capital": "c_troyes",
+      "color": [
+        7,
+        60,
+        160
+      ],
+      "counties": {
+        "c_troyes": {
+          "pagus_name": "Troyes (Pagus Trecassinus)",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_troyes",
+            "b_fresnoy",
+            "b_colaverdey",
+            "b_marigny",
+            "b_saint_florentin",
+            "b_auxon",
+            "b_aix_en_othe",
+            "b_arcis",
+            "b_plancy",
+            "b_ramerupt"
+          ]
+        },
+        "c_omois": {
+          "pagus_name": "Omois",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_chateau_thierry",
+            "b_orbais",
+            "b_rebais",
+            "b_conde",
+            "b_montmirail",
+            "b_omois",
+            "b_dormans",
+            "b_charly"
+          ]
+        },
+        "c_barrois": {
+          "pagus_name": "Barrois",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_bar_sur_aube",
+            "b_joinville",
+            "b_bolenois",
+            "b_clairvaux",
+            "b_cirey"
+          ]
+        },
+        "c_brienne": {
+          "pagus_name": "Brienne",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_brienne",
+            "b_montier_en_der",
+            "b_sompuis",
+            "b_arzillieres"
+          ]
+        },
+        "c_coulommiers": {
+          "pagus_name": "Provinois (Pagus Pruvinensis)",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_provins",
+            "b_pruvinis",
+            "b_pont_sur_seine",
+            "b_nangis",
+            "b_rozay"
+          ]
+        },
+        "c_meaux": {
+          "pagus_name": "Meaux",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_meaux",
+            "b_crecy",
+            "b_chelles",
+            "b_dammartin",
+            "b_tournan",
+            "b_coulommiers"
+          ]
+        },
+        "c_sens": {
+          "pagus_name": "Sens (Pagus Senonensis)",
+          "color": [
+            7,
+            60,
+            160
+          ],
+          "baronies": [
+            "b_sens",
+            "b_bray",
+            "b_villeneuve_sur_yonne",
+            "b_coulours",
+            "b_cerisiers",
+            "b_marolles",
+            "b_coutenay",
+            "b_montereau",
+            "b_nogent",
+            "b_courgenay",
+            "b_romilly"
+          ]
+        }
+      }
+    },
+    "d_burgundy": {
+      "capital": "c_autunois",
+      "color": [
+        40,
+        85,
+        145
+      ],
+      "counties": {
+        "c_dijon": {
+          "pagus_name": "Dijon",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_dijon",
+            "b_saulx",
+            "b_mesmont",
+            "b_beze",
+            "b_norges"
+          ]
+        },
+        "c_duesme": {
+          "pagus_name": "Duesme",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_duesme",
+            "b_aisey",
+            "b_villaines_duesmois",
+            "b_lugny",
+            "b_alise"
+          ]
+        },
+        "c_atuyer": {
+          "pagus_name": "Atuyer",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_fouvent",
+            "b_pontailler",
+            "b_gray",
+            "b_champlitte"
+          ]
+        },
+        "c_oscheret": {
+          "pagus_name": "Oscheret",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_rouvres",
+            "b_vergy",
+            "b_citeaux",
+            "b_pouilly"
+          ]
+        },
+        "c_chalon": {
+          "pagus_name": "Chalon",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_chalon",
+            "b_louhans",
+            "b_tournus",
+            "b_ouroux",
+            "b_cuisery",
+            "b_palleau",
+            "b_brancion",
+            "b_neublans"
+          ]
+        },
+        "c_beaunois": {
+          "pagus_name": "Beaunois (Pagus Belnensis)",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_beaune",
+            "b_chateauneuf",
+            "b_saulieu",
+            "b_couches"
+          ]
+        },
+        "c_tonnerrois": {
+          "pagus_name": "Tonnerrois",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_tonnerre",
+            "b_griselles",
+            "b_montreal",
+            "b_pontigny",
+            "b_argenteuil",
+            "b_molesme"
+          ]
+        },
+        "c_lassois": {
+          "pagus_name": "Lassois",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_lassois",
+            "b_essoyes",
+            "b_bar_sur_seine",
+            "b_chatillonsurseine"
+          ]
+        },
+        "c_auxois": {
+          "pagus_name": "Auxois",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_auxois",
+            "b_montbard",
+            "b_flavigny",
+            "b_reome",
+            "b_vitteaux"
+          ]
+        },
+        "c_avalois": {
+          "pagus_name": "Avallonnais (Pagus Avalensis)",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_avallon",
+            "b_vezelay",
+            "b_chateau_chinon",
+            "b_lormes",
+            "b_guillon",
+            "b_morvan",
+            "b_pisy",
+            "b_glenne"
+          ]
+        },
+        "c_autunois": {
+          "pagus_name": "Autunois",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_autun",
+            "b_saint_andoche",
+            "b_luzy",
+            "b_digoin",
+            "b_charolles",
+            "b_perrecy",
+            "b_chassy",
+            "b_lancy"
+          ]
+        },
+        "c_macon": {
+          "pagus_name": "Macon",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_macon",
+            "b_cluny",
+            "b_semur_en_brionnais",
+            "b_la_clayette",
+            "b_berze",
+            "b_uxelles"
+          ]
+        },
+        "c_langres": {
+          "pagus_name": "Langres",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_langres",
+            "b_chaumont",
+            "b_montigny",
+            "b_poulangy"
+          ]
+        },
+        "c_bassigny": {
+          "pagus_name": "Bassigny",
+          "color": [
+            40,
+            85,
+            145
+          ],
+          "baronies": [
+            "b_bassigny",
+            "b_clefmont",
+            "b_morimond",
+            "b_champs",
+            "b_bourmont"
+          ]
+        }
+      }
+    },
+    "d_nevers": {
+      "capital": "c_auxerre",
+      "color": [
+        30,
+        75,
+        165
+      ],
+      "counties": {
+        "c_nevers": {
+          "pagus_name": "Nevers",
+          "color": [
+            30,
+            75,
+            165
+          ],
+          "baronies": [
+            "b_nevers",
+            "b_pougues_les_eaux",
+            "b_corbigny",
+            "b_decize",
+            "b_bazois",
+            "b_saint_parize",
+            "b_biches",
+            "b_bargis",
+            "b_la_charite"
+          ]
+        },
+        "c_auxerre": {
+          "pagus_name": "Auxerre",
+          "color": [
+            30,
+            75,
+            165
+          ],
+          "baronies": [
+            "b_auxerre",
+            "b_chablis",
+            "b_mailly",
+            "b_clamecy",
+            "b_toucy",
+            "b_reigny"
+          ]
+        },
+        "c_donzy": {
+          "pagus_name": "Donzy",
+          "color": [
+            30,
+            75,
+            165
+          ],
+          "baronies": [
+            "b_saint_sauveur",
+            "b_donzy",
+            "b_cosne",
+            "b_bleneau"
+          ]
+        },
+        "c_joigny": {
+          "pagus_name": "Joigny",
+          "color": [
+            30,
+            75,
+            165
+          ],
+          "baronies": [
+            "b_joigny",
+            "b_la_ferte_loupiere",
+            "b_sepeaux"
+          ]
+        }
+      }
+    },
+    "d_flanders": {
+      "capital": "c_brugge",
+      "color": [
+        65,
+        95,
+        180
+      ],
+      "counties": {
+        "c_brugge": {
+          "pagus_name": "Flandrensis (Pagus Flandrensis)",
+          "color": [
+            65,
+            95,
+            180
+          ],
+          "baronies": [
+            "b_bruges",
+            "b_sluys",
+            "b_oostende",
+            "b_roeselare",
+            "b_tielt",
+            "b_torhout"
+          ]
+        },
+        "c_gent": {
+          "pagus_name": "Gent",
+          "color": [
+            65,
+            95,
+            180
+          ],
+          "baronies": [
+            "b_gent",
+            "b_saint_nicolas",
+            "b_axel",
+            "b_waasmunster",
+            "b_assenede",
+            "b_hulst"
+          ]
+        },
+        "c_yperen": {
+          "pagus_name": "Mempiscus (Pagus Mempiscus)",
+          "color": [
+            65,
+            95,
+            180
+          ],
+          "baronies": [
+            "b_cassel",
+            "b_ypres",
+            "b_poperinge",
+            "b_veurne",
+            "b_dunkirk",
+            "b_nieuwpoort",
+            "b_diksmuide",
+            "b_beselare"
+          ]
+        },
+        "c_lille": {
+          "pagus_name": "Pévèle / Mélantois (Pagus Medenatensis)",
+          "color": [
+            65,
+            95,
+            180
+          ],
+          "baronies": [
+            "b_lille",
+            "b_courtrai",
+            "b_comines",
+            "b_tourcoing",
+            "b_waereghem",
+            "b_bouvines"
+          ]
+        },
+        "c_tournaisis": {
+          "pagus_name": "Tournaisis (Pagus Tornacensis)",
+          "color": [
+            65,
+            95,
+            180
+          ],
+          "baronies": [
+            "b_tournai",
+            "b_marchiennes",
+            "b_orchies",
+            "b_mortagne",
+            "b_saint_amand"
+          ]
+        }
+      }
+    },
+    "d_artois": {
+      "capital": "c_artois",
+      "color": [
+        85,
+        50,
+        180
+      ],
+      "counties": {
+        "c_boulogne": {
+          "pagus_name": "Boulonnais (Pagus Bononiensis)",
+          "color": [
+            85,
+            50,
+            180
+          ],
+          "baronies": [
+            "b_boulogne",
+            "b_montreuil_sur_mer",
+            "b_desvres",
+            "b_etaples",
+            "b_witsant",
+            "b_quentovic"
+          ]
+        },
+        "c_ponthieu": {
+          "pagus_name": "Ponthieu (Pagus Pontivus)",
+          "color": [
+            85,
+            50,
+            180
+          ],
+          "baronies": [
+            "b_centule",
+            "b_abbeville",
+            "b_crecy_en_ponthieu",
+            "b_saint_valery",
+            "b_lecrotoy"
+          ]
+        },
+        "c_audomarois": {
+          "pagus_name": "Ternois North / Thérouanne (Pagus Taruanensis)",
+          "color": [
+            85,
+            50,
+            180
+          ],
+          "baronies": [
+            "b_therouanne",
+            "b_saint_omer",
+            "b_aire",
+            "b_bailleul",
+            "b_lumbres",
+            "b_hasbruc"
+          ]
+        },
+        "c_guines": {
+          "pagus_name": "Coastal Morinie / Guînes",
+          "color": [
+            90,
+            60,
+            185
+          ],
+          "baronies": [
+            "b_calais",
+            "b_grevelines",
+            "b_bourbourg",
+            "b_guines",
+            "b_ardres",
+            "b_bredenarde",
+            "b_tournehem"
+          ]
+        },
+        "c_saintpol": {
+          "pagus_name": "Ternois South / Hesdin",
+          "color": [
+            80,
+            55,
+            175
+          ],
+          "baronies": [
+            "b_hesdin",
+            "b_saintpol",
+            "b_agincourt",
+            "b_frevent"
+          ]
+        },
+        "c_artois": {
+          "pagus_name": "Artois (Pagus Atrebatensis)",
+          "color": [
+            85,
+            50,
+            180
+          ],
+          "baronies": [
+            "b_arras",
+            "b_lens",
+            "b_bethune",
+            "b_bapaume",
+            "b_havrincourt",
+            "b_avesnes_artois",
+            "b_mont_saint_eloi"
+          ]
+        },
+        "c_ostrevant": {
+          "pagus_name": "Ostrevant (Pagus Ostrebannensis)",
+          "color": [
+            95,
+            65,
+            175
+          ],
+          "baronies": [
+            "b_bouchain",
+            "b_douai",
+            "b_arleux"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+﻿found_kingdom_of_sweden_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = found_kingdom_of_sweden_decision_desc
+	selection_tooltip = found_kingdom_of_sweden_decision_tooltip
+
+	is_shown = {
+		is_ruler = yes
+		is_landed = yes
+		exists = dynasty
+		OR = {
+			#Must be norse in the region of sweden.
+			AND = {
+				OR = {
+					culture = culture:norse
+					culture = culture:swedish
+					#culture = culture:svear
+					#culture = culture:got
+					#culture = culture:geat
+				}
+				capital_county = {
+					OR = {
+						this = title:d_attunda
+						this = title:d_vastergotland
+					}
+				}
+			}
+		}
+		NOT = { exists = title:e_sweden.holder }
+		NOT = {	#You can only do it once.
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_founded_kingdom_of_sweden
+			}
+		}
+		OR = {
+			government_has_flag = government_is_feudal
+			government_has_flag = government_is_clan
+			government_has_flag = government_is_tribal
+		}
+		highest_held_title_tier >= tier_kingdom
+	}
+
+	is_valid = {
+		#You must have sufficient clout.
+		is_independent_ruler = yes
+
+		#You must control the kingdom's heartlands.
+		OR = {
+			has_title = title:k_svealand
+			has_title = title:k_vastergotland
+		}
+		completely_controls = title:k_svealand
+		completely_controls = title:k_bergslagen
+		completely_controls = title:k_vastergotland
+		completely_controls = title:k_ostergotland
+		completely_controls = title:k_smaland
+		NOT = { exists = title:e_sweden.holder }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+
+	effect = {
+		save_scope_as = founder
+		show_as_tooltip = { found_kingdom_of_sweden_decision_scripted_effect = yes }
+		found_kingdom_of_Sweden_decision_scripted_effect = yes
+		trigger_event = { id = MPE_decision_title.0100 }
+		#Notify other players.
+		every_player = {
+			limit = {
+				NOT = { this = scope:founder }
+				top_liege = {
+					OR = {
+						this = scope:founder
+						any_neighboring_and_across_water_top_liege_realm_owner = { this = scope:founder }
+					}
+				}
+			}
+			trigger_event = MPE_decision_title.0101
+		}
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_founded_kingdom_of_sweden
+			}
+		}
+	}
+
+	cost = {
+		gold = 300
+		prestige = 200
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

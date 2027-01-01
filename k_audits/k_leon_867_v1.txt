@@ -1,0 +1,487 @@
+	k_leon = {
+		color = { 175 45 95 }
+
+		capital = c_leon
+
+		d_leon = {
+			color = { 223 128 31 }
+			capital = c_leon
+
+			c_leon = {
+				color = { 223 128 31 }
+				b_leon = {
+					province = 1816
+
+					color = { 223 128 31 }
+
+					cultural_names = {
+						name_list_bedouin = cn_liyyun
+						name_list_baranis = cn_liyyun
+						name_list_butr = cn_liyyun
+						name_list_zaghawa = cn_liyyun
+						name_list_levantine = cn_liyyun
+						name_list_egyptian = cn_liyyun
+						name_list_maghrebi = cn_liyyun
+						name_list_andalusian = cn_liyyun
+						name_list_yemeni = cn_liyyun
+					}
+				}
+				b_gordon = {
+					province = 18730
+
+					color = { 223 128 31 }
+				}
+				b_mansilla = {
+					province = 18731
+
+					color = { 223 128 31 }
+				}
+				b_modino = {
+					province = 18732
+
+					color = { 223 128 31 }
+				}
+				b_arbas = {
+					province = 18733
+
+					color = { 223 128 31 }
+				}
+				b_ardon = {
+					province = 18734
+
+					color = { 223 128 31 }
+				}
+			}
+			c_sahagun = {
+				color = { 255 225 70 }
+				b_sahagun = { #Cea
+					province = 18735
+
+					color = { 223 128 31 }
+				}
+				b_valenciadecampos = {
+					province = 1911
+
+					color = { 223 128 31 }
+				}
+				b_cisneros = {
+					province = 18736
+
+					color = { 223 128 31 }
+				}
+				b_valderas = {
+					province = 18737
+
+					color = { 223 128 31 }
+				}
+			}
+			c_cea = {
+				color = { 255 225 70 }
+				b_cea = { #Cea
+					province = 18738
+
+					color = { 223 128 31 }
+				}
+				b_guardo = { #Cea
+					province = 1825
+
+					color = { 223 128 31 }
+				}
+				b_almanza = {
+					province = 18739
+
+					color = { 223 128 31 }
+				}
+			}
+			c_astorga = {
+				color = { 255 225 70 }
+				b_astorga = {
+					province = 1824
+
+					color = { 223 128 31 }
+				}
+				b_villablino = {
+					province = 1822
+
+					color = { 223 128 31 }
+				}
+				b_carrizo = {
+					province = 18740
+
+					color = { 223 128 31 }
+				}
+			}
+			c_benavente = {
+				color = { 195 115 20 }
+				b_benavente = {
+					province = 1826
+
+					color = { 195 115 20 }
+				}
+				b_castrocalbon = {
+					province = 18741
+
+					color = { 195 115 20 }
+				}
+				b_toral = {
+					province = 18742
+
+					color = { 195 115 20 }
+				}
+				b_carballeda = {
+					province = 18743
+
+					color = { 195 115 20 }
+				}
+				b_alcanices = {
+					province = 18744
+
+					color = { 175 75 15 }
+				}
+				b_alija = {
+					province = 18745
+
+					color = { 175 75 15 }
+				}
+				b_negrillos = {
+					province = 18746
+
+					color = { 175 75 15 }
+				}
+			}
+			c_zamora = {
+				color = { 245 125 25 }
+				b_zamora = {
+					province = 1894
+
+					color = { 245 125 25 }
+
+					cultural_names = {
+						name_list_bedouin = cn_sammurah
+						name_list_baranis = cn_sammurah
+						name_list_butr = cn_sammurah
+						name_list_zaghawa = cn_sammurah
+						name_list_levantine = cn_sammurah
+						name_list_egyptian = cn_sammurah
+						name_list_maghrebi = cn_sammurah
+						name_list_andalusian = cn_sammurah
+						name_list_yemeni = cn_sammurah
+					}
+				}
+				b_alba = {
+					province = 1827
+
+					color = { 195 115 20 }
+				}
+				b_tabara = {
+					province = 18747
+
+					color = { 195 115 20 }
+				}
+				b_villafafila = {
+					province = 18748
+
+					color = { 245 125 25 }
+				}
+				b_aliste = {
+					province = 18749
+
+					color = { 245 125 25 }
+				}
+				b_moreruela = {
+					province = 18750
+
+					color = { 245 125 25 }
+				}
+				b_almaraz_duero = {
+					province = 18751
+
+					color = { 245 125 25 }
+				}
+			}
+			c_toroleon = {
+				color = { 245 125 25 }
+				b_tordesillas = {
+					province = 18752
+
+					color = { 245 125 25 }
+				}
+				b_toro = {
+					province = 1895
+
+					color = { 245 125 25 }
+				}
+				b_alpando = {
+					province = 1910
+
+					color = { 245 125 25 }
+				}
+				b_uruena = {
+					province = 18753
+
+					color = { 245 125 25 }
+				}
+				b_medina_de_rioseco = {
+					province = 18754
+
+					color = { 245 125 25 }
+				}
+			}
+			c_salamanca = {
+				color = { 195 105 25 }
+				b_miranda_del_castanar = {
+					province = 1913
+
+					color = { 195 105 25 }
+				}
+				b_salamanca = {
+					province = 1828
+
+					color = { 195 105 25 }
+				}
+				b_argujillo = {
+					province = 18755
+
+					color = { 195 105 25 }
+				}
+				b_corvacera = {
+					province = 18756
+
+					color = { 195 105 25 }
+				}
+				b_asmesnal = {
+					province = 18757
+
+					color = { 195 105 25 }
+				}
+			}
+			c_ledesma = {
+				color = { 195 105 25 }
+				b_ledesma = {
+					province = 18758
+
+					color = { 195 105 25 }
+				}
+				b_barruecopado = {
+					province = 18759
+
+					color = { 195 105 25 }
+				}
+				b_sayago = {
+					province = 18760
+
+					color = { 195 105 25 }
+				}
+				b_yeltes = {
+					province = 18761
+
+					color = { 195 105 25 }
+				}
+				b_fermoselle = {
+					province = 18762
+
+					color = { 195 105 25 }
+				}
+			}
+			c_ciudad_rodrigo = {
+				color = { 195 105 25 }
+				b_ciduadrodrigo = { #Ciudad Rodrigo
+					province = 1829
+
+					color = { 195 105 25 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_mirobriga
+						name_list_baranis = cn_mirobriga
+						name_list_butr = cn_mirobriga
+						name_list_zaghawa = cn_mirobriga
+						name_list_levantine = cn_mirobriga
+						name_list_egyptian = cn_mirobriga
+						name_list_maghrebi = cn_mirobriga
+						name_list_andalusian = cn_mirobriga
+						name_list_yemeni = cn_mirobriga
+					}
+				}
+				b_san_felices = {
+					province = 18763
+
+					color = { 195 105 25 }
+				}
+				b_tamames = {
+					province = 18764
+
+					color = { 195 105 25 }
+				}
+				b_robrea = {
+					province = 18765
+
+					color = { 195 105 25 }
+				}
+				b_monsagro = {
+					province = 18766
+
+					color = { 195 105 25 }
+				}
+			}
+			c_alba_de_tormes = {
+				color = { 200 110 50 }
+				b_albadetormes = {
+					province = 18770
+
+					color = { 200 110 50 }
+				}
+				b_villaescusa = {
+					province = 18767
+
+					color = { 200 110 50 }
+				}
+				b_la_boveda = {
+					province = 18768
+
+					color = { 200 110 50 }
+				}
+				b_falafeios = {
+					province = 18769
+
+					color = { 200 110 50 }
+				}
+				b_bracamonte = {
+					province = 18771
+
+					color = { 200 110 50 }
+				}
+			}
+			c_bejar = {
+				color = { 200 110 50 }
+				b_hervas = {
+					province = 18772
+
+					color = { 200 110 50 }
+				}
+				b_puente = {
+					province = 1914
+
+					color = { 200 110 50 }
+				}
+				b_sierradegredos = { #Gredos
+					province = 1916
+
+					color = { 200 110 50 }
+				}
+			}
+			c_bierzo = {
+				color = { 255 225 70 }
+				b_ponferrada = {
+					province = 18821
+
+					color = { 223 128 31 }
+				}
+				b_cornatel = {
+					province = 1820
+
+					color = { 255 225 70 }
+				}
+				b_balboa = {
+					province = 18822
+
+					color = { 255 225 70 }
+				}
+			}
+		}
+		d_asturias = {
+			color = { 207 104 0 }
+			capital = c_asturias_de_oviedo
+
+			c_asturias_de_oviedo = {
+				color = { 207 104 0 }
+				b_oviedo = {
+					province = 1797
+
+					color = { 207 104 0 }
+				}
+				b_riano = {
+					province = 1817
+					
+					color = { 207 104 0 }
+				}
+				b_villaviciosa = {
+					province = 1798
+
+					color = { 207 104 0 }
+				}
+				b_gijon = {
+					province = 1796
+
+					color = { 207 104 0 }
+				}
+				b_cangasdeonis = {
+					province = 18773
+
+					color = { 207 104 0 }
+				}
+				b_llanes = {
+					province = 18774
+
+					color = { 207 104 0 }
+				}
+				b_potes = {
+					province = 18775
+
+					color = { 207 104 0 }
+				}
+				b_soto = {
+					province = 18776
+
+					color = { 207 104 0 }
+				}
+				b_langreo = {
+					province = 18777
+
+					color = { 207 104 0 }
+				}
+				b_covadonga = {
+					province = 18778
+
+					color = { 207 104 0 }
+				}
+			}
+			c_pravia = {
+				color = { 215 85 0 }
+				b_pravia = {
+					province = 1795
+
+					color = { 215 85 0 }
+				}
+				b_luarca = {
+					province = 1794
+
+					color = { 215 85 0 }
+				}
+				b_gangasdelnarcea = {
+					province = 1823
+
+					color = { 215 85 0 }
+				}
+				b_navia = {
+					province = 18779
+
+					color = { 215 85 0 }
+				}
+				b_aviles = {
+					province = 18780
+
+					color = { 215 85 0 }
+				}
+				b_gozon = {
+					province = 18781
+
+					color = { 215 85 0 }
+				}
+				b_oscos = {
+					province = 18782
+
+					color = { 215 85 0 }
+				}
+			}
+		}
+	}

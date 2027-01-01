@@ -1,0 +1,315 @@
+﻿# MPE 867: Found Holding, Rescaled Custom Title Formation (§4.5), and Super-Hegemony Decisions (§4.1)
+
+mpe867_found_holding_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = mpe867_found_holding_decision_desc
+	selection_tooltip = mpe867_found_holding_decision_tooltip
+
+	is_shown = {
+		any_held_title = {
+			tier = tier_county
+			exists = title_province
+			title_province = { has_holding_type = unsettled_holding }
+		}
+	}
+
+	is_valid = {
+		is_at_war = no
+		gold >= 300
+	}
+
+	effect = {
+		remove_short_term_gold = 300
+		random_held_title = {
+			limit = {
+				tier = tier_county
+				exists = title_province
+				title_province = { has_holding_type = unsettled_holding }
+			}
+			title_province = {
+				if = {
+					limit = { root = { government_has_flag = government_is_tribal } }
+					set_holding_type = tribal_holding
+				}
+				else = {
+					set_holding_type = castle_holding
+				}
+			}
+		}
+	}
+
+	ai_check_interval = 60
+	ai_potential = { is_at_war = no gold >= 600 }
+	ai_will_do = { base = 20 }
+}
+
+# §4.5 Found a New County (d_): >= 3 settled c_ holdings
+mpe867_found_new_county_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_found_new_county_decision_desc
+	selection_tooltip = mpe867_found_new_county_decision_tooltip
+
+	is_shown = {
+		is_independent_ruler = yes
+		highest_held_title_tier = tier_county
+	}
+
+	is_valid = {
+		prestige_level >= 1
+		gold >= 150
+		any_sub_realm_county = {
+			count >= 3
+			mpe867_is_settled_county_trigger = yes
+		}
+	}
+
+	effect = {
+		remove_short_term_gold = 150
+		primary_title = { save_scope_as = old_title }
+		create_dynamic_title = {
+			tier = duchy
+			name = NEW_CREATED_TITLE_NAME
+		}
+		scope:new_title = {
+			set_coa = scope:old_title
+			set_color_from_title = scope:old_title
+			set_de_jure_liege_title = root.capital_county.kingdom
+		}
+		every_sub_realm_county = {
+			set_de_jure_liege_title = scope:new_title
+		}
+		get_title = scope:new_title
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 50 }
+}
+
+# §4.5 Found a New Duchy (k_): >= 3 d_ counties OR >= 12 settled c_ holdings
+mpe867_found_new_duchy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_found_new_duchy_decision_desc
+	selection_tooltip = mpe867_found_new_duchy_decision_tooltip
+
+	is_shown = {
+		is_independent_ruler = yes
+		highest_held_title_tier = tier_duchy
+	}
+
+	is_valid = {
+		prestige_level >= 2
+		gold >= 300
+		OR = {
+			any_held_title = { count >= 3 tier = tier_duchy }
+			any_sub_realm_county = {
+				count >= 12
+				mpe867_is_settled_county_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		remove_short_term_gold = 300
+		primary_title = { save_scope_as = old_title }
+		create_dynamic_title = {
+			tier = kingdom
+			name = NEW_CREATED_TITLE_NAME
+		}
+		scope:new_title = {
+			set_coa = scope:old_title
+			set_color_from_title = scope:old_title
+			set_de_jure_liege_title = root.capital_county.empire
+		}
+		every_held_title = {
+			limit = { tier = tier_duchy }
+			set_de_jure_liege_title = scope:new_title
+		}
+		get_title = scope:new_title
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 50 }
+}
+
+# §4.5 Found a New Kingdom (e_): >= 3 k_ duchies OR >= 45 settled c_ holdings
+mpe867_found_new_kingdom_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_found_new_kingdom_decision_desc
+	selection_tooltip = mpe867_found_new_kingdom_decision_tooltip
+
+	is_shown = {
+		is_independent_ruler = yes
+		highest_held_title_tier = tier_kingdom
+	}
+
+	is_valid = {
+		prestige_level >= 3
+		gold >= 600
+		OR = {
+			any_held_title = { count >= 3 tier = tier_kingdom }
+			any_sub_realm_county = {
+				count >= 45
+				mpe867_is_settled_county_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		remove_short_term_gold = 600
+		primary_title = { save_scope_as = old_title }
+		create_dynamic_title = {
+			tier = empire
+			name = NEW_CREATED_TITLE_NAME
+		}
+		scope:new_title = {
+			set_coa = scope:old_title
+			set_color_from_title = scope:old_title
+			if = {
+				limit = { exists = root.capital_county.empire.de_jure_liege }
+				set_de_jure_liege_title = root.capital_county.empire.de_jure_liege
+			}
+		}
+		every_held_title = {
+			limit = { tier = tier_kingdom }
+			set_de_jure_liege_title = scope:new_title
+		}
+		get_title = scope:new_title
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 50 }
+}
+
+# §4.5 Found a New Empire (h_): >= 3 e_ kingdoms OR >= 180 settled c_ holdings (non-true-hegemony)
+mpe867_found_new_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_found_new_empire_decision_desc
+	selection_tooltip = mpe867_found_new_empire_decision_tooltip
+
+	is_shown = {
+		is_independent_ruler = yes
+		highest_held_title_tier = tier_empire
+	}
+
+	is_valid = {
+		prestige_level >= 4
+		gold >= 1200
+		OR = {
+			any_held_title = { count >= 3 tier = tier_empire }
+			any_sub_realm_county = {
+				count >= 180
+				mpe867_is_settled_county_trigger = yes
+			}
+		}
+	}
+
+	effect = {
+		remove_short_term_gold = 1200
+		primary_title = { save_scope_as = old_title }
+		create_dynamic_title = {
+			tier = hegemony
+			name = NEW_CREATED_TITLE_NAME
+		}
+		scope:new_title = {
+			set_coa = scope:old_title
+			set_color_from_title = scope:old_title
+		}
+		every_held_title = {
+			limit = { tier = tier_empire }
+			set_de_jure_liege_title = scope:new_title
+		}
+		get_title = scope:new_title
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 50 }
+}
+
+# §4.1 Super-Hegemony Formation: Carolingian Empire (h_carolingian)
+mpe867_form_carolingian_hegemony = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_form_carolingian_hegemony_desc
+	selection_tooltip = mpe867_form_carolingian_hegemony_tooltip
+
+	is_shown = {
+		NOT = { exists = title:h_carolingian.holder }
+		OR = {
+			has_title = title:h_france
+			has_title = title:h_germany
+			has_title = title:h_italy
+			has_title = title:e_france
+			has_title = title:e_franconia
+		}
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		prestige_level >= 4
+		completely_controls = title:e_france
+		completely_controls = title:e_franconia
+		completely_controls = title:e_lotharingia
+		completely_controls = title:e_italy
+	}
+
+	effect = {
+		get_title = title:h_carolingian
+		every_held_title = {
+			limit = {
+				tier = tier_hegemony
+				NOT = { this = title:h_carolingian }
+			}
+			root = { destroy_title = prev }
+		}
+		every_held_title = {
+			limit = { tier = tier_empire }
+			set_de_jure_liege_title = title:h_carolingian
+		}
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 100 }
+}
+
+# §4.1 Super-Hegemony Formation: India (h_india — Become Chakravarti)
+mpe867_form_india_hegemony = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	decision_group_type = major
+	desc = mpe867_form_india_hegemony_desc
+	selection_tooltip = mpe867_form_india_hegemony_tooltip
+
+	is_shown = {
+		NOT = { exists = title:h_india.holder }
+		OR = {
+			has_title = title:h_pratihara
+			has_title = title:h_deccan
+			has_title = title:h_gauda
+		}
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		prestige_level >= 4
+		has_title = title:h_pratihara
+		has_title = title:h_deccan
+		has_title = title:h_gauda
+	}
+
+	effect = {
+		get_title = title:h_india
+		destroy_title = title:h_pratihara
+		destroy_title = title:h_deccan
+		destroy_title = title:h_gauda
+		every_held_title = {
+			limit = { tier = tier_empire }
+			set_de_jure_liege_title = title:h_india
+		}
+	}
+
+	ai_check_interval = 60
+	ai_will_do = { base = 100 }
+}

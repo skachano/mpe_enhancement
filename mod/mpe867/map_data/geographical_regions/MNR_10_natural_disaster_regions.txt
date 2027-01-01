@@ -1,0 +1,938 @@
+﻿# MPE 867: Tier-Shifted Geographical Regions (from MNR_10_natural_disaster_regions.txt)
+
+global_flood_region = {
+	regions = {
+			ganges_river_region daugava_river_region thames_river_region trent_river_region Saimaa_river_region
+			vistula_river_region dniester_river_region danube_river_region dnieper_river_region svir_river_region
+			volkhov_river_region don_river_region volga_river_region indus_river_region casamance_river_region
+			garonne_river_region loire_river_region rhine_river_region seine_river_region elbe_river_region
+			po_river_region rhone_river_region guadiana_river_region guadalquivir_river_region dvina_river_region
+			nile_river_region tigris_river_region niger_river_region sognefjord_river_region hardangerfjord_river_region
+			tapti_river_region kaveri_river_region godavari_river_region mahanadi_river_region irrawaddy_river_region
+			gambia_river_region geba_river_region chao_phraya_river_region amu_darya_river_region yangtze_river_region
+			mahakam_river_region amur_river_region yellow_river_region mekong_river_region pearl_river_region
+			tajo_river_region duero_river_region ebro_river_region scheldt_river_region severn_river_region
+			shannon_river_region ems_river_region weser_river_region oder_river_region neman_river_region
+			southern_bug_river_region gota_alv_river_region klaralven_river_region motala_strom_river_region kura_river_region
+			ural_river_region syr_darya_river_region sabarmati_river_region mahi_river_region narmada_river_region
+			ponnaiyar_river_region palar_river_region penna_river_region krishna_river_region senegal_river_region
+			volta_river_region chari_river_region bahr_el_ghazal_river_region yobe_river_region narva_river_region
+			angara_river_region selenge_river_region nene_river_region sebou_river_region arno_river_region
+			tiber_river_region axios_river_region seyhan_river_region ceyhan_river_region kuban_river_region
+			samur_river_region kuma_river_region maritsa_river_region sassandra_river_region bandama_river_region
+			komoe_river_region ob_river_region nianda_river_region konkoure_river_region oum_er-rbia_river_region
+			batang_hari_river_region musi_river_region solo_river_region kapoeas_river_region seruyan_river_region
+			kahayan_river_region hong_river_region min_river_region qiantang_river_region huaihe_river_region
+			haihe_river_region liaohe_river_region tone_river_region han_river_region nakdong_river_region
+	}
+}
+
+ganges_river_region = {
+	duchies = {
+		d_asni d_ayodhya d_bandhugadha d_bangaon d_bikrampur d_candhoba
+		d_candradvipa d_chanderi d_charaideo d_chitrakut d_chunar d_dang
+		d_delhi d_doti d_gauda d_gaya d_goalpara d_gurgi
+		d_gwalior d_haruppeswara d_hastinapura d_ilam d_janakpur d_jaunpur
+		d_jharkand d_kalanjara d_kalpi d_kamarupanagara d_kamatapur d_kanyakubja
+		d_karmanta d_katehar d_kol d_kota d_kundina d_kusinagara
+		d_lakhnau d_laksmanavati d_madhupur d_magadha d_mahoba d_manikpur
+		d_mathura d_mithila d_mudgagiri d_nabadwipa d_naimisa d_prayaga
+		d_pundravardhana d_ranthambore d_rothas d_samatata d_sambhal d_saptagrama
+		d_sarangpur d_sasaram d_sravasti d_srihatta d_sripatha d_sthanisvara
+		d_suvarnagram d_tamralipti d_ujjayini d_varanasi d_vidisa d_vodamayutja
+		d_yangwarok d_etah d_gadhipur d_licchavi d_vanga
+	}
+}
+
+daugava_river_region = {
+	duchies = {
+		d_braslau d_jersika d_kokenois d_lukoml d_polotsk d_selpils
+		d_vidzeme d_vitebsk d_zemigalians d_selonia
+	}
+}
+
+thames_river_region = {
+	duchies = {
+		d_wokingham_berks d_essex d_kent d_lundenwic d_oxfordshire d_surrey
+		d_west_kent d_surrey_east
+	}
+}
+
+trent_river_region = {
+	duchies = {
+		d_east_riding d_leicestershire d_lincolnshire d_north_riding d_nottinghamshire d_staffordshire
+		d_west_riding d_elmet
+	}
+}
+
+Saimaa_river_region = {
+	duchies = {
+		d_kontupohja d_povenets d_viena
+	}
+}
+
+vistula_river_region = {
+	duchies = {
+		d_berent d_berestye d_cherven d_cieszyn d_czerska d_danzig
+		d_dobrzynska d_dorohychyn d_gostyninska d_krakowska d_kujawy d_lubelska
+		d_kwedis d_malbork d_plocka d_radomska d_ratibor d_sacz
+		d_sandomierska d_stezycka d_tarnowska d_torun d_volodymyr d_zakroczymska
+		d_brzesc d_bydgoszcz d_volhynia d_nur d_jazdow d_sochaczew
+		d_wislica d_miechow d_oswiecim
+	}
+}
+
+dniester_river_region = {
+	duchies = {
+		d_cetatea_alba d_halych d_hotin d_lviv d_odessa d_orhei
+		d_soroca d_terebovl d_ister d_peresechen d_podolia d_cernauti
+		d_kolomyia d_sambor d_zvenyhorod
+	}
+}
+
+danube_river_region = {
+	duchies = {
+		d_amstetten d_arad d_bacs d_baranya d_barlad d_bekes
+		d_beograd d_berchtesgaden d_bihar d_bodrog d_borsod d_braila
+		d_branicevo d_bucuresti d_burgau d_buzau d_calafat d_calarasi
+		d_campulung d_chilia d_constanta d_craiova d_csanad d_csongrad
+		d_dorostorum d_eichstadt d_eschenlohe d_esztergom d_falkenstein d_freistadt
+		d_frontenhausen d_galati d_geisenhausen d_giurgiu d_graz d_grunningen
+		d_gyor d_hewes d_hohenau d_hohenburg d_hont d_iasi
+		d_ingolstadt d_innsbruck d_keve d_kolon d_komarom d_kranj
+		d_krasso d_krems d_lapusna d_liebnitz d_linz d_ljubljana
+		d_macva d_neamnt d_nikopolis d_nordlingen d_nyitra d_olomouc
+		d_parsberg d_passau d_polovragi d_poszony d_pozega d_prerov
+		d_regensburg d_salzburg d_sankt_polten d_schaumberg d_severin d_soli
+		d_somogy d_stoenesti d_sumadija d_szabolcs d_szekesfehervar d_szerem
+		d_tabla_butii d_targu_jiu d_tigheci d_tolna d_trenscen d_turnovo
+		d_ulm d_usora d_vas d_veszprem d_vidin d_vienna
+		d_visegrad d_vodica d_vratsa d_vrbas d_vukovar d_zagorje
+		d_zagreb d_zarand d_zemplen d_znojmo d_zollern d_harsovo
+		d_turnu d_cherven_bul d_svishtov d_kutlovitsa d_podunavia d_kucevo
+		d_semendria d_torontal d_osijek d_solt d_pest d_neumark
+		d_melk d_scharding d_ortenburg d_deggendorf d_donaugau d_bogen
+		d_abensberg d_lechsgemund d_dillingen d_kirchberg d_berge d_schelklingen
+		d_sigmaringen
+	}
+}
+
+dnieper_river_region = {
+	duchies = {
+		d_babruysk d_chernigov d_chornobyl d_dnipro d_dubrovytsia d_gnezdovo
+		d_hradyzk d_khortytsia d_kiev d_korosten d_lower_dniepr d_novgorod_seversky
+		d_oleshye d_orsha d_pereyaslavl d_pinsk d_roslavl d_samar
+		d_slutsk d_smolensk d_starodub d_turov d_voin d_vyazma
+		d_rzhev d_mstislavl d_radimich d_bragin d_gomel d_lyubech
+		d_vyshgorod d_kaniv d_chigirin d_cherkassy d_kamyan
+	}
+}
+
+svir_river_region = {
+	duchies = {
+		d_onega d_vyangi
+	}
+}
+
+volkhov_river_region = {
+	duchies = {
+		d_luki d_novgorod d_rusa d_sebezh d_tikhvin d_ladoga
+		d_kholm
+	}
+}
+
+don_river_region = {
+	kingdoms = {
+		k_oskol
+	}
+	duchies = {
+		d_azov d_bakhmut d_balachev d_durovka d_golden_hills d_karatayak
+		d_kazanskaya d_khopyor d_khursa d_kuzeytorg d_millerovo d_sarkel
+		d_sarysyn d_tana d_tuluchezeva d_voronezh d_manych d_yelan
+		d_kalitva
+	}
+}
+
+volga_river_region = {
+	kingdoms = {
+		k_bersula
+	}
+	duchies = {
+		d_ashli d_astrakhan d_beksima d_beloozero d_bolghar d_cheboksary
+		d_cykma d_elabuga d_itil d_jambalar d_karachev d_kargopol
+		d_kazan d_kozelsk d_lachyk-uba d_manturovo d_mari-turek d_moskva
+		d_mozhaysk d_murom d_nizhny_novgorod d_novosil d_odoyev d_penza
+		d_perm d_plyos d_rakcha d_ryazan d_saran d_saratov
+		d_sebur d_serdosk d_sevsk d_suzdal d_toropets d_tula
+		d_tver d_ukek d_ural d_valdai d_vladimir d_vologda
+		d_votkinsk d_yaroslavl d_yoshkar-ola d_akhtuba d_arbuga d_suvar
+		d_mari d_vyksa d_mologa d_uglich d_zalesye d_kashin
+		d_zvenigorod d_torzhok d_oryol d_serpukhov d_kolomna d_pronsk
+	}
+}
+
+indus_river_region = {
+	duchies = {
+		d_aror d_bannu d_bhakkar d_bhera d_debul d_dipalpur
+		d_gurjaratra d_kafirkot d_karor d_karur d_lahur d_mansura
+		d_multan d_nandana d_purushapura d_rajanpur d_ranikot d_sakala
+		d_shorkot d_siwistan d_sonda d_tribandapura d_trigarta d_uch
+		d_udabhanda d_vijnot d_larkana d_kahlur d_daraban d_mankera
+		d_gandhara
+	}
+}
+
+casamance_river_region = {
+	duchies = {
+		d_jame d_kasa
+	}
+}
+
+garonne_river_region = {
+	duchies = {
+		d_agenais d_albret d_armagnac d_bordeaux d_marsan d_perigord
+		d_quercy d_barbezieux d_saintonge d_toulouse d_lomagne d_brulhois
+		d_condomois d_queyran d_bezaume d_bazadais d_benagues d_castillon
+		d_medoc d_biron d_beynac d_turenne
+	}
+}
+
+loire_river_region = {
+	duchies = {
+		d_anjou d_bellac d_berry d_blois d_forez d_jaligny
+		d_la_marche d_limousin d_nantes d_nevers d_orleans d_poitiers
+		d_sancerre d_saumur d_tourraine d_retz d_guerande d_ancenis
+		d_segre d_mauges d_loudun d_chatellerault d_charroux d_rochechouart
+		d_amboise d_sully d_montargis d_donzy d_bourges d_bourbon
+		d_autunois
+	}
+}
+
+rhine_river_region = {
+	duchies = {
+		d_aachen d_arnhem d_baden d_bar d_bergh d_bouillon
+		d_breisgau d_briey d_cleves d_colmar d_cologne d_dortmund
+		d_durne d_erbach d_frankfurt d_guelders d_holland d_kaiserslautern
+		d_klingenberg d_koblenz d_liege d_luxembourg d_maastricht d_mainz
+		d_metz d_namur d_nancy d_neufchateau d_oversticht d_sayn
+		d_speyer d_strassburg d_sundgau d_trier d_wittlich d_worms
+		d_wurzburg d_zutphen d_zeeland d_breda d_den_bosch d_teisterbant
+		d_batavia d_kessel d_horne d_kempen d_wassenberg d_heinsberg
+		d_limbourg d_sprimont d_condrusia d_lomme d_chiny d_verdun
+		d_saintois d_toulois d_scarpone d_salingau d_thionville d_neuenahr
+		d_bonn d_auelgau d_neuss d_duisburg d_moers d_duffelgau
+		d_nassau d_katzenelnbogen d_stahleck d_rheingau d_konigssondergau d_oberrheingau
+		d_kinzig d_maingau d_wertheim d_rieneck d_saalgau d_lobdengau
+		d_elsenzgau d_weissenburg d_pfinzgau d_ortenau d_basel
+	}
+}
+
+seine_river_region = {
+	duchies = {
+		d_auxerre d_avalois d_brie_francaise d_chalons d_clermont d_coulommiers
+		d_eu d_evreux d_ile_de_france d_langres d_meaux d_reims
+		d_rethel d_rouen d_sens d_tonnerrois d_troyes d_valois
+		d_vermandois d_courtenay d_nogent d_queudes d_arcis d_lassois
+		d_barrois d_vaucouleurs d_perthois d_brienne d_vertus d_omois
+		d_tardenois d_dormois d_porcien d_roucy d_laon d_laonnois
+		d_avesnes d_noyon d_soissons d_meulan d_montfort d_vexin
+		d_harcourt d_caux d_lisieux
+	}
+	counties = {
+		c_beaumont
+	}
+}
+
+elbe_river_region = {
+	duchies = {
+		d_berlin d_brandenburg d_brene d_dannenberg d_dessau d_ditmarschen
+		d_storgau d_dresden d_halberstadt d_hamburg d_havelberg d_juterbog
+		d_litomerice d_lobdaburg d_luneburg d_magdeburg d_mansfeld d_mecklenburg
+		d_meissen d_naumburg d_orlamunde d_schmalkalden d_stade d_stendal
+		d_wittenberg d_stormarn d_heilangau d_dalem d_ratzeburg d_schwerin
+		d_lenzen d_osterwalde d_jerichow d_havelland d_mittelmark d_morizani
+		d_zerbst d_ballenstedt d_querfurt d_schwarzburg d_lausitz
+	}
+}
+
+po_river_region = {
+	duchies = {
+		d_bologna d_canavese d_susa_piedmont d_cremona d_saluzzo d_ferrara
+		d_mantua d_monferrato d_novara d_parma d_pavia d_polesine
+		d_tortona d_turin d_verona d_chieri d_valenza d_lomello
+		d_lodi d_piacenza d_reggio d_gonzaga d_adria d_metamauco
+	}
+}
+
+rhone_river_region = {
+	duchies = {
+		d_bresse d_chalon d_dole d_forcalquier d_geneva d_lyon
+		d_macon d_provence d_savoie d_uses d_valentinois d_venaissin
+		d_viennois d_viviers d_beaujeu d_bugey d_albon d_tournon
+		d_monteil d_tricastin d_orange d_arles d_nimes
+	}
+	counties = {
+		c_montpellier
+	}
+}
+
+guadiana_river_region = {
+	duchies = {
+		d_almader d_badajoz d_beja d_elvas d_faro d_malagon
+		d_medellin d_merida d_moura d_huelva d_tavira d_mertola
+		d_trujillo
+	}
+}
+
+guadalquivir_river_region = {
+	duchies = {
+		d_andujar d_cabra d_cadiz d_cordoba d_granada d_sevilla
+		d_carmona d_constantina d_ecija d_bujalance d_jaen d_baeza
+		d_jodar d_ubeda
+	}
+}
+
+dvina_river_region = {
+	duchies = {
+		d_choklema d_kevrola d_kholmogory d_kirillov d_lyubim d_onsthia
+		d_shenkursk d_totma d_ustyug d_velsk
+	}
+}
+
+nile_river_region = {
+	duchies = {
+		d_abu_hammad d_abwab d_al-buhaira d_al-gharbiya d_alodia d_aswan
+		d_asyut d_atbara d_bahnasa d_batn_al-hajar d_berta d_cairo
+		d_damietta d_damot d_dembiya d_dongola d_eleila d_farama
+		d_faras d_fazughli d_gafat d_gezira d_giza d_gumuz
+		d_kalabsha d_kassala d_kurgus d_meroe d_naga d_qasr_ibrim
+		d_qurta d_qus d_sai d_sennar d_shamir d_sharkiya
+		d_showak d_tagali d_ushara d_ushmun d_wolqayt d_wegera
+		d_butana d_taflien d_meroe2 d_shunqayr d_makuria d_tombos
+		d_delgo d_isna d_qina d_ikhmim d_atfih d_minuf
+		d_pelusia
+	}
+}
+
+tigris_river_region = {
+	duchies = {
+		d_abbadan d_ahvaz d_aintab d_akhadid d_al-haditha d_aleppo
+		d_amida d_anbar d_badaraya d_baghdad d_basra d_batiha
+		d_dausar d_dawraq d_edessa d_hadithat-ana d_hakkari d_hulwan
+		d_irbil d_iskaf d_karbala d_kermanshah d_khabur d_kirkuk
+		d_kufa d_marash d_mayyafariqin d_mosul d_nasibin d_ninive
+		d_qadisiya d_rahba d_raqqa d_rusafa d_saimara d_samarra
+		d_shahrazur d_sinjar d_sukhna d_syrrusafa d_takrit d_tall_basma
+		d_tib d_tustar d_ubulla d_upper_khabur d_wasit d_madhar
+		d_numaniya d_niffar d_humaniya d_hillah d_nahrawan d_garmakan
+		d_tirhan d_bawazij d_athur d_al_jazira d_korduk d_arzan
+		d_mardin d_manbij d_turbessel
+	}
+}
+
+niger_river_region = {
+	duchies = {
+		d_ansongo d_bindugu d_bura d_bussa d_dakajalan d_dendi
+		d_dodugu d_dyamare d_edo d_fika d_gao d_garoua
+		d_gobir d_guwari d_idoma d_igala d_igbo d_igbomina
+		d_ijaw d_ilo d_ilorin d_jenne d_kaduna d_yandoto
+		d_kankan d_katsina d_marandi d_kebbi d_keffi d_kouga
+		d_kukiya d_kurmina d_kwararafa d_kyadya d_massina d_niani
+		d_nupe d_opanda d_oudalan d_say d_sibi_mali d_sikasso
+		d_sokoto d_tabon d_tirakka d_tyendugu d_upper_gurma d_yauri
+		d_zarma
+	}
+}
+
+sognefjord_river_region = {
+	duchies = {
+		d_sogn d_ytresogn
+	}
+}
+
+hardangerfjord_river_region = {
+	duchies = {
+		d_hordalandi d_rogalandi d_sunnhordalandi d_northrihordalandi d_hardanger
+	}
+}
+
+tapti_river_region = {
+	duchies = {
+		d_acalapura d_burhanpur d_navasarika d_thalner
+	}
+}
+
+kaveri_river_region = {
+	kingdoms = {
+		k_tagadur
+	}
+	duchies = {
+		d_cholamandalam d_kongu d_uraiyur d_kannanur
+	}
+}
+
+godavari_river_region = {
+	duchies = {
+		d_ashmaka d_balkonda d_barasuru d_canda d_devagiri d_katukuru
+		d_mahur d_mosala d_mulaka d_ramagiri d_trikuta d_vairagara
+		d_vengipura d_lattalura d_vemulavada
+	}
+}
+
+mahanadi_river_region = {
+	duchies = {
+		d_kataka d_khinjali_mandala d_kiranapura d_kodalaka_mandala d_ratanpur d_rayapura
+		d_sambalpur d_sripuri d_suvarnapura d_viraja d_yajatinagara d_vinitapura
+	}
+}
+
+irrawaddy_river_region = {
+	duchies = {
+		d_ava d_dagon d_hinthada d_hsenwi d_kusumi d_madaya
+		d_magwe d_minbu d_momauk d_monyin d_myitkyina d_nandian
+		d_pagan d_pegu d_sagaing d_sriksetra d_takon d_yamethin
+	}
+}
+
+gambia_river_region = {
+	duchies = {
+		d_jara d_niomi d_saalum
+	}
+}
+
+geba_river_region = {
+	duchies = {
+		d_bundu d_geba d_kaabu d_kokoli d_nalu
+	}
+}
+
+chao_phraya_river_region = {
+	duchies = {
+		d_lop_buri d_nakhon_pathom
+	}
+}
+
+amu_darya_river_region = {
+	kingdoms = {
+		k_gurganj
+	}
+	duchies = {
+		d_amol d_balkh d_chaghaniyan d_east-tokharestan d_firabr d_kalif
+		d_kath d_kurdar d_kurtysh d_nebit_dag d_sarykamysh d_uzboy
+		d_wakhsh d_zamm d_talekan
+	}
+}
+
+yangtze_river_region = {
+	duchies = {
+		d_anzhou d_changzhou d_changzhou_1 d_chizhou d_dengzhou_1 d_ezhou
+		d_fuzhou_3 d_fuzhou_4 d_guizhou d_hanyang d_hengzhou d_hongzhou
+		d_huangzhou d_jiangling d_jiangning d_jiazhou d_jizhou_3 d_kuizhou
+		d_langzhou d_linjiang d_liyang d_liyang_2 d_lujiang d_luzhou_2
+		d_nankang d_nanxi d_qizhou_1 d_raozhou d_runzhou d_shuzhou
+		d_suzhou_2 d_taizhou_1 d_tanzhou d_wanzhou d_xiangyang d_xiazhou_1
+		d_xuanzhou d_yangzhou d_yingzhou_2 d_yongzhou d_yuezhou_1 d_yunyang
+		d_yunzhou_2 d_yuzhou_2 d_zhongzhou
+	}
+}
+
+mahakam_river_region = {
+	duchies = {
+		d_BOR_kutai_jauh d_BOR_martapura
+	}
+}
+
+amur_river_region = {
+	duchies = {
+		d_BAL_central_hoewon d_BAL_dazhou d_BAL_delizhen d_BAL_dongpyeong_yizhou d_BAL_east_hoewon d_BAL_huligai
+		d_BAL_ilanshan d_BAL_makhil d_BAL_ningzhou d_BAL_north_anwon d_BAL_south_hoewon d_BAL_west_cheolli
+		d_BAL_west_makhil d_eman_amgun d_eman_beihean d_eman_boli d_eman_choripi d_eman_kerin
+		d_eman_mohean d_eman_molihewen d_eman_murkonno d_eman_nimen d_eman_nurgan d_eman_tudali
+		d_eman_vanda d_LIAO_changchun d_LIAO_taizhou d_SW_fancao d_SW_gonghejiang d_SW_heiergun
+		d_SW_heiheguo d_SW_heilonghean d_SW_heilonglin d_SW_jiqin_hari d_SW_lingxiguo d_SW_luotuoguo
+		d_SW_mengwuo d_SW_puyuzhou d_SW_ruzhejiang d_SW_suihua
+	}
+}
+
+yellow_river_region = {
+	duchies = {
+		d_bozhou_1 d_cizhou d_danzhou d_dizhou d_fuzhou d_guozhou
+		d_henan d_hezhong d_huaizhou d_huayin d_huazhou d_jiangzhou_2
+		d_lanzhou d_linzhou d_lxj_yunneizhou d_puzhou_2 d_qingzhou d_qizhou
+		d_shanzhou_2 d_shengzhou d_shizhou d_shuozhou d_suizhou d_tiande
+		d_tongzhou d_weizhou_1 d_xizhou d_yan_an d_yinzhou d_yunzhou
+		d_zhengzhou d_zichuan
+	}
+}
+
+mekong_river_region = {
+	kingdoms = {
+		k_sikhottabong k_isanapura
+	}
+	duchies = {
+		d_angkor d_angkor_borey d_binh_dai d_ca_mau d_canasha d_dong_si_mahosot
+		d_koh_ker d_kracheh_nokor d_ku_kaeo d_luang_prabang d_nam_ou d_prea_vihear
+		d_pursat d_salo_tai d_sanasomboon d_stung_treng d_vien_chan d_vyadhapura
+	}
+}
+
+pearl_river_region = {
+	duchies = {
+		d_duanzhou d_gongzhou d_guangzhou_1 d_hengzhou_1 d_kangzhou d_shuangzhou
+		d_tengzhou d_wuzhou_1 d_xinzhou_1 d_xunzhou_2 d_yulin d_zhaozhou_1
+	}
+}
+
+tajo_river_region = {
+	duchies = {
+		d_alcacer_do_sal d_caceres d_castelo_branco d_cuenca d_lisboa d_madrid
+		d_mora d_plasencia d_toledo d_thomar d_avis d_talavera
+		d_orgaz d_ocana d_huete d_guadalajara
+	}
+}
+
+duero_river_region = {
+	duchies = {
+		d_aveiro d_avila d_benavente d_braganza d_cuellar d_olmedo
+		d_porto d_salamanca d_valladolid d_zamora d_lamego d_mirandela
+		d_douro d_ledesma d_toro d_alba_de_tormes
+	}
+}
+
+ebro_river_region = {
+	duchies = {
+		d_albarracin d_alcaniz d_castellon d_fraga d_lleida d_najera
+		d_navarra d_tarragona d_tudela d_urgell d_viscaya d_zaragoza
+		d_tortosa_spain d_balaguer d_sastago d_belchite d_zuera d_egea
+		d_olite d_calahorra d_logrono d_viana d_alava
+	}
+}
+
+scheldt_river_region = {
+	duchies = {
+		d_amiens d_antwerpen d_brabant d_brugge d_cambray d_hainaut
+		d_lille d_valenciennes d_tournaisis d_aalst d_gent
+	}
+}
+
+severn_river_region = {
+	duchies = {
+		d_gloucestershire d_maldwyn d_shropshire d_sir_faesyfed d_warwickshire d_worcestershire
+		d_winchcombe
+	}
+}
+
+shannon_river_region = {
+	duchies = {
+		d_athlone d_breifne d_connacht d_ennis d_cruachan d_thomond
+		d_fidgenti d_clonderalaw d_limerick d_cliu d_aidhne d_longford
+	}
+}
+
+ems_river_region = {
+	duchies = {
+		d_dokkum d_groningen d_munster d_osnabruck d_paderborn d_tecklenburg
+		d_ravensberg d_bentheim d_drenthe d_agradingau d_emsgau
+	}
+}
+
+weser_river_region = {
+	duchies = {
+		d_bremen d_gottingen d_hannover d_hildesheim d_kassel d_lippe
+		d_minden d_oldenburg d_ostfriesland d_wolpe d_gandersheim d_everstein
+		d_homburg d_schauenburg d_hoya d_verden d_bruchhausen d_wigmodia
+		d_lerigau d_rustringen d_wursten
+	}
+}
+
+oder_river_region = {
+	duchies = {
+		d_breslau d_brzeg d_gnieznienska d_grunberg d_kaliska d_kolobrzeg
+		d_krajna d_landsberg d_legnica d_lubusz d_miliez d_nysa
+		d_opava d_opole d_pila d_poznanska d_prenzlau d_schweibus
+		d_soldin d_spreewald d_stettin d_wolgast d_wschowska d_wolin
+		d_pyrzyce d_recani d_czarnkow d_paluki d_konin d_glogow
+		d_scinawa d_namyslow d_niemodlin d_strzelce d_kozle
+	}
+}
+
+neman_river_region = {
+	duchies = {
+		d_grodno d_kletsk d_memel d_minsk d_novogrudok d_raseiniai
+		d_scalovia d_trakai d_volkovysk d_yatvyagi d_kimenava d_nevezis
+		d_medininkai
+	}
+}
+
+southern_bug_river_region = {
+	duchies = {
+		d_tashlyk d_kherson d_korsun d_ladyzyn d_uman d_ushytsia
+		d_zhytomyr d_olbia d_savran
+	}
+}
+
+gota_alv_river_region = {
+	duchies = {
+		d_dal d_elfinn d_vastergotland
+	}
+}
+
+klaralven_river_region = {
+	duchies = {
+		d_dalarna d_eystridalir d_varmland
+	}
+}
+
+motala_strom_river_region = {
+	duchies = {
+		d_kinda d_narke d_ostergotland d_stegeborg d_ringstaholm
+	}
+}
+
+kura_river_region = {
+	duchies = {
+		d_aran d_hereti d_kakheti d_khachen d_lori d_mugan
+		d_shirvan d_suenik d_tabriz d_tbilisi d_samshvilde d_joraget
+		d_kayan d_tavush d_kambechovani d_gardman d_utik d_shaki_new
+		d_barda d_balasagan d_paytakaran d_dizak d_ahar
+	}
+}
+
+ural_river_region = {
+	duchies = {
+		d_aqtobe d_atyrau d_ilek d_manatau d_orenburg d_pecheneg
+		d_qyzylyaitsk d_saqsin d_yaitsk
+	}
+}
+
+syr_darya_river_region = {
+	duchies = {
+		d_chah d_jend d_kara-mugai d_khojand d_oshrusana d_otrar
+		d_raimskoe d_shavgar d_sighnaq d_sutkend d_uzgend_KARA d_yangikent
+		d_ilaq d_isfijab
+	}
+}
+
+sabarmati_river_region = {
+	duchies = {
+		d_godwad d_khetaka d_medapata d_sarasvata_mandala
+	}
+}
+
+mahi_river_region = {
+	duchies = {
+		d_dadhipadra d_dasapura d_mohadavasaka d_khambat
+	}
+}
+
+narmada_river_region = {
+	duchies = {
+		d_asirgarh d_chauragarh d_damoh d_dhara d_mandapika d_tripuri
+		d_vadodara d_narmada d_dahala
+	}
+}
+
+ponnaiyar_river_region = {
+	kingdoms = {
+		k_tagadur
+	}
+	duchies = {
+		d_cholapuram
+	}
+}
+
+palar_river_region = {
+	duchies = {
+		d_kanchipuram d_muluvagil d_tiruvannamalai
+	}
+}
+
+penna_river_region = {
+	duchies = {
+		d_gutti d_nellore d_parivi d_penugonda d_renandu d_palakka
+	}
+}
+
+krishna_river_region = {
+	duchies = {
+		d_adoni d_banavasi d_cumbum d_idatarainadu d_kalyani d_kambampet
+		d_karahataka d_kolhapur d_koppam d_naldurg d_nallamala d_kondavidu
+		d_pannagallu d_racakonda d_sagar d_taradavadi d_vatapi d_bezawada
+		d_vinukonda d_manyakheta
+	}
+}
+
+senegal_river_region = {
+	duchies = {
+		d_bambuk d_bure d_futa_jalon d_galam d_gangaran d_guidimaka
+		d_jowol d_kayor d_konko d_podor d_silla d_takrur
+		d_yelimane
+	}
+}
+
+volta_river_region = {
+	duchies = {
+		d_afram d_begho d_biun d_bono d_daboya d_dagomba
+		d_ewe d_gonja d_gurma d_kuisugu d_kwahu-akyem d_lobi
+		d_mamprusi d_nanumba d_pendjari d_po d_wa
+	}
+}
+
+chari_river_region = {
+	duchies = {
+		d_banre d_barma d_dar_rashid d_diamare d_kera d_kotoko
+		d_kuku d_masa d_tumak
+	}
+}
+
+bahr_el_ghazal_river_region = {
+	duchies = {
+		d_baguirmi d_bodele d_ghazzal d_jimi
+	}
+}
+
+yobe_river_region = {
+	duchies = {
+		d_bauchi d_bornu d_garingada d_garumele d_kano d_katagum
+		d_munio d_rano d_yau d_yandoto d_zaria
+	}
+}
+
+narva_river_region = {
+	duchies = {
+		d_pskov d_izborsk d_gdov d_narva d_tarvanpaa d_vodi_new
+	}
+}
+
+angara_river_region = {
+	duchies = {
+		d_gatsuurgazar d_ilga d_irkutsk d_kada d_kitoi d_okangara
+	}
+}
+
+selenge_river_region = {
+	duchies = {
+		d_chikoy d_karatsagaan d_khokhoo d_kotokel d_naushki d_selenga
+		d_tunka d_ulan_ude
+	}
+}
+
+nene_river_region = {
+	duchies = {
+		d_bedford d_buckinghamshire d_cambridgeshire d_huntingdonshire d_northamptonshire d_kesteven
+		d_lindsey_fens
+	}
+}
+
+sebou_river_region = {
+	duchies = {
+		d_fes d_gharb d_meknes d_tangiers
+	}
+}
+
+arno_river_region = {
+	duchies = {
+		d_arezzo d_firenze d_lucca d_pisa d_siena d_nievole
+		d_empoli d_fiesole d_scialenga
+	}
+}
+
+tiber_river_region = {
+	duchies = {
+		d_orvieto d_roma d_spoleto d_viterbo d_falisca d_sabina
+		d_todi d_perugia
+	}
+}
+
+axios_river_region = {
+	duchies = {
+		d_strumica d_thessalonika d_veria d_moglen d_crestonia
+	}
+}
+
+seyhan_river_region = {
+	duchies = {
+		d_cilicia d_adana d_sis
+	}
+}
+
+ceyhan_river_region = {
+	duchies = {
+		d_lycandus d_tall_hamid d_anazarbus
+	}
+}
+
+kuban_river_region = {
+	duchies = {
+		d_maghas d_tmutarakan d_zichia d_peshe d_kuban d_kemirgho
+		d_maikop d_aorsia d_tapanta
+	}
+}
+
+samur_river_region = {
+	duchies = {
+		d_besinada d_samiran d_majar d_alania d_kuma
+	}
+}
+
+kuma_river_region = {
+	duchies = {
+		d_anket d_cabardinia d_samander d_simsir d_durdzukia d_ossetia
+		d_digoria
+	}
+}
+
+maritsa_river_region = {
+	duchies = {
+		d_adrianopolis d_beroe d_philippopolis d_sredets d_stipon d_tsepina
+		d_haskovo d_plotinopolis d_ainos d_boleron
+	}
+}
+
+sassandra_river_region = {
+	duchies = {
+		d_kru d_lobo d_man d_mau d_wenyon d_worodugu
+	}
+}
+
+bandama_river_region = {
+	duchies = {
+		d_boron d_boubo d_dibri d_leraba d_nzi
+	}
+}
+
+komoe_river_region = {
+	duchies = {
+		d_aowin d_attie d_bonduku d_dabou d_kong d_loropeni
+		d_ndenye
+	}
+}
+
+ob_river_region = {
+	duchies = {
+		d_abugan d_ak-taylak d_aley d_astana d_astrakhanka d_atbasar
+		d_barnaul d_biia d_chadrinsk d_chulym d_dolgujar d_igaran
+		d_ishim d_jangyztau d_jasky_kart d_kachu d_kainsk d_karabas
+		d_karasu d_kartauzh d_kaska d_kazanskoye d_kazym d_kharam-vosh
+		d_kiia d_koda d_kolyvan d_konda_ob d_kondoma d_kosh_kurbay
+		d_koshuki d_kostanay d_kulan_utmas d_kulunda d_kurgan d_kush-murun
+		d_kyin d_laia d_narim d_neramkary d_ob d_omsk
+		d_pavlodar d_pelym d_petropavl d_petropavolsk d_sabakyul d_sasyk_kul
+		d_semey d_sibir d_sochur d_sosva d_tabary d_tara
+		d_tartas_SIB d_teke d_teniz d_terektai d_tobol d_tomsk
+		d_torema d_tselym_dalyn d_tyumen d_ubins d_umiai d_vargashi
+		d_vasyugan d_yenisei
+	}
+}
+
+nianda_river_region = {
+	duchies = {
+		d_bassa d_gola d_konyan d_nuon d_toma
+	}
+}
+
+konkoure_river_region = {
+	duchies = {
+		d_tamiso d_temne d_timbi
+	}
+}
+
+oum_er-rbia_river_region = {
+	duchies = {
+		d_fazaz d_marrakesh d_tadla d_tamasna
+	}
+}
+
+batang_hari_river_region = {
+	duchies = {
+		d_SUM_jambi d_SUM_karang_brahi
+	}
+}
+
+musi_river_region = {
+	duchies = {
+		d_SUM_east_sumatra d_SUM_palembang
+	}
+}
+
+solo_river_region = {
+	duchies = {
+		d_JAV_janggala d_JAV_kalingga
+	}
+}
+
+kapoeas_river_region = {
+	duchies = {
+		d_BOR_sambas d_BOR_sintang d_BOR_sukadana d_BOR_tanah_taman
+	}
+}
+
+seruyan_river_region = {
+	duchies = {
+		d_BOR_sampit d_BOR_waringin
+	}
+}
+
+kahayan_river_region = {
+	duchies = {
+		d_BOR_banjar
+	}
+}
+
+hong_river_region = {
+	duchies = {
+		d_lam_tay d_muze d_nam_dinh d_quoc_oai d_thang_long
+	}
+}
+
+min_river_region = {
+	duchies = {
+		d_fuzhou_1 d_jian_an d_nanjian
+	}
+}
+
+qiantang_river_region = {
+	duchies = {
+		d_hangzhou d_muzhou d_yuezhou
+	}
+}
+
+huaihe_river_region = {
+	duchies = {
+		d_chuzhou_1 d_haozhou d_shouzhou d_sizhou_2 d_suzhou d_yingzhou
+	}
+}
+
+haihe_river_region = {
+	duchies = {
+		d_beizhou d_cangzhou d_dezhou d_hejian d_jizhou d_jizhou_1
+		d_mozhou d_weizhou d_xiangzhou d_xingzhou d_youzhou
+	}
+}
+
+liaohe_river_region = {
+	duchies = {
+		d_LIAO_liaozhou d_LIAO_shenyang d_LIAO_xianzhou d_LIAO_yinzhou
+	}
+}
+
+tone_river_region = {
+	duchies = {
+		d_kozuke d_musashi d_shimosa d_shimotsuke
+	}
+}
+
+han_river_region = {
+	duchies = {
+		d_dangseong d_gaeseong d_gwangju d_yangju
+	}
+}
+
+nakdong_river_region = {
+	kingdoms = {
+		k_sangju
+	}
+	duchies = {
+		d_guemju d_hamyang d_ulju
+	}
+}

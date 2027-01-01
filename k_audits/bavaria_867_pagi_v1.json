@@ -1,0 +1,1017 @@
+{
+  "target_kingdom": "k_bavaria",
+  "description": "867 Bavaria v1: split d_bavaria into d_bavaria (13c) and d_bavaria_alpin (12c); retain d_nordgau, d_salzburg, d_traungau, d_augsburg, d_osterreich, d_tyrol; stage d_carinthia, d_krain, d_steyermark for Carantania/Pannonia tier.",
+  "staged_out_duchies": [
+    "d_carinthia",
+    "d_krain",
+    "d_steyermark"
+  ],
+  "duchies": {
+    "d_bavaria": {
+      "capital": "c_regensburg",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_regensburg": {
+          "color": [
+            80,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_regensburg",
+            "b_lindhart",
+            "b_worthdonau"
+          ]
+        },
+        "c_donaugau": {
+          "color": [
+            80,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_straubing",
+            "b_dingolfing",
+            "b_natternberg",
+            "b_plattling"
+          ]
+        },
+        "c_bogen": {
+          "color": [
+            80,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_bogen",
+            "b_falkenstein_bogen",
+            "b_obernaltach",
+            "b_tegernheim",
+            "b_metten"
+          ]
+        },
+        "c_leonsberg": {
+          "color": [
+            80,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_leonsberg",
+            "b_eichendorf",
+            "b_zulling"
+          ]
+        },
+        "c_rothenburg": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_landshut",
+            "b_moosburg",
+            "b_rothenburg",
+            "b_ergoldsbach"
+          ]
+        },
+        "c_freising": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_freising",
+            "b_haimhausen",
+            "b_langenbach",
+            "b_vehring"
+          ]
+        },
+        "c_scheyern": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_wittelsbach",
+            "b_scheyern",
+            "b_ilmunster",
+            "b_dachau",
+            "b_aichach",
+            "b_kranzberg"
+          ]
+        },
+        "c_geisenhausen": {
+          "color": [
+            75,
+            100,
+            100
+          ],
+          "baronies": [
+            "b_geisenhausen",
+            "b_erding",
+            "b_erding2",
+            "b_wartenberg",
+            "b_velden",
+            "b_isen"
+          ]
+        },
+        "c_ortenburg": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_ortenburg",
+            "b_vilshofen",
+            "b_haarbach",
+            "b_aldersbach",
+            "b_osterhofen"
+          ]
+        },
+        "c_frontenhausen": {
+          "color": [
+            90,
+            90,
+            90
+          ],
+          "baronies": [
+            "b_vilsbiburg",
+            "b_frontenhausen",
+            "b_dornberg",
+            "b_gars",
+            "b_julbach",
+            "b_eggenfelden",
+            "b_holzheim"
+          ]
+        },
+        "c_abensberg": {
+          "color": [
+            80,
+            80,
+            95
+          ],
+          "baronies": [
+            "b_abensberg",
+            "b_weltenburg",
+            "b_altmannstein",
+            "b_kipfenberg"
+          ]
+        },
+        "c_ingolstadt": {
+          "color": [
+            80,
+            80,
+            95
+          ],
+          "baronies": [
+            "b_ingolstadt",
+            "b_rain",
+            "b_niederschonenfeld",
+            "b_neuburgdonau",
+            "b_munchsmunster"
+          ]
+        },
+        "c_deggendorf": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_deggendorf",
+            "b_hengersberg",
+            "b_rezna",
+            "b_niederaltaich"
+          ]
+        }
+      }
+    },
+    "d_bavaria_alpin": {
+      "capital": "c_isengau",
+      "color": [
+        110,
+        185,
+        165
+      ],
+      "counties": {
+        "c_munchen": {
+          "color": [
+            75,
+            75,
+            75
+          ],
+          "baronies": [
+            "b_munchen",
+            "b_holzkirchen",
+            "b_taufkirchen",
+            "b_ebersberg",
+            "b_germering"
+          ]
+        },
+        "c_andechs": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_andechs",
+            "b_eresing",
+            "b_polling"
+          ]
+        },
+        "c_sundergau": {
+          "color": [
+            80,
+            90,
+            100
+          ],
+          "baronies": [
+            "b_wolfratshausen",
+            "b_tolz",
+            "b_aheim",
+            "b_tegernsee"
+          ]
+        },
+        "c_eschenlohe": {
+          "color": [
+            60,
+            70,
+            70
+          ],
+          "baronies": [
+            "b_eschenlohe",
+            "b_benediktbeuern",
+            "b_partenkirchen",
+            "b_werdenfels"
+          ]
+        },
+        "c_pinzgau": {
+          "color": [
+            105,
+            105,
+            115
+          ],
+          "baronies": [
+            "b_itter",
+            "b_laukental",
+            "b_kitzbuhel",
+            "b_pinzgau",
+            "b_habach"
+          ]
+        },
+        "c_isengau": {
+          "color": [
+            70,
+            80,
+            80
+          ],
+          "baronies": [
+            "b_kraiburg",
+            "b_muhldorf",
+            "b_trostberg",
+            "b_oetting",
+            "b_tittmoning"
+          ]
+        },
+        "c_falkenstein": {
+          "color": [
+            70,
+            80,
+            80
+          ],
+          "baronies": [
+            "b_falkenstein",
+            "b_rosenheim",
+            "b_aschau",
+            "b_miesbach",
+            "b_kufstein"
+          ]
+        },
+        "c_chiemgau": {
+          "color": [
+            70,
+            80,
+            80
+          ],
+          "baronies": [
+            "b_marquardstein",
+            "b_chiemsee",
+            "b_traunstein",
+            "b_hirnsberg"
+          ]
+        },
+        "c_wasserburg": {
+          "color": [
+            75,
+            80,
+            70
+          ],
+          "baronies": [
+            "b_wasserburg",
+            "b_rott_am_inn",
+            "b_haag"
+          ]
+        },
+        "c_passau": {
+          "color": [
+            80,
+            80,
+            80
+          ],
+          "baronies": [
+            "b_passau",
+            "b_waldkirchen",
+            "b_hals",
+            "b_diessenstein"
+          ]
+        },
+        "c_formbach": {
+          "color": [
+            80,
+            70,
+            90
+          ],
+          "baronies": [
+            "b_formbach",
+            "b_pocking",
+            "b_rotthal"
+          ]
+        },
+        "c_scharding": {
+          "color": [
+            80,
+            75,
+            95
+          ],
+          "baronies": [
+            "b_scharding",
+            "b_sigharting",
+            "b_ried",
+            "b_reichersberg"
+          ]
+        }
+      }
+    },
+    "d_nordgau": {
+      "capital": "c_hohenburg",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_hohenburg": {
+          "color": [
+            120,
+            105,
+            70
+          ],
+          "baronies": [
+            "b_nabburg",
+            "b_hohenburg",
+            "b_dagestein",
+            "b_sulzbach",
+            "b_amberg",
+            "b_kastl",
+            "b_hersbruck"
+          ]
+        },
+        "c_eichstadt": {
+          "color": [
+            110,
+            100,
+            85
+          ],
+          "baronies": [
+            "b_ruppmannsburg",
+            "b_eichtstad",
+            "b_pappenheim"
+          ]
+        },
+        "c_greiffenst": {
+          "color": [
+            240,
+            240,
+            250
+          ],
+          "baronies": [
+            "b_egloffstein",
+            "b_greiffenst",
+            "b_rabenstein"
+          ]
+        },
+        "c_nurnberg": {
+          "color": [
+            240,
+            240,
+            255
+          ],
+          "baronies": [
+            "b_nurnberg",
+            "b_rotenbach",
+            "b_henfenfeld",
+            "b_furth_nuremberg"
+          ]
+        },
+        "c_hirschberg": {
+          "color": [
+            110,
+            100,
+            85
+          ],
+          "baronies": [
+            "b_hirschberg",
+            "b_heideck",
+            "b_neumarkt",
+            "b_velburg"
+          ]
+        },
+        "c_lechsgemund": {
+          "color": [
+            110,
+            100,
+            85
+          ],
+          "baronies": [
+            "b_lechsgemund",
+            "b_donauworth",
+            "b_mowenheim"
+          ]
+        },
+        "c_leuchtenburg": {
+          "color": [
+            130,
+            120,
+            105
+          ],
+          "baronies": [
+            "b_weiden",
+            "b_leuchtenburg",
+            "b_waldeck_kemnath",
+            "b_falkenburg",
+            "b_flossenburg"
+          ]
+        },
+        "c_bayreuth": {
+          "color": [
+            100,
+            90,
+            70
+          ],
+          "baronies": [
+            "b_kulmbach",
+            "b_bayreuth",
+            "b_auerbach"
+          ]
+        },
+        "c_parsberg": {
+          "color": [
+            100,
+            90,
+            70
+          ],
+          "baronies": [
+            "b_hohenfels",
+            "b_parsberg",
+            "b_kelheim",
+            "b_lengenfeld",
+            "b_schwandorf",
+            "b_regenstauf",
+            "b_laaber"
+          ]
+        },
+        "c_cham": {
+          "color": [
+            120,
+            105,
+            70
+          ],
+          "baronies": [
+            "b_cham",
+            "b_vurte",
+            "b_wenzenbach",
+            "b_neunburg"
+          ]
+        },
+        "c_cheb": {
+          "color": [
+            215,
+            185,
+            125
+          ],
+          "baronies": [
+            "b_cheb",
+            "b_graslitz",
+            "b_asch",
+            "b_falkenau",
+            "b_bernov"
+          ]
+        },
+        "c_mainwenden": {
+          "color": [
+            100,
+            90,
+            70
+          ],
+          "baronies": [
+            "b_hof",
+            "b_wunsiedel",
+            "b_sparneck",
+            "b_rehau",
+            "b_wirsberg",
+            "b_wiedersberg"
+          ]
+        }
+      }
+    },
+    "d_salzburg": {
+      "capital": "c_salzburg",
+      "color": [
+        235,
+        205,
+        130
+      ],
+      "counties": {
+        "c_salzburg": {
+          "color": [
+            110,
+            110,
+            110
+          ],
+          "baronies": [
+            "b_salzburg",
+            "b_hallein",
+            "b_halla",
+            "b_laufen"
+          ]
+        },
+        "c_mattiggau": {
+          "color": [
+            120,
+            120,
+            120
+          ],
+          "baronies": [
+            "b_burghausen",
+            "b_mattighofen",
+            "b_braunau",
+            "b_mattsee",
+            "b_altheim",
+            "b_wildshut"
+          ]
+        },
+        "c_berchtesgaden": {
+          "color": [
+            115,
+            105,
+            115
+          ],
+          "baronies": [
+            "b_berchtesgaden",
+            "b_gastein",
+            "b_goldeck"
+          ]
+        },
+        "c_hallstatt": {
+          "color": [
+            105,
+            105,
+            115
+          ],
+          "baronies": [
+            "b_hallstatt",
+            "b_selva",
+            "b_werfen",
+            "b_pongau",
+            "b_radstadt",
+            "b_irdning"
+          ]
+        },
+        "c_attergau": {
+          "color": [
+            120,
+            120,
+            120
+          ],
+          "baronies": [
+            "b_attersee",
+            "b_atzbach",
+            "b_strasswalchen",
+            "b_mondsee",
+            "b_frankenburg"
+          ]
+        }
+      }
+    },
+    "d_traungau": {
+      "capital": "c_traungau",
+      "color": [
+        150,
+        185,
+        225
+      ],
+      "counties": {
+        "c_steyr": {
+          "color": [
+            115,
+            105,
+            105
+          ],
+          "baronies": [
+            "b_steyr",
+            "b_enns",
+            "b_losenstein"
+          ]
+        },
+        "c_traungau": {
+          "color": [
+            125,
+            115,
+            105
+          ],
+          "baronies": [
+            "b_gmunden",
+            "b_ischl",
+            "b_kremsmunster",
+            "b_schlierbach",
+            "b_wels",
+            "b_lambach"
+          ]
+        },
+        "c_linz": {
+          "color": [
+            115,
+            105,
+            105
+          ],
+          "baronies": [
+            "b_linz",
+            "b_leonfelden",
+            "b_wildberg",
+            "b_rohrbach",
+            "b_tannberg",
+            "b_ottensheim"
+          ]
+        },
+        "c_schaumberg": {
+          "color": [
+            120,
+            120,
+            120
+          ],
+          "baronies": [
+            "b_schaumberg",
+            "b_eferding",
+            "b_schlusslberg",
+            "b_weidenholz"
+          ]
+        }
+      }
+    },
+    "d_augsburg": {
+      "capital": "c_augsburg",
+      "color": [
+        220,
+        155,
+        195
+      ],
+      "counties": {
+        "c_augsburg": {
+          "color": [
+            50,
+            50,
+            50
+          ],
+          "baronies": [
+            "b_augsburg",
+            "b_zusmarshausen",
+            "b_schwabegg",
+            "b_haltenberg",
+            "b_turkheim"
+          ]
+        },
+        "c_lechrain": {
+          "color": [
+            45,
+            40,
+            45
+          ],
+          "baronies": [
+            "b_lechrain",
+            "b_friedberg",
+            "b_diessen",
+            "b_moringen"
+          ]
+        },
+        "c_alpsee": {
+          "color": [
+            45,
+            40,
+            45
+          ],
+          "baronies": [
+            "b_breitenwang",
+            "b_lechtal",
+            "b_tannheim"
+          ]
+        },
+        "c_keltinstein": {
+          "color": [
+            45,
+            40,
+            45
+          ],
+          "baronies": [
+            "b_keltinstein",
+            "b_kaufbeuren",
+            "b_schongau",
+            "b_fussen",
+            "b_bernbeuren"
+          ]
+        },
+        "c_ammergau": {
+          "color": [
+            25,
+            25,
+            25
+          ],
+          "baronies": [
+            "b_ammergau",
+            "b_peiting",
+            "b_hohenschwangau"
+          ]
+        },
+        "c_kempten": {
+          "color": [
+            25,
+            25,
+            25
+          ],
+          "baronies": [
+            "b_ottobeuren",
+            "b_mindelheim",
+            "b_memmingen",
+            "b_kempten",
+            "b_obergunzburg",
+            "b_trauchburg",
+            "b_leutkirch"
+          ]
+        },
+        "c_burgau": {
+          "color": [
+            40,
+            40,
+            40
+          ],
+          "baronies": [
+            "b_burgau",
+            "b_gunzburg",
+            "b_krumbach",
+            "b_druisheim",
+            "b_weissenhorn",
+            "b_biberbach",
+            "b_wertingen",
+            "b_ursberg"
+          ]
+        }
+      }
+    },
+    "d_tyrol": {
+      "capital": "c_tyrol",
+      "color": [
+        220,
+        190,
+        125
+      ],
+      "counties": {
+        "c_tyrol": {
+          "color": [
+            55,
+            55,
+            70
+          ],
+          "baronies": [
+            "b_bozen",
+            "b_sterzing",
+            "b_meran",
+            "b_lana",
+            "b_katzenstein",
+            "b_silandro",
+            "b_mals"
+          ]
+        },
+        "c_innstal": {
+          "color": [
+            65,
+            75,
+            75
+          ],
+          "baronies": [
+            "b_landeck",
+            "b_imst",
+            "b_berneck",
+            "b_arlberg",
+            "b_nauders"
+          ]
+        },
+        "c_innsbruck": {
+          "color": [
+            75,
+            65,
+            75
+          ],
+          "baronies": [
+            "b_innsbruck",
+            "b_schwaz",
+            "b_rattenberg",
+            "b_telfs",
+            "b_amras"
+          ]
+        },
+        "c_brixen": {
+          "color": [
+            60,
+            50,
+            60
+          ],
+          "baronies": [
+            "b_brixen",
+            "b_sabiona",
+            "b_runkelstein",
+            "b_rodengo"
+          ]
+        },
+        "c_pustertal": {
+          "color": [
+            65,
+            55,
+            79
+          ],
+          "baronies": [
+            "b_uttenheim",
+            "b_bruneck",
+            "b_welsperg",
+            "b_castelbadia",
+            "b_innichen"
+          ]
+        }
+      }
+    },
+    "d_osterreich": {
+      "capital": "c_vienna",
+      "color": [
+        235,
+        165,
+        135
+      ],
+      "counties": {
+        "c_vienna": {
+          "color": [
+            211,
+            202,
+            202
+          ],
+          "baronies": [
+            "b_vienna",
+            "b_tulln",
+            "b_liechtenstein",
+            "b_padun",
+            "b_schwechat",
+            "b_eggendorf",
+            "b_modling",
+            "b_klosterneuburg"
+          ]
+        },
+        "c_hohenau": {
+          "color": [
+            191,
+            182,
+            182
+          ],
+          "baronies": [
+            "b_hohenau",
+            "b_laa",
+            "b_mistelbach",
+            "b_angern",
+            "b_mailberg",
+            "b_hollabrunn",
+            "b_haugsdorf"
+          ]
+        },
+        "c_neumark": {
+          "color": [
+            190,
+            180,
+            165
+          ],
+          "baronies": [
+            "b_marchegg",
+            "b_hainburg",
+            "b_floridsdorf",
+            "b_bruck",
+            "b_wagram"
+          ]
+        },
+        "c_sankt_polten": {
+          "color": [
+            200,
+            180,
+            180
+          ],
+          "baronies": [
+            "b_sankt_polten",
+            "b_rudinica",
+            "b_totzenbach",
+            "b_gottweig",
+            "b_aggsbach"
+          ]
+        },
+        "c_melk": {
+          "color": [
+            200,
+            180,
+            180
+          ],
+          "baronies": [
+            "b_melk",
+            "b_lilienfeld",
+            "b_mariazell",
+            "b_wieselburg",
+            "b_ybbs"
+          ]
+        },
+        "c_freistadt": {
+          "color": [
+            200,
+            195,
+            160
+          ],
+          "baronies": [
+            "b_freistadt",
+            "b_spitz",
+            "b_leiben",
+            "b_grein",
+            "b_perg",
+            "b_ruttenstein"
+          ]
+        },
+        "c_amstetten": {
+          "color": [
+            170,
+            160,
+            160
+          ],
+          "baronies": [
+            "b_amstetten",
+            "b_waidhofen",
+            "b_seitenstetten",
+            "b_achleiten",
+            "b_erzberg",
+            "b_eisenwurzen"
+          ]
+        },
+        "c_krems": {
+          "color": [
+            190,
+            180,
+            165
+          ],
+          "baronies": [
+            "b_krems",
+            "b_stockerau",
+            "b_ernstbrunn",
+            "b_kamp",
+            "b_durnstein"
+          ]
+        },
+        "c_raabs": {
+          "color": [
+            190,
+            180,
+            165
+          ],
+          "baronies": [
+            "b_wild",
+            "b_hardegg",
+            "b_horn",
+            "b_eggenburg",
+            "b_zwettl",
+            "b_rastenberg",
+            "b_bites",
+            "b_rappottenstein",
+            "b_thaya"
+          ]
+        }
+      }
+    }
+  }
+}

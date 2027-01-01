@@ -1,0 +1,446 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Scandinavia_titles.txt)
+#Better
+
+baron_tribal_norse = {
+	type = character
+	special = holder
+	tier = county
+	priority = 7
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+barony_tribal_norse = {
+	type = title
+	tier = county
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_tribal_norse = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { only_independent = no top_liege = no spouse_takes_title = no }
+}
+
+count_tribal_norse_independent = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 33
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { only_independent = yes top_liege = no spouse_takes_title = no }
+}
+
+count_tribal_norse_spouse = {
+	type = character
+	gender = female
+	special = ruler_spouse
+	tier = duchy
+	priority = 300
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_tribal_norse_independent_spouse = {
+	type = character
+	gender = female
+	special = ruler_spouse
+	tier = duchy
+	priority = 300
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+county_tribal_norse = {
+	type = title
+	tier = duchy
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+}
+
+duke_tribal_norse = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no
+	only_holder = no }
+}
+
+duke_tribal_norse_spouse = {
+	type = character
+	gender = female
+	special = ruler_spouse
+	tier = kingdom
+	priority = 300
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+duchy_tribal_norse = {
+	type = title
+	tier = kingdom
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+}
+
+king_tribal_male_norse = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 70
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_tribal_female_norse = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_norse  }
+	flavourization_rules = { top_liege = no }
+}
+
+# Feudal Swedish
+
+baron_feudal_swedish = {
+	type = character
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+barony_feudal_swedish = {
+	type = title
+	tier = county
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+}
+
+count_feudal_male_swedish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_feudal_female_swedish = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+county_feudal_swedish = {
+	type = title
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+}
+
+duke_feudal_male_swedish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = {  feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+duke_feudal_female_swedish = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+duchy_feudal_swedish = {
+	type = title
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+}
+
+king_feudal_male_swedish = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 70
+	governments = {  feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_feudal_female_swedish = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { feudal_government }
+	name_lists = { name_list_swedish  }
+	flavourization_rules = { top_liege = no }
+}
+
+# Feudal Norwegian
+
+baron_feudal_norwegian = {
+	type = character
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+barony_feudal_norwegian = {
+	type = title
+	tier = county
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+}
+
+count_feudal_male_norwegian = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 47
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_feudal_female_norwegian = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 47
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+county_feudal_norwegian = {
+	type = title
+	tier = duchy
+	priority = 47
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+}
+
+duke_feudal_male_norwegian = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = {  feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+duke_feudal_female_norwegian = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+duchy_feudal_norwegian = {
+	type = title
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+}
+
+king_feudal_male_norwegian = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 70
+	governments = {  feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_feudal_female_norwegian = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { feudal_government }
+	name_lists = { name_list_norwegian  }
+	flavourization_rules = { top_liege = no }
+}
+
+# Feudal Danish
+
+baron_feudal_danish = {
+	type = character
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+barony_feudal_danish = {
+	type = title
+	tier = county
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+}
+
+count_feudal_male_danish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_feudal_female_danish = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+county_feudal_danish = {
+	type = title
+	tier = duchy
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+}
+
+duke_feudal_male_danish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = {  feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+duke_feudal_female_danish = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+duchy_feudal_danish = {
+	type = title
+	tier = kingdom
+	priority = 30
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+}
+
+king_feudal_male_danish = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 70
+	governments = {  feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_feudal_female_danish = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { feudal_government }
+	name_lists = { name_list_danish  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_iceland = {
+	type = character
+	special = holder
+	tier = empire
+	priority = 80
+	titles = { k_iceland }
+	flavourization_rules = { top_liege = no }
+}
+
+coastal_barony_norway = {
+    type = title
+    tier = county
+    priority = 9
+    titles = { c_nidaros c_frosta c_ljoxa c_lade c_steinker c_maere c_sparbyggjafylki c_verran c_eynafylki c_stiklestad c_verdala c_gauldala c_medalhusar c_skogn c_skeynafylki c_vaernes c_stjordala c_orkanger c_orkdala c_oslosyslar c_austfold c_borgarsyslar c_romerriki c_ski c_akershus c_askheimr c_bagahus c_ranariki c_uddevalla c_strommen c_dragsmark c_marstand c_bohus c_tunsberg c_skiringssal c_skaun c_drafn c_tyri c_ringariki c_rygjarbit c_skien c_heddall c_grenland c_vestmar c_drangadalr c_telemark c_numedall c_tyridalr c_josurheidr c_arendall c_tromoy c_ottrunes c_norwegian_lister c_heiane c_oddernes c_farsund c_mandal c_tonstad c_jatharr c_eikundarsund c_kleppr c_stavanger c_gand c_haugar c_ryfylki c_haugelandi c_sauda c_bjorgvin c_sotr c_sunnhordalandi c_hardanger c_fitjar c_ullinsvangr c_gulathing c_vangr c_hordavik c_northrihordalandi c_voss c_lygra c_sognfylki c_stolsheimen c_bremanger c_dale c_fjarlandi c_heyangr c_laeradalr c_aurland c_raumsdali c_husastadir c_veoya c_folgsn c_austratt c_bjarnaurar c_agdanes c_rein c_northri_more c_surnadalr c_hitrar c_hemnfjorden c_smyl c_borgund c_sunnmore c_hallkjelsvik c_firdafylki c_jolster c_selja c_vastvagborg c_bjarkoy c_vagan c_senja c_andey c_langey c_lofotr c_bothin c_rodoy c_aarborte c_sandnes c_utan_namdal c_innan_namdal c_torgar c_grong c_vemundarvik c_vikna }
+}

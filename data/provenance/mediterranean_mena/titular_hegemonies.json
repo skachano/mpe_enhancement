@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "macro_region": "mediterranean_mena",
+  "file_id": "titular_hegemonies",
+  "start_date": "867-01-01",
+  "status": "reviewed",
+  "revision": 3,
+  "last_updated": "2026-12-27",
+  "titles": {
+    "h_dar_al_islam": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        20,
+        160,
+        30
+      ],
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "english_name": "Dar Al Islam",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "h_dar_al_islam"
+        ],
+        "historical_entity": "Dar al-Islam (Titular Super-Hegemony)",
+        "historical_type": "hegemony",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Decision-formed Caliphate super-hegemony uniting the Islamic world from Maghreb to Khorasan; titular, parent=null, children=[]."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_eastern_roman_empire": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        150,
+        35,
+        165
+      ],
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "english_name": "Eastern Roman Empire",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "h_eastern_roman_empire"
+        ],
+        "historical_entity": "Eastern Roman Empire (Titular Super-Hegemony)",
+        "historical_type": "hegemony",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Decision-formed Eastern Mediterranean super-hegemony representing Justinianic Eastern Roman restoration; titular, parent=null, children=[]."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_roman_empire": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        153,
+        158,
+        28
+      ],
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "english_name": "Roman Empire",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "h_roman_empire"
+        ],
+        "historical_entity": "Roman Empire (Titular Super-Hegemony)",
+        "historical_type": "hegemony",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Decision-formed Mediterranean super-hegemony representing restored Roman imperial sovereignty; titular, parent=null, children=[]."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_roman_republic": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        130,
+        40,
+        49
+      ],
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "english_name": "Roman Republic",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "h_roman_republic"
+        ],
+        "historical_entity": "Roman Republic (Titular Super-Hegemony)",
+        "historical_type": "hegemony",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Decision-formed Mediterranean super-hegemony representing restored Roman republican sovereignty; titular, parent=null, children=[]."
+      },
+      "historicity_867": null,
+      "children": []
+    }
+  }
+}

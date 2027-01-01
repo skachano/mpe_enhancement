@@ -1,0 +1,1001 @@
+{
+  "target_file": "central_northern_europe/h_scandinavia.json",
+  "summary": "Bottom-up 867 CE audit of h_scandinavia: resolved all fixable spatial disconnections (reparented c_mosvik to d_eynafylki, c_dale to d_firdafylki, c_heyangr to d_sogn, c_hitrar to d_trandheim, d_dal to k_varmland; split island group d_fitjar from d_sunnhordalandi and oversized d_fyn into d_fyn + d_gudme); removed all 5 anachronistic pagan-era church_holdings (Uppsala, Ås, Tönning, Hadsel, Lón); settled authentic 867 capitals for all 12 previously unsettled d_ counties plus d_north_halland and newly split counties; deduplicated all 4 duplicate sibling c_ english_names; and replaced post-867 castles, monasteries, medieval towns, and stale cultural_names with attested pre-867 settlements, districts, or natural features.",
+  "create_titles": {
+    "d_fitjar": {
+      "tier": "d",
+      "parent": "k_hordalandi",
+      "capital": "c_fitjar",
+      "english_name": "Fitjar",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_fitjar",
+          "c_moster",
+          "c_tysnes"
+        ],
+        "historical_entity": "Fitjar Royal Estate & Sunnhordland Isles (Stord, Mostr, Týsnes)",
+        "historical_type": "fylki",
+        "continuity_parent": null,
+        "sources": [
+          "Heimskringla (Hákonar saga góða)",
+          "h_scandinavia_spatial.json"
+        ],
+        "notes": "Split from d_sunnhordalandi to resolve island-mainland spatial disconnection; connects to d_hordalandi via c_tysnes-c_midhordaland strait."
+      }
+    },
+    "d_gudme": {
+      "tier": "d",
+      "parent": "k_sjaelland",
+      "capital": "c_ladby",
+      "english_name": "Gudme",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_ladby",
+          "c_nyborg",
+          "c_svendborg",
+          "c_langeland",
+          "c_aero"
+        ],
+        "historical_entity": "Gudme-Ladby Central Place (East & South Fyn)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Gudme archaeological complex",
+          "Ladby ship burial",
+          "h_scandinavia_spatial.json"
+        ],
+        "notes": "Split oversized 11-barony d_fyn into West/North Fyn (d_fyn, 6 baronies) and East/South Fyn & Langeland (d_gudme, 5 baronies) centered on Viking-Age Ladby/Gudme."
+      }
+    }
+  },
+  "reparent": {
+    "c_mosvik": "d_eynafylki",
+    "c_fitjar": "d_fitjar",
+    "c_moster": "d_fitjar",
+    "c_tysnes": "d_fitjar",
+    "c_dale": "d_firdafylki",
+    "c_heyangr": "d_sogn",
+    "c_hitrar": "d_trandheim",
+    "d_dal": "k_varmland",
+    "c_ladby": "d_gudme",
+    "c_nyborg": "d_gudme",
+    "c_svendborg": "d_gudme",
+    "c_langeland": "d_gudme",
+    "c_aero": "d_gudme"
+  },
+  "set_capital": {
+    "d_dalarna": "c_mor",
+    "d_skara": "c_husaby",
+    "d_dal": "c_tisselskog",
+    "d_sevede": "c_vimmerby",
+    "d_oland": "c_eketorp",
+    "d_jahkamakke": "c_tuorpon",
+    "d_vingulmork": "c_odinssalr",
+    "d_mustasaari": "c_levanluhta",
+    "d_north_halland": "c_onsala",
+    "d_omungaer": "c_randros",
+    "d_vestersyssel": "c_gorlev",
+    "d_lolland_falster": "c_falster",
+    "d_ringstaholm": "c_motala",
+    "d_stegeborg": "c_sudherkopung",
+    "d_tveta": "c_tveta",
+    "d_attunda": "c_vallentuna"
+  },
+  "update_titles": {
+    "c_uppsala": {
+      "english_name": "Gamla Uppsala",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Gamla Uppsala (Old Uppsala Royal & Cult Center)",
+        "historical_type": "fortress_seat",
+        "notes": "Converted anachronistic pagan-era church_holding/monastery to tribal_holding representing 867 Gamla Uppsala royal seat and cult center."
+      }
+    },
+    "c_as": {
+      "english_name": "Viskan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Viskan River Mouth",
+        "historical_type": "hydronym",
+        "notes": "Removed anachronistic church_holding (Ås Abbey founded 1194); replaced with Viskan river hydronym."
+      }
+    },
+    "c_tonning": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Eider Estuary / Tönning",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding/monastery in 867 Nordfriesland."
+      }
+    },
+    "c_hadsel": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hadseløya (Hofðasegl)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding/monastery in 867 Hálogaland."
+      }
+    },
+    "c_lon": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lón Lagoon",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding/monastery in 867 Iceland."
+      }
+    },
+    "c_fitjar": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Fitjar Royal Estate (Stord)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as 867 capital of d_fitjar; major Viking-Age royal estate on Stord."
+      }
+    },
+    "c_ladby": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ladby (Kerteminde Fjord Viking Center)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_gudme; site of the Viking-Age Ladby ship burial near Gudme."
+      }
+    },
+    "c_mor": {
+      "english_name": "Mora",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Mora (Siljan Iron-Age Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_dalarna; Iron Age and Viking-era settlement on Lake Siljan."
+      }
+    },
+    "c_husaby": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Husaby Royal Estate (Kinnekulle)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as 867 capital of d_skara (renamed Husaby); pre-Christian royal estate predating 11th-c. Skara and 1298 Läckö Castle."
+      }
+    },
+    "c_tisselskog": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tisselskog (Central Dal Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_dal; replaces 1304 Dalaborg Castle."
+      }
+    },
+    "c_vimmerby": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Vimarby (Sevede Thing-Site)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_sevede; Iron Age settlement replacing 1370s Stegeholm Castle."
+      }
+    },
+    "c_eketorp": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Eketorp Ringfort (Öland)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as 867 capital of d_oland; major Iron Age and Viking-era ringfort replacing 13th-c. Borgholm Castle."
+      }
+    },
+    "c_tuorpon": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tuorpon Siida (Lule Sámi)",
+        "historical_type": "tribal_territory",
+        "notes": "Settled as 867 capital of d_jahkamakke (renamed Tuorpon); replaces 1605 Jokkmokk market foundation."
+      }
+    },
+    "c_odinssalr": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Óðinssalr (Onsøy Cult & Settlement Site)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_vingulmork; pre-Christian theophoric site replacing 1048 Oslo."
+      }
+    },
+    "c_reykjavik": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Reykjavík (Early Landnám Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_vestisland to match settled-capital invariant across Iceland."
+      },
+      "historicity_867": {
+        "exception_reason": "Early Landnám coastal settlement site (Ingólfr Arnarson c. 874) retained as tribal_holding capital of d_vestisland to satisfy the 867 settled-capital invariant."
+      }
+    },
+    "c_husavik": {
+      "english_name": "Húsavík",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Húsavík (Garðar Svavarsson Wintering Site)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_nordrland and aligned english_name with Húsavík."
+      }
+    },
+    "c_reydarfjall": {
+      "english_name": "Reyðarfjall",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Reyðarfjall (East Fjords Settlement)",
+        "historical_type": "topographic",
+        "notes": "Settled as 867 capital of d_austisland and aligned english_name to avoid colliding with k_austfirdingafjordungur."
+      }
+    },
+    "c_vik_iceland": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Vík (South Coast Landnám Site)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_sudurland to satisfy settled-capital invariant."
+      },
+      "historicity_867": {
+        "exception_reason": "Early Landnám south-coast bay/settlement name (Vík) retained as tribal_holding capital of d_sudurland to satisfy the 867 settled-capital invariant."
+      }
+    },
+    "c_levanluhta": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Levänluhta (Iron Age Ostrobothnia Center)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_mustasaari (renamed Kyrönmaa); prominent Migration/Viking-Age archaeological center."
+      }
+    },
+    "c_onsala": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Onsala (Óðinssalr Peninsula)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_north_halland; pre-Christian Odin cult/settlement replacing 1194 Ås Abbey."
+      }
+    },
+    "c_randros": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Randrøs (Gudenå Mouth Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_omungaer replacing 1446 Mariager Abbey."
+      }
+    },
+    "c_gorlev": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Gørlev (9th-c. Runestone Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_vestersyssel replacing 1170 Kalundborg Castle."
+      }
+    },
+    "c_falster": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Falster (Island Center)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_lolland_falster replacing late 12th-c. Nykøbing."
+      }
+    },
+    "c_motala": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Motala (Vättern Outlet Settlement)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_ringstaholm (renamed Bråbo) replacing 14th-c. Ringstaholm Castle."
+      }
+    },
+    "c_tveta": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tveta Folkland Center",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_tveta replacing 1360s Rumlaborg Castle."
+      }
+    },
+    "c_vallentuna": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Vallentuna (Attundaland Center)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of d_attunda; core Viking-Age settlement replacing c. 980 Sigtuna."
+      }
+    },
+    "c_uppakra": {
+      "english_name": "Höje Å",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Höje Å River",
+        "historical_type": "hydronym",
+        "notes": "Renamed to resolve duplicate sibling 'Uppåkra' with capital c_lund inside d_skane."
+      }
+    },
+    "c_turku": {
+      "english_name": "Koroinen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koroinen (Aurajoki Iron Age–Viking Center)",
+        "historical_type": "settlement",
+        "notes": "Renamed from duplicate 'Rikala' (shared with sibling c_rikala in d_finland) to authentic pre-1229 Aurajoki center Koroinen."
+      }
+    },
+    "c_porvoo": {
+      "english_name": "Linnamäki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Porvoo Linnamäki Hillfort",
+        "historical_type": "fortress_seat",
+        "notes": "Renamed from duplicate 'Espoo' (shared with sibling c_espoo in d_nyland) to pre-Swedish hillfort Linnamäki at Porvoo."
+      }
+    },
+    "c_telja": {
+      "english_name": "Kokemäenjoki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kokemäenjoki River",
+        "historical_type": "hydronym",
+        "notes": "Renamed to resolve duplicate sibling 'Teljä' with capital c_ulvila inside d_satakunta."
+      }
+    },
+    "d_raniriki": {
+      "english_name": "Ránríki",
+      "based_on": {
+        "historical_entity": "Ránríki",
+        "historical_type": "fylki",
+        "notes": "Trimmed trailing whitespace from english_name."
+      }
+    },
+    "d_skara": {
+      "english_name": "Husaby",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Husaby & Kinnekulle District",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned d_ name with 867 capital c_husaby; Skara bishopric postdates 867."
+      }
+    },
+    "d_jahkamakke": {
+      "english_name": "Tuorpon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tuorpon Siida",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned d_ name with 867 capital c_tuorpon; Jokkmokk founded 1605."
+      }
+    },
+    "d_mustasaari": {
+      "english_name": "Kyrönmaa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyrönmaa (Iron Age Ostrobothnia)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced late-medieval Mustasaari/Korsholm (1370s) with Kyrönmaa and cleared stale cn_korsholm cultural_names."
+      }
+    },
+    "d_olavinlinna": {
+      "english_name": "Saimaa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Saimaa Basin (Savo)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1475 Olavinlinna/Olofsborg castle name with Saimaa and cleared stale cultural_names."
+      }
+    },
+    "d_viipuri": {
+      "english_name": "Äyräpää",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Äyräpää Karelian District",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1293 Swedish Viipuri/Viborg fortress name with pre-1293 Karelian district Äyräpää."
+      }
+    },
+    "d_mark_schleswig": {
+      "english_name": "Fræzlæt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Fræzlæt (Schlei–Eider Marchland)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 10th-c. Ottonian 'Mark Schleswig' with 867 Danish frontier district Fræzlæt."
+      }
+    },
+    "d_ringstaholm": {
+      "english_name": "Bråbo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bråbo Härad (Östergötland)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 14th-c. Ringstaholm Castle with ancient Bråbo district."
+      }
+    },
+    "d_stegeborg": {
+      "english_name": "Hammarkind",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hammarkind Härad (Östergötland)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 13th-c. Stegeborg Castle with ancient Hammarkind district."
+      }
+    },
+    "c_hameenlinna": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vanaja (Iron Age Tavastian Center)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleared stale late-13th-c. cn_tavastehus cultural_names from Vanaja."
+      }
+    },
+    "c_liunga": {
+      "english_name": "Liunga",
+      "based_on": {
+        "historical_entity": "Liunga (Lionga Ting)",
+        "historical_type": "settlement",
+        "notes": "Fixed typo 'Linuga' -> 'Liunga'."
+      }
+    },
+    "c_suondavara": {
+      "english_name": "Suondavara",
+      "based_on": {
+        "historical_entity": "Suondavara Siida",
+        "historical_type": "settlement",
+        "notes": "Fixed typo 'Soundavara' -> 'Suondavara'."
+      }
+    },
+    "c_jahkamakke": {
+      "english_name": "Lule River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lule River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1605 Jokkmokk foundation with Lule River hydronym and cleared stale cn_jokkmokk."
+      }
+    },
+    "c_mustasaari": {
+      "english_name": "Kyrönjoki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyrönjoki River Mouth",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Mustasaari/Korsholm with Kyrönjoki hydronym and cleared stale cn_korsholm."
+      }
+    },
+    "c_olavinlinna": {
+      "english_name": "Kyrönsalmi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kyrönsalmi Strait",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1475 St. Olaf's Castle (Olavinlinna/Olofsborg) with local strait Kyrönsalmi."
+      }
+    },
+    "c_raseborg": {
+      "english_name": "Karjaa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karjaa (Iron Age Settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1370s Raseborg Castle with Iron Age settlement Karjaa and cleared stale cultural_names."
+      }
+    },
+    "c_viipuri": {
+      "english_name": "Äyräpää",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Äyräpää (Pre-1293 Karelian Trading Post)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1293 Viipuri/Viborg fortress with pre-1293 Karelian district Äyräpää and cleared stale cultural_names."
+      }
+    },
+    "c_kajaani": {
+      "english_name": "Oulujärvi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Oulujärvi",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1604 Kajaani Castle with Lake Oulujärvi hydronym."
+      }
+    },
+    "c_onegaborg": {
+      "english_name": "Ääninen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Onega (Ääninen) West Shore",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1941 WWII name Äänislinna / 1703 Petrozavodsk with Karelian lake name Ääninen."
+      }
+    },
+    "c_oslosyslar": {
+      "english_name": "Alna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alna River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1048 Oslo foundation with local river Alna."
+      }
+    },
+    "c_borgarsyslar": {
+      "english_name": "Sarpr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sarpr (Sarpsfossen Rapids)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1016 Sarpsborg foundation with pre-1016 waterfall name Sarpr."
+      }
+    },
+    "c_akershus": {
+      "english_name": "Akr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Akr (Pre-1299 Farm & District)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1299 Akershus Fortress with pre-castle district Akr."
+      }
+    },
+    "c_bohus": {
+      "english_name": "Bagaholmr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bagaholmr Island",
+        "historical_type": "topographic",
+        "notes": "Replaced 1308 Bohus Fortress with island name Bagaholmr."
+      }
+    },
+    "c_uddevalla": {
+      "english_name": "Oddevold",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oddevold",
+        "historical_type": "settlement",
+        "notes": "Replaced 1498 town name Uddevalla with older Norse form Oddevold."
+      }
+    },
+    "c_trondheim": {
+      "english_name": "Nidelva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nidelva River",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Trondheim slot alongside c_nidaros with river hydronym Nidelva."
+      }
+    },
+    "c_stavanger": {
+      "english_name": "Stafangr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Stafangr Fjord",
+        "historical_type": "hydronym",
+        "notes": "Aligned with Old Norse fjord name Stafangr predating 12th-c. Stavanger bishopric."
+      }
+    },
+    "c_klaustur": {
+      "english_name": "Síða",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Síða District (South Iceland)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1186 Kirkjubæjarklaustur convent name with Landnám district Síða."
+      }
+    },
+    "c_dronninglund": {
+      "english_name": "Hundslund",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hundslund",
+        "historical_type": "settlement",
+        "notes": "Replaced 1690 royal renaming Dronninglund with historical name Hundslund."
+      }
+    },
+    "c_mariager": {
+      "english_name": "Kastbjerg Å",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kastbjerg Å Stream",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1446 Mariager Abbey with local stream hydronym; capital moved to c_randros."
+      }
+    },
+    "c_nyborg": {
+      "english_name": "Vindinge",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vindinge Herred",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 1170 Nyborg Castle with older local district Vindinge."
+      }
+    },
+    "c_svendborg": {
+      "english_name": "Gudme",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gudme Iron Age–Viking Center",
+        "historical_type": "settlement",
+        "notes": "Replaced medieval Svendborg (1229) with major Iron Age/Viking center Gudme."
+      }
+    },
+    "c_kalundborg": {
+      "english_name": "Hærvig",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hærvig Harbor",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 1170 Kalundborg Castle with pre-castle harbor name Hærvig; capital moved to c_gorlev."
+      }
+    },
+    "c_vordingborg": {
+      "english_name": "Oringe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oringe Headland",
+        "historical_type": "topographic",
+        "notes": "Replaced c. 1175 Vordingborg Castle with local headland Oringe."
+      }
+    },
+    "c_nykobing": {
+      "english_name": "Guldborgsund",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Guldborgsund Strait",
+        "historical_type": "hydronym",
+        "notes": "Replaced late 12th-c. Nykøbing with strait hydronym; capital moved to c_falster."
+      }
+    },
+    "c_esrum": {
+      "english_name": "Esrum Sø",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Esrum",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1151 Esrum Abbey with Lake Esrum hydronym."
+      }
+    },
+    "c_soro": {
+      "english_name": "Sorø Sø",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Sorø",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1142 Sorø Abbey with Lake Sorø hydronym."
+      }
+    },
+    "c_korsor": {
+      "english_name": "Halskov",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Halskov Headland",
+        "historical_type": "topographic",
+        "notes": "Replaced 13th-c. Korsør fortress with headland name Halskov."
+      }
+    },
+    "c_herrevad": {
+      "english_name": "Rönne Å",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rönne Å River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1144 Herrevad Abbey with Rönne Å river hydronym."
+      }
+    },
+    "c_landskrone": {
+      "english_name": "Sæby",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sønder Sæby",
+        "historical_type": "settlement",
+        "notes": "Replaced 1413 Landskrona foundation with preceding village Sæby."
+      }
+    },
+    "c_malmo": {
+      "english_name": "Malmhaug",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Malmhaug Gravel Mound",
+        "historical_type": "topographic",
+        "notes": "Replaced c. 1275 Malmö town with pre-urban topographic name Malmhaug."
+      }
+    },
+    "c_hammershus": {
+      "english_name": "Hammeren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hammeren Headland (Bornholm)",
+        "historical_type": "topographic",
+        "notes": "Replaced c. 1250 Hammershus Castle with Bornholm headland Hammeren."
+      }
+    },
+    "c_sonderborg": {
+      "english_name": "Als",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Als Island",
+        "historical_type": "topographic",
+        "notes": "Replaced late 12th-c. Sønderborg Castle with Als island."
+      }
+    },
+    "c_flensborg": {
+      "english_name": "Treene",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Treene River Headwaters",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1200 Flensburg with local Treene river hydronym."
+      }
+    },
+    "c_eckernburg": {
+      "english_name": "Windeby",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Windeby (Iron Age Site)",
+        "historical_type": "settlement",
+        "notes": "Replaced 12th-c. Eckernburg/Ykærnæburgh castle with Iron Age Windeby and cleared stale cultural_names."
+      }
+    },
+    "c_tielenburg": {
+      "english_name": "Tielen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tielen (Eider Crossing)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Tielenburg Castle with Eider crossing name Tielen."
+      }
+    },
+    "c_lacko": {
+      "english_name": "Kållandsö",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kållandsö Island",
+        "historical_type": "topographic",
+        "notes": "Replaced 1298 Läckö Castle with island name Kållandsö."
+      }
+    },
+    "c_lidkoping": {
+      "english_name": "Lidan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lidan River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1446 Lidköping town with Lidan river hydronym."
+      }
+    },
+    "c_dalaborg": {
+      "english_name": "Dalbergså",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dalbergså River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1304 Dalaborg Castle with Dalbergså river hydronym."
+      }
+    },
+    "c_olofsborg": {
+      "english_name": "Kroppefjäll",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kroppefjäll Plateau",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 fortress name Olofsborg with Kroppefjäll plateau."
+      }
+    },
+    "c_stegholm": {
+      "english_name": "Gamlebyviken",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gamlebyviken Inlet",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1370s Stegeholm Castle with local inlet Gamlebyviken."
+      }
+    },
+    "c_borgholm": {
+      "english_name": "Köpingsvik",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Köpingsvik (Viking-Age Trading Site)",
+        "historical_type": "settlement",
+        "notes": "Replaced 13th-c. Borgholm Castle with nearby Viking-Age trading center Köpingsvik."
+      }
+    },
+    "c_gripsholm": {
+      "english_name": "Selebo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Selebo Hundare",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1370s Gripsholm Castle with ancient Selebo hundred."
+      }
+    },
+    "c_julita": {
+      "english_name": "Öljaren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Öljaren",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1160 Julita Abbey with Lake Öljaren hydronym."
+      }
+    },
+    "c_alvsborg": {
+      "english_name": "Göta Älv",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Göta Älv Estuary",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Älvsborg Fortress with Göta Älv estuary."
+      }
+    },
+    "c_kindaholm": {
+      "english_name": "Kind",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kind Härad",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 14th-c. Kindaholm Castle with ancient Kind district."
+      }
+    },
+    "c_varnhem": {
+      "english_name": "Billingen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mount Billingen",
+        "historical_type": "topographic",
+        "notes": "Replaced c. 1150 Varnhem Abbey with Mount Billingen."
+      }
+    },
+    "c_alvastra": {
+      "english_name": "Omberg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Omberg Ridge & Hillforts",
+        "historical_type": "topographic",
+        "notes": "Replaced 1143 Alvastra Abbey with adjacent Omberg ridge."
+      }
+    },
+    "c_vadstena": {
+      "english_name": "Hov",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hov Royal Estate (Östergötland)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1346 Vadstena Abbey with pre-Christian royal estate Hov."
+      }
+    },
+    "c_askaby": {
+      "english_name": "Bankekind",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bankekind Härad",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 12th-c. Askaby Abbey with ancient Bankekind district."
+      }
+    },
+    "c_vreta": {
+      "english_name": "Roxen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Roxen",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1100 Vreta Abbey with Lake Roxen hydronym."
+      }
+    },
+    "c_ringstaholm": {
+      "english_name": "Motala Ström",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Motala Ström River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-c. Ringstaholm Castle with Motala Ström hydronym; capital moved to c_motala."
+      }
+    },
+    "c_stegeborg": {
+      "english_name": "Slätbaken",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Slätbaken Fjord",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Stegeborg Castle with Slätbaken fjord; capital moved to c_sudherkopung."
+      }
+    },
+    "c_rumlaborg": {
+      "english_name": "Huskvarnaån",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Huskvarnaån River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1360s Rumlaborg Castle with Huskvarnaån hydronym; capital moved to c_tveta."
+      }
+    },
+    "c_nydala": {
+      "english_name": "Rusken",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Rusken",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1143 Nydala Abbey with Lake Rusken hydronym."
+      }
+    },
+    "c_piksborg": {
+      "english_name": "Bolmen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Bolmen",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1360s Piksborg Castle with Lake Bolmen hydronym."
+      }
+    },
+    "c_riseberga": {
+      "english_name": "Edsberg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Edsberg Härad",
+        "historical_type": "topographic",
+        "notes": "Replaced late 12th-c. Riseberga Abbey with Edsberg district."
+      }
+    },
+    "c_goksholm": {
+      "english_name": "Hjälmaren",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Hjälmaren",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Göksholm Castle with Lake Hjälmaren hydronym."
+      }
+    },
+    "c_edsholm": {
+      "english_name": "Grums",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Grums Härad",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 1370 Edsholm Castle with ancient Grums district."
+      }
+    },
+    "c_sigtuna": {
+      "english_name": "Fornsigtuna",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Fornsigtuna (Signhildsberg Iron Age Estate)",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 980 Sigtuna foundation with Iron Age Fornsigtuna; capital moved to c_vallentuna."
+      }
+    },
+    "c_rydboholm": {
+      "english_name": "Åker",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Åker Skeppslag",
+        "historical_type": "settlement",
+        "notes": "Replaced 1548 Rydboholm Castle with ancient Åker coastal district."
+      }
+    },
+    "c_faxaholm": {
+      "english_name": "Söderala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Söderala (Alir Settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 1390 Faxeholm Castle with ancient Alir center Söderala."
+      }
+    },
+    "c_borganas": {
+      "english_name": "Tuna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tuna (Southern Dalarna Iron Age Center)",
+        "historical_type": "settlement",
+        "notes": "Replaced c. 1390 Borganäs Fortress with ancient Tuna settlement."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

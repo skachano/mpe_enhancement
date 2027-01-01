@@ -1,0 +1,1466 @@
+k_nitra = {
+	color = { 95 145 200 }
+
+	capital = c_nyitra
+
+	d_nyitra = {
+		color = { 228 62 90 }
+		capital = c_nyitra
+
+		c_nyitra = {
+			color = { 228 62 90 }
+				b_nyitra = {	#Nitra
+					province = 3831
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nyitra
+						name_list_mogyer = cn_nyitra
+						name_list_cuman = cn_nyitra
+					}
+				}
+				b_pecsen = {
+					province = 3832
+					
+					color = { 228 62 90 }
+				}
+				b_glogovec = {
+					province = 20821
+					
+					color = { 228 62 90 }
+				}
+				b_pobedim = {
+					province = 20822
+					
+					color = { 228 62 90 }
+				}
+				b_novezamky = {
+					province = 20823
+					
+					color = { 228 62 90 }
+				}
+				b_ducove = {
+					province = 20824
+					
+					color = { 228 62 90 }
+				}
+				b_prasice = {
+					province = 20825
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_nyitraperjes
+						name_list_hungarian = cn_nyitraperjes
+						name_list_cuman = cn_nyitraperjes
+					}
+				}
+				b_bajmoc = {
+					province = 3833
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_slovien = cn_bojnice
+						name_list_czech = cn_bojnice
+					}
+				}
+				b_branc = {
+					province = 3834
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_berencs
+						name_list_hungarian = cn_berencs
+					}
+				}
+				b_sasvar = {
+					province = 20826
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_slovien = cn_sastin
+						name_list_czech = cn_sastin
+					}
+				}
+				b_topolcany = {
+					province = 20827
+					
+					color = { 228 62 90 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_nagytapolcsany
+						name_list_hungarian = cn_nagytapolcsany
+					}
+				}
+		}
+		c_gemer = {
+			color = { 230 37 69 }
+				b_gemer = {
+					province = 524
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_gomor
+						name_list_hungarian = cn_gomor
+						name_list_cuman = cn_gomor
+						name_list_frankish = cn_gommersburg
+						name_list_franconian = cn_gommersburg
+						name_list_saxon = cn_gommersburg
+						name_list_swabian = cn_gommersburg
+						name_list_bavarian = cn_gommersburg
+					}
+				}
+				b_murany = {
+					province = 3858
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_murany
+						name_list_hungarian = cn_murany
+						name_list_cuman = cn_murany
+					}
+				}
+				b_rimaszombat = {
+					province = 3859
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_rimaszombat
+						name_list_hungarian = cn_rimaszombat
+						name_list_cuman = cn_rimaszombat
+						name_list_frankish = cn_grosssteffelsdorf
+						name_list_franconian = cn_grosssteffelsdorf
+						name_list_saxon = cn_grosssteffelsdorf
+						name_list_swabian = cn_grosssteffelsdorf
+						name_list_bavarian = cn_grosssteffelsdorf
+					}
+				}
+				b_tisovec = {
+					province = 20828
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_tiszolc
+						name_list_hungarian = cn_tiszolc
+						name_list_cuman = cn_tiszolc
+						name_list_frankish = cn_theissholz
+						name_list_franconian = cn_theissholz
+						name_list_saxon = cn_theissholz
+						name_list_swabian = cn_theissholz
+						name_list_bavarian = cn_theissholz
+					}
+				}
+				b_jelsava = {
+					province = 20829
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_jolsva
+						name_list_hungarian = cn_jolsva
+						name_list_cuman = cn_jolsva
+						name_list_frankish = cn_jelschau
+						name_list_franconian = cn_jelschau
+						name_list_saxon = cn_jelschau
+						name_list_swabian = cn_jelschau
+						name_list_bavarian = cn_jelschau
+					}
+				}
+				b_rimaszecs = {
+					province = 20830
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_rimaszecs
+						name_list_hungarian = cn_rimaszecs
+						name_list_cuman = cn_rimaszecs
+					}
+				}
+		}
+		c_orava = {
+			color = { 255 40 65 }
+				b_arva = { #Orava
+					province = 525
+					
+					color = { 255 40 65 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_arva
+						name_list_mogyer = cn_arva
+						name_list_cuman = cn_arva
+					}
+				}
+				b_twardosczino = { #Tvrdošín/Tvrdosin
+					province = 3810
+					
+					color = { 255 40 65 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_turdossin
+						name_list_hungarian = cn_turdossin
+						name_list_cuman = cn_turdossin
+					}
+				}
+				b_likava = {
+					province = 20831
+					
+					color = { 255 40 65 }
+				}
+		}
+		c_trenscen = {
+			color = { 205 85 100 }
+				b_cachtice = {
+					province = 3811
+					
+					color = { 205 85 100 }
+				}
+				b_trenscen = {
+					province = 20832
+					
+					color = { 205 85 100 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_trencsen
+						name_list_hungarian = cn_trencsen
+					}
+				}
+				b_puho = {
+					province = 3812
+					
+					color = { 205 85 100 }
+					
+					cultural_names = {
+						name_list_slovien = cn_puchov
+						name_list_czech = cn_puchov
+					}
+				}
+				b_zsolna = {
+					province = 3813
+					
+					color = { 205 85 100 }
+					
+					cultural_names = {
+						name_list_slovien = cn_zilina
+						name_list_czech = cn_zilina
+					}
+				}
+				b_strecno = {
+					province = 20833
+					
+					color = { 205 85 100 }
+				}
+				b_lietava = {
+					province = 20834
+					
+					color = { 205 85 100 }
+				}
+				b_tematin = {
+					province = 20835
+					
+					color = { 205 85 100 }
+				}
+		}
+		c_turoc = {
+			color = { 195 35 80 }
+				b_turoc = {
+					province = 3814
+					
+					color = { 205 85 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_turoc
+						name_list_mogyer = cn_turoc
+						name_list_cuman = cn_turoc
+						name_list_franconian = cn_turz
+						name_list_saxon = cn_turz
+						name_list_swabian = cn_turz
+						name_list_bavarian = cn_turz
+					}
+				}
+				b_turocszentmarton = {
+					province = 20836
+					
+					color = { 205 85 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_turocszentmarton
+						name_list_cuman = cn_turocszentmarton
+						name_list_mogyer = cn_turocszentmarton
+						name_list_franconian = cn_turz_martin
+						name_list_saxon = cn_turz_martin
+						name_list_swabian = cn_turz_martin
+						name_list_bavarian = cn_turz_martin
+					}
+					
+				}
+		}
+		c_lipto = {
+			color = { 195 35 80 }
+				b_liptoujvar = {
+					province = 3854
+					
+					color = { 195 35 80 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_liptoujvar
+						name_list_cuman = cn_liptoujvar
+						name_list_mogyer = cn_liptoujvar
+						name_list_franconian = cn_neuhausel_liptau
+						name_list_saxon = cn_neuhausel_liptau
+						name_list_swabian = cn_neuhausel_liptau
+						name_list_bavarian = cn_neuhausel_liptau
+					}
+				}
+				b_nemetlipsce = {
+					province = 3855
+					
+					color = { 195 35 80 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_poprad_HUN
+						name_list_mogyer = cn_poprad_HUN
+						name_list_cuman = cn_poprad_HUN
+					}
+				}
+				b_ruzomberok = {
+					province = 20837
+					
+					color = { 195 35 80 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_rozsahegy
+						name_list_cuman = cn_rozsahegy
+						name_list_mogyer = cn_rozsahegy
+						name_list_franconian = cn_rosenberg
+						name_list_saxon = cn_rosenberg
+						name_list_swabian = cn_rosenberg
+						name_list_bavarian = cn_rosenberg
+					}
+				}
+		}
+		c_zolyom = {
+			color = { 235 60 90 }
+				b_zolyom = {
+					province = 3856
+					
+					color = { 235 60 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_zolyom
+						name_list_cuman = cn_zolyom
+						name_list_mogyer = cn_zolyom
+						name_list_franconian = cn_sohl
+						name_list_saxon = cn_sohl
+						name_list_swabian = cn_sohl
+						name_list_bavarian = cn_sohl
+					}
+				}
+				b_breznobanya = {
+					province = 3857
+					
+					color = { 235 60 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_breznobanya
+						name_list_cuman = cn_breznobanya
+						name_list_mogyer = cn_breznobanya
+						name_list_franconian = cn_bries
+						name_list_saxon = cn_bries
+						name_list_swabian = cn_bries
+						name_list_bavarian = cn_bries
+					}
+				}
+				b_banska_bistrica = {
+					province = 20838
+					
+					color = { 235 60 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_besztercebanya
+						name_list_cuman = cn_besztercebanya
+						name_list_mogyer = cn_besztercebanya
+						name_list_franconian = cn_neusohl
+						name_list_saxon = cn_neusohl
+						name_list_swabian = cn_neusohl
+						name_list_bavarian = cn_neusohl
+					}
+				}
+				b_dobra_niva = {
+					province = 20839
+					
+					color = { 235 60 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_dobronya
+						name_list_cuman = cn_dobronya
+						name_list_mogyer = cn_dobronya
+						name_list_franconian = cn_dobring
+						name_list_saxon = cn_dobring
+						name_list_swabian = cn_dobring
+						name_list_bavarian = cn_dobring
+					}
+				}
+				b_viglas = {
+					province = 20840
+					
+					color = { 235 60 90 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_vegles
+						name_list_cuman = cn_vegles
+						name_list_mogyer = cn_vegles
+						name_list_franconian = cn_wegles
+						name_list_saxon = cn_wegles
+						name_list_swabian = cn_wegles
+						name_list_bavarian = cn_wegles
+					}
+				}
+		}
+		c_bars = {
+			color = { 240 40 100 }
+				b_bars = {
+					province = 3846
+					
+					color = { 240 40 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_bars
+						name_list_cuman = cn_bars
+						name_list_mogyer = cn_bars
+						name_list_franconian = cn_bersenberg
+						name_list_saxon = cn_bersenberg
+						name_list_swabian = cn_bersenberg
+						name_list_bavarian = cn_bersenberg
+					}
+				}
+				b_zarnovica = {
+					province = 3847
+					
+					color = { 240 40 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_zsarnoca
+						name_list_cuman = cn_zsarnoca
+						name_list_mogyer = cn_zsarnoca
+						name_list_franconian = cn_scharnowitz
+						name_list_saxon = cn_scharnowitz
+						name_list_swabian = cn_scharnowitz
+						name_list_bavarian = cn_scharnowitz
+					}
+				}
+				b_kremnitsa = {
+					province = 20841
+					
+					color = { 240 40 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_komorcbanya
+						name_list_mogyer = cn_komorcbanya
+						name_list_cuman = cn_komorcbanya
+						name_list_franconian = cn_kremnitz
+						name_list_saxon = cn_kremnitz
+						name_list_swabian = cn_kremnitz
+						name_list_bavarian = cn_kremnitz
+					}
+				}
+				b_zamcisko = {
+					province = 20842
+					
+					color = { 240 40 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_ujbanya
+						name_list_mogyer = cn_ujbanya
+						name_list_cuman = cn_ujbanya
+						name_list_franconian = cn_sewniche
+						name_list_saxon = cn_sewniche
+						name_list_swabian = cn_sewniche
+						name_list_bavarian = cn_sewniche
+					}
+				}
+		}
+		c_hont = {
+			color = { 210 55 100 }
+				b_hont = {
+					province = 3848
+					
+					color = { 210 55 100 }
+				}
+				b_selmecbanya = {
+					province = 3853
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_selmecbanya
+						name_list_cuman = cn_selmecbanya
+						name_list_mogyer = cn_selmecbanya
+						name_list_franconian = cn_schemnitz
+						name_list_saxon = cn_schemnitz
+						name_list_swabian = cn_schemnitz
+						name_list_bavarian = cn_schemnitz
+					}
+				}
+				b_modry_kamen = {
+					province = 3851
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_kekko
+						name_list_cuman = cn_kekko
+						name_list_mogyer = cn_kekko
+						name_list_franconian = cn_blauenstein
+						name_list_saxon = cn_blauenstein
+						name_list_swabian = cn_blauenstein
+						name_list_bavarian = cn_blauenstein
+					}
+				}
+				b_koporna = {
+					province = 20843
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_korpona
+						name_list_cuman = cn_korpona
+						name_list_mogyer = cn_korpona
+						name_list_franconian = cn_karpfen
+						name_list_saxon = cn_karpfen
+						name_list_swabian = cn_karpfen
+						name_list_bavarian = cn_karpfen
+					}
+				}
+				b_leva = {
+					province = 20844
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_levaa
+						name_list_cuman = cn_levaa
+						name_list_mogyer = cn_levaa
+						name_list_franconian = cn_lewenz
+						name_list_saxon = cn_lewenz
+						name_list_swabian = cn_lewenz
+						name_list_bavarian = cn_lewenz
+					}
+				}
+				b_damasd = {
+					province = 20845
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_damasd
+						name_list_cuman = cn_damasd
+						name_list_mogyer = cn_damasd
+						name_list_franconian = cn_damas
+						name_list_saxon = cn_damas
+						name_list_swabian = cn_damas
+						name_list_bavarian = cn_damas
+					}
+				}
+				b_nagymaros = {
+					province = 20846
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nagymaros
+						name_list_cuman = cn_nagymaros
+						name_list_mogyer = cn_nagymaros
+						name_list_franconian = cn_grossmarosch
+						name_list_saxon = cn_grossmarosch
+						name_list_swabian = cn_grossmarosch
+						name_list_bavarian = cn_grossmarosch
+					}
+				}
+		}
+		c_nograd = {
+			color = { 255 100 125 }
+				b_secany = {
+					province = 3850
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_szecseny
+						name_list_cuman = cn_szecseny
+						name_list_mogyer = cn_szecseny
+						name_list_franconian = cn_sechen
+						name_list_saxon = cn_sechen
+						name_list_swabian = cn_sechen
+						name_list_bavarian = cn_sechen
+					}
+				}
+				b_nograd = {
+					province = 3849
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nograd
+						name_list_cuman = cn_nograd
+						name_list_mogyer = cn_nograd
+						name_list_franconian = cn_neograd
+						name_list_saxon = cn_neograd
+						name_list_swabian = cn_neograd
+						name_list_bavarian = cn_neograd
+					}
+				}
+				b_balassagyarmat = {
+					province = 20847
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_gyarmat
+						name_list_cuman = cn_gyarmat
+						name_list_mogyer = cn_gyarmat
+						name_list_franconian = cn_jahrmarkt
+						name_list_saxon = cn_jahrmarkt
+						name_list_swabian = cn_jahrmarkt
+						name_list_bavarian = cn_jahrmarkt
+					}
+				}
+				b_losonc = {
+					province = 3852
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_losonc
+						name_list_cuman = cn_losonc
+						name_list_mogyer = cn_losonc
+						name_list_franconian = cn_lizenz
+						name_list_saxon = cn_lizenz
+						name_list_swabian = cn_lizenz
+						name_list_bavarian = cn_lizenz
+					}
+				}
+				b_cuvar = {
+					province = 20848
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_csovar
+						name_list_cuman = cn_csovar
+						name_list_mogyer = cn_csovar
+						name_list_franconian = cn_csovar
+						name_list_saxon = cn_csovar
+						name_list_swabian = cn_csovar
+						name_list_bavarian = cn_csovar
+					}
+				}
+				b_divin = {
+					province = 20849
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_diveny
+						name_list_cuman = cn_diveny
+						name_list_mogyer = cn_diveny
+						name_list_franconian = cn_divein
+						name_list_saxon = cn_divein
+						name_list_swabian = cn_divein
+						name_list_bavarian = cn_divein
+					}
+				}
+				b_salgo = {
+					province = 20850
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_salgo
+						name_list_cuman = cn_salgo
+						name_list_mogyer = cn_salgo
+						name_list_franconian = cn_schalgau
+						name_list_saxon = cn_schalgau
+						name_list_swabian = cn_schalgau
+						name_list_bavarian = cn_schalgau
+					}
+				}
+				b_filek = {
+					province = 20851
+					
+					color = { 210 55 100 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_fulek
+						name_list_cuman = cn_fulek
+						name_list_mogyer = cn_fulek
+						name_list_franconian = cn_fulleck
+						name_list_saxon = cn_fulleck
+						name_list_swabian = cn_fulleck
+						name_list_bavarian = cn_fulleck
+					}
+				}
+		}
+		c_poszony = {
+			color = { 255 100 125 }
+				b_poszony = {
+					province = 3815
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_czech = cn_presporok
+						name_list_slovien = cn_presporok
+						name_list_franconian = cn_pressburg
+						name_list_saxon = cn_pressburg
+						name_list_swabian = cn_pressburg
+						name_list_bavarian = cn_pressburg
+					}
+				}
+				b_smozolany = {
+					province = 3816
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_szomolany
+						name_list_cuman = cn_szomolany
+						name_list_mogyer = cn_szomolany
+						name_list_franconian = cn_smolenitz
+						name_list_saxon = cn_smolenitz
+						name_list_swabian = cn_smolenitz
+						name_list_bavarian = cn_smolenitz
+					}
+				}
+				b_streda = {
+					province = 20852
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_dunaszerdahely
+						name_list_cuman = cn_dunaszerdahely
+						name_list_mogyer = cn_dunaszerdahely
+						name_list_franconian = cn_niedermarkt
+						name_list_saxon = cn_niedermarkt
+						name_list_swabian = cn_niedermarkt
+						name_list_bavarian = cn_niedermarkt
+					}
+				}
+				b_trnava = {
+					province = 20853
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nagyszombat
+						name_list_cuman = cn_nagyszombat
+						name_list_mogyer = cn_nagyszombat
+						name_list_franconian = cn_tyrnau
+						name_list_saxon = cn_tyrnau
+						name_list_swabian = cn_tyrnau
+						name_list_bavarian = cn_tyrnau
+					}
+				}
+				b_majcichov = {
+					province = 20854
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_majteny
+						name_list_cuman = cn_majteny
+						name_list_mogyer = cn_majteny
+					}
+				}
+				b_somorja = {
+					province = 3934
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_slovien = cn_samorin
+						name_list_czech = cn_samorin
+						name_list_volhynian = cn_samorin
+					}
+				}
+				b_devin = {
+					province = 20855
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_deveny
+						name_list_cuman = cn_deveny
+						name_list_mogyer = cn_deveny
+						name_list_franconian = cn_theben
+						name_list_saxon = cn_theben
+						name_list_swabian = cn_theben
+						name_list_bavarian = cn_theben
+					}
+				}
+				b_guta = {
+					province = 20856
+					
+					color = { 255 100 125 }
+				}
+				b_vysoka = {
+					province = 20857
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nagymagasfalu
+						name_list_cuman = cn_nagymagasfalu
+						name_list_mogyer = cn_nagymagasfalu
+						name_list_franconian = cn_hochstetten
+						name_list_saxon = cn_hochstetten
+						name_list_swabian = cn_hochstetten
+						name_list_bavarian = cn_hochstetten
+					}
+				}
+				b_shala = {
+					province = 20858
+					
+					color = { 255 100 125 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_vagsellye
+						name_list_cuman = cn_vagsellye
+						name_list_mogyer = cn_vagsellye
+						name_list_franconian = cn_schelle
+						name_list_saxon = cn_schelle
+						name_list_swabian = cn_schelle
+						name_list_bavarian = cn_schelle
+					}
+				}
+		}
+	}
+	d_ungvar = {
+		color = { 156 15 15 }
+		capital = c_ungvar
+
+		c_ungvar = {
+			color = { 156 15 15 }
+				b_ungvar = {
+					province = 3897
+					
+					color = { 156 15 15 }
+					
+					cultural_names = {
+						name_list_slovien = cn_uzhorod
+						name_list_czech = cn_uzhorod
+						name_list_volhynian = cn_uzhorod
+						name_list_croatian = cn_uzhorod
+					}
+				}
+				b_nagyberezna = {
+					province = 3895
+					
+					color = { 156 15 15 }
+				}
+				b_laborec = {
+					province = 20861
+					
+					color = { 156 15 15 }
+				}
+		}
+		c_zemplen = {
+			color = { 155 30 30 }
+				b_zemplen = {
+					province = 3885
+					
+					color = { 155 30 30 }
+					
+					cultural_names = {
+						name_list_slovien = cn_zemplin
+						name_list_czech = cn_zemplin
+						name_list_croatian = cn_zemplin
+					}
+				}
+				b_szerencs = {
+					province = 3886
+					
+					color = { 155 30 30 }
+				}
+				b_zynna = {
+					province = 3887
+					
+					color = { 155 30 30 }
+				}
+				b_toporo = {
+					province = 3888
+					
+					color = { 155 30 30 }
+				}
+				b_varanno = {
+					province = 3896
+					
+					color = { 155 30 30 }
+				}
+				b_stropkov = {
+					province = 20859
+					
+					color = { 155 30 30 }
+				}
+				b_lelesz = {
+					province = 20860
+					
+					color = { 155 30 30 }
+				}
+		}
+		c_borsod = {
+			color = { 135 50 50 }
+				b_borsod = {
+					province = 3870
+					
+					color = { 135 50 50 }
+				
+					cultural_names = {
+						name_list_mogyer = cn_borsod
+						name_list_hungarian = cn_borsod
+						name_list_cuman = cn_borsod
+						name_list_franconian = cn_borschod
+						name_list_saxon = cn_borschod
+						name_list_swabian = cn_borschod
+						name_list_bavarian = cn_borschod
+					}
+				}
+				b_miskolc = {
+					province = 3871
+					
+					color = { 135 50 50 }
+				
+					cultural_names = {
+						name_list_mogyer = cn_miskolc
+						name_list_hungarian = cn_miskolc
+						name_list_cuman = cn_miskolc
+						name_list_franconian = cn_mischkolz
+						name_list_saxon = cn_mischkolz
+						name_list_swabian = cn_mischkolz
+						name_list_bavarian = cn_mischkolz
+					}
+				}
+				b_roznava = {
+					province = 20862
+					
+					color = { 135 50 50 }
+				
+					cultural_names = {
+						name_list_mogyer = cn_rozsnyo
+						name_list_hungarian = cn_rozsnyo
+						name_list_cuman = cn_rozsnyo
+						name_list_franconian = cn_rosenau
+						name_list_saxon = cn_rosenau
+						name_list_swabian = cn_rosenau
+						name_list_bavarian = cn_rosenau
+					}
+				}
+				b_szendro = {
+					province = 3979
+					
+					color = { 230 37 69 }
+					
+					cultural_names = {
+						name_list_slovien = cn_sendrov
+						name_list_czech = cn_sendrov
+						name_list_volhynian = cn_sendrov
+						name_list_croatian = cn_sendrov
+					}
+				}
+				b_diosgyor = {
+					province = 20863
+					color = { 135 50 50 }
+				}
+				b_mohi = {
+					province = 20864
+					
+					color = { 255 140 100 }
+				}
+		}
+		c_saris = {
+			color = { 125 20 5 }
+				b_saris = { #Saris castle, visible from Eperjes/Presov
+					province = 533
+					
+					color = { 125 20 5 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_saros
+						name_list_hungarian = cn_saros
+						name_list_cuman = cn_saros
+						name_list_franconian = cn_sharosch
+						name_list_saxon = cn_sharosch
+						name_list_swabian = cn_sharosch
+						name_list_bavarian = cn_sharosch
+					}
+				}
+				b_barfta = {
+					province = 3860
+					
+					color = { 125 20 5 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_barfta
+						name_list_hungarian = cn_barfta
+						name_list_cuman = cn_barfta
+						name_list_franconian = cn_bartfeld
+						name_list_saxon = cn_bartfeld
+						name_list_swabian = cn_bartfeld
+						name_list_bavarian = cn_bartfeld
+					}
+				}
+				b_presov = {
+					province = 20865
+					
+					color = { 125 20 5 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_eperjes
+						name_list_hungarian = cn_eperjes
+						name_list_cuman = cn_eperjes
+						name_list_franconian = cn_eperies
+						name_list_saxon = cn_eperies
+						name_list_swabian = cn_eperies
+						name_list_bavarian = cn_eperies
+					}
+				}
+				b_svidnik = {
+					province = 20866
+					
+					color = { 125 20 5 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_felsovizkoz
+						name_list_hungarian = cn_felsovizkoz
+						name_list_cuman = cn_felsovizkoz
+						name_list_franconian = cn_oberswidnik
+						name_list_saxon = cn_oberswidnik
+						name_list_swabian = cn_oberswidnik
+						name_list_bavarian = cn_oberswidnik
+					}
+				}
+				b_hanigovce = {
+					province = 20867
+					
+					color = { 125 20 5 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_honig
+						name_list_hungarian = cn_honig
+						name_list_cuman = cn_honig
+						name_list_franconian = cn_honigsdorf
+						name_list_saxon = cn_honigsdorf
+						name_list_swabian = cn_honigsdorf
+						name_list_bavarian = cn_honigsdorf
+					}
+				}
+		}
+		c_spis = {
+			color = { 115 0 0 }
+				b_spis = {	#From 13C should be Locse
+					province = 3862
+					
+					color = { 115 0 0 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_szepesseg
+						name_list_hungarian = cn_szepesseg
+						name_list_cuman = cn_szepesseg
+						name_list_franconian = cn_zips
+						name_list_saxon = cn_zips
+						name_list_swabian = cn_zips
+						name_list_bavarian = cn_zips
+					}
+				}
+				b_kesmark = { #Kežmarok/Kezmarok
+					province = 3861
+					
+					color = { 115 0 0 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_kesmark
+						name_list_hungarian = cn_kesmark
+						name_list_cuman = cn_kesmark
+						name_list_franconian = cn_kesmark_ger
+						name_list_saxon = cn_kesmark_ger
+						name_list_swabian = cn_kesmark_ger
+						name_list_bavarian = cn_kesmark_ger
+					}
+				}
+				b_lubovna = { #Kežmarok/Kezmarok
+					province = 20868
+					
+					color = { 115 0 0 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_olublo
+						name_list_hungarian = cn_olublo
+						name_list_cuman = cn_olublo
+						name_list_franconian = cn_altlublau
+						name_list_saxon = cn_altlublau
+						name_list_swabian = cn_altlublau
+						name_list_bavarian = cn_altlublau
+					}
+				}
+				b_plavec = {
+					province = 20869
+					
+					color = { 115 0 0 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_palocsa
+						name_list_hungarian = cn_palocsa
+						name_list_cuman = cn_palocsa
+						name_list_franconian = cn_palocha
+						name_list_saxon = cn_palocha
+						name_list_swabian = cn_palocha
+						name_list_bavarian = cn_palocha
+					}
+				}
+				b_holumnica = {
+					province = 20870
+					
+					color = { 115 0 0 }
+					
+					cultural_names = {
+						name_list_mogyer = cn_hollolomnic
+						name_list_hungarian = cn_hollolomnic
+						name_list_cuman = cn_hollolomnic
+						name_list_franconian = cn_hollomnitz
+						name_list_saxon = cn_hollomnitz
+						name_list_swabian = cn_hollomnitz
+						name_list_bavarian = cn_hollomnitz
+					}
+				}
+		}
+		c_abauj = {
+			color = { 190 10 10 }
+				b_abauj = {
+					province = 538
+					
+					color = { 190 10 10 }
+					
+					cultural_names = {
+						name_list_czech = cn_abov
+						name_list_slovien = cn_abov
+						name_list_volhynian = cn_abov
+						name_list_croatian = cn_abov
+					}
+				}
+				b_kassa = {
+					province = 3876
+					
+					color = { 190 10 10 }
+					
+					cultural_names = {
+						name_list_czech = cn_kosice
+						name_list_slovien = cn_kosice
+						name_list_volhynian = cn_kosice
+						name_list_croatian = cn_kosice
+					}
+				}
+				b_torna = {
+					province = 3978
+					
+					color = { 190 10 10 }
+					
+					cultural_names = {
+						name_list_czech = cn_turna
+						name_list_slovien = cn_turna
+						name_list_volhynian = cn_turna
+						name_list_croatian = cn_turna
+					}
+				}
+				b_krombach = {
+					province = 20871
+					
+					color = { 190 10 10 }
+					
+					cultural_names = {
+						name_list_czech = cn_korompa
+						name_list_slovien = cn_korompa
+						name_list_volhynian = cn_korompa
+						name_list_hungarian = cn_korompa
+						name_list_mogyer = cn_korompa
+					}
+				}
+		}
+	}
+	d_transcarpathia = {
+		color = { 217 11 26 }
+		capital = c_marmaros
+
+		c_marmaros = {
+			color = { 217 11 26 }
+				b_maramarossziget = {
+					province = 539
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_maramarossziget
+						name_list_mogyer = cn_maramarossziget
+						name_list_cuman = cn_maramarossziget
+						name_list_vlach = cn_sighetu_marmatiei
+						name_list_franconian = cn_marmaroschsiget
+						name_list_saxon = cn_marmaroschsiget
+						name_list_swabian = cn_marmaroschsiget
+						name_list_bavarian = cn_marmaroschsiget
+					}
+				}
+				b_tecso = {
+					province = 3914
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_tecso
+						name_list_mogyer = cn_tecso
+						name_list_cuman = cn_tecso
+						name_list_vlach = cn_teceu_mare
+						name_list_franconian = cn_gross_teutschenau
+						name_list_saxon = cn_gross_teutschenau
+						name_list_swabian = cn_gross_teutschenau
+						name_list_bavarian = cn_gross_teutschenau
+					}
+				}
+				b_borsa = {
+					province = 3915
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_borsa_hun
+						name_list_mogyer = cn_borsa_hun
+						name_list_cuman = cn_borsa_hun
+						name_list_vlach = cn_borsa_vlach
+						name_list_franconian = cn_borscha
+						name_list_saxon = cn_borscha
+						name_list_swabian = cn_borscha
+						name_list_bavarian = cn_borscha
+					}
+				}
+				b_huszt = {
+					province = 3917
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_huszt
+						name_list_mogyer = cn_huszt
+						name_list_cuman = cn_huszt
+						name_list_franconian = cn_chust
+						name_list_saxon = cn_chust
+						name_list_swabian = cn_chust
+						name_list_bavarian = cn_chust
+					}
+				}
+				b_okormezo = {
+					province = 3918
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_okormezo
+						name_list_mogyer = cn_okormezo
+						name_list_cuman = cn_okormezo
+						name_list_vlach = cn_boureni
+						name_list_franconian = cn_wolowe
+						name_list_saxon = cn_wolowe
+						name_list_swabian = cn_wolowe
+						name_list_bavarian = cn_wolowe
+					}
+				}
+				b_rachov = {
+					province = 20872
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_raho_hun
+						name_list_mogyer = cn_raho_hun
+						name_list_cuman = cn_raho_hun
+						name_list_vlach = cn_rahau_vlach
+						name_list_franconian = cn_rachiw
+						name_list_saxon = cn_rachiw
+						name_list_swabian = cn_rachiw
+						name_list_bavarian = cn_rachiw
+					}
+				}
+				b_felsoviso = {
+					province = 20873
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_felsoviso
+						name_list_mogyer = cn_felsoviso
+						name_list_cuman = cn_felsoviso
+						name_list_vlach = cn_viseu_de_sus
+						name_list_franconian = cn_oberwischau
+						name_list_saxon = cn_oberwischau
+						name_list_swabian = cn_oberwischau
+						name_list_bavarian = cn_oberwischau
+					}
+				}
+				b_dolha = {
+					province = 20874
+					
+					color = { 217 11 26 }
+				}
+				b_dombo = {
+					province = 20875
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_dombo
+						name_list_mogyer = cn_dombo
+						name_list_cuman = cn_dombo
+						name_list_vlach = cn_delureni
+						name_list_franconian = cn_dubowe
+						name_list_saxon = cn_dubowe
+						name_list_swabian = cn_dubowe
+						name_list_bavarian = cn_dubowe
+					}
+				}
+				b_tereblja = {
+					province = 20876
+					
+					color = { 217 11 26 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_talabor
+						name_list_mogyer = cn_talabor
+						name_list_cuman = cn_talabor
+					}
+				}
+		}
+		c_bereg = {
+			color = { 225 30 45 }
+				b_beregszasz = {
+					province = 537
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_beregszasz
+						name_list_mogyer = cn_beregszasz
+						name_list_cuman = cn_beregszasz
+						name_list_franconian = cn_bergsass
+						name_list_saxon = cn_bergsass
+						name_list_swabian = cn_bergsass
+						name_list_bavarian = cn_bergsass
+					}
+				}
+				b_munkacz = {
+					province = 3893
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_munkacz
+						name_list_mogyer = cn_munkacz
+						name_list_cuman = cn_munkacz
+						name_list_vlach = cn_muncaci
+						name_list_franconian = cn_munkatsch
+						name_list_saxon = cn_munkatsch
+						name_list_swabian = cn_munkatsch
+						name_list_bavarian = cn_munkatsch
+					}
+				}
+				b_alsoverecke = {
+					province = 3894
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_alsoverecke
+						name_list_mogyer = cn_alsoverecke
+						name_list_cuman = cn_alsoverecke
+						name_list_vlach = cn_nijni_vorota
+						name_list_franconian = cn_werezka
+						name_list_saxon = cn_werezka
+						name_list_swabian = cn_werezka
+						name_list_bavarian = cn_werezka
+					}
+				}
+				b_borsova = {
+					province = 3898
+					
+					color = { 225 30 45 }
+				}
+				b_ilosva = {
+					province = 20877
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_ilosva
+						name_list_mogyer = cn_ilosva
+						name_list_cuman = cn_ilosva
+						name_list_vlach = cn_ilosva_vlach
+						name_list_franconian = cn_irschawa
+						name_list_saxon = cn_irschawa
+						name_list_swabian = cn_irschawa
+						name_list_bavarian = cn_irschawa
+					}
+				}
+		}
+		c_ugocsa = {
+			color = { 225 30 45 }
+				b_nagyszolos = {
+					province = 3913
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_nagyszolos
+						name_list_mogyer = cn_nagyszolos
+						name_list_cuman = cn_nagyszolos
+						name_list_vlach = cn_seleusu_mare
+						name_list_franconian = cn_wynohradiw
+						name_list_saxon = cn_wynohradiw
+						name_list_swabian = cn_wynohradiw
+						name_list_bavarian = cn_wynohradiw
+					}
+				}
+				b_ugocsakomlos = {
+					province = 3908
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_ugocsakomlos
+						name_list_mogyer = cn_ugocsakomlos
+						name_list_cuman = cn_ugocsakomlos
+						name_list_vlach = cn_comlausa
+						name_list_franconian = cn_komlausch
+						name_list_saxon = cn_komlausch
+						name_list_swabian = cn_komlausch
+						name_list_bavarian = cn_komlausch
+					}
+				}
+				b_tiszasasvar = {
+					province = 20878
+					
+					color = { 225 30 45 }
+					
+					cultural_names = {
+						name_list_hungarian = cn_tiszasasvar
+						name_list_mogyer = cn_tiszasasvar
+						name_list_cuman = cn_tiszasasvar
+					}
+				}
+		}
+	}
+}

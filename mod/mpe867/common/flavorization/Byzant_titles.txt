@@ -1,0 +1,282 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Byzant_titles.txt)
+#########Byzantine#####
+barony_byzant = { #Bandon
+	type = title
+	tier = county
+	priority = 7
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+baron_byzant = { #Komes
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 7
+	religions = { christianity_religion dualism_religion }
+}
+baron_byzant_female = { #Komissa
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 7
+	religions = { christianity_religion dualism_religion }
+}
+county_byzant = { #Tourma
+	type = title
+	tier = duchy
+	priority = 22
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+count_byzant = { #Tourmarches
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 22
+	religions = { christianity_religion dualism_religion }
+}
+count_byzant_female = { #Tourmarchissa
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 22
+	religions = { christianity_religion dualism_religion }
+}
+duchy_byzant = { #Thema
+	type = title
+	tier = kingdom
+	priority = 31
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+duke_byzant = { #Strategos
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 31
+	religions = { christianity_religion dualism_religion }
+}
+duke_byzant_female = { #Strategissa
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 31
+	religions = { christianity_religion dualism_religion }
+}
+independent_duchy_byzant = { #Doukaton
+	type = title
+	tier = kingdom
+	priority = 33
+	flavourization_rules = { 
+	top_liege = no
+	only_independent = yes 
+	}
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+independent_duke_byzant = { #Doux
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_greek }
+	flavourization_rules = { 
+	top_liege = no
+	only_independent = yes 
+	}
+	priority = 33
+	religions = { christianity_religion dualism_religion }
+}
+independent_duke_byzant_female = { #Doukissa
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_greek }
+	flavourization_rules = { 
+	top_liege = no
+	only_independent = yes 
+	}
+	priority = 33
+	religions = { christianity_religion dualism_religion }
+}
+kingdom_byzant = { #Exarchate
+	type = title
+	tier = empire
+	priority = 47
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+king_byzant = { #Exarch
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 47
+	religions = { christianity_religion dualism_religion }
+}
+king_byzant_female = { #Exarchissa
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 47
+	religions = { christianity_religion dualism_religion }
+}
+independent_kingdom_byzant = { #Despotate
+	type = title
+	tier = empire
+	priority = 49
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_greek }
+	religions = { christianity_religion dualism_religion }
+}
+independent_king_byzant = { #Despot
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 49
+	religions = { christianity_religion dualism_religion }
+}
+independent_king_byzant_female = { #Despotissa
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	name_lists = { name_list_greek }
+	flavourization_rules = { top_liege = no }
+	priority = 49
+	religions = { christianity_religion dualism_religion }
+}
+marquis_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_villena }
+	priority = 29
+}
+marquis_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_villena }
+	priority = 29
+}
+marquis_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { d_villena }
+	priority = 29
+}
+marquis_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_saluzzo d_turin d_verona d_ventimiglia d_carretto d_bosco d_este d_friuli d_treviso }
+	priority = 22
+}
+marquis_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_saluzzo d_turin d_verona d_ventimiglia d_carretto d_bosco d_este d_friuli d_treviso }
+	priority = 22
+}
+marquis_county = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_saluzzo d_turin d_verona d_ventimiglia d_carretto d_bosco d_este d_friuli d_treviso }
+	priority = 22
+}
+
+margrave_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_cham d_ljubljana d_pettau d_brestanica }
+	priority = 22
+}
+margrave_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_cham d_ljubljana d_pettau d_brestanica }
+	priority = 22
+}
+margrave_county = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	titles = { d_cham d_ljubljana d_pettau d_brestanica }
+	priority = 22
+}
+
+
+king_kashgar_male_iranian_group = {
+	type = character
+	gender = male
+	special = holder
+	priority = 60
+	governments = { feudal_government clan_government administrative_government }
+	heritages = { heritage_iranian heritage_turkic }
+	titles = { k_kashgar }
+}
+king_kashgar_female_iranian_group = {
+	type = character
+	gender = female
+	special = holder
+	priority = 60
+	governments = { feudal_government clan_government administrative_government }
+	heritages = { heritage_iranian heritage_turkic }
+	titles = { k_kashgar }
+}
+kingdom_kashgar_iranian_group = {
+	type = title
+	priority = 60
+	governments = { feudal_government clan_government administrative_government }
+	heritages = { heritage_iranian heritage_turkic }
+	titles = { k_kashgar }
+}

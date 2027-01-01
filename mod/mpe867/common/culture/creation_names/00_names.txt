@@ -1,0 +1,1901 @@
+﻿# Used in definition order
+
+nomadic_house_name = {
+	trigger = {
+		government_has_flag = government_is_nomadic
+	}
+}
+
+scanian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_skane = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_skane
+		}
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_north_germanic }
+			duchy = title:k_skane
+		}
+		scope:culture = { has_cultural_pillar = heritage_north_germanic }
+	}
+}
+
+beta_israeli = {
+	trigger = {
+		faith.religion = religion:judaism_religion
+		scope:culture = { has_cultural_pillar = heritage_east_african }
+	}
+}
+
+avadhi = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_kanyakubja = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_kanyakubja
+		}
+		culture = { has_cultural_pillar = heritage_indo_aryan }
+		any_sub_realm_county = {
+			culture = scope:culture
+			kingdom = title:e_kanyakubja
+		}
+	}
+}
+
+malayali = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_chera_nadu = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_chera_nadu
+		}
+		culture = culture:tamil
+		any_sub_realm_county = {
+			culture = culture:tamil
+			duchy = title:k_chera_nadu
+		}
+	}
+}
+
+hejazi = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_mecca = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_medina = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_mecca
+			has_primary_title = title:k_medina
+		}
+		culture = culture:bedouin
+		any_sub_realm_county = {
+			culture = culture:bedouin
+			OR = {
+				duchy = title:k_mecca
+				duchy = title:k_medina
+			}
+		}
+	}
+}
+
+szekely = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_transylvania = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_transylvanian_alps = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_transylvania
+			has_primary_title = title:k_transylvanian_alps
+		}
+		culture = culture:hungarian
+		any_sub_realm_county = {
+			culture = culture:hungarian
+			OR = {
+				duchy = title:k_transylvania
+				duchy = title:k_transylvanian_alps
+			}
+		}
+	}
+}
+maithili = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_tirabhukti = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_tirabhukti
+		}
+		OR = {
+			culture = culture:bengali
+			culture = culture:nepali
+		}
+		any_sub_realm_county = {
+			OR = {
+				culture = culture:bengali
+				culture = culture:nepali
+			}
+			duchy = title:k_tirabhukti
+		}
+	}
+}
+
+bihari = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_magadha = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_tirabhukti = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_kasi = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_magadha
+			has_primary_title = title:k_tirabhukti
+			has_primary_title = title:k_kasi
+		}
+		scope:culture = { has_cultural_pillar = heritage_indo_aryan }
+		any_sub_realm_county = {
+			culture = scope:culture
+			or = {
+				duchy = title:k_magadha
+				duchy = title:k_tirabhukti
+				duchy = title:k_kasi
+			}
+		}
+	}
+}
+
+
+azeri = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_shirvan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_azerbaijan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_shirvan
+			has_primary_title = title:k_azerbaijan
+		}
+		scope:culture = { has_cultural_pillar = heritage_turkic }
+		any_sub_realm_county = {
+			culture = scope:culture
+			OR = {
+				duchy = title:k_shirvan
+				duchy = title:k_azerbaijan
+			}
+		}
+	}
+}
+
+dhundari = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_sapadalaksha = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_sapadalaksha
+		}
+		culture = culture:rajput
+		any_sub_realm_county = {
+			culture = culture:rajput
+			duchy = title:k_sapadalaksha
+		}
+	}
+}
+
+mewari = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_medapata = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_medapata
+		}
+		culture = culture:rajput
+		any_sub_realm_county = {
+			culture = culture:rajput
+			duchy = title:k_medapata
+		}
+	}
+}
+
+marwari = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_maru = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_stravani = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_maru
+			has_primary_title = title:k_stravani
+		}
+		culture = culture:rajput
+		any_sub_realm_county = {
+			culture = culture:rajput
+			OR = {
+				duchy = title:k_maru
+				duchy = title:k_stravani
+			}
+		}
+	}
+}
+
+nimadi = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_anupa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_anupa
+		}
+		OR ={
+			culture = culture:marathi
+			culture = culture:malvi
+		}
+		any_sub_realm_county = {
+			OR ={
+				culture = culture:marathi
+				culture = culture:malvi
+			}
+			duchy = title:k_anupa
+		}
+	}
+}
+
+kathiawari = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_anartta = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_saurashtra = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_anartta
+			has_primary_title = title:k_saurashtra
+		}
+		culture = culture:gujarati
+		any_sub_realm_county = {
+			culture = culture:gujarati
+			OR = {
+				duchy = title:k_anartta
+				duchy = title:k_saurashtra
+			}
+		}
+	}
+}
+
+kabylian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_kroumerie = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_kutama = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_zab = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_kroumerie
+			has_primary_title = title:k_kutama
+			has_primary_title = title:k_zab
+		}
+		OR = {
+			culture = culture:butr
+			culture = culture:baranis
+		}
+		any_sub_realm_county = {
+			OR ={
+				culture = culture:butr
+				culture = culture:baranis
+			}
+			OR = {
+				duchy = title:k_kroumerie
+				duchy = title:k_kutama
+				duchy = title:k_zab
+			}
+		}
+	}
+}
+
+austrian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_marcha_orientalis = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_salzburg = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_carantanian_march = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_carinthia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_marcha_orientalis
+			has_primary_title = title:k_salzburg
+			has_primary_title = title:k_carantanian_march
+			has_primary_title = title:k_carinthia
+			has_primary_title = title:e_austria
+		}
+		culture = { has_cultural_pillar = heritage_central_germanic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_central_germanic }
+			OR = {
+				duchy = title:k_marcha_orientalis
+				duchy = title:k_salzburg
+				duchy = title:k_carantanian_march
+				duchy = title:k_carinthia
+			}
+		}
+	}
+}
+
+burgundian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_burgundy = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_upper_burgundy = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_burgundy
+			has_primary_title = title:k_upper_burgundy
+		}
+		culture = { has_cultural_pillar = heritage_frankish }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_frankish }
+			OR = {
+				duchy = title:k_burgundy
+				duchy = title:k_upper_burgundy
+			}
+		}
+	}
+}
+
+lothringian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_upper_lorraine = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_lower_lorraine = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_lower_lorraine
+			has_primary_title = title:k_upper_lorraine
+		}
+		culture = { has_cultural_pillar = heritage_central_germanic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_central_germanic }
+			OR = {
+				duchy = title:k_lower_lorraine
+				duchy = title:k_upper_lorraine
+			}
+		}
+	}
+}
+
+lorrainian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_upper_lorraine = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_lower_lorraine = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_lower_lorraine
+			has_primary_title = title:k_upper_lorraine
+		}
+		any_sub_realm_county = {
+			OR = {
+				duchy = title:k_lower_lorraine
+				duchy = title:k_upper_lorraine
+			}
+		}
+	}
+}
+
+angevin = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_anjou = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_anjou
+		}
+		culture = culture:french
+		any_sub_realm_county = {
+			culture = culture:french
+			duchy = title:k_anjou
+		}
+	}
+}
+
+provancale = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_provence = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_provence
+		}
+		OR = {
+			culture = culture:occitan
+			culture = culture:french
+		}
+		any_sub_realm_county = {
+			OR = {
+				culture = culture:occitan
+				culture = culture:french
+			}
+			duchy = title:k_provence
+		}
+	}
+}
+
+walloon = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_flanders = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_artois = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_brabant = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_luxembourg = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_liege = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_julich = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_holland = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_flanders
+			has_primary_title = title:k_artois
+			has_primary_title = title:k_brabant
+			has_primary_title = title:k_luxembourg
+			has_primary_title = title:k_liege
+			has_primary_title = title:k_julich
+			has_primary_title = title:k_holland
+		}
+		culture = { has_cultural_pillar = heritage_frankish }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_frankish }
+			OR ={
+				duchy = title:k_flanders
+				duchy = title:k_artois
+				duchy = title:k_brabant
+				duchy = title:k_luxembourg
+				duchy = title:k_liege
+				duchy = title:k_julich
+				duchy = title:k_holland
+			}
+		}
+	}
+}
+
+flemish = {
+	trigger = {
+		culture = culture:dutch
+		any_sub_realm_county = {
+			culture = culture:dutch
+			OR ={
+				duchy = title:k_flanders
+				duchy = title:k_artois
+				duchy = title:k_brabant
+				duchy = title:k_luxembourg
+				duchy = title:k_liege
+				duchy = title:k_julich
+				duchy = title:k_holland
+			}
+		}
+	}
+}
+
+aquitanian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_saintonge = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_gascogne = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_armagnac = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_saintonge
+			has_primary_title = title:k_gascogne
+			has_primary_title = title:k_armagnac
+		}
+		culture = culture:occitan
+		any_sub_realm_county = {
+			culture = culture:occitan
+			OR ={
+				duchy = title:k_saintonge
+				duchy = title:k_gascogne
+				duchy = title:k_armagnac
+			}
+		}
+	}
+}
+
+poitevin = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_poitou = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_poitou
+		}
+		culture = culture:french
+		any_sub_realm_county = {
+			culture = culture:french
+			duchy = title:k_poitou
+		}
+	}
+}
+
+auvergnat = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_auvergne = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_bourbon = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_auvergne
+			has_primary_title = title:k_bourbon
+		}
+		culture = culture:occitan
+		any_sub_realm_county = {
+			culture = culture:occitan
+			OR = {
+				duchy = title:k_auvergne
+				duchy = title:k_bourbon
+			}
+		}
+	}
+}
+
+lengadocian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_septimania = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_toulouse = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_septimania
+			has_primary_title = title:k_toulouse
+		}
+		culture = culture:occitan
+		any_sub_realm_county = {
+			culture = culture:occitan
+			OR = {
+				duchy = title:k_septimania
+				duchy = title:k_toulouse
+			}
+		}
+	}
+}
+
+mercian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_mercia_west = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_mercia_west
+		}
+		culture = culture:anglo_saxon
+		any_sub_realm_county = {
+			culture = culture:anglo_saxon
+			duchy = title:k_mercia_west
+		}
+	}
+}
+
+northumbrian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_northumberland = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_york = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_lancaster = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_northumberland
+			has_primary_title = title:k_york
+			has_primary_title = title:k_lancaster
+		}
+		culture = culture:anglo_saxon
+		any_sub_realm_county = {
+			culture = culture:anglo_saxon
+			OR = {
+				duchy = title:k_northumberland
+				duchy = title:k_york
+				duchy = title:k_lancaster
+			}
+		}
+	}
+}
+
+northerner = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_northumberland = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_york = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_lancaster = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_northumberland
+			has_primary_title = title:k_york
+			has_primary_title = title:k_lancaster
+		}
+		culture = culture:english
+		any_sub_realm_county = {
+			culture = culture:english
+			OR = {
+				duchy = title:k_northumberland
+				duchy = title:k_york
+				duchy = title:k_lancaster
+			}
+		}
+	}
+}
+
+silesian = {
+	trigger = {
+		OR = {
+			culture = culture:polish
+			culture = culture:czech
+		}
+		any_sub_realm_county = {
+			OR = {
+				culture = culture:polish
+				culture = culture:czech
+			}
+			OR = {
+				duchy = title:k_upper_silesia
+				duchy = title:k_lower_silesia
+			}
+		}
+	}
+}
+
+
+ruthenian = {
+	trigger = {
+		culture = culture:russian
+		any_sub_realm_county = {
+			culture = culture:russian
+			OR = {
+				duchy = title:k_kiev
+				duchy = title:k_white_croatia
+				duchy = title:k_cherven_cities
+				duchy = title:k_volhynia
+				duchy = title:k_turov
+				duchy = title:k_pinsk
+				duchy = title:k_minsk
+				duchy = title:k_grodno
+				duchy = title:k_chernigov
+				duchy = title:k_pereyaslavl
+				duchy = title:k_yedisan
+				duchy = title:k_levedia
+				duchy = title:k_voronezh
+				duchy = title:k_khopyor
+				duchy = title:k_don_valley
+			}
+		}
+	}
+}
+
+belarusian = { #Aka white ruthenian
+	trigger = {
+		culture = culture:russian
+		any_sub_realm_county = {
+			culture = culture:russian
+			OR = {
+				duchy = title:k_pinsk
+				duchy = title:k_minsk
+				duchy = title:k_grodno
+			}
+		}
+	}
+}
+
+red_ruthenian = {
+	trigger = {
+		culture = culture:russian
+		any_sub_realm_county = {
+			culture = culture:russian
+			OR = {
+				duchy = title:k_white_croatia
+				duchy = title:k_cherven_cities
+			}
+		}
+	}
+}
+
+munda = {
+	trigger = {
+		culture = culture:bengali
+		any_sub_realm_county = {
+			culture = culture:bengali
+			duchy = title:k_jharkand
+		}
+	}
+}
+
+shirvani = {
+	trigger = {
+		culture = culture:persian
+		any_sub_realm_county = {
+			culture = culture:persian
+			duchy = title:k_shirvan
+		}
+	}
+}
+
+pontic = {
+	trigger = {
+		OR = {
+			culture = culture:greek
+			culture = { any_parent_culture_or_above = { this = culture:greek } }
+		}
+		OR = {
+			capital_county = {
+				title_province = { geographical_region = world_steppe }
+			}
+			capital_county = {
+				title:e_armeniakon = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_armeniakon
+			capital_county = {
+				title:k_chaldia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:k_chaldia
+		}
+	}
+}
+
+geatish = {
+	trigger = {
+		culture = culture:swedish
+		any_sub_realm_county = {
+			culture = culture:swedish
+			OR = {
+				duchy = title:k_smaland
+				duchy = title:k_vastergotland
+				duchy = title:k_ostergotland
+			}
+		}
+	}
+}
+
+gutish = {
+	trigger = {
+		culture = culture:swedish
+		any_sub_realm_county = {
+			culture = culture:swedish
+			duchy = title:k_gotland
+		}
+	}
+}
+
+venetian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_venice = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_venice
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			duchy = title:k_venice
+		}
+	}
+}
+
+mervi = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_iranian }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_iranian }
+			duchy = title:k_merv
+		}
+	}
+}
+
+icelandic = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_iceland = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_iceland
+		}
+		culture = { has_cultural_pillar = heritage_north_germanic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_north_germanic }
+			duchy = title:k_iceland
+		}
+	}
+}
+
+omani = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_oman = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_oman
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_arabic }
+			duchy = title:k_oman
+		}
+	}
+}
+
+khaleeji = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_al-hasa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_bahrain = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_khuzestan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_hormuz = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_fars = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_al-hasa
+			has_primary_title = title:k_bahrain
+			has_primary_title = title:k_khuzestan
+			has_primary_title = title:k_hormuz
+			has_primary_title = title:k_fars
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_arabic }
+			OR = {
+				duchy = title:k_al-hasa
+				duchy = title:k_bahrain
+				duchy = title:k_khuzestan
+				duchy = title:k_hormuz
+				duchy = title:k_fars
+			}
+		}
+	}
+}
+
+mahri = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_mahra = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_mahra
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_arabic }
+			duchy = title:k_mahra
+		}
+	}
+}
+
+gorani = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_kermanshah = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_kermanshah
+		}
+		culture = culture:kurdish
+		any_sub_realm_county = {
+			culture = culture:kurdish
+			culture = culture:kurdish
+		}
+	}
+}
+
+luri = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_khuzestan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_kermanshah = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_khuzestan
+			has_primary_title = title:k_kermanshah
+		}
+		culture = { has_cultural_pillar = heritage_iranian }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_iranian }
+			OR ={
+				duchy = title:k_khuzestan
+				duchy = title:k_kermanshah
+			}
+		}
+	}
+}
+
+tabari = { #or Mazandarani
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_tabaristan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_daylam = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_tabaristan
+			has_primary_title = title:k_daylam
+		}
+		culture = { has_cultural_pillar = heritage_iranian }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_iranian }
+			OR ={
+				duchy = title:k_tabaristan
+				duchy = title:k_daylam
+			}
+		}
+	}
+}
+
+genoese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_genoa
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+pisan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_pisa
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+florentine = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_firenze
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+sienese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_siena
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+lucchese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_lucca
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+aretine = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_arezzo
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+milanese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_lombardia
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+pavese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_pavia
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+cremonese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_cremona
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+brescian = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_brescia
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+mantuan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_mantua
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+comasque = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_como
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+paduan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_padua
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+trevisan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_treviso
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+bolognese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_bologna
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+ferrarese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_ferrara
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+ravennese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_ravenna
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+modenese = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_modena
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+parmesan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_parma
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+anconitan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_ancona
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+orvietan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_orvieto
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+amalfitan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_amalfi
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+ragusan = {
+	trigger = {
+		culture = { has_cultural_pillar = heritage_latin }
+		capital_county = {
+			this = title:d_ragusa
+			culture = { has_cultural_pillar = heritage_latin }
+		}
+	}
+}
+
+ligurian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_genoa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_genoa
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			duchy = title:k_genoa
+		}
+	}
+}
+
+romagnol = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_romagna = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_emilia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_romagna
+			has_primary_title = title:k_emilia
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			OR = {
+				duchy = title:k_romagna
+				duchy = title:k_emilia
+			}
+		}
+	}
+}
+
+tuscan = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_toscana = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_pisa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_toscana
+			has_primary_title = title:k_pisa
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			OR = {
+				duchy = title:k_toscana
+				duchy = title:k_pisa
+			}
+		}
+	}
+}
+
+umbrian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_spoleto = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_spoleto
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			duchy = title:k_spoleto
+		}
+	}
+}
+
+piedmontese = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_piedmonte = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_piedmonte
+		}
+		OR = {
+			culture = { has_cultural_pillar = heritage_latin }
+			culture = culture:arpitan
+		}
+		any_sub_realm_county = {
+			OR = {
+				culture = { has_cultural_pillar = heritage_latin }
+				culture = culture:arpitan
+			}
+			duchy = title:k_piedmonte
+		}
+	}
+}
+
+veronese = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_verona = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_verona
+		}
+		culture = { has_cultural_pillar = heritage_latin }
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_latin }
+			duchy = title:k_verona
+		}
+	}
+}
+
+new_english = {
+	trigger = {
+		capital_county = {
+			title_province = {
+				geographical_region = world_steppe
+			}
+		}
+		culture = { has_cultural_pillar = heritage_west_germanic }
+		any_sub_realm_county = {
+			title_province = {
+				geographical_region = world_steppe
+			}
+		}
+	}
+}
+
+moroccan = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_maghreb = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_maghreb
+		}
+		any_sub_realm_county = {
+			title:e_maghreb = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+algerian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_tahert = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_tahert
+		}
+		any_sub_realm_county = {
+			title:e_tahert = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+tripolitanian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_syrte = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_fezzan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_cyrenaica = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:k_syrte
+			primary_title = title:k_fezzan
+			primary_title = title:k_cyrenaica
+		}
+		any_sub_realm_county = {
+			OR = {
+				title:k_syrte = {
+					is_de_jure_liege_or_above_target = prev
+				}
+				title:k_fezzan = {
+					is_de_jure_liege_or_above_target = prev
+				}
+				title:k_cyrenaica = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+		}
+	}
+}
+
+tunisian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_africa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_africa
+		}
+		any_sub_realm_county = {
+			title:e_africa = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+lebanese = {
+	trigger = {
+		capital_county = {
+			is_coastal_county = yes
+		}
+		OR = {
+			capital_county = {
+				title:e_syria = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_syria
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			title:e_syria = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+syrian = {
+	trigger = {
+		capital_county = {
+			is_coastal_county = no
+		}
+		OR = {
+			capital_county = {
+				title:e_syria = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_syria
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			title:e_syria = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+iraqi = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_mesopotamia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+				title:e_jazira = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:e_mesopotamia
+			primary_title = title:e_jazira
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			OR = {
+				title:e_mesopotamia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+				title:e_jazira = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+		}
+	}
+}
+
+soqotri = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_socotra = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:k_socotra
+		}
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			title:k_socotra = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+palestinian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title_province = { geographical_region = world_middle_east_jerusalem }
+			}
+			primary_title = title:e_filastin
+			primary_title = title:k_israel
+		}
+		faith.religion = religion:islam_religion
+		culture = { has_cultural_pillar = heritage_arabic }
+		any_sub_realm_county = {
+			title_province = { geographical_region = world_middle_east_jerusalem }
+		}
+	}
+}
+
+upper_saxon = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_thuringia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_nordthuringgau = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_lausitz = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:k_daleminzia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			primary_title = title:k_thuringia
+			primary_title = title:k_nordthuringgau
+			primary_title = title:k_lausitz
+			primary_title = title:k_daleminzia
+		}
+		culture = culture:saxon
+	}
+}
+
+dalmatian = {
+	trigger = {
+		capital_county = {
+			title:e_croatia = {
+				is_de_jure_liege_or_above_target = prev
+			}
+			has_coastal_province = yes
+		}
+		culture = {
+			OR = {
+				has_cultural_pillar = heritage_south_slavic
+				has_cultural_pillar = heritage_byzantine
+				has_cultural_pillar = heritage_latin
+			}
+		}
+	}
+}
+
+neapolitan = {
+	trigger = {
+		capital_county = {
+			title:e_sicily = {
+				is_de_jure_liege_or_above_target = prev
+			}
+			NOT = {
+				title:k_val_di_mazara = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+		}
+		culture = {
+			OR = {
+				has_cultural_pillar = heritage_berber
+				has_cultural_pillar = heritage_byzantine
+				has_cultural_pillar = heritage_latin
+			}
+		}
+		any_sub_realm_county = {
+			title:k_capua = {
+				is_de_jure_liege_or_above_target = prev
+			}
+		}
+	}
+}
+
+arvanite = {
+	trigger = {
+		scope:culture = { has_cultural_pillar = heritage_albanian }
+		any_sub_realm_county = {
+			OR = {
+				culture = culture:greek
+
+				title:h_byzantium = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+		}
+	}
+}
+
+griko = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_sicily = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_sicily
+		}
+		culture = culture:greek
+		any_sub_realm_county = {
+			culture = culture:greek
+			kingdom = title:e_sicily
+		}
+	}
+}
+
+egyptiote = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_egypt = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_egypt
+		}
+		culture = culture:greek
+		any_sub_realm_county = {
+			culture = culture:greek
+			kingdom = title:e_egypt
+		}
+	}
+}
+
+cappadocian = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_anatolia = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_anatolia
+		}
+		culture = culture:greek
+		any_sub_realm_county = {
+			culture = culture:greek
+			kingdom = title:e_anatolia
+		}
+	}
+}
+
+cypriot = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:e_cyprus = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:e_cyprus
+		}
+		culture = culture:greek
+		any_sub_realm_county = {
+			culture = culture:greek
+			kingdom = title:e_cyprus
+		}
+	}
+}
+
+wamvita = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:k_mombasa = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:k_mombasa
+		}
+		any_sub_realm_county = {
+			culture = { has_cultural_pillar = heritage_bantu }
+			duchy = title:k_mombasa
+		}
+		scope:culture = { has_cultural_pillar = heritage_bantu }
+	}
+}

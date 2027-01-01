@@ -1,0 +1,2590 @@
+	k_aquitaine = {
+		color = { 165 55 95 }
+
+		capital = c_bourges
+
+		d_bordeaux = {
+			color = { 81 30 243 }
+			capital = c_bordeaux
+
+			c_bordeaux = { # 
+				color = { 81 30 243 }
+				b_bordeaux = {
+					province = 2142
+
+					color = { 81 30 243 }
+				}
+				b_blanquefort = {
+					province = 15801
+
+					color = { 81 30 243 }
+				}
+				b_bourg_gironde = {
+					province = 2144
+
+					color = { 81 30 243 }
+				}
+				b_blaye = {
+					province = 15802
+
+					color = { 81 30 243 }
+				}
+				b_martillac = {
+					province = 15803
+
+					color = { 81 30 243 }
+				}
+				b_veyrines = {
+					province = 15804
+
+					color = { 81 30 243 }
+				}
+			}
+			c_castillon = { # 
+				color = { 100 35 225 }
+				b_castillon = {
+					province = 15805
+
+					color = { 35 10 215 }
+				}
+				b_fronsac = {
+					province = 15806
+
+					color = { 81 30 243 }
+				}
+				b_coutras = {
+					province = 15807
+
+					color = { 81 30 243 }
+				}
+			}
+			c_buch = { # 
+				color = { 100 35 225 }
+				b_buch = {
+					province = 15808
+
+					color = { 80 50 190 }
+				}
+				b_la_teste_de_buch = {
+					province = 2140
+
+					color = { 80 50 190 }
+				}
+				b_biganos = {
+					province = 15809
+
+					color = { 80 50 190 }
+				}
+			}
+			c_benagues = { # 
+				color = { 100 35 225 }
+				b_benagues = {
+					province = 2143
+
+					color = { 81 30 243 }
+				}
+				b_cadillac = {
+					province = 15810
+
+					color = { 80 50 190 }
+				}
+				b_langon = {
+					province = 2197
+
+					color = { 80 50 190 }
+				}
+				b_saint_symphorien = {
+					province = 15811
+
+					color = { 80 50 190 }
+				}
+				b_villandraut = {
+					province = 15812
+
+					color = { 80 50 190 }
+				}
+				b_lormont = {
+					province = 15813
+
+					color = { 80 50 190 }
+				}
+				b_grande_sauve = {
+					province = 15814
+
+					color = { 80 50 190 }
+				
+					cultural_names = {
+						name_list_occitan = cn_seuva_majora
+					}
+				}
+			}
+			c_medoc = { # 
+				color = { 100 35 225 }
+				b_lesparre = {
+					province = 15815
+
+					color = { 81 30 243 }
+				}
+				b_medoc = {
+					province = 2141
+
+					color = { 81 30 243 }
+				}
+				b_saint_laurent_medoc = {
+					province = 15816
+
+					color = { 81 30 243 }
+				}
+				b_soulac = {
+					province = 15817
+
+					color = { 81 30 243 }
+				}
+			}
+		}
+		d_saintonge = {
+			color = { 43 24 226 }
+			capital = c_saintonge
+
+			c_angouleme = { # 
+				color = { 43 24 226 }
+				b_angouleme = {
+					province = 2244
+
+					color = { 43 24 226 }
+				}
+				b_marthon = {
+					province = 15851
+
+					color = { 43 24 226 }
+				}
+				b_larochefoucauld = {
+					province = 2245
+
+					color = { 43 24 226 }
+				}
+				b_cognac = {
+					province = 2462
+
+					color = { 43 24 226 }
+				}
+				b_montmoreau = {
+					province = 15852
+
+					color = { 43 24 226 }
+				}
+				b_marcillac = {
+					province = 15853
+
+					color = { 43 24 226 }
+				}
+				b_ruffec = {
+					province = 15854
+
+					color = { 43 24 226 }
+				}
+				b_bouteville = {
+					province = 15855
+
+					color = { 43 24 226 }
+				}
+				b_merpins = {
+					province = 15856
+
+					color = { 43 24 226 }
+				}
+				b_jarnac = {
+					province = 15857
+
+					color = { 43 24 226 }
+				}
+				b_chalais = {
+					province = 15858
+
+					color = { 43 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_chales
+						name_list_catalan = cn_chales
+					}
+				}
+			}
+			c_saintonge = { # 
+				color = { 60 40 250 }
+				b_saintonge = {
+					province = 2241
+
+					color = { 60 40 250 }
+				}
+				b_jonzac = {
+					province = 2145
+
+					color = { 60 40 250 }
+				}
+				b_montendre = {
+					province = 15859
+
+					color = { 60 40 250 }
+				}
+				b_pons = {
+					province = 15860
+
+					color = { 60 40 250 }
+				}
+				b_marennes = {
+					province = 15861
+
+					color = { 60 40 250 }
+				}
+				b_royan = {
+					province = 2146
+
+					color = { 60 40 250 }
+				}
+				b_saintes = {
+					province = 2242
+
+					color = { 60 40 250 }
+				}
+				b_aulnay = {
+					province = 15862
+
+					color = { 60 40 250 }
+				}
+				b_talmond = {
+					province = 15863
+
+					color = { 60 40 250 }
+				}
+				b_mirambeau = {
+					province = 15864
+
+					color = { 60 40 250 }
+				}
+				b_archiac = {
+					province = 15865
+
+					color = { 60 40 250 }
+				}
+			}
+			c_aunis = { # 
+				color = { 35 20 200 }
+				b_la_rochelle = {
+					province = 2147
+
+					color = { 35 20 200 }
+				}
+				b_mauze = {
+					province = 15866
+
+					color = { 35 20 200 }
+				}
+				b_surgeres = {
+					province = 15867
+
+					color = { 35 20 200 }
+				}
+				b_chatelaillon = {
+					province = 15868
+
+					color = { 35 20 200 }
+				}
+				b_soubise = {
+					province = 15869
+
+					color = { 60 40 250 }
+				}
+				b_taillebourg = {
+					province = 2243
+
+					color = { 35 20 200 }
+				}
+				b_saint_jean_angely = {
+					province = 15870
+
+					color = { 35 20 200 }
+				}
+			}
+			c_retais = { # 
+				color = { 35 20 200 }
+				b_la_flotte = {
+					province = 15871
+
+					color = { 35 20 200 }
+				}
+				b_oleron = {
+					province = 15872
+
+					color = { 35 20 200 }
+				}
+				b_ile_de_ret = {
+					province = 15873
+
+					color = { 35 20 200 }
+				
+					cultural_names = {
+						name_list_occitan = cn_ile_de_ret
+						name_list_catalan = cn_ile_de_ret
+					}
+				}
+			}
+		}
+		d_agenais = {
+			color = { 65 15 200 }
+			capital = c_agenais
+
+			c_agenais = { # 
+				color = { 65 15 200 }
+				b_agen = {
+					province = 2232
+
+					color = { 65 15 200 }
+				}
+				b_aiguillon = {
+					province = 15874
+
+					color = { 65 15 200 }
+				}
+				b_agenais = {
+					province = 2235
+
+					color = { 65 15 200 }
+				
+					cultural_names = {
+						name_list_occitan = cn_agenes
+						name_list_catalan = cn_agenes
+					}
+				}
+				b_casseneuil = {
+					province = 15875
+
+					color = { 65 15 200 }
+				}
+				b_puymirol = {
+					province = 15876
+
+					color = { 65 15 200 }
+				}
+				b_penne_agenais = {
+					province = 15877
+
+					color = { 65 15 200 }
+				}
+				b_tonneins = {
+					province = 15878
+
+					color = { 35 10 215 }
+				}
+				b_saint_livrade = {
+					province = 15879
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_senta_liurada
+					}
+				}
+			}
+			c_bezaume = { # 
+				color = { 75 15 207 }
+				b_duras = {
+					province = 2236
+
+					color = { 35 10 215 }
+				}
+				b_miramont = {
+					province = 15880
+
+					color = { 35 10 215 }
+				}
+				b_marmande = {
+					province = 15881
+
+					color = { 65 15 200 }
+				}
+				b_sainte_foy_agen = {
+					province = 15882
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_senta_fe
+					}
+				}
+				b_monsegur = {
+					province = 15883
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_montsegur
+					}
+				}
+			}
+			c_brulhois = { # 
+				color = { 175 55 165 }
+				b_laplume = {
+					province = 15884
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_la_pluma
+						name_list_catalan = cn_la_pluma
+					}
+				}
+				b_brulhois = {
+					province = 15885
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_brulhes
+						name_list_catalan = cn_brulhes
+					}
+				}
+			}
+			c_queyran = { # 
+				color = { 100 35 225 }
+				b_casteljaloux = {
+					province = 15886
+
+					color = { 101 35 225 }
+				}
+				b_queyran = {
+					province = 15887
+
+					color = { 101 35 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_cairan
+					}
+				}
+			}
+			c_condomois = { # 
+				color = { 165 45 155 }
+				b_condom = {
+					province = 15888
+
+					color = { 100 35 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_condom
+					}
+				}
+				b_nerac = {
+					province = 2200
+
+					color = { 100 35 225 }
+				}
+			}
+		}
+		d_perigord = {
+			color = { 35 10 215 }
+			capital = c_perigord
+
+			c_perigord = { # 
+				color = { 35 10 215 }
+				b_bergerac = {
+					province = 15889
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_brageirac
+					}
+				}
+				b_perigueux = {
+					province = 2237
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_peireguers
+					}
+				}
+				b_montignac = {
+					province = 2238
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_montinhac
+					}
+				}
+				b_hautefort = {
+					province = 15890
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_autafort
+					}
+				}
+				b_grignols = {
+					province = 15891
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_granhos
+					}
+				}
+				b_mussidan = {
+					province = 15892
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_moissida
+					}
+				}
+				b_gurson = {
+					province = 15893
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_gurcon
+					}
+				}
+			}
+			c_bourdeilles = { # 
+				color = { 35 20 205 }
+				b_bourdeilles = {
+					province = 15894
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_bordelha
+					}
+				}
+				b_riberac = {
+					province = 15895
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_rabairac
+					}
+				}
+			}
+			c_mareuil = { # 
+				color = { 35 20 215 }
+				b_mareuil = {
+					province = 15896
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_maruelh
+					}
+				}
+				b_brantome = {
+					province = 15897
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_brantosme
+					}
+				}
+			}
+			c_beynac = { # 
+				color = { 35 20 205 }
+				b_beynac = {
+					province = 15898
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_bainac
+					}
+				}
+				b_sarlat = {
+					province = 15899
+
+					color = { 35 10 215 }
+				}
+				b_paunat = {
+					province = 15900
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_paunac
+					}
+				}
+			}
+			c_biron = { # 
+				color = { 35 20 215 }
+				b_biron = {
+					province = 15901
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_biront
+					}
+				}
+				b_lauzun = {
+					province = 15902
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_lausun
+					}
+				}
+				b_cadouin = {
+					province = 15903
+
+					color = { 35 10 215 }
+				
+					cultural_names = {
+						name_list_occitan = cn_cadonh
+					}
+				}
+				b_belves = {
+					province = 15904
+
+					color = { 35 10 215 }
+				}
+			}
+		}
+		d_toulouse = {
+			color = { 95 24 226 }
+			capital = c_toulouse
+
+			c_toulouse = { # 
+				color = { 95 24 226 }
+				b_toulouse = {
+					province = 2214
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_tolosa
+						name_list_catalan = cn_tolosa
+					}
+				}
+				b_montgiscard = {
+					province = 15905
+
+					color = { 95 24 226 }
+				}
+				b_lavaur = {
+					province = 15906
+
+					color = { 95 24 226 }
+				}
+				b_fronton = {
+					province = 15907
+
+					color = { 95 24 226 }
+				}
+				b_auterive = {
+					province = 15908
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_autariba
+						name_list_catalan = cn_autariba
+					}
+				}
+				b_castelsarrasin = {
+					province = 2213
+
+					color = { 95 24 226 }
+				}
+				b_montech = {
+					province = 15909
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_montueg
+						name_list_catalan = cn_montueg
+					}
+				}
+				b_caraman = {
+					province = 15910
+
+					color = { 95 24 226 }
+				}
+				b_venerque = {
+					province = 15911
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_venerca
+						name_list_catalan = cn_venerca
+					}
+				}
+				b_beaumont_sur_leze = {
+					province = 15912
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_beumont_de_lesat
+						name_list_catalan = cn_beumont_de_lesat
+					}
+				}
+				b_castagnac = {
+					province = 15913
+
+					color = { 95 24 226 }
+				}
+				b_puylaurens = {
+					province = 15914
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_pueglaurenc
+						name_list_catalan = cn_pueglaurenc
+					}
+				}
+			}
+			c_saves = { # 
+				color = { 95 34 216 }
+				b_samatan = {
+					province = 15915
+
+					color = { 175 55 165 }
+				}
+				b_vernose = {
+					province = 15916
+
+					color = { 175 55 165 }
+				}
+				b_lasalvetat = {
+					province = 15917
+
+					color = { 175 55 165 }
+				}
+				b_muret = {
+					province = 2207
+
+					color = { 175 55 165 }
+				}
+				b_lombez = {
+					province = 15918
+
+					color = { 175 55 165 }
+				}
+			}
+			c_lauragais = { # 
+				color = { 130 20 195 }
+				b_castelnaudary = {
+					province = 2212
+					
+					color = { 90 80 190 }
+				
+					cultural_names = {
+						name_list_occitan = cn_castelnou_darri
+						name_list_catalan = cn_castelnou_darri
+					}
+				}
+				b_saint_felix = {
+					province = 15919
+					
+					color = { 90 80 190 }
+				}
+				b_soreze = {
+					province = 15920
+					
+					color = { 90 80 190 }
+				}
+				b_laurac = {
+					province = 15921
+					
+					color = { 90 80 190 }
+				}
+				b_montferrand = {
+					province = 15922
+					
+					color = { 90 80 190 }
+				}
+			}
+			c_lisle_jourdain = { # 
+				color = { 130 20 195 }
+				b_lisle_jourdain = {
+					province = 2208
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_iscla
+						name_list_catalan = cn_iscla
+					}
+				}
+				b_verdun_sur_garonne = {
+					province = 15923
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_verdun_de_garona
+						name_list_catalan = cn_verdun_de_garona
+					}
+				}
+				b_grenade = {
+					province = 15924
+
+					color = { 95 24 226 }
+				}
+				b_cadours = {
+					province = 15925
+
+					color = { 95 24 226 }
+				
+					cultural_names = {
+						name_list_occitan = cn_cadors
+						name_list_catalan = cn_cadors
+					}
+				}
+			}
+			c_foix = { # 
+				color = { 70 60 170 }
+				b_foix = {
+					province = 2209
+					
+					color = { 70 60 170 }
+				
+					cultural_names = {
+						name_list_occitan = cn_fois
+					}
+				}
+				b_tarascon = {
+					province = 2210
+					
+					color = { 70 60 170 }
+				}
+				b_saverdun = {
+					province = 15926
+					
+					color = { 70 60 170 }
+				
+					cultural_names = {
+						name_list_occitan = cn_savardun
+						name_list_catalan = cn_savardun
+					}
+				}
+				b_pamiers = {
+					province = 2211
+
+					color = { 95 24 226 }
+				}
+				b_calmont = {
+					province = 15927
+
+					color = { 95 24 226 }
+				}
+				b_saurat = {
+					province = 15928
+
+					color = { 95 24 226 }
+				}
+			}
+			c_mirepoix = { # 
+				color = { 85 80 160 }
+				b_mirepoix = {
+					province = 15929
+					
+					color = { 70 60 170 }
+				
+					cultural_names = {
+						name_list_occitan = cn_mirapeis
+						name_list_catalan = cn_miralpeix
+					}
+				}
+				b_montsegur = {
+					province = 2007
+					
+					color = { 70 60 170 }
+				}
+				b_montbel = {
+					province = 15930
+					
+					color = { 70 60 170 }
+				}
+			}
+			c_quercy = { # 
+				color = { 110 40 225 }
+				b_quercy = {
+					province = 2231
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_carcin
+						name_list_catalan = cn_carci
+					}
+				}
+				b_mondenard = {
+					province = 15931
+
+					color = { 110 40 225 }
+				}
+				b_fumel = {
+					province = 15932
+
+					color = { 110 40 225 }
+				}
+				b_cahors = {
+					province = 2233
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_caors
+						name_list_catalan = cn_caors
+					}
+				}
+				b_figeac = {
+					province = 2234
+
+					color = { 110 40 225 }
+				}
+				b_cajarc = {
+					province = 15933
+
+					color = { 110 40 225 }
+				}
+				b_gourdon = {
+					province = 15934
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_gordon
+						name_list_catalan = cn_gordon
+					}
+				}
+				b_carennac = {
+					province = 15935
+
+					color = { 110 40 225 }
+				}
+				b_albiac = {
+					province = 15936
+
+					color = { 110 40 225 }
+				}
+				b_rocamadour = {
+					province = 15937
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_rocamador
+						name_list_catalan = cn_rocamador
+					}
+				}
+				b_montcucq = {
+					province = 15938
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_montcuc
+						name_list_catalan = cn_montcuc
+					}
+				}
+				b_veraire = {
+					province = 15939
+
+					color = { 110 40 225 }
+				}
+			}
+			c_caussade = { # 
+				color = { 130 20 195 }
+				b_caussade = {
+					province = 15940
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_caucada
+						name_list_catalan = cn_caucada
+					}
+				}
+				b_montauban = {
+					province = 2230
+
+					color = { 110 40 225 }
+				}
+				b_moissac = {
+					province = 15941
+
+					color = { 110 40 225 }
+				}
+				b_villemur = {
+					province = 15942
+
+					color = { 110 40 225 }
+				}
+				b_saint_antonin = {
+					province = 15943
+
+					color = { 110 40 225 }
+				}
+				b_bruniquel = {
+					province = 15944
+
+					color = { 110 40 225 }
+				
+					cultural_names = {
+						name_list_occitan = cn_borniquel
+						name_list_catalan = cn_borniquel
+					}
+				}
+				b_salvagnac = {
+					province = 15945
+
+					color = { 115 5 210 }
+				}
+			}
+		}
+		d_albi = {
+			color = { 90 85 190 }
+			capital = c_albi
+
+			c_albi = { # 
+				color = { 90 85 190 }
+				b_albi = {
+					province = 2215
+					
+					color = { 90 80 190 }
+				}
+				b_brens = {
+					province = 15946
+					
+					color = { 90 80 190 }
+				}
+				b_gaillac = {
+					province = 15947
+					
+					color = { 90 80 190 }
+				}
+				b_ambialet = {
+					province = 15948
+					
+					color = { 90 80 190 }
+				}
+				b_carmaux = {
+					province = 15949
+
+					color = { 115 5 210 }
+				}
+			}
+			c_lautrec = { # 
+				color = { 85 85 150 }
+				b_lautrec = {
+					province = 15950
+					
+					color = { 90 80 190 }
+				}
+				b_lombers = {
+					province = 15951
+					
+					color = { 90 80 190 }
+				}
+				b_graulhet = {
+					province = 15952
+					
+					color = { 90 80 190 }
+				}
+				b_vielmur = {
+					province = 15953
+					
+					color = { 90 80 190 }
+				}
+			}
+			c_castres = { # 
+				color = { 85 80 160 }
+				b_castres = {
+					province = 15954
+					
+					color = { 90 80 190 }
+				
+					cultural_names = {
+						name_list_occitan = cn_castras
+						name_list_catalan = cn_castras
+					}
+				}
+				b_lacaune = {
+					province = 15955
+					
+					color = { 90 80 190 }
+				}
+				b_hautpoul = {
+					province = 15956
+					
+					color = { 90 80 190 }
+				}
+			}
+		}
+		d_rouergue = {
+			color = { 115 5 210 }
+			capital = c_rouergue
+
+			c_rouergue = { # 
+				color = { 115 5 210 }
+				b_cadars = {
+					province = 15957
+
+					color = { 115 5 210 }
+				}
+				b_la_salle = {
+					province = 2228
+
+					color = { 115 5 210 }
+				}
+				b_la_peyrade = {
+					province = 2229
+
+					color = { 115 5 210 }
+				}
+				b_morlhon = {
+					province = 15958
+
+					color = { 115 5 210 }
+				}
+				b_cassagnes = {
+					province = 15959
+
+					color = { 115 5 210 }
+				}
+				b_conques = {
+					province = 15960
+
+					color = { 115 5 210 }
+				}
+				b_laguepie = {
+					province = 15961
+
+					color = { 115 5 210 }
+				}
+			}
+			c_rodez = { # 
+				color = { 130 20 195 }
+				b_bourg_rodez = {
+					province = 15962
+
+					color = { 115 5 210 }
+				}
+				b_bozouls = {
+					province = 15963
+
+					color = { 115 5 210 }
+				
+					cultural_names = {
+						name_list_occitan = cn_bosols
+						name_list_catalan = cn_bosols
+					}
+				}
+				b_rodez = {
+					province = 2226
+
+					color = { 115 5 210 }
+				
+					cultural_names = {
+						name_list_occitan = cn_rodes
+						name_list_catalan = cn_rodes
+					}
+				}
+				b_severac = {
+					province = 15964
+
+					color = { 115 5 210 }
+				}
+				b_entraygues = {
+					province = 15965
+
+					color = { 115 5 210 }
+				}
+				b_orhlac = {
+					province = 15966
+
+					color = { 130 55 205 }
+				}
+				b_belcastel = {
+					province = 15967
+
+					color = { 115 5 210 }
+				
+					cultural_names = {
+						name_list_occitan = cn_bel_castel
+						name_list_catalan = cn_bel_castel
+					}
+				}
+				b_espalion = {
+					province = 15968
+
+					color = { 115 5 210 }
+				}
+			}
+			c_millau = { # 
+				color = { 130 20 195 }
+				b_millau = {
+					province = 2222
+
+					color = { 130 20 195 }
+				}
+				b_mostuejouls = {
+					province = 15969
+
+					color = { 130 20 195 }
+				}
+				b_levezou = {
+					province = 15970
+
+					color = { 130 20 195 }
+				}
+				b_ayssenes = {
+					province = 15971
+
+					color = { 130 20 195 }
+				}
+			}
+			c_creyssels = { # 
+				color = { 130 20 195 }
+				b_creyssels = {
+					province = 15972
+
+					color = { 130 20 195 }
+				}
+				b_larzac = {
+					province = 15973
+
+					color = { 130 20 195 }
+				}
+				b_vabres = {
+					province = 15974
+
+					color = { 130 20 195 }
+				}
+				b_roquefeuil = {
+					province = 2220
+
+					color = { 130 20 195 }
+				}
+			}
+		}
+		d_gevaudan = {
+			color = { 85 94 206 }
+			capital = c_gevaudan
+
+			c_gevaudan = { # 
+				color = { 130 55 205 }
+				b_grezes = {
+					province = 15975
+
+					color = { 130 55 205 }
+				}
+				b_mende = {
+					province = 15976
+
+					color = { 130 55 205 }
+				}
+				b_cenaret = {
+					province = 2221
+
+					color = { 130 55 205 }
+				}
+				b_marvejols = {
+					province = 2227
+
+					color = { 130 55 205 }
+				}
+			}
+			c_randon = { # 
+				color = { 130 20 195 }
+				b_randon = {
+					province = 15977
+
+					color = { 130 55 205 }
+				}
+				b_langogne = {
+					province = 2217
+					
+					color = { 130 120 230 }
+				}
+			}
+			c_canilhac = { # 
+				color = { 130 20 195 }
+				b_canilhac = {
+					province = 15978
+
+					color = { 130 55 205 }
+				}
+				b_arpajon = {
+					province = 15979
+
+					color = { 130 20 195 }
+				}
+			}
+			c_peyre = { # 
+				color = { 130 20 195 }
+				b_peyre = {
+					province = 2224
+
+					color = { 130 55 205 }
+				}
+				b_gevaudan = {
+					province = 2223
+
+					color = { 130 55 205 }
+				}
+				b_aubrac = {
+					province = 15980
+
+					color = { 130 55 205 }
+				}
+			}
+			c_apchier = { # 
+				color = { 130 20 195 }
+				b_apchier = {
+					province = 15981
+
+					color = { 130 55 205 }
+				}
+				b_saugues = {
+					province = 15982
+
+					color = { 130 55 205 }
+				}
+				b_malzieu = {
+					province = 15983
+
+					color = { 130 55 205 }
+				}
+			}
+			c_tournel = { # 
+				color = { 130 20 195 }
+				b_tournel = {
+					province = 15984
+
+					color = { 130 55 205 }
+				}
+				b_villefort = {
+					province = 15985
+
+					color = { 130 55 205 }
+				}
+			}
+			c_florac = { # 
+				color = { 130 20 195 }
+				b_florac = {
+					province = 15986
+					
+					color = { 85 80 160 }
+				}
+				b_deze = {
+					province = 15987
+					
+					color = { 85 80 160 }
+				}
+			}
+		}
+		d_limousin = {
+			color = { 70 55 130 }
+			capital = c_limousin
+
+			c_limousin = { # 
+				color = { 35 10 255 }
+				b_limoges = {
+					province = 2248
+
+					color = { 35 10 255 }
+				}
+				b_chamberet = {
+					province = 16068
+
+					color = { 35 10 255 }
+				}
+				b_nontron = {
+					province = 2239
+
+					color = { 35 10 215 }
+				}
+				b_thiviers = {
+					province = 16069
+
+					color = { 35 10 215 }
+				}
+				b_saint_yrieix = {
+					province = 2246
+
+					color = { 35 10 255 }
+				}
+				b_chalus = {
+					province = 16070
+
+					color = { 35 10 255 }
+				}
+				b_treignac = {
+					province = 16071
+
+					color = { 35 10 255 }
+				}
+				b_saint_junien = {
+					province = 16072
+
+					color = { 35 10 255 }
+				}
+				b_aixe = {
+					province = 16073
+
+					color = { 35 10 255 }
+				}
+				b_chalucet = {
+					province = 16074
+
+					color = { 35 10 255 }
+				}
+				b_solignac = {
+					province = 16075
+
+					color = { 35 10 255 }
+				}
+			}
+			c_ventadour = { # 
+				color = { 35 10 255 }
+				b_ventadour = {
+					province = 16076
+
+					color = { 35 10 255 }
+				}
+				b_ussel = {
+					province = 16077
+
+					color = { 35 10 255 }
+				}
+				b_meymac = {
+					province = 2247
+
+					color = { 35 10 255 }
+				}
+				b_auriac = {
+					province = 16078
+
+					color = { 35 10 255 }
+				}
+				b_neuvic = {
+					province = 16079
+
+					color = { 35 10 255 }
+				}
+			}
+			c_turenne = { # 
+				color = { 35 10 255 }
+				b_tulle = {
+					province = 16080
+
+					color = { 35 10 255 }
+				}
+				b_turenne = {
+					province = 2240
+
+					color = { 35 10 255 }
+				}
+				b_argentat = {
+					province = 16081
+
+					color = { 110 40 225 }
+				}
+				b_souillac = {
+					province = 16082
+
+					color = { 35 10 215 }
+				}
+				b_beaulieu = {
+					province = 16083
+
+					color = { 35 10 215 }
+				}
+			}
+			c_comborn = { # 
+				color = { 35 10 255 }
+				b_comborn = {
+					province = 16084
+
+					color = { 35 10 255 }
+				}
+				b_chamboulive = {
+					province = 16085
+
+					color = { 35 10 255 }
+				}
+				b_uzerche = {
+					province = 16086
+
+					color = { 35 10 255 }
+				}
+				b_segur = {
+					province = 16087
+
+					color = { 35 10 255 }
+				}
+				b_donzenac = {
+					province = 16088
+
+					color = { 35 10 255 }
+				}
+			}
+		}
+		d_poitou = {
+			color = { 50 50 130 }
+			capital = c_poitiers
+
+			c_poitiers = { # 
+				color = { 50 50 130 }
+				b_poitiers = {
+					province = 2252
+
+					color = { 50 50 130 }
+				}
+				b_maupertuis = {
+					province = 16089
+
+					color = { 50 50 130 }
+				}
+				b_mirebeau = {
+					province = 16090
+
+					color = { 50 50 130 }
+				}
+				b_gencay = {
+					province = 16091
+
+					color = { 50 50 130 }
+				}
+				b_chauvigny = {
+					province = 16092
+
+					color = { 50 50 130 }
+				}
+				b_haut_clairvaux = {
+					province = 16093
+
+					color = { 50 50 130 }
+				}
+				b_montmorillon = {
+					province = 16094
+
+					color = { 50 50 130 }
+				}
+				b_montreuil_bonnin = {
+					province = 16095
+
+					color = { 30 30 105 }
+				}
+			}
+			c_chatellerault = { # 
+				color = { 130 30 105 }
+				b_chatellerault = {
+					province = 2253
+
+					color = { 50 50 130 }
+				}
+				b_nouatre = {
+					province = 16096
+
+					color = { 50 50 130 }
+				}
+				b_faye_la_vineuse = {
+					province = 16098
+
+					color = { 50 50 130 }
+				}
+			}
+			c_charroux = { # 
+				color = { 130 30 105 }
+				b_civray = {
+					province = 16099
+
+					color = { 30 30 105 }
+				}
+				b_charroux = {
+					province = 16100
+
+					color = { 50 50 130 }
+				}
+				b_nanteuil = {
+					province = 2251
+
+					color = { 43 24 226 }
+				}
+				b_civaux = {
+					province = 16101
+
+					color = { 50 50 130 }
+				}	
+				b_messignac = {
+					province = 16102
+
+					color = { 15 5 125 }
+				}
+			}
+			c_rochechouart = { # 
+				color = { 130 30 105 }
+				b_rochechouart = {
+					province = 16103
+
+					color = { 35 10 255 }
+				}
+				b_chabanais = {
+					province = 16104
+
+					color = { 43 24 226 }
+				}
+				b_confolens = {
+					province = 16105
+
+					color = { 15 5 125 }
+				}
+			}
+			c_loudun = { # 
+				color = { 130 30 105 }
+				b_richelieu = {
+					province = 16106
+
+					color = { 130 30 105 }
+				}
+				b_loudun = {
+					province = 2256
+
+					color = { 130 30 105 }
+				}				
+				b_fontevraud = {
+					province = 16107
+
+					color = { 130 30 105 }
+				}
+			}
+			c_lusignan = { # 
+				color = { 30 30 105 }
+				b_lusignan = {
+					province = 2249
+
+					color = { 30 30 105 }
+				}
+				b_chize = {
+					province = 2250
+
+					color = { 30 30 105 }
+				}
+				b_melle = {
+					province = 16108
+
+					color = { 30 30 105 }
+				}
+				b_brioux = {
+					province = 16109
+
+					color = { 30 30 105 }
+				}
+				b_saint_maixent = {
+					province = 16110
+
+					color = { 30 30 105 }
+				}
+				b_couhe = {
+					province = 16111
+
+					color = { 30 30 105 }
+				}
+				b_londigny = {
+					province = 16112
+
+					color = { 30 30 105 }
+				}
+			}
+			c_niort = { # 
+				color = { 30 30 105 }
+				b_germond = {
+					province = 16113
+
+					color = { 30 30 105 }
+				}
+				b_niort = {
+					province = 2254
+
+					color = { 30 30 105 }
+				}
+				b_chatelliers = {
+					province = 16114
+
+					color = { 30 30 105 }
+				}
+				b_maillezais = {
+					province = 16115
+
+					color = { 30 30 105 }
+				}
+			}
+			c_montaigu = { # 
+				color = { 55 60 150 }
+				b_saint_philbert = {
+					province = 16116
+
+					color = { 55 60 150 }
+				}
+				b_bouin = {
+					province = 16117
+
+					color = { 55 60 150 }
+				}
+				b_yeu = {
+					province = 16118
+
+					color = { 55 60 150 }
+				}
+			}
+			c_tiffauges = { # 
+				color = { 55 60 150 }
+				b_montaigu = {
+					province = 2150
+
+					color = { 55 60 150 }
+				}
+				b_maulevrier = {
+					province = 2259
+
+					color = { 55 60 150 }
+				}
+				b_montfaucon_vendee = {
+					province = 16119
+
+					color = { 55 60 150 }
+				}
+				b_tiffauges = {
+					province = 16120
+
+					color = { 55 60 150 }
+				}
+				b_clisson = {
+					province = 16121
+
+					color = { 131 145 145 }
+				}
+			}
+			c_thouars = { # 
+				color = { 35 35 130 }
+				b_thouars = {
+					province = 2257
+
+					color = { 35 35 130 }
+				}
+				b_bressuire = {
+					province = 16122
+
+					color = { 35 35 130 }
+				}
+				b_argentonnay = {
+					province = 16123
+
+					color = { 35 35 130 }
+				}
+				b_montreuil_bellay = {
+					province = 16124
+
+					color = { 30 80 230 }
+				}
+				b_passavant = {
+					province = 16125
+
+					color = { 30 80 230 }
+				}
+				b_vihiers = {
+					province = 16126
+
+					color = { 30 80 230 }
+				}
+			}
+			c_parthenay = { # 
+				color = { 130 30 105 }
+				b_parthenay = {
+					province = 2255
+
+					color = { 35 35 130 }
+				}
+				b_moncontour = {
+					province = 16127
+
+					color = { 35 35 130 }
+				}
+				b_moncoutant = {
+					province = 16128
+
+					color = { 35 35 130 }
+				}
+			}
+			c_herbauges = { # 
+				color = { 35 35 130 }
+				b_talmont = {
+					province = 2149
+
+					color = { 55 60 150 }
+				}
+				b_olonne = {
+					province = 16129
+
+					color = { 35 35 130 }
+				}
+				b_la_roche_sur_yon = {
+					province = 16130
+
+					color = { 55 60 150 }
+				}
+				b_brem = {
+					province = 16131
+
+					color = { 35 35 130 }
+				}
+				b_achard = {
+					province = 16132
+
+					color = { 55 60 150 }
+				}
+				b_commequiers = {
+					province = 16133
+
+					color = { 55 60 150 }
+				}
+			}
+			c_fontenay = { # 
+				color = { 130 30 105 }
+				b_fontenay = {
+					province = 2148
+
+					color = { 35 35 130 }
+				}
+				b_lucon = {
+					province = 16134
+
+					color = { 35 35 130 }
+				}
+				b_marans = {
+					province = 16135
+
+					color = { 35 35 130 }
+				}
+				b_chantonnay = {
+					province = 16136
+
+					color = { 35 35 130 }
+				}
+				b_chateaumur = {
+					province = 2258
+
+					color = { 35 35 130 }
+				}
+				b_moricq = {
+					province = 16137
+
+					color = { 35 35 130 }
+				}
+			}
+		}
+		d_auvergne = {
+			color = { 54 10 243 }
+			capital = c_auvergne
+
+			c_auvergne = { # 
+				color = { 54 10 243 }
+				b_aurillac = {
+					province = 2294
+
+					color = { 54 10 243 }
+				}
+				b_carlat = {
+					province = 2293
+
+					color = { 54 10 243 }
+				}
+				b_mauriac = {
+					province = 16138
+
+					color = { 54 10 243 }
+				}
+				b_calvinet = {
+					province = 16139
+
+					color = { 54 10 243 }
+				}
+				b_maurs = {
+					province = 16140
+
+					color = { 54 10 243 }
+				}
+				b_apchon = {
+					province = 16141
+
+					color = { 54 10 243 }
+				}
+			}
+			c_mercoeur = { # 
+				color = { 65 7 225 }
+				b_massiac = {
+					province = 2290
+
+					color = { 65 7 225 }
+				}
+				b_mercaeur = {
+					province = 2291
+
+					color = { 130 55 205 }
+				}
+				b_saint_flour = {
+					province = 16142
+
+					color = { 65 7 225 }
+				}
+			}
+			c_clermont_sur_allier = { # 
+				color = { 65 7 225 }
+				b_montferrand_auvergne = {
+					province = 2289
+
+					color = { 65 7 225 }
+				}
+				b_clermont_sur_ailler = {
+					province = 16143
+
+					color = { 65 7 225 }
+				}
+				b_riom = {
+					province = 16144
+
+					color = { 65 7 225 }
+				}
+				b_menat = {
+					province = 16145
+
+					color = { 65 7 225 }
+				}
+				b_crocq = {
+					province = 16146
+
+					color = { 65 7 225 }
+				}
+				b_volvic = {
+					province = 16147
+
+					color = { 65 7 225 }
+				}
+			}
+			c_montpensier = { # 
+				color = { 80 35 255 }
+				b_montpensier = {
+					province = 2288
+
+					color = { 65 7 225 }
+				}
+				b_randan = {
+					province = 16148
+
+					color = { 65 7 225 }
+				}
+				b_gannat = {
+					province = 16149
+
+					color = { 65 7 225 }
+				}
+			}
+			c_thiers = { # 
+				color = { 80 35 255 }
+				b_thiers = {
+					province = 2299
+
+					color = { 80 35 255 }
+				}
+				b_le_mayet = {
+					province = 16150
+
+					color = { 37 10 150 }
+				}
+				b_ris = {
+					province = 16151
+
+					color = { 37 10 150 }
+				}
+				b_ravel = {
+					province = 16152
+
+					color = { 37 10 150 }
+				}
+			}
+			c_turluron = { # 
+				color = { 80 35 255 }
+				b_turluron = {
+					province = 16153
+
+					color = { 80 35 255 }
+				}
+				b_olliergues = {
+					province = 16154
+
+					color = { 80 35 255 }
+				}
+				b_manglieu = {
+					province = 16155
+
+					color = { 80 35 255 }
+				}
+				b_cunlhat = {
+					province = 16156
+
+					color = { 80 35 255 }
+				}
+			}
+			c_livradois = { # 
+				color = { 80 35 255 }
+				b_brioude = {
+					province = 16157
+
+					color = { 80 35 255 }
+				}
+				b_ambert = {
+					province = 2300
+
+					color = { 80 35 255 }
+				}
+				b_langeac = {
+					province = 16158
+
+					color = { 70 0 215 }
+				}
+				b_nonette = {
+					province = 16159
+
+					color = { 80 35 255 }
+				}
+			}
+			c_velay = { # 
+				color = { 70 0 215 }
+				b_saint_paulien = {
+					province = 2225
+
+					color = { 70 0 215 }
+				}
+				b_arlempdes = {
+					province = 16160
+
+					color = { 70 0 215 }
+				}
+				b_beauzac = {
+					province = 2296
+
+					color = { 70 0 215 }
+				}
+				b_polignac = {
+					province = 16161
+
+					color = { 70 0 215 }
+				}
+				b_artias = {
+					province = 16162
+
+					color = { 70 0 215 }
+				}
+				b_allegre = {
+					province = 16163
+
+					color = { 70 0 215 }
+				}
+				b_le_puy = {
+					province = 16164
+
+					color = { 70 0 215 }
+				}
+				b_velay = {
+					province = 16165
+
+					color = { 70 0 215 }
+				}
+				b_chapteuil = {
+					province = 16166
+
+					color = { 70 0 215 }
+				}
+				b_montlaur_velay = {
+					province = 16301
+					
+					color = { 195 70 95 }
+				}
+			}
+			c_vodable = { # 
+				color = { 130 20 195 }
+				b_vodable = {
+					province = 16167
+
+					color = { 65 7 225 }
+				}
+				b_issoire = {
+					province = 16168
+
+					color = { 65 7 225 }
+				}
+				b_luget = {
+					province = 16169
+
+					color = { 54 10 243 }
+				}
+				b_la_tour = {
+					province = 2295
+
+					color = { 65 7 225 }
+				}
+				b_tallende = {
+					province = 16170
+
+					color = { 65 7 225 }
+				}
+			}
+			c_murat = { # 
+				color = { 130 20 195 }
+				b_murat = {
+					province = 2292
+
+					color = { 54 10 243 }
+				}
+				b_pierrefort = {
+					province = 16171
+
+					color = { 54 10 243 }
+				}
+				b_chaudes_aigues = {
+					province = 16172
+
+					color = { 130 55 205 }
+				}
+			}
+		}
+		d_bourbon = {
+			color = { 26 10 135 }
+			capital = c_bourbon
+
+			c_bourbon = { # 
+				color = { 26 10 135 }
+				b_bourbon = {
+					province = 2310
+
+					color = { 26 10 135 }
+				}
+				b_lurcy = {
+					province = 15776
+
+					color = { 26 10 135 }
+				}
+				b_cerilly = {
+					province = 15777
+
+					color = { 26 10 135 }
+				}
+				b_souvigny = {
+					province = 15778
+
+					color = { 26 10 135 }
+				}
+				b_moulins = {
+					province = 2307
+
+					color = { 30 75 165 }
+				}
+				b_torcy = {
+					province = 15779
+
+					color = { 30 75 165 }
+				}
+			}
+			c_montlucon = { # 
+				color = { 37 10 150 }
+				b_montlucon = {
+					province = 2308
+
+					color = { 26 10 135 }
+				}
+				b_herisson = {
+					province = 15780
+
+					color = { 26 10 135 }
+				}
+				b_neris = {
+					province = 15781
+
+					color = { 26 10 135 }
+				}
+			}
+			c_denobrensis = { # 
+				color = { 37 10 150 }
+				b_chatel_de_neuvre = {
+					province = 15782
+
+					color = { 37 10 150 }
+				}
+				b_saint_pourcain = {
+					province = 2309
+
+					color = { 37 10 150 }
+				}
+				b_cosnedallier = {
+					province = 15783
+
+					color = { 37 10 150 }
+				}
+			}
+			c_jaligny = { # 
+				color = { 37 10 150 }
+				b_jaligny = {
+					province = 2306
+
+					color = { 37 10 150 }
+				}
+				b_saligny = {
+					province = 15784
+
+					color = { 37 10 150 }
+				}
+				b_vichy = {
+					province = 15785
+
+					color = { 37 10 150 }
+				}
+				b_lapalisse = {
+					province = 15786
+
+					color = { 37 10 150 }
+				}
+			}
+		}
+		d_la_marche = {
+			color = { 26 15 130 }
+			capital = c_la_marche
+
+			c_la_marche = { # 
+				color = { 20 5 150 }
+				b_grandmont = {
+					province = 2285
+
+					color = { 20 5 150 }
+				}
+				b_gouzon = {
+					province = 2286
+
+					color = { 20 5 150 }
+				}
+				b_bridiers = {
+					province = 15787
+
+					color = { 20 5 150 }
+				}
+				b_gueret = {
+					province = 15788
+
+					color = { 20 5 150 }
+				}
+				b_bonnat = {
+					province = 15789
+
+					color = { 20 5 150 }
+				}
+				b_bourganouf = {
+					province = 15790
+
+					color = { 20 5 150 }
+				}
+			}
+			c_combraille = { # 
+				color = { 15 5 125 }
+				b_chambon = {
+					province = 15791
+
+					color = { 20 5 150 }
+				}
+				b_lepaud = {
+					province = 15792
+
+					color = { 20 5 150 }
+				}
+				b_evaux = {
+					province = 15793
+
+					color = { 20 5 150 }
+				}
+				b_auzances = {
+					province = 15794
+
+					color = { 20 5 150 }
+				}
+				b_montaigut = {
+					province = 15795
+
+					color = { 20 5 150 }
+				}
+			}
+			c_aubusson = { # 
+				color = { 15 5 125 }
+				b_aubusson = {
+					province = 2287
+
+					color = { 20 5 150 }
+				}
+				b_nigremont = {
+					province = 15796
+
+					color = { 20 5 150 }
+				}
+				b_eymoutiers = {
+					province = 15797
+
+					color = { 20 5 150 }
+				}
+			}
+			c_bellac = { # 
+				color = { 15 5 125 }
+				b_bellac = {
+					province = 2284
+
+					color = { 15 5 125 }
+				}
+				b_la_tremouille = {
+					province = 2464
+
+					color = { 15 5 125 }
+				}
+				b_le_dorat = {
+					province = 15798
+
+					color = { 15 5 125 }
+				}
+				b_brosse = {
+					province = 15799
+
+					color = { 15 5 125 }
+				}
+				b_rancon = {
+					province = 15800
+
+					color = { 15 5 125 }
+				}
+			}
+			c_boussac = { # Boussac / Marche-Berry Seam
+				color = { 180 130 110 }
+				b_boussac = {
+					province = 15411
+
+					color = { 26 10 135 }
+				}
+				b_boussac_bourg = {
+					province = 15412
+
+					color = { 26 10 135 }
+				}
+				b_chateaumeillant = {
+					province = 2281
+
+					color = { 26 10 135 }
+				}
+			}
+		}
+		d_berry = {
+			color = { 30 40 220 }
+			capital = c_bourges
+
+			c_berry = { # Berry West / Déols (Pagus Bituricensis)
+				color = { 30 40 220 }
+				b_deols = {
+					province = 2280
+
+					color = { 30 40 220 }
+				}
+				b_chateauroux = {
+					province = 2279
+
+					color = { 30 40 220 }
+				}
+				b_argenton_sur_creuse = {
+					province = 15393
+
+					color = { 30 40 220 }
+				}
+				b_levroux = {
+					province = 15394
+
+					color = { 42 65 190 }
+				}
+				b_vatan = {
+					province = 15395
+
+					color = { 42 65 190 }
+				}
+				b_lachatre = {
+					province = 15396
+
+					color = { 42 65 190 }
+				}
+				b_lignieres = {
+					province = 15397
+
+					color = { 26 10 135 }
+				}
+			}
+			c_buzancais = { # Buzancais
+				color = { 30 40 220 }
+				b_buzancais = {
+					province = 15398
+
+					color = { 30 40 220 }
+				}
+				b_chatillon_sur_indre = {
+					province = 15399
+
+					color = { 30 40 220 }
+				}
+				b_preuilly = {
+					province = 15400
+
+					color = { 42 65 190 }
+				}
+				b_brenne = {
+					province = 15401
+
+					color = { 42 65 190 }
+				}
+			}
+			c_issoudun = { # Issoudun
+				color = { 30 40 220 }
+				b_issoudun = {
+					province = 2278
+
+					color = { 25 50 250 }
+				}
+				b_valencay = {
+					province = 2277
+
+					color = { 25 50 250 }
+				}
+				b_massay = {
+					province = 15402
+
+					color = { 25 50 250 }
+				}
+				b_gracay = {
+					province = 15403
+
+					color = { 25 50 250 }
+				}
+				b_montresor = {
+					province = 15404
+
+					color = { 25 50 250 }
+				}
+				b_lury = {
+					province = 15405
+
+					color = { 25 50 250 }
+				}
+			}
+			c_bourges = { # Bourges
+				color = { 30 40 220 }
+				b_bourges = {
+					province = 2312
+
+					color = { 35 50 250 }
+				}
+				b_dun_sur_auron = {
+					province = 15406
+
+					color = { 35 50 250 }
+				}
+				b_les_aix_angillon = {
+					province = 15407
+
+					color = { 35 50 250 }
+				}
+				b_baugy = {
+					province = 15408
+
+					color = { 35 50 250 }
+				}
+				b_sancergues = {
+					province = 15409
+
+					color = { 5 30 175 }
+				}
+				b_sancoins = {
+					province = 15410
+
+					color = { 5 30 175 }
+				}
+			}
+			c_orval = { # Orval
+				color = { 30 40 220 }
+				b_orval = {
+					province = 2311
+
+					color = { 26 10 135 }
+				}
+				b_epineuil = {
+					province = 15413
+
+					color = { 26 10 135 }
+				}
+				b_chateauneuf_sur_cher = {
+					province = 15414
+
+					color = { 26 10 135 }
+				}
+			}
+			c_vierzon = { # Vierzon
+				color = { 10 16 243 }
+				b_vierzon = {
+					province = 2315
+
+					color = { 10 16 243 }
+				}
+				b_salbris = {
+					province = 15585
+
+					color = { 10 16 243 }
+				}
+				b_vouzon = {
+					province = 15586
+
+					color = { 10 16 243 }
+				}
+			}
+			c_sancerre = { # Sancerre
+				color = { 10 16 243 }
+				b_sancerre = {
+					province = 2314
+
+					color = { 5 30 175 }
+				}
+				b_saint_gondon = {
+					province = 15595
+
+					color = { 5 30 175 }
+				}
+				b_herry = {
+					province = 2313
+
+					color = { 5 30 175 }
+				}
+				b_chatillon_sur_loire = {
+					province = 15596
+
+					color = { 5 30 175 }
+				}
+			}
+		}
+	}

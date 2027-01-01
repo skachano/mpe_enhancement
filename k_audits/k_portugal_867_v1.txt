@@ -1,0 +1,508 @@
+# k_portugal 867 v1: capital pointer updated from c_lisboa (in k_badajoz.d_ribatejo) to c_porto.
+	k_portugal = {
+		color = { 182 88 5 }
+
+		capital = c_porto # Lisboa
+		can_be_named_after_dynasty = no
+
+		cultural_names = {
+			name_list_bedouin = cn_burtughal
+			name_list_baranis = cn_burtughal
+			name_list_butr = cn_burtughal
+			name_list_zaghawa = cn_burtughal
+			name_list_levantine = cn_burtughal
+			name_list_egyptian = cn_burtughal
+			name_list_maghrebi = cn_burtughal
+			name_list_andalusian = cn_burtughal
+			name_list_yemeni = cn_burtughal
+		}
+
+		can_create = {
+			trigger_if = {
+				limit = {
+					is_ai = yes
+				}
+				faith = { religion_tag = christianity_religion }
+			}
+		}
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = culture:portuguese
+				}
+				add = @correct_culture_primary_score
+			}
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_iberian }
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+
+
+		d_porto = {
+			color = { 182 88 5 }
+			
+			capital = c_porto # porto
+			can_be_named_after_dynasty = no
+
+			cultural_names = {
+				name_list_bedouin = cn_burtughal
+				name_list_baranis = cn_burtughal
+				name_list_butr = cn_burtughal
+				name_list_zaghawa = cn_burtughal
+				name_list_levantine = cn_burtughal
+				name_list_egyptian = cn_burtughal
+				name_list_maghrebi = cn_burtughal
+				name_list_andalusian = cn_burtughal
+				name_list_yemeni = cn_burtughal
+			}
+			
+			c_porto = {
+				color = { 182 88 5 }
+				can_be_named_after_dynasty = no
+
+				cultural_names = {
+					name_list_bedouin = cn_burtughal
+					name_list_baranis = cn_burtughal
+					name_list_butr = cn_burtughal
+					name_list_zaghawa = cn_burtughal
+					name_list_levantine = cn_burtughal
+					name_list_egyptian = cn_burtughal
+					name_list_maghrebi = cn_burtughal
+					name_list_andalusian = cn_burtughal
+					name_list_yemeni = cn_burtughal
+				}
+				
+				b_porto = {
+					province = 1760
+
+					color = { 182 88 5 }
+				}
+				b_lousada = {
+					province = 18825
+
+					color = { 182 88 5 }
+				}
+				b_guimaraes = {
+					province = 1766
+
+					color = { 182 88 5 }
+				}
+				b_arnoia = {
+					province = 18826
+
+					color = { 182 88 5 }
+				}
+				b_lanhoso = {
+					province = 18827
+
+					color = { 182 88 5 }
+				}
+				b_sao_mamede = {
+					province = 18828
+
+					color = { 182 88 5 }
+				}
+				b_maia = {
+					province = 18829
+
+					color = { 182 88 5 }
+				}
+			}
+			c_lima = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_melgaco = {
+					province = 18830
+
+					color = { 182 88 5 }
+				}
+				b_valenca = {
+					province = 18831
+
+					color = { 182 88 5 }
+				}
+				b_ponte_de_lima = {
+					province = 18832
+
+					color = { 182 88 5 }
+				}
+				b_moncao = {
+					province = 18833
+
+					color = { 182 88 5 }
+				}
+				b_caminha = {
+					province = 18834
+
+					color = { 182 88 5 }
+				}
+				b_vianadocastelo = {
+					province = 1761
+
+					color = { 182 88 5 }
+				}
+			}
+			c_braga = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_braga = {
+					province = 18835
+
+					color = { 182 88 5 }
+				}
+				b_neiva = {
+					province = 18836
+
+					color = { 182 88 5 }
+				}
+				b_barcelos = {
+					province = 18837
+
+					color = { 182 88 5 }
+				}
+				b_dume = {
+					province = 18838
+
+					color = { 182 88 5 }
+				}
+			}
+			c_braganza = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_braganza = {
+					province = 1763
+
+					color = { 175 75 15 }
+				}
+				b_vinhais = {
+					province = 18839
+
+					color = { 175 75 15 }
+				}
+				b_agrochao = {
+					province = 18840
+
+					color = { 175 75 15 }
+				}
+				b_macaeda = {
+					province = 18841
+
+					color = { 175 75 15 }
+				}
+				b_vimioso = {
+					province = 18842
+
+					color = { 175 75 15 }
+				}
+				b_outeiro = {
+					province = 18843
+
+					color = { 175 75 15 }
+				}
+			}
+			c_chaves = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_chaves = {
+					province = 18844
+
+					color = { 175 75 15 }
+				}
+				b_lindoso = { #Chaves
+					province = 1762
+
+					color = { 182 88 5 }
+				}
+				b_valdevez = {
+					province = 18845
+
+					color = { 182 88 5 }
+				}
+				b_montalegre = {
+					province = 18846
+
+					color = { 182 88 5 }
+				}
+				b_pondras = {
+					province = 18847
+
+					color = { 182 88 5 }
+				}
+			}
+			c_mirandela = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_mirandela = {
+					province = 18848
+
+					color = { 175 75 15 }
+				}
+				b_aguiair = {
+					province = 18849
+
+					color = { 175 75 15 }
+				}
+				b_anciaes = {
+					province = 18850
+
+					color = { 175 75 15 }
+				}
+				b_murca = {
+					province = 18851
+
+					color = { 175 75 15 }
+				}
+				b_villa_real = {
+					province = 1765
+
+					color = { 175 75 15 }
+				}
+				b_padrela = {
+					province = 18852
+
+					color = { 175 75 15 }
+				}
+			}
+			c_douro = {
+				color = { 175 75 15 }
+				can_be_named_after_dynasty = no
+				
+				b_moncorvo = {
+					province = 18853
+
+					color = { 175 75 15 }
+				}
+				b_miranda_do_duoro = { #Miranda do Douro
+					province = 1764
+
+					color = { 175 75 15 }
+				}
+				b_mogadouro = {
+					province = 1767
+
+					color = { 175 75 15 }
+				}
+				b_algoso = {
+					province = 18854
+
+					color = { 175 75 15 }
+				}
+				b_alfandega = {
+					province = 18855
+
+					color = { 175 75 15 }
+				}
+				b_freixo = {
+					province = 18856
+
+					color = { 175 75 15 }
+				}
+			}
+		}
+
+		d_coimbra = {
+			color = { 182 108 45 }
+
+			capital = c_coimbra #Coimbra
+			can_be_named_after_dynasty = no
+
+			cultural_names = {
+				name_list_bedouin = cn_kulumriyya
+				name_list_baranis = cn_kulumriyya
+				name_list_butr = cn_kulumriyya
+				name_list_zaghawa = cn_kulumriyya
+				name_list_levantine = cn_kulumriyya
+				name_list_egyptian = cn_kulumriyya
+				name_list_maghrebi = cn_kulumriyya
+				name_list_andalusian = cn_kulumriyya
+				name_list_yemeni = cn_kulumriyya
+			}
+
+			c_coimbra = {
+				color = { 182 108 45 }
+				can_be_named_after_dynasty = no
+
+				cultural_names = {
+					name_list_bedouin = cn_kulumriyya
+					name_list_baranis = cn_kulumriyya
+					name_list_butr = cn_kulumriyya
+					name_list_zaghawa = cn_kulumriyya
+					name_list_levantine = cn_kulumriyya
+					name_list_egyptian = cn_kulumriyya
+					name_list_maghrebi = cn_kulumriyya
+					name_list_andalusian = cn_kulumriyya
+					name_list_yemeni = cn_kulumriyya
+				}
+				
+				b_coimbra = {
+					province = 1758
+
+					color = { 182 108 45 }
+				}
+				b_montemor = {
+					province = 18857
+
+					color = { 182 108 45 }
+				}				
+				b_soure = {
+					province = 18858
+
+					color = { 182 108 45 }
+				}				
+				b_pombal = {
+					province = 18859
+
+					color = { 182 108 45 }
+				}
+				b_lorvao = {
+					province = 18860
+
+					color = { 182 108 45 }
+				}
+				b_miranda_do_corvo = {
+					province = 18861
+
+					color = { 182 108 45 }
+				}
+				b_figueira_da_foz = {
+					province = 18862
+
+					color = { 182 108 45 }
+				}
+			}
+			c_viseu = {
+				color = { 165 95 55 }
+				can_be_named_after_dynasty = no
+				
+				b_viseu = {
+					province = 1769
+
+					color = { 165 95 55 }
+				}
+				b_almeida = {
+					province = 1770
+
+					color = { 165 95 55 }
+				}
+				b_pinhel = {
+					province = 18863
+
+					color = { 165 95 55 }
+				}
+				b_trancoso = {
+					province = 18864
+
+					color = { 165 95 55 }
+				}
+				b_linhares = {
+					province = 18865
+
+					color = { 165 95 55 }
+				}
+			}
+			c_guarda = {
+				color = { 165 95 55 }
+				can_be_named_after_dynasty = no
+				
+				b_guarda = {
+					province = 18866
+
+					color = { 165 95 55 }
+				}
+				b_covilha = {
+					province = 18867
+
+					color = { 165 95 55 }
+				}
+				b_alfaiates = {
+					province = 18868
+
+					color = { 165 95 55 }
+				}
+				b_sabugal = {
+					province = 18869
+
+					color = { 165 95 55 }
+				}
+			}
+			c_aveiro = {
+				color = { 190 100 40 }
+				can_be_named_after_dynasty = no
+				
+				b_feira = {
+					province = 1759
+
+					color = { 190 100 40 }
+				}
+				b_aveiro = {
+					province = 18870
+
+					color = { 190 100 40 }
+				}
+				b_paiva = {
+					province = 18871
+
+					color = { 190 100 40 }
+				}
+				b_arouca = {
+					province = 18872
+
+					color = { 190 100 40 }
+				}
+				b_gaia = {
+					province = 18873
+
+					color = { 190 100 40 }
+				}
+				b_agueda = {
+					province = 18874
+
+					color = { 182 108 45 }
+				}
+			}
+			c_lamego = {
+				color = { 190 100 40 }
+				can_be_named_after_dynasty = no
+				
+				b_cinfaes = {
+					province = 18875
+
+					color = { 190 100 40 }
+				}
+				b_gralheira = { #Cinfaes
+					province = 2003
+
+					color = { 190 100 40 }
+				}
+				b_lamego = {
+					province = 1768
+
+					color = { 190 100 40 }
+				}
+				b_castelorodrigo = {
+					province = 18876
+
+					color = { 190 100 40 }
+				}
+				b_meda = {
+					province = 18877
+
+					color = { 190 100 40 }
+				}
+				b_carquere = {
+					province = 18878
+
+					color = { 190 100 40 }
+				}
+			}
+		}
+	}

@@ -1,0 +1,526 @@
+{
+  "target_file": "eastern_europe_steppe/h_turan.json",
+  "summary": "Bottom-up 867 CE audit of h_turan: fixed all 4 disconnected d_ counties (d_darghan, d_oshrusana, d_uzboy, d_zamakhshar), split oversized 8-barony d_ferghana and d_khojand into contiguous 867 rustaqs (d_miyan_rudan, d_bab), elevated Afrighid Khwarazm to e_khwarazm with East/West bank duchies (k_khorezm at Kath and k_gurganj at Gurganj), moved nomadic k_uzboy to e_oghuz_il, replaced post-867/Russian/Soviet/modern toponyms and archaeological ruin names, and filed cross-file border requests for d_toksun (h_kimakia) and d_luobupo (h_china).",
+  "create_titles": {
+    "e_khwarazm": {
+      "tier": "e",
+      "parent": "h_turan",
+      "capital": "c_kath",
+      "english_name": "Khwarazm",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_khorezm"
+        ],
+        "historical_entity": "Kingdom of Khwarazm (Afrighid Khwarazmshahs, 867)",
+        "historical_type": "kingdom",
+        "continuity_parent": null,
+        "sources": [
+          "al-Biruni, al-Athar al-Baqiya",
+          "al-Istakhri, Kitab al-Masalik wa'l-Mamalik",
+          "Hudud al-Alam"
+        ],
+        "notes": "Independent Afrighid kingdom in 867 CE distinct from Samanid Sogdia/Transoxiana (e_transoxiana) and continuous into the post-867 Ma'munid and Anushteginid peer kingdom."
+      }
+    },
+    "k_gurganj": {
+      "tier": "k",
+      "parent": "e_khwarazm",
+      "capital": "c_gurganj",
+      "english_name": "Gurganj",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_gurganj",
+          "c_khiva",
+          "c_zamakhshar",
+          "c_darghan"
+        ],
+        "historical_entity": "West-Bank Khwarazm / Amirate of Gurganj (Ma'munid sphere)",
+        "historical_type": "appanage",
+        "continuity_parent": "k_khorezm",
+        "sources": [
+          "al-Istakhri, Kitab al-Masalik wa'l-Mamalik",
+          "al-Maqdisi, Ahsan al-Taqasim"
+        ],
+        "notes": "West-bank Oxus division of Khwarazm centered at Gurganj (later Ma'munid seat rivaling Afrighid Kath on the east bank); pairs with east-bank k_khorezm under e_khwarazm."
+      }
+    },
+    "d_miyan_rudan": {
+      "tier": "d",
+      "parent": "k_ferghana",
+      "capital": "c_najm",
+      "english_name": "Miyan-Rudan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_najm",
+          "b_miyan-rudan",
+          "b_khaylam",
+          "b_karwan"
+        ],
+        "historical_entity": "Miyan-Rudan rustaq of Ferghana (between Naryn and Kara-Darya)",
+        "historical_type": "county",
+        "continuity_parent": "d_ferghana",
+        "sources": [
+          "al-Istakhri, Kitab al-Masalik wa'l-Mamalik",
+          "Ibn Hawqal, Surat al-Ard"
+        ],
+        "notes": "Splits oversized 8-barony d_ferghana along the attested 9th-10th c. Miyan-Rudan interfluve district (Najm, Khaylam, Karwan, Miyan-Rudan), leaving Akhsikath/Kasan as 4 baronies."
+      }
+    },
+    "d_bab": {
+      "tier": "d",
+      "parent": "k_ferghana",
+      "capital": "c_pop",
+      "english_name": "Bab",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_pop",
+          "b_wankath",
+          "b_jajistan",
+          "b_ferghana_achangaran"
+        ],
+        "historical_entity": "Bab (Pap) and northern Syr Darya Ferghana district",
+        "historical_type": "county",
+        "continuity_parent": "d_khojand",
+        "sources": [
+          "al-Istakhri, Kitab al-Masalik wa'l-Mamalik",
+          "Hudud al-Alam"
+        ],
+        "notes": "Splits oversized 8-barony d_khojand across the Syr Darya: north-bank Bab (Pap), Wankath, Jajistan, and Ahangaran form contiguous d_bab while Khojand and Kand-i-Badam remain in d_khojand."
+      }
+    }
+  },
+  "reparent": {
+    "c_jakarband": "d_kath",
+    "c_khawas": "d_zamin",
+    "c_dekcha": "d_nebit_dag",
+    "c_zamakhshar": "d_gurganj",
+    "c_najm": "d_miyan_rudan",
+    "c_karwan": "d_miyan_rudan",
+    "c_khaylam": "d_miyan_rudan",
+    "c_miyan-rudan": "d_miyan_rudan",
+    "c_pop": "d_bab",
+    "c_wankath": "d_bab",
+    "c_jajistan": "d_bab",
+    "c_ferghana_achangaran": "d_bab",
+    "k_khorezm": "e_khwarazm",
+    "d_gurganj": "k_gurganj",
+    "d_zamakhshar": "k_gurganj",
+    "d_khiva": "k_gurganj",
+    "d_darghan": "k_gurganj",
+    "k_uzboy": "e_oghuz_il"
+  },
+  "set_capital": {
+    "k_khorezm": "c_kath"
+  },
+  "update_titles": {
+    "d_zamakhshar": {
+      "english_name": "Nazvar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nazvar (Nuzvar) district of West Khwarazm",
+        "historical_type": "county",
+        "notes": "Aligned with settled capital c_nazvar after moving disconnected c_zamakhshar to d_gurganj."
+      }
+    },
+    "d_raimskoe": {
+      "english_name": "Kamyshlybash",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kamyshlybash lower Syr Darya pastures",
+        "historical_type": "ulus",
+        "notes": "Replaced 1847 Russian Fort Raim (Raimskoe) anachronism with local Lake Kamyshlybash hydronym."
+      }
+    },
+    "d_luobupo": {
+      "english_name": "Yumenguan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yumenguan (Jade Gate Pass) Tang frontier district",
+        "historical_type": "county",
+        "notes": "Replaced modern Pinyin Luobupo (Lop Nor) with Tang-era Yumenguan Pass; requested transfer to h_china."
+      }
+    },
+    "d_uzgend_KARA": {
+      "english_name": "Özkend",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Syr Darya Özkend Oghuz frontier district",
+        "historical_type": "ulus",
+        "notes": "Distinguished Syr Darya Özkend from Ferghana's Uzgend (d_uzgend)."
+      }
+    },
+    "d_nasrabad": {
+      "english_name": "Jidghil",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jidghil highland district of northeastern Ferghana",
+        "historical_type": "county",
+        "notes": "Eliminated duplicate 'Akhsikath' name (already capital of d_ferghana) using 9th-10th c. attested Jidghil."
+      }
+    },
+    "c_omotrunnaisse": {
+      "english_name": "Shanshan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shanshan (southeastern Lop oasis corridor)",
+        "historical_type": "settlement",
+        "notes": "Replaced garbled placeholder 'Omotrunnaisse' with pre-867 Han-Tang regional name Shanshan."
+      }
+    },
+    "c_dunhuang": {
+      "english_name": "Yumenguan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yumenguan (Jade Gate Pass, Tang frontier garrison)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced modern Pinyin 'Luobupo' and cleared stale cultural_names with pre-867 Tang pass Yumenguan."
+      }
+    },
+    "c_nanhu_TARIM": {
+      "english_name": "Yangguan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yangguan Pass (Tang Guiyi frontier oasis)",
+        "historical_type": "city",
+        "notes": "Replaced modern Chinese village name 'Nanhu' with pre-867 Tang pass Yangguan."
+      }
+    },
+    "c_hoxud": {
+      "english_name": "Weixu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Weixu (pre-867 Yanqi oasis northeast of Lake Bosten)",
+        "historical_type": "settlement",
+        "notes": "Replaced 17th-c. Oirat Mongol ethnonym 'Hoxud' (Khoshut) with Han-Tang oasis Weixu."
+      }
+    },
+    "c_bagrax": {
+      "english_name": "Shikshin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shikshin (pre-867 Buddhist oasis settlement near Karashar)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 Mongolic lake name 'Bagrax' (which also duplicates Bosten) with pre-867 Shikshin."
+      }
+    },
+    "c_kongque": {
+      "english_name": "Quli",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Quli (Han-Tang oasis on the lower Konqi River)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern Mandarin 'Kongque' (Peacock River) with pre-867 oasis Quli."
+      }
+    },
+    "c_stwerap": {
+      "english_name": "Toshqan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toshqan (Taushqan) River corridor west of Aksu",
+        "historical_type": "hydronym",
+        "notes": "Replaced corrupted/garbled placeholder 'Stwerap' with local Toshqan River hydronym."
+      }
+    },
+    "c_kona_xahar": {
+      "english_name": "Mor",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mor Buddhist Monastery (pre-867 Kashgar)",
+        "historical_type": "monastery",
+        "notes": "Replaced modern Uyghur 'Kona Xahar' (Old City) with pre-867 Buddhist monastery complex Mor."
+      }
+    },
+    "c_yengi_xahar": {
+      "english_name": "Opal",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Opal oasis settlement near Kashgar",
+        "historical_type": "city",
+        "notes": "Replaced early-modern Uyghur 'Yengi Xahar' (New City) with early medieval oasis Opal."
+      }
+    },
+    "c_yengisar": {
+      "english_name": "Yinai",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yinai (Han-Tang oasis between Kashgar and Yarkand)",
+        "historical_type": "settlement",
+        "notes": "Replaced late-medieval/early-modern Turkic 'Yengisar' (Yengi Hisar) with pre-867 oasis Yinai."
+      }
+    },
+    "c_laodamogou": {
+      "english_name": "Phema",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phema (Pimo, Khotanese Saka oasis attested by Xuanzang)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern Chinese village name 'Laodamogou' with pre-867 Khotanese oasis Phema."
+      }
+    },
+    "c_turin_TARIM": {
+      "english_name": "Kuruk-Tagh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kuruk-Tagh (Dry Mountains bordering Kumtag and Lop Nor)",
+        "historical_type": "topographic",
+        "notes": "Replaced corrupted placeholder 'Turin' with local Kuruk-Tagh range."
+      }
+    },
+    "c_davlet-girei": {
+      "english_name": "Aral Chink",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Ustyurt Chink escarpment along the western Aral shore",
+        "historical_type": "topographic",
+        "notes": "Replaced 16th-century Crimean/Nogai eponym 'Davlet-Girei' with local Ustyurt Chink landform."
+      }
+    },
+    "c_raimskoe": {
+      "english_name": "Kamyshlybash",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Kamyshlybash Oghuz winter pastures",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1847 Russian Fort Raim ('Raimskoe') with Lake Kamyshlybash hydronym."
+      }
+    },
+    "c_kazalinsk": {
+      "english_name": "Syr Delta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Syr Darya delta pastures",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1853 Russian Fort No. 1 ('Kazalinsk') with lower Syr Darya delta hydronym."
+      }
+    },
+    "c_chimkent": {
+      "english_name": "Badam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Badam River valley in the Isfijab oasis",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 'Chimkent' (attested 12th-14th c.) with local Badam River hydronym."
+      }
+    },
+    "c_awliya-ata": {
+      "english_name": "Asa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Asa River valley west of Taraz",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Karakhanid saint eponym 'Awliya-Ata' with local Asa River hydronym."
+      }
+    },
+    "c_karakul": {
+      "english_name": "Kara-Kul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kara-Kul steppe lake in Muyunkum",
+        "historical_type": "hydronym",
+        "notes": "Removed Russian transliteration soft-sign apostrophe from 'Kara-Kul''."
+      }
+    },
+    "c_aq-masjid": {
+      "english_name": "Ashnas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ashnas (early medieval Oghuz settlement on the lower Syr Darya)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1817 Kokand fortress 'Aq-Masjid' with early medieval Syr Darya town Ashnas."
+      }
+    },
+    "c_oktyabr": {
+      "english_name": "Karatau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Karatau foothills north of the Syr Darya",
+        "historical_type": "topographic",
+        "notes": "Replaced Soviet 20th-century 'Oktyabr' (October Revolution) with Karatau topographic name."
+      }
+    },
+    "c_uzgend_KARA": {
+      "english_name": "Özkend",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Syr Darya Özkend (early medieval Oghuz town)",
+        "historical_type": "settlement",
+        "notes": "Distinguished Syr Darya Özkend from Ferghana's Uzgend (c_uzgend)."
+      }
+    },
+    "c_namangan": {
+      "english_name": "Chust",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chust (ancient pre-867 northern Ferghana oasis settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced 15th-17th c. foundation 'Namangan' with pre-867 Ferghana settlement Chust."
+      }
+    },
+    "c_afrasiyab": {
+      "english_name": "Khas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khas (9th-10th c. town of Ilaq attested by al-Istakhri)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced misplaced Samarkand archaeological name 'Afrasiyab' in Ilaq with attested Ilaq town Khas."
+      }
+    },
+    "c_pop": {
+      "english_name": "Bab",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Bab (Pap), 9th-century town on the north bank of the Syr Darya in Ferghana",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted attested pre-867 town Bab (al-Istakhri, Hudud al-Alam) as settled capital of split d_bab."
+      }
+    },
+    "c_ferghana_beshariq": {
+      "english_name": "Isfara-Su",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Isfara River fan between Kand-i-Badam and Khawakand",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Uzbek town 'Beshariq' and cleared anachronistic church_holding to unsettled_holding."
+      }
+    },
+    "c_ferghana_beshkent": {
+      "english_name": "Kistaquz",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kistaquz (early medieval Sogdian settlement east of Khojand)",
+        "historical_type": "settlement",
+        "notes": "Replaced late Turkic 'Beshkent' and cleared anachronistic church_holding to unsettled_holding."
+      }
+    },
+    "c_ferghana_mingbulak": {
+      "english_name": "Ferghana Sands",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Central Ferghana (Yazyavan) sand steppe",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Uzbek district name 'Mingbulak' with central Ferghana topographic feature."
+      }
+    },
+    "c_ferghana_oqoltin": {
+      "english_name": "Andijan-Say",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Andijan-Say river corridor in eastern Ferghana",
+        "historical_type": "hydronym",
+        "notes": "Replaced Soviet cotton-era 'Akaltin' (Oqoltin, 'White Gold') with local Andijan-Say hydronym."
+      }
+    },
+    "c_ferghana_izboskan": {
+      "english_name": "Kara-Ungur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kara-Ungur (Tentak-Say) river valley in northeastern Ferghana",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Uzbek district name 'Izboskan' with local Kara-Ungur hydronym."
+      }
+    },
+    "c_nasrabad": {
+      "english_name": "Jidghil",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jidghil (9th-10th c. northeastern Ferghana highland seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced duplicate 'Akhsikath' (already c_akhsikath in d_ferghana) with attested Jidghil."
+      }
+    },
+    "c_gyaur_kala": {
+      "english_name": "Shurakhan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shurakhan (early medieval east-bank Khwarazmian town near Kath)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-Islamic archaeological ruin name 'Gyaur-Kala' ('Infidel Fortress') with Shurakhan."
+      }
+    },
+    "c_toprak_kala": {
+      "english_name": "Fil",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Fil (Fir, ancient Afrighid royal citadel near Kath attested by al-Biruni)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern Turkic archaeological ruin name 'Toprak-Kala' with Afrighid name Fil."
+      }
+    },
+    "c_tok_kala": {
+      "english_name": "Darsan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Darsan (pre-867 Khwarazmian settlement at modern Tok-Kala)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern archaeological name 'Tok-Kala' with historical Khwarazmian name Darsan."
+      }
+    },
+    "c_urgench": {
+      "english_name": "Nuzkat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nuzkat (9th-10th c. West Khwarazmian town near Gurganj)",
+        "historical_type": "monastery",
+        "notes": "Replaced later Turkic doublet 'Urgench' (duplicating Persian c_gurganj in the same d_gurganj) with attested Nuzkat."
+      }
+    },
+    "c_vahdat": {
+      "english_name": "Ramit",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ramit valley (upper Kafirnigan between Shuman and Vashjird)",
+        "historical_type": "settlement",
+        "notes": "Replaced 2003 post-Soviet Tajik rename 'Vahdat' with pre-867 valley name Ramit."
+      }
+    },
+    "c_termez": {
+      "english_name": "Tirmidh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tirmidh (9th-century Oxus crossing city)",
+        "historical_type": "city",
+        "notes": "Aligned settled capital c_termez with medieval 867 spelling 'Tirmidh' matching d_termez."
+      }
+    },
+    "c_tirmidh": {
+      "english_name": "Dar-i-Ahanin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dar-i-Ahanin (Iron Gate Pass north of Tirmidh)",
+        "historical_type": "topographic",
+        "notes": "Eliminated modern/medieval doublet with c_termez by naming the secondary slot after the Iron Gate Pass."
+      }
+    },
+    "c_ribat_malik": {
+      "english_name": "Kasba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kasba (9th-10th c. town of Nakhshab attested by al-Istakhri)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1078-1079 Karakhanid caravanserai 'Ribat Malik' with pre-867 Nakhshab town Kasba."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_toksun",
+      "target_file": "eastern_europe_steppe/h_kimakia.json",
+      "target_parent": "k_turpan",
+      "rationale": "d_toksun (c_toksun, c_bezeklik, c_sengim) lies in the Turpan depression and directly borders c_turpan, c_kara_khoja, and c_yidu in h_kimakia.json; in 867 CE these oases belonged to the Qocho (Gaochang/Turpan) Uyghur Kingdom rather than Karashar/Khotan."
+    },
+    {
+      "title_key": "d_luobupo",
+      "target_file": "east_se_asia/h_china.json",
+      "target_parent": "k_guiyi",
+      "rationale": "d_luobupo (c_dunhuang/Yumenguan and c_nanhu_TARIM/Yangguan) directly borders c_shouchang, c_xinghu, and c_longle in h_china.json; in 867 CE Dunhuang, Yumenguan, and Yangguan were administered by Zhang Yichao's Tang Guiyi Circuit rather than Charkliq/Khotan."
+    }
+  ]
+}

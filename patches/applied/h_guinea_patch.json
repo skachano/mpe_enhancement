@@ -1,0 +1,1073 @@
+{
+  "target_file": "africa/h_guinea.json",
+  "summary": "Bottom-up 1 January 867 CE audit of africa/h_guinea.json: resolved all 3 non-contiguous d_ counties (d_gbagye, d_guwari, d_nembe) and all 3 non-contiguous k_ duchies (k_kwararafa split into southern Benue k_kwararafa and northern k_nok_plateau; Niger Delta island split into d_ogbia/k_ogbia; northern Gwari enclave isolated into d_guwari/k_guwari and queued in cross_file_requests for africa/h_kanem.json), split oversized d_ counties (d_benin, d_igala, d_wase, d_worodugu) so every d_ holds 2-5 contiguous baronies, removed all 28 anachronistic pagan-era church_holdings, and replaced post-867/colonial/modern/placeholder/misspelled toponyms with authentic pre-867 indigenous settlements, ethnonyms, hydronyms, and landforms.",
+  "create_titles": {
+    "k_nok_plateau": {
+      "tier": "k",
+      "parent": "e_igbo-benue",
+      "capital": "c_bauchi",
+      "english_name": "Nok-Bauchi Plateau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_bauchi",
+          "d_muri",
+          "d_wase",
+          "d_ningi",
+          "d_gbagye"
+        ],
+        "historical_entity": "Nok-Bauchi Plateau Chadic and Plateau-speaking highland communities (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "UNESCO General History of Africa Vol. III",
+          "Cambridge History of Africa Vol. 2"
+        ],
+        "notes": "Split from k_kwararafa along the Benue River barrier so both the northern Jos/Nok-Bauchi Plateau (k_nok_plateau) and southern Benue Valley Jukun-Tiv sphere (k_kwararafa) are 100% geographically contiguous."
+      }
+    },
+    "k_ogbia": {
+      "tier": "k",
+      "parent": "e_igbo-benue",
+      "capital": "c_ogbia",
+      "english_name": "Central Ijaw",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_ogbia",
+          "b_akassa"
+        ],
+        "historical_entity": "Central Ijaw and Ogbia Niger Delta island-creek communities (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Alagoa, A History of the Niger Delta"
+        ],
+        "notes": "Created as a contiguous island duchy for the disconnected Nun River delta island (c_ogbia, c_akassa), ensuring strict contiguity for both k_cross_river and k_ogbia."
+      }
+    },
+    "d_ogbia": {
+      "tier": "d",
+      "parent": "k_ogbia",
+      "capital": "c_ogbia",
+      "english_name": "Ogbia",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_ogbia",
+          "b_akassa"
+        ],
+        "historical_entity": "Ogbia and Akassa Nun Delta island territory (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Alagoa, A History of the Niger Delta"
+        ],
+        "notes": "Split from non-contiguous d_nembe because c_ogbia and c_akassa form a separate Niger Delta island with no land or strait link to c_nembe/c_brass."
+      }
+    },
+    "k_guwari": {
+      "tier": "k",
+      "parent": "e_igbo-benue",
+      "capital": "c_guwari",
+      "english_name": "Gwari",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_guwari",
+          "c_kusheriki",
+          "c_tegina"
+        ],
+        "historical_entity": "Northern Gwari (Gbagyi) and Kamuku borderland north of the Kaduna River (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "UNESCO General History of Africa Vol. III"
+        ],
+        "notes": "Isolates the contiguous 3-barony d_guwari enclave (which borders only africa/h_kanem.json externally) so k_nupe remains 100% contiguous pending cross-file transfer to africa/h_kanem.json."
+      }
+    },
+    "d_arogbo": {
+      "tier": "d",
+      "parent": "k_benin",
+      "capital": "c_arogbo",
+      "english_name": "Arogbo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_arogbo",
+          "b_mahin",
+          "b_benin_marshes",
+          "b_sapele"
+        ],
+        "historical_entity": "Arogbo-Mahin coastal creeks and Benin River marshes (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Ryder, Benin and the Europeans",
+          "Alagoa, A History of the Niger Delta"
+        ],
+        "notes": "Split from oversized 9-barony d_benin to separate the coastal Ijaw/Ilaje creek marshes from the inland Edo forest core."
+      }
+    },
+    "d_ankpa": {
+      "tier": "d",
+      "parent": "k_igala",
+      "capital": "c_ankpa",
+      "english_name": "Ankpa",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_ankpa",
+          "b_iga_igala",
+          "b_east_igala"
+        ],
+        "historical_entity": "Eastern Igala / Ankpa plateau communities (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Boston, The Igala Kingdom"
+        ],
+        "notes": "Split from oversized 7-barony d_igala to separate the eastern Ankpa-Ofu upland from the Niger-side Idah-Dekina river core."
+      }
+    },
+    "d_akwanga": {
+      "tier": "d",
+      "parent": "k_nok_plateau",
+      "capital": "c_akwanga",
+      "english_name": "Akwanga",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_akwanga",
+          "b_lafia",
+          "b_moda"
+        ],
+        "historical_entity": "Akwanga, Mada, and Alago piedmont communities (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "UNESCO General History of Africa Vol. III"
+        ],
+        "notes": "Split from oversized 6-barony d_wase to separate the western Mada/Alago piedmont from the eastern Goemai/Kurgwi-Wapha lowlands."
+      }
+    },
+    "d_bou": {
+      "tier": "d",
+      "parent": "k_worodugu",
+      "capital": "c_bou",
+      "english_name": "Bou",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_bou",
+          "b_worodugu_east",
+          "b_seguela"
+        ],
+        "historical_entity": "Bou and Marahoue watershed kafu communities (867)",
+        "historical_type": "kafu",
+        "continuity_parent": null,
+        "sources": [
+          "Person, Samori",
+          "UNESCO General History of Africa Vol. III"
+        ],
+        "notes": "Split from oversized 6-barony d_worodugu along the Marahoue-Bou eastern basin so both d_worodugu and d_bou hold 3 contiguous baronies."
+      }
+    }
+  },
+  "reparent": {
+    "c_lere": "d_ningi",
+    "c_kagarko": "d_keffi",
+    "c_minna": "d_keffi",
+    "d_guwari": "k_guwari",
+    "c_ogbia": "d_ogbia",
+    "c_akassa": "d_ogbia",
+    "d_bauchi": "k_nok_plateau",
+    "d_muri": "k_nok_plateau",
+    "d_wase": "k_nok_plateau",
+    "d_ningi": "k_nok_plateau",
+    "d_gbagye": "k_nok_plateau",
+    "c_arogbo": "d_arogbo",
+    "c_mahin": "d_arogbo",
+    "c_benin_marshes": "d_arogbo",
+    "c_sapele": "d_arogbo",
+    "c_ankpa": "d_ankpa",
+    "c_iga_igala": "d_ankpa",
+    "c_east_igala": "d_ankpa",
+    "c_akwanga": "d_akwanga",
+    "c_lafia": "d_akwanga",
+    "c_moda": "d_akwanga",
+    "c_bou": "d_bou",
+    "c_worodugu_east": "d_bou",
+    "c_seguela": "d_bou"
+  },
+  "set_capital": {},
+  "update_titles": {
+    "c_ogbia": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ogbia Niger Delta island community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Converted from anachronistic pagan-era church_holding to tribal_holding as the settled capital of d_ogbia."
+      }
+    },
+    "c_arogbo": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Arogbo Ijaw creek settlement (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to tribal_holding as the settled capital of newly split d_arogbo."
+      }
+    },
+    "c_ankpa": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ankpa eastern Igala settlement (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to tribal_holding as the settled capital of newly split d_ankpa."
+      }
+    },
+    "c_akwanga": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Akwanga / Mada piedmont community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to tribal_holding as the settled capital of newly split d_akwanga."
+      }
+    },
+    "c_bou": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Bou river kafu settlement (867)",
+        "historical_type": "kafu",
+        "notes": "Promoted to tribal_holding as the settled capital of newly split d_bou."
+      }
+    },
+    "c_osi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_ogbomoso": {
+      "english_name": "Ibolo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ibolo Yoruba savanna community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 17th-century Ogbomoso with pre-867 ethnonym Ibolo and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_iwo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_apomu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_ado_ewi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_warri": {
+      "english_name": "Iwere",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Iwere creek settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced anglicized early-modern Warri (founded late 15th c.) with indigenous Iwere and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_isoko": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_owerri": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_awka": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_nsukka": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_uburu_real": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_adoka": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_akpa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_aba_ukwu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_ibom": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_ekoi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_obudu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_bende": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_uyo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_agaie": {
+      "english_name": "Gbako",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gbako River valley in Nupe (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1822 Fulani emirate town Agaie with local Gbako River hydronym and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_umaisha": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_abuja": {
+      "english_name": "Usuma",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Usuma River basin in Gbagyi-Koro country (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1828 Hausa foundation Abuja with Usuma River hydronym and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_lokoja": {
+      "english_name": "Oworo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Oworo community at the Niger-Benue confluence (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1860 British colonial foundation Lokoja with indigenous Oworo confluence ethnonym and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_ibi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Converted from anachronistic pagan-era church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_tvi": {
+      "english_name": "Tiv",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tiv Benue Valley territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Corrected spelling typo 'Tvi' to 'Tiv' and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_wase": {
+      "english_name": "Bashar",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bashar Jukunoid community of the Wase plain (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1820 Fulani sub-emirate Wase with indigenous Bashar ethnonym and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "c_lafia": {
+      "english_name": "Alago",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Alago community of the Lafia-Doma plain (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced c. 1780 Kanuri foundation Lafia with indigenous Alago ethnonym and removed anachronistic pagan-era church_holding."
+      }
+    },
+    "d_kumasi": {
+      "english_name": "Kwaman",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kwaman forest settlement (pre-Asante 867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with its 867 capital c_kumasi (Kwaman), replacing late-17th-century Asante name Kumasi."
+      }
+    },
+    "c_asante_manso": {
+      "english_name": "Offin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Offin River forest district (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-17th-century Asante confederacy name Asante Manso with Offin River hydronym."
+      }
+    },
+    "c_bekwai": {
+      "english_name": "Amansie",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Amansie forest district (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced c. 1700 Asante state name Bekwai with pre-Asante Amansie district."
+      }
+    },
+    "c_kwahu-south": {
+      "english_name": "Kwahu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kwahu escarpment community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced compass-placeholder 'Kwahu-south' with clean Kwahu."
+      }
+    },
+    "c_accra": {
+      "english_name": "Kpeshi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kpeshi Guan coastal lagoon community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 15th-16th c. Ga coastal town Accra with pre-Ga indigenous Kpeshi Guan ethnonym."
+      }
+    },
+    "c_tarkwa": {
+      "english_name": "Bonsa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bonsa River goldfields in Wassa (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-century mining town Tarkwa with local Bonsa River hydronym."
+      }
+    },
+    "c_east_attie": {
+      "english_name": "Mé",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mé River basin in Attié country (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced compass placeholder 'East Attie' with local Mé River hydronym."
+      }
+    },
+    "c_north_attie": {
+      "english_name": "Agnéby",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Agnéby River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced compass placeholder 'North Attie' with local Agnéby River hydronym."
+      }
+    },
+    "c_west_attie": {
+      "english_name": "Ebrié",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ebrié lagoon people (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced compass placeholder 'West Attie' with indigenous Ebrié lagoon ethnonym."
+      }
+    },
+    "d_dabou": {
+      "english_name": "Adiukru",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Adiukru (Adjoukrou) lagoon territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1853 French colonial fort name Dabou with indigenous Adiukru ethnonym."
+      }
+    },
+    "c_dabou": {
+      "english_name": "Adiukru",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Adiukru (Adjoukrou) lagoon community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1853 French colonial fort name Dabou with indigenous Adiukru ethnonym."
+      }
+    },
+    "c_amezdofe": {
+      "english_name": "Amedzofe",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Amezdofe' to 'Amedzofe'."
+      }
+    },
+    "c_lome": {
+      "english_name": "Zio",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zio River coastal basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-19th c. foundation Lomé with Zio River hydronym."
+      }
+    },
+    "c_kete-karachi": {
+      "english_name": "Krachi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Krachi Guan shrine community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 19th-century trade-zongo compound name Kete Karachi with pre-colonial Guan Krachi."
+      }
+    },
+    "c_nikki_west": {
+      "english_name": "Okpara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Okpara River corridor in Borgu (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase compass placeholder 'Nikki-west' with Okpara River hydronym."
+      }
+    },
+    "c_parakou": {
+      "english_name": "Bariba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Bariba savanna territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 18th-century market town Parakou with pre-867 Bariba ethnonym."
+      }
+    },
+    "d_sokode": {
+      "english_name": "Tem",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tem (Kotokoli) highland territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced late-18th/19th c. town Sokodé with indigenous Tem ethnonym."
+      }
+    },
+    "c_sokode": {
+      "english_name": "Tem",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tem highland community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced late-18th/19th c. town Sokodé with indigenous Tem ethnonym."
+      }
+    },
+    "c_kotokol": {
+      "english_name": "Kotokoli",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected truncated spelling 'Kotokol' to 'Kotokoli'."
+      }
+    },
+    "c_odienne": {
+      "english_name": "Kabarasana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kabarasana kafu seat (867)",
+        "historical_type": "kafu",
+        "notes": "Replaced 18th-century Diarrassouba foundation Odienné with its pre-867 kafu name Kabarasana."
+      }
+    },
+    "c_touba": {
+      "english_name": "Bafing",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bafing River valley in Mau (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-19th-century Islamic town Touba with local Bafing River hydronym."
+      }
+    },
+    "c_macenta": {
+      "english_name": "Loma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Loma forest community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1907 French colonial post Macenta with indigenous Loma ethnonym (distinct from sibling c_toma_toro 'Toma')."
+      }
+    },
+    "c_sassandra": {
+      "english_name": "Bakwé",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bakwé Kru coastal community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 15th-century Portuguese exonym Sassandra (São André) with indigenous Bakwé ethnonym."
+      }
+    },
+    "c_gagnoa": {
+      "english_name": "Bété",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bété forest community of the Lobo basin (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced colonial/modern town Gagnoa with indigenous Bété ethnonym."
+      }
+    },
+    "c_bandama-west": {
+      "english_name": "Lower Bandama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Bandama River corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase hyphenated placeholder 'Bandama-west' with Lower Bandama."
+      }
+    },
+    "c_mole_south": {
+      "english_name": "Lower Mole",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Mole River basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase hyphenated placeholder 'Mole-south' with Lower Mole."
+      }
+    },
+    "c_sansane_mango": {
+      "english_name": "Oti",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oti River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1760s Chokosi war-camp name Sansane Mango with local Oti River hydronym."
+      }
+    },
+    "c_worodugu_east": {
+      "english_name": "Marahoué",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Marahoué (Red Bandama) River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase compass placeholder 'Worodugu-east' with Marahoué River hydronym."
+      }
+    },
+    "c_seguela": {
+      "english_name": "Koyaka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koyaka borderland community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced early-modern foundation Séguéla with indigenous Koyaka ethnonym."
+      }
+    },
+    "c_bandama_springs": {
+      "english_name": "Bandama Springs",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Normalized capitalization from 'Bandama springs' to 'Bandama Springs'."
+      }
+    },
+    "d_kong": {
+      "english_name": "Falafala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Falafala Senufo territory prior to Dyula Kong (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-867 Dyula market/empire name Kong with pre-Dyula Falafala Senufo territory."
+      }
+    },
+    "c_kong-north": {
+      "english_name": "Falafala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Falafala Senufo settlement (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced compass placeholder 'Kong-north' with pre-Dyula Falafala Senufo ethnonym."
+      }
+    },
+    "c_kong": {
+      "english_name": "Nafana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nafana Senufo community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-867 Dyula town Kong with pre-Dyula Nafana Senufo ethnonym."
+      }
+    },
+    "c_boron-north": {
+      "english_name": "Upper Bandama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Bandama River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase hyphenated placeholder 'Boron-north' with Upper Bandama."
+      }
+    },
+    "c_kweni-east": {
+      "english_name": "Gouro",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gouro (Kweni) forest community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced lowercase hyphenated placeholder 'Kweni-east' with Gouro."
+      }
+    },
+    "c_bouake": {
+      "english_name": "Nzi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "N'Zi River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Baoulé foundation Bouaké with local Nzi River hydronym."
+      }
+    },
+    "d_dyulaso": {
+      "english_name": "Sya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sya Bobo agricultural territory (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced colonial/early-modern Dyula compound name Dyulaso with indigenous Bobo name Sya."
+      }
+    },
+    "c_bobo_dyulasso": {
+      "english_name": "Sya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sya Bobo settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1904 French colonial name Bobo Dyulasso with pre-colonial Bobo settlement name Sya."
+      }
+    },
+    "c_abeokuta": {
+      "english_name": "Olumo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Olumo Rock and Ogun forest escarpment (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1830 Egba refugee foundation Abeokuta with local Olumo topographic landmark."
+      }
+    },
+    "c_ijaye": {
+      "english_name": "Ona",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ona River valley in Egba country (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1830s Yoruba civil-war camp Ijaye with local Ona River hydronym."
+      }
+    },
+    "d_abomey": {
+      "english_name": "Ardra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ardra (Allada) Aja coastal territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with its 867 capital c_ardra (Ardra), replacing 17th-century Dahomey capital Abomey."
+      }
+    },
+    "c_abomey": {
+      "english_name": "Zou",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zou River plateau (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Dahomey capital Abomey with local Zou River hydronym."
+      }
+    },
+    "c_whyidah": {
+      "english_name": "Hueda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hueda (Xueda) Aja coastal community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced misspelled early-modern European exonym 'Whyidah' with indigenous Hueda."
+      }
+    },
+    "c_badagry": {
+      "english_name": "Yewa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yewa River and Awori lagoon (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century coastal port Badagry with local Yewa River hydronym."
+      }
+    },
+    "c_benin-city": {
+      "english_name": "Ubinu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ubinu / Ogiso-era Edo royal seat (867)",
+        "historical_type": "city",
+        "notes": "Replaced modern colonial English exonym 'Benin City' with early indigenous Edo/Yoruba name Ubinu."
+      }
+    },
+    "c_benin": {
+      "english_name": "Ovia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ovia River forest district (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced generic kingdom-duplicate 'Benin' with local Ovia River hydronym."
+      }
+    },
+    "c_benin_marshes": {
+      "english_name": "Osiomo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ossiomo-Benin River marshes (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced lowercase descriptive placeholder 'Benin marshes' with local Osiomo River hydronym."
+      }
+    },
+    "c_sapele": {
+      "english_name": "Okpe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Okpe Urhobo creek community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 19th-century colonial anglicization Sapele with indigenous Okpe ethnonym."
+      }
+    },
+    "d_itseriki": {
+      "english_name": "Itsekiri",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Itseriki' to 'Itsekiri'."
+      }
+    },
+    "c_ode_itseriki": {
+      "english_name": "Ode-Itsekiri",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Ode Itseriki' to 'Ode-Itsekiri'."
+      }
+    },
+    "c_onitsha": {
+      "english_name": "Anambra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Anambra (Omambala) River confluence (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-century foundation Onitsha with local Anambra River hydronym."
+      }
+    },
+    "c_enugu": {
+      "english_name": "Udi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Udi Hills upland (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1909 British colonial coal-mining town Enugu with Udi Hills landform."
+      }
+    },
+    "c_bonny": {
+      "english_name": "Ibani",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ibani Ijaw coastal community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced early-modern European corruption Bonny with indigenous Ibani."
+      }
+    },
+    "c_brass": {
+      "english_name": "Twon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Twon Nembe island settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced early-modern English trade exonym Brass with indigenous Nembe name Twon."
+      }
+    },
+    "d_ibibo": {
+      "english_name": "Ibibio",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Ibibo' to 'Ibibio'."
+      }
+    },
+    "c_ibibo": {
+      "english_name": "Ibibio",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Ibibo' to 'Ibibio'."
+      }
+    },
+    "c_calabar": {
+      "english_name": "Efut",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Efut Cross River estuary community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 16th-17th c. Portuguese/European exonym Calabar with pre-Efik indigenous Efut ethnonym."
+      }
+    },
+    "c_east_igala": {
+      "english_name": "Ofu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ofu River valley in eastern Igala (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced compass placeholder 'East Igala' with local Ofu River hydronym."
+      }
+    },
+    "c_raba": {
+      "english_name": "Beni",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Beni Nupe sub-confederacy (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced early-19th-century Fulani-Nupe capital Raba with indigenous Beni Nupe ethnonym."
+      }
+    },
+    "d_bida": {
+      "english_name": "Gbara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gbara pre-Fulani Nupe heartland (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1857 Fulani-Nupe capital Bida with pre-Fulani Nupe seat Gbara."
+      }
+    },
+    "c_bida": {
+      "english_name": "Gbara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gbara Nupe royal seat on the Kaduna River (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1857 Fulani-Nupe capital Bida with traditional pre-Fulani Nupe seat Gbara."
+      }
+    },
+    "c_lapai": {
+      "english_name": "Gurara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gurara River valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1825 Fulani emirate Lapai with local Gurara River hydronym."
+      }
+    },
+    "d_keffi": {
+      "english_name": "Koro",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Koro and Gbagyi hill country (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with its 867 capital c_keffi (Koro), replacing 1802 foundation Keffi."
+      }
+    },
+    "c_minna": {
+      "english_name": "Chanchaga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chanchaga River valley in Gbagyi country (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1905 colonial railway town Minna with local Chanchaga River hydronym."
+      }
+    },
+    "c_nasarawa": {
+      "english_name": "Afo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Afo (Eloyi) hill community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1838 Fulani emirate town Nasarawa with indigenous Afo ethnonym."
+      }
+    },
+    "c_jalingo": {
+      "english_name": "Mumuye",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mumuye highland community south of the Benue (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1893 Muri Emirate capital Jalingo with indigenous Mumuye ethnonym."
+      }
+    },
+    "c_yola": {
+      "english_name": "Bata",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bata upper Benue community (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1841 Adamawa Emirate capital Yola with indigenous Bata ethnonym."
+      }
+    },
+    "d_tvi": {
+      "english_name": "Tiv",
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Corrected spelling typo 'Tvi' to 'Tiv'."
+      }
+    },
+    "d_wase": {
+      "english_name": "Kurgwi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kurgwi Goemai-Wapha lowland territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with its 867 capital c_kurgwi (Kurgwi), replacing 1820 Fulani sub-emirate Wase."
+      }
+    },
+    "d_bauchi": {
+      "english_name": "Gerawa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gerawa Chadic highland territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with its 867 capital c_bauchi (Gerawa), replacing 1809 Fulani emirate Bauchi."
+      }
+    },
+    "c_jos": {
+      "english_name": "Berom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Berom highland community of the plateau (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1903-1915 colonial tin-mining town Jos with indigenous Berom ethnonym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_guwari",
+      "target_file": "africa/h_kanem.json",
+      "target_parent": "k_hausaland",
+      "rationale": "In h_guinea_spatial.json, c_guwari, c_kusheriki, and c_tegina form a 3-barony enclave with zero internal neighbors in h_guinea; they connect exclusively to africa/h_kanem.json via external_neighbors c_fatika, c_kubashi, c_kaduna, and c_turunku. Transferring d_guwari (and retiring temporary wrapper k_guwari once moved) resolves the cross-hegemony enclave cleanly."
+    }
+  ]
+}

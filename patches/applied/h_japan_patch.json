@@ -1,0 +1,504 @@
+{
+  "target_file": "east_se_asia/h_japan.json",
+  "summary": "Bottom-up 867 CE audit of h_japan: fixes d_satsuma/d_kagoshima contiguity (reparenting c_kyosan_satsuma), restores c_otsu_yamashiro to d_omi, settles d_kuma_higo capital c_yatsushiro_higo, splits 5 oversized d_ counties (d_hitachi, d_echigo, d_hyuga, d_bungo, d_awa) into contiguous continuity subdivisions, replaces 23 post-867/modern/misread c_ toponyms with pre-867 Ritsuryo names, and strips 18 redundant province-disambiguator suffixes.",
+  "create_titles": {
+    "d_kashima_hitachi": {
+      "tier": "d",
+      "parent": "k_east_bando",
+      "capital": "c_kashima_hitachi",
+      "english_name": "Kashima-Shida",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [],
+        "historical_entity": "Southern Hitachi / Kashima-Kasumigaura Districts (continuity subdivision of Hitachi)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "d_hitachi",
+        "sources": [
+          "Hitachi no Kuni Fudoki (721)",
+          "Engishiki (927)",
+          "Wamyo Ruijusho (938)"
+        ],
+        "notes": "Post-867 continuity subdivision of oversized d_hitachi (11 baronies): southern Kasumigaura basin districts (Kashima, Namekata, Shida, Kawachi, Tsukuba) centered on ancient Kashima Jingu and later the Kashima/Daijo/Oda warrior lordships, distinct from northern Ibaraki-Naka-Kuji."
+      }
+    },
+    "d_kaetsu": {
+      "tier": "d",
+      "parent": "k_hokurikudo",
+      "capital": "c_kambara",
+      "english_name": "Kambara",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [],
+        "historical_entity": "Northern Echigo / Kambara-Nutari Frontier (continuity subdivision of Echigo)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "d_echigo",
+        "sources": [
+          "Nihon Shoki (Nutari and Iwafune palisades, 647-648)",
+          "Engishiki (927)",
+          "Wamyo Ruijusho (938)"
+        ],
+        "notes": "Post-867 continuity subdivision of oversized d_echigo (10 baronies): northern Agano/Shinano delta and frontier districts (Kambara, Nutari, Iwafune, Yahiko, Mishima), distinct from Kubiki Kokufu and southern Joetsu-Uonuma."
+      }
+    },
+    "d_morokata": {
+      "tier": "d",
+      "parent": "k_south_saikaido",
+      "capital": "c_naka",
+      "english_name": "Morokata",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [],
+        "historical_entity": "Southern Hyuga / Morokata-Naka Basin (continuity subdivision of Hyuga)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "d_hyuga",
+        "sources": [
+          "Engishiki (927)",
+          "Wamyo Ruijusho (938)"
+        ],
+        "notes": "Post-867 continuity subdivision of oversized d_hyuga (10 baronies): southern Hyuga districts (Morokata, Naka, Miyazaki, Masaki, Obi) that coalesced into the Shimazu-sho estate and southern Hyuga lordships, distinct from Koyu Kokufu and northern Usuki-Agata."
+      }
+    },
+    "d_amabe": {
+      "tier": "d",
+      "parent": "k_north_saikaido",
+      "capital": "c_amabe",
+      "english_name": "Amabe-Ono",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [],
+        "historical_entity": "Southern Bungo / Ono-Amabe Watershed (continuity subdivision of Bungo)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "d_bungo",
+        "sources": [
+          "Bungo no Kuni Fudoki (8th c.)",
+          "Wamyo Ruijusho (938)"
+        ],
+        "notes": "Post-867 continuity subdivision of oversized d_bungo (10 baronies): southern Ono River watershed and Bungo Channel coast (Amabe, Saiki, Ono, Naori, Sasamuta), distinct from northern Oita Kokufu, Kunisaki, and Hita."
+      }
+    },
+    "d_miyoshi": {
+      "tier": "d",
+      "parent": "k_nankaido",
+      "capital": "c_tsurugi",
+      "english_name": "Miyoshi-Mima",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [],
+        "historical_entity": "Upper Yoshino Valley / Miyoshi-Mima Districts (continuity subdivision of Awa)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "d_awa",
+        "sources": [
+          "Nihon Sandai Jitsuroku (860, Miyoshi-gun split from Mima-gun)",
+          "Wamyo Ruijusho (938)"
+        ],
+        "notes": "Post-867 continuity subdivision of oversized d_awa (10 baronies): western inland Yoshino River valley districts (Miyoshi, Mima, Oe, Tsurugi), distinct from eastern coastal Awa Kokufu, Itano, and Naka-Kaifu."
+      }
+    }
+  },
+  "reparent": {
+    "c_kyosan_satsuma": "d_kagoshima",
+    "c_otsu_yamashiro": "d_omi",
+    "c_kashima_hitachi": "d_kashima_hitachi",
+    "c_namekata_hitachi": "d_kashima_hitachi",
+    "c_shida_hitachi": "d_kashima_hitachi",
+    "c_kawachi_hitachi": "d_kashima_hitachi",
+    "c_tsukuba": "d_kashima_hitachi",
+    "c_kambara": "d_kaetsu",
+    "c_yahiko": "d_kaetsu",
+    "c_mishima_echigo": "d_kaetsu",
+    "c_nutari_echigo": "d_kaetsu",
+    "c_iwafune": "d_kaetsu",
+    "c_naka": "d_morokata",
+    "c_obi_hyuga": "d_morokata",
+    "c_morokata": "d_morokata",
+    "c_miyazaki": "d_morokata",
+    "c_masaki_hyuga": "d_morokata",
+    "c_amabe": "d_amabe",
+    "c_saiki_bungo": "d_amabe",
+    "c_ono": "d_amabe",
+    "c_naori_bungo": "d_amabe",
+    "c_nishikanta_bungo": "d_amabe",
+    "c_tsurugi": "d_miyoshi",
+    "c_miyoshi_awa": "d_miyoshi",
+    "c_mima_awa": "d_miyoshi",
+    "c_oe_awa": "d_miyoshi"
+  },
+  "set_capital": {
+    "d_kuma_higo": "c_yatsushiro_higo"
+  },
+  "update_titles": {
+    "c_yatsushiro_higo": {
+      "english_name": "Yatsushiro",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Yatsushiro District Seat (Higo Province, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as d_kuma_higo capital (previously all 5 baronies in d_kuma_higo were unsettled_holding); Yatsushiro-gun is attested pre-867 in Nihon Shoki and Wamyo Ruijusho. Stripped redundant province suffix."
+      }
+    },
+    "c_kashima_hitachi": {
+      "english_name": "Kashima",
+      "cultural_names": {},
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Kashima Jingu (Kashima District, Hitachi Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Kashima Jingu is one of eastern Japan's premier pre-867 shrines (attested in Hitachi Fudoki 721 and Engishiki); set as church_holding capital of d_kashima_hitachi and stripped redundant province suffix."
+      }
+    },
+    "c_kyo": {
+      "english_name": "Heian-kyo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Heian-kyo (Imperial Capital, 794-867)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced generic shorthand 'Kyo' with the official 867 CE imperial capital name Heian-kyo."
+      }
+    },
+    "c_fukuhara": {
+      "english_name": "Muko",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Muko District (Settsu Province, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Fukuhara palace was built by Taira no Kiyomori in 1180 (post-867); replaced with Muko-gun, the pre-867 Settsu district attested in Nihon Shoki and Wamyo Ruijusho."
+      }
+    },
+    "c_hyogo_ku_settsu": {
+      "english_name": "Owada",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Owada-no-Tomari (Settsu Port, 867)",
+        "historical_type": "city",
+        "notes": "Hyogo-ku is a modern 1931 Kobe city ward; replaced with Owada (Owada-no-Tomari), the pre-867 Heian port attested in Nihon Koki (812)."
+      }
+    },
+    "c_minamiise_shima": {
+      "english_name": "Ago",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ago District (Shima Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Minamiise is a 2005 municipal merger; replaced with Ago-gun, the ancient southern Ritsuryo district of Shima attested in Wamyo Ruijusho."
+      }
+    },
+    "c_toba_shima": {
+      "english_name": "Toshi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toshi District (Shima Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Toba rose as a Sengoku/Edo castle port; replaced with Toshi-gun, the ancient northern Ritsuryo district of Shima attested in Wamyo Ruijusho."
+      }
+    },
+    "c_owase_shima": {
+      "english_name": "Nigishima",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nigishima Coast (Eastern Kumano/Muro, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Owase is a late-medieval/early-modern town name; replaced with Nigishima, attested in Nihon Shoki on the eastern Kumano coast."
+      }
+    },
+    "c_niihama_iyo": {
+      "english_name": "Nii",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nii District (Iyo Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Niihama is an Edo/Meiji port name; replaced with Nii-gun, attested in Engishiki and Wamyo Ruijusho."
+      }
+    },
+    "c_itajima_iyo": {
+      "english_name": "Tachima",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tachima Township (Uwa District, Iyo Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Itajima is a Sengoku/Edo castle name (later Uwajima); replaced with Tachima-go, attested under Uwa-gun in Wamyo Ruijusho."
+      }
+    },
+    "c_kotohira": {
+      "english_name": "Zozusan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mount Zozu / Matsuo-dera Shrine Complex (Sanuki Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Kotohira-gu is an 1868 Meiji rename; replaced with Zozusan, the pre-Meiji sacred mountain name in Naka-gun, Sanuki."
+      }
+    },
+    "c_nakagun_tango": {
+      "english_name": "Tanba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tanba District (Tango Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped '-gun' suffix and restored the 867 Wamyo Ruijusho name Tanba-gun (later renamed Naka-gun in Tango)."
+      }
+    },
+    "c_yasa_tango": {
+      "english_name": "Yosa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yosa District (Tango Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Corrected typo 'Yasa' to Yosa-gun (Tango Province, attested in Engishiki and Wamyo Ruijusho)."
+      }
+    },
+    "c_toyota_aki": {
+      "english_name": "Sata",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sata District (Aki Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Toyota-gun in Aki was a medieval rename of Sata-gun, the 867 name attested in Engishiki and Wamyo Ruijusho."
+      }
+    },
+    "c_chofu_nagato": {
+      "english_name": "Nagato Kokufu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nagato Provincial Capital (Toyora District, Nagato Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Chofu is a 1600 Edo-period contraction; restored the 867 Ritsuryo name Nagato Kokufu."
+      }
+    },
+    "c_hagi_nagato": {
+      "english_name": "Tsubaki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tsubaki Township (Abu District, Nagato Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Hagi castle town was founded in 1604; replaced with Tsubaki-go, attested under Abu-gun in Wamyo Ruijusho."
+      }
+    },
+    "c_toyota_shimosa": {
+      "english_name": "Okada",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Okada District (Shimosa Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Toyota-gun in Shimosa was a post-867 rename of Okada-gun, attested in Engishiki and Wamyo Ruijusho."
+      }
+    },
+    "c_ichinomiya": {
+      "english_name": "Tamasaki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tamasaki Shrine (Kazusa Province, 867)",
+        "historical_type": "monastery",
+        "notes": "The ichinomiya ranking postdates 867 (11th-12th c.); replaced with Tamasaki, attested in Nihon Sandai Jitsuroku (868) and Engishiki."
+      }
+    },
+    "c_edo_musashi": {
+      "english_name": "Sakurada",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sakurada Township (Toshima District, Musashi Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Edo is first attested in the late 12th century; replaced with Sakurada-go in Toshima-gun, attested in Wamyo Ruijusho."
+      }
+    },
+    "c_obama_wakasa": {
+      "english_name": "Onyu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Onyu District (Wakasa Province, 867)",
+        "historical_type": "city",
+        "notes": "Obama rose as a late-medieval port and 1601 castle town; replaced with Onyu-gun, the ancient Wakasa capital district attested in Wamyo Ruijusho."
+      }
+    },
+    "c_itoigawa": {
+      "english_name": "Nunakawa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nunakawa Township (Kubiki District, Echigo Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Itoigawa is a late-medieval/Edo town name; replaced with Nunakawa-go, attested in Kojiki and Wamyo Ruijusho."
+      }
+    },
+    "c_nishikanta_bungo": {
+      "english_name": "Sasamuta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sasamuta Shrine (Oita District, Bungo Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Corrected literal kanji misreading 'Nishikanta' to Sasamuta (Sasamuta Jinja), attested in Nihon Sandai Jitsuroku (869) and Engishiki."
+      }
+    },
+    "c_karatsu_hizen": {
+      "english_name": "Kagami",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kagami Township (Matsura District, Hizen Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Karatsu rose as a 1602 castle town; replaced with Kagami-go in Matsura-gun, attested in Hizen no Kuni Fudoki and Wamyo Ruijusho."
+      }
+    },
+    "c_saikai_hizen": {
+      "english_name": "Ukiana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ukiana Township (Sonogi District, Hizen Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Saikai is a modern 1955/2005 municipal name; replaced with Ukiana-go in Sonogi-gun, attested in Wamyo Ruijusho."
+      }
+    },
+    "c_kyosan_satsuma": {
+      "english_name": "Taniyama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taniyama District (Satsuma Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Replaced unattested 'Kyosan' with Taniyama-gun, the Wamyo Ruijusho Satsuma district located between Kagoshima, Hioki, Kawanabe, Ei, and Ibusuki; reparented to d_kagoshima to restore contiguity."
+      }
+    },
+    "c_adachi_musashi": {
+      "english_name": "Adachi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Adachi District (Musashi Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Musashi' (no sibling collision in d_musashi)."
+      }
+    },
+    "c_tama_musashi": {
+      "english_name": "Tama",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tama District (Musashi Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Musashi' (no sibling collision in d_musashi)."
+      }
+    },
+    "c_aso_higo": {
+      "english_name": "Aso",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aso Shrine and District (Higo Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Stripped redundant province-disambiguator suffix 'Higo' (no sibling collision in d_higo)."
+      }
+    },
+    "c_izumi_satsuma": {
+      "english_name": "Izumi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Izumi District (Satsuma Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Satsuma' (no sibling collision in d_satsuma)."
+      }
+    },
+    "c_kamo_izu": {
+      "english_name": "Kamo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kamo District (Izu Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Izu' (no sibling collision in d_izu)."
+      }
+    },
+    "c_kamo_mikawa": {
+      "english_name": "Kamo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kamo District (Mikawa Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Mikawa' (no sibling collision in d_mikawa)."
+      }
+    },
+    "c_kasa_tango": {
+      "english_name": "Kasa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kasa District (Tango Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Tango' (no sibling collision in d_tango)."
+      }
+    },
+    "c_kumano_tango": {
+      "english_name": "Kumano",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kumano District (Tango Province, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Stripped redundant province-disambiguator suffix 'Tango' (no sibling collision in d_tango)."
+      }
+    },
+    "c_keta_tajima": {
+      "english_name": "Keta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Keta District (Tajima Province, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Stripped redundant province-disambiguator suffix 'Tajima' (no sibling collision in d_tajima)."
+      }
+    },
+    "c_kita_iyo": {
+      "english_name": "Kita",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kita District (Iyo Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Iyo' (no sibling collision in d_iyo)."
+      }
+    },
+    "c_naka_awa": {
+      "english_name": "Naka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Naka District (Awa Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Awa' (no sibling collision in d_awa)."
+      }
+    },
+    "c_naka_hitachi": {
+      "english_name": "Naka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Naka District (Hitachi Province, 867)",
+        "historical_type": "city",
+        "notes": "Stripped redundant province-disambiguator suffix 'Hitachi' (no sibling collision in d_hitachi)."
+      }
+    },
+    "c_taga_hitachi": {
+      "english_name": "Taga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taga District (Hitachi Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Hitachi' (no sibling collision in d_hitachi)."
+      }
+    },
+    "c_ono_echizen": {
+      "english_name": "Ono",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ono District (Echizen Province, 867)",
+        "historical_type": "monastery",
+        "notes": "Stripped redundant province-disambiguator suffix 'Echizen' (no sibling collision in d_echizen)."
+      }
+    },
+    "c_ono_hida": {
+      "english_name": "Ono",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ono District (Hida Province, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Stripped redundant province-disambiguator suffix 'Hida' (no sibling collision in d_hida)."
+      }
+    },
+    "c_yoshiki_hida": {
+      "english_name": "Yoshiki",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yoshiki District (Hida Province, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped redundant province-disambiguator suffix 'Hida' (no sibling collision in d_hida)."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

@@ -1,0 +1,712 @@
+{
+  "target_kingdom": "k_alemania",
+  "description": "867 Carolingian Pagus/Gau regrouping for k_alemania v3: folded c_helfenstein (1b) -> d_ulm.c_ulm and c_eberstein (2b) -> d_breisgau.c_baden; harmonized Raetia Curiensis & Ufgau/Alb pagus comments; flagged definition.csv swaps in d_currezia (b_chur, b_sargans, b_feldkirch, b_werdenberg).",
+  "duchies": {
+    "d_breisgau": {
+      "capital": "c_breisgau",
+      "color": [
+        75,
+        165,
+        145
+      ],
+      "counties": {
+        "c_baden": {
+          "pagus_name": "Ufgau / Baden & Murg (Pagus Ufgowe)",
+          "color": [
+            195,
+            195,
+            210
+          ],
+          "baronies": [
+            "b_baden",
+            "b_pforzheim",
+            "b_neuenburg2",
+            "b_rastatt",
+            "b_sigincheim",
+            "b_eberstein",
+            "b_reichenbach_eberstein"
+          ]
+        },
+        "c_ortenau": {
+          "pagus_name": "Ortenau / Mortenau (Pagus Mortunova)",
+          "color": [
+            185,
+            185,
+            200
+          ],
+          "baronies": [
+            "b_offenburg",
+            "b_geroldseck",
+            "b_achern",
+            "b_hachberg",
+            "b_schuttern"
+          ]
+        },
+        "c_breisgau": {
+          "pagus_name": "Breisgau (Pagus Brisigowe)",
+          "color": [
+            185,
+            185,
+            200
+          ],
+          "baronies": [
+            "b_freiburg",
+            "b_sankt_blasien",
+            "b_breisach",
+            "b_sausenburg",
+            "b_badenweiler",
+            "b_zahringen",
+            "b_sackingen",
+            "b_rotteln"
+          ]
+        },
+        "c_frickgau": {
+          "pagus_name": "Frickgau (Pagus Frichgowe)",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_rheinfelden",
+            "b_frick",
+            "b_thierstein"
+          ]
+        }
+      }
+    },
+    "d_swabia": {
+      "capital": "c_wurttemberg",
+      "color": [
+        210,
+        210,
+        210
+      ],
+      "counties": {
+        "c_wurmgau": {
+          "pagus_name": "Würmgau / Glemsgau (Pagus Wirmigowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_calw",
+            "b_hirsau",
+            "b_heimbodesheim"
+          ]
+        },
+        "c_wurttemberg": {
+          "pagus_name": "Neckargau North / Cannstatt (Pagus Nechargowe)",
+          "color": [
+            200,
+            205,
+            200
+          ],
+          "baronies": [
+            "b_wurttemberg",
+            "b_leonberg",
+            "b_cannstadt"
+          ]
+        },
+        "c_neckargau": {
+          "pagus_name": "Neckargau East / Rems (Pagus Nechargowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_waiblingen",
+            "b_esslingen",
+            "b_hohenstaufen",
+            "b_lorch"
+          ]
+        },
+        "c_tubingen": {
+          "pagus_name": "Sülchgau (Pagus Sulichgowe)",
+          "color": [
+            205,
+            205,
+            205
+          ],
+          "baronies": [
+            "b_plieningen",
+            "b_tubingen",
+            "b_reutlingen"
+          ]
+        },
+        "c_nagoldgau": {
+          "pagus_name": "Nagoldgau (Pagus Nagoltgowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_nagold",
+            "b_horb",
+            "b_alpirsbach",
+            "b_sulz",
+            "b_dornhan",
+            "b_dornstetten",
+            "b_rottenburg"
+          ]
+        },
+        "c_urach": {
+          "pagus_name": "Swichgau / Ermstal (Urach)",
+          "color": [
+            225,
+            225,
+            225
+          ],
+          "baronies": [
+            "b_urach",
+            "b_achalm",
+            "b_gundelfingen"
+          ]
+        },
+        "c_teck": {
+          "pagus_name": "Neckargau South / Fils",
+          "color": [
+            170,
+            170,
+            170
+          ],
+          "baronies": [
+            "b_teck",
+            "b_metzingen"
+          ]
+        },
+        "c_zollern": {
+          "pagus_name": "Scheragau / Burichingagau",
+          "color": [
+            225,
+            225,
+            225
+          ],
+          "baronies": [
+            "b_zollern",
+            "b_gammertingen",
+            "b_balingen",
+            "b_haigerloch"
+          ]
+        },
+        "c_hohenberg": {
+          "pagus_name": "Bertholdsbaar / Neckar Headwaters (Pagus Bara)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_hohenberg",
+            "b_ebingen",
+            "b_muhlheim",
+            "b_urslingen",
+            "b_triberg",
+            "b_rottweil",
+            "b_wolfach",
+            "b_falkenstein_rottweil"
+          ]
+        },
+        "c_furstenberg": {
+          "pagus_name": "Albgau / Baar (Pagus Alpegowe / Bara)",
+          "color": [
+            208,
+            198,
+            198
+          ],
+          "baronies": [
+            "b_furstenberg",
+            "b_donaueschingen",
+            "b_lupfen",
+            "b_tiengen",
+            "b_stuhlingen",
+            "b_villingen",
+            "b_geisingen"
+          ]
+        }
+      }
+    },
+    "d_ulm": {
+      "capital": "c_ulm",
+      "color": [
+        125,
+        180,
+        95
+      ],
+      "counties": {
+        "c_hellenstein": {
+          "pagus_name": "Brenzgau (Pagus Brenzgowe)",
+          "color": [
+            175,
+            175,
+            175
+          ],
+          "baronies": [
+            "b_hellenenstein",
+            "b_giengen"
+          ]
+        },
+        "c_ulm": {
+          "pagus_name": "Ulmer Alb / Filstal (Royal Palace Ulm)",
+          "color": [
+            210,
+            210,
+            210
+          ],
+          "baronies": [
+            "b_ulm",
+            "b_albeck",
+            "b_helfenstein"
+          ]
+        },
+        "c_dillingen": {
+          "pagus_name": "Brenzgau–Danube / Dillingen",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_dillingen",
+            "b_hochstadt"
+          ]
+        },
+        "c_nordlingen": {
+          "pagus_name": "Riesgau (Pagus Retia / Riez)",
+          "color": [
+            245,
+            255,
+            245
+          ],
+          "baronies": [
+            "b_nordlingen",
+            "b_harburg",
+            "b_dischingen",
+            "b_ottingen",
+            "b_bopfingen"
+          ]
+        },
+        "c_schelklingen": {
+          "pagus_name": "Munterishuntare / Danube Alb",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_schelklingen",
+            "b_ehingen"
+          ]
+        },
+        "c_berge": {
+          "pagus_name": "Rammachgau (Pagus Ramachgowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_berge",
+            "b_ochsenhausen",
+            "b_laupheim"
+          ]
+        },
+        "c_kirchberg": {
+          "pagus_name": "Illergau (Pagus Illargowe)",
+          "color": [
+            200,
+            200,
+            215
+          ],
+          "baronies": [
+            "b_kirchberg",
+            "b_marstetten",
+            "b_illertissen",
+            "b_holzheim_ulm"
+          ]
+        },
+        "c_grunningen": {
+          "pagus_name": "Eritgau / Folcholtsbaar",
+          "color": [
+            175,
+            175,
+            175
+          ],
+          "baronies": [
+            "b_grunningen",
+            "b_marchtal",
+            "b_biberach",
+            "b_saulgau",
+            "b_ertingen"
+          ]
+        },
+        "c_sigmaringen": {
+          "pagus_name": "Goldineshuntare / Sigmaringen",
+          "color": [
+            155,
+            155,
+            175
+          ],
+          "baronies": [
+            "b_sigmaringen",
+            "b_leibertingen",
+            "b_vehringen",
+            "b_pfullendorf",
+            "b_werenwag"
+          ]
+        },
+        "c_drachgau": {
+          "pagus_name": "Drachgau / Virngrund (Ellwangen–Aalen; Pagus Trachgowe)",
+          "color": [
+            255,
+            245,
+            245
+          ],
+          "baronies": [
+            "b_aalen",
+            "b_ellwangen",
+            "b_goggingen"
+          ]
+        }
+      }
+    },
+    "d_thurgau": {
+      "capital": "c_thurgau",
+      "color": [
+        95,
+        150,
+        195
+      ],
+      "counties": {
+        "c_hegau": {
+          "pagus_name": "Hegau (Pagus Hegowe)",
+          "color": [
+            208,
+            198,
+            198
+          ],
+          "baronies": [
+            "b_nellenburg",
+            "b_tuttlingen",
+            "b_schaffhausen",
+            "b_friedingen",
+            "b_tengen"
+          ]
+        },
+        "c_linzgau": {
+          "pagus_name": "Linzgau (Pagus Linzgowe)",
+          "color": [
+            175,
+            175,
+            175
+          ],
+          "baronies": [
+            "b_heiligenberg",
+            "b_altshausen",
+            "b_meersburg",
+            "b_uberlingen"
+          ]
+        },
+        "c_ravensburg": {
+          "pagus_name": "Schussengau & Argengau (Pagus Argungowe)",
+          "color": [
+            65,
+            60,
+            65
+          ],
+          "baronies": [
+            "b_ravensburg",
+            "b_waldsee",
+            "b_waldburg",
+            "b_lindau",
+            "b_buchhorn",
+            "b_weingarten"
+          ]
+        },
+        "c_thurgau": {
+          "pagus_name": "Thurgau (Pagus Turgowe)",
+          "color": [
+            230,
+            205,
+            205
+          ],
+          "baronies": [
+            "b_konstanz",
+            "b_reichenau",
+            "b_weinfelden",
+            "b_wil",
+            "b_arbon"
+          ]
+        },
+        "c_sankt_gallen": {
+          "pagus_name": "Arbon / St. Gallen Abbey (Pagus Turgowe East)",
+          "color": [
+            230,
+            205,
+            205
+          ],
+          "baronies": [
+            "b_sankt_gallen",
+            "b_rheineck",
+            "b_appenzell"
+          ]
+        },
+        "c_toggenburg": {
+          "pagus_name": "Upper Thur / Toggenburg",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_toggenburg",
+            "b_starkenstein"
+          ]
+        },
+        "c_kyburg": {
+          "pagus_name": "Winterthur / Töss (Pagus Turgowe West)",
+          "color": [
+            230,
+            205,
+            205
+          ],
+          "baronies": [
+            "b_kyburg",
+            "b_winterthur",
+            "b_rheinau",
+            "b_diessenhofen"
+          ]
+        },
+        "c_clettgau": {
+          "pagus_name": "Klettgau & Aare/Habsburg Edge (Pagus Chletgowe)",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_brugg",
+            "b_eglisau",
+            "b_clettgau",
+            "b_zurzach",
+            "b_habsburg",
+            "b_albis",
+            "b_baden_aargau",
+            "b_kussenberg"
+          ]
+        },
+        "c_zurich": {
+          "pagus_name": "Zürichgau (Pagus Zurihgowe)",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_zurich",
+            "b_arth",
+            "b_zug",
+            "b_teufen",
+            "b_bulach"
+          ]
+        },
+        "c_rapperswil": {
+          "pagus_name": "Zürichgau East / Einsiedeln",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_rapperswil",
+            "b_einsiedeln",
+            "b_uznach"
+          ]
+        },
+        "c_schwyz": {
+          "pagus_name": "Waldstätte / Schwyz",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_schwyz"
+          ]
+        },
+        "c_glarus": {
+          "pagus_name": "Glarus Valley (Säckingen Estate)",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_glarus",
+            "b_linthal"
+          ]
+        },
+        "c_uri": {
+          "pagus_name": "Uri / Reuss Valley (Pagus Uronia)",
+          "color": [
+            255,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_altdorf",
+            "b_uri_swiss"
+          ]
+        }
+      }
+    },
+    "d_currezia": {
+      "capital": "c_grisons",
+      "color": [
+        255,
+        220,
+        220
+      ],
+      "counties": {
+        "c_arlberg": {
+          "pagus_name": "Argengau East / Bregenz & Allgäu Edge",
+          "color": [
+            65,
+            60,
+            65
+          ],
+          "baronies": [
+            "b_bregenz",
+            "b_bregenzerwald",
+            "b_sonthofen",
+            "b_dornbirn"
+          ]
+        },
+        "c_feldkirch": {
+          "pagus_name": "Rhine Valley / Rankweil (Raetia Curiensis)",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_alt_montfort",
+            "b_feldkirch"
+          ]
+        },
+        "c_drusentalgau": {
+          "pagus_name": "Drusental / Walgau (Pagus Drusiana)",
+          "color": [
+            225,
+            220,
+            225
+          ],
+          "baronies": [
+            "b_sonnenberg",
+            "b_bludenz",
+            "b_blumenegg"
+          ]
+        },
+        "c_werdenberg": {
+          "pagus_name": "Werdenberg / Alpine Rhine",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_farduzes",
+            "b_werdenberg"
+          ]
+        },
+        "c_sargans": {
+          "pagus_name": "Sarganserland / Walensee",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_sargans",
+            "b_freudenberg",
+            "b_pfafers"
+          ]
+        },
+        "c_prattigau": {
+          "pagus_name": "Prättigau (Raetia Curiensis)",
+          "color": [
+            235,
+            220,
+            225
+          ],
+          "baronies": [
+            "b_schiers",
+            "b_maienfelden",
+            "b_klosters"
+          ]
+        },
+        "c_impetinis": {
+          "pagus_name": "Belfort / Davos / Oberhalbstein",
+          "color": [
+            215,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_nivagl",
+            "b_davos",
+            "b_marmorea",
+            "b_impetinis"
+          ]
+        },
+        "c_grisons": {
+          "pagus_name": "Raetia Curiensis / Chur (Churrätien Core)",
+          "color": [
+            255,
+            220,
+            220
+          ],
+          "baronies": [
+            "b_chur",
+            "b_thusis",
+            "b_ilanz",
+            "b_vals",
+            "b_aspermont_grisons",
+            "b_belmont_grisons",
+            "b_barenburg_grisons",
+            "b_spluga"
+          ]
+        },
+        "c_engadin": {
+          "pagus_name": "Engadin & Val Müstair (Pagus Eniatinus)",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_tarasp",
+            "b_mustair",
+            "b_zernez",
+            "b_zuoz"
+          ]
+        },
+        "c_disentis": {
+          "pagus_name": "Surselva / Disentis Abbey",
+          "color": [
+            255,
+            210,
+            225
+          ],
+          "baronies": [
+            "b_disentis",
+            "b_andermatt"
+          ]
+        }
+      }
+    }
+  }
+}

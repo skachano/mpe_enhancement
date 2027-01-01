@@ -1,0 +1,6 @@
+# k_granada titular/intitulatio shell for 867 E1 + K2 pass.
+k_granada = {
+	color = { 145 45 65 }
+	capital = c_granada
+	definite_form = yes
+}

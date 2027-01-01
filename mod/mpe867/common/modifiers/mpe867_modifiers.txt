@@ -1,0 +1,102 @@
+﻿# MPE 867: Tier-Shifted Basic Tier Modifiers (§4.7 Balanced Historical)
+
+baron_modifier = {
+	domain_limit = 1
+	monthly_treasury_from_liege_mult = -0.6
+}
+
+count_modifier = {
+	domain_limit = 3
+	knight_limit = 1
+	accolades = -2
+	tax_slot_add = 1
+	ai_war_chance = -0.9
+	monthly_treasury_from_liege_mult = -0.4
+}
+
+duke_modifier = {
+	domain_limit = 6
+	knight_limit = 2
+	vassal_limit = 15
+	accolades = -2
+	tax_slot_add = 1
+	mercenary_hire_cost_mult = 0.05
+	enemy_scheme_secrecy_add = -5
+	monthly_treasury_from_liege_mult = -0.3
+}
+
+king_modifier = {
+	domain_limit = 9
+	knight_limit = 3
+	vassal_limit = 30
+	accolades = 0
+	tax_slot_add = 2
+	mercenary_hire_cost_mult = 0.15
+	mercenary_hire_limit = 1
+	enemy_scheme_secrecy_add = -15
+	county_fertility_growth_mult = 0.2
+	monthly_merit_mult = 0.35
+	monthly_treasury_from_liege_mult = -0.15
+}
+
+emperor_modifier = {
+	domain_limit = 12
+	knight_limit = 4
+	vassal_limit = 50
+	ai_amenity_target_baseline = 0.3
+	accolades = 1
+	tax_slot_add = 2
+	mercenary_hire_cost_mult = 0.35
+	mercenary_hire_limit = 2
+	enemy_scheme_secrecy_add = -25
+	county_fertility_growth_mult = 0.4
+	monthly_merit_mult = 0.75
+}
+
+hegemon_modifier = {
+	domain_limit = 15
+	knight_limit = 6
+	vassal_limit = 75
+	ai_amenity_target_baseline = 0.4
+	accolades = 2
+	tax_slot_add = 3
+	mercenary_hire_cost_mult = 0.6
+	mercenary_hire_limit = 3
+	enemy_scheme_secrecy_add = -35
+	county_fertility_growth_mult = 0.6
+}
+
+held_barony_modifier = {
+	monthly_prestige = 0.01
+}
+held_county_modifier = {
+	monthly_prestige = 0.02
+	county_fertility_growth_mult = 0.1
+}
+held_duchy_modifier = {
+	monthly_prestige = 0.05
+}
+held_kingdom_modifier = {
+	monthly_prestige = 0.2
+}
+held_empire_modifier = {
+	monthly_prestige = 0.8
+}
+held_hegemony_modifier = {
+	monthly_prestige = 1.6
+}
+
+mpe867_papal_tithe_modifier = {
+	icon = stewardship_positive
+	monthly_income = 20
+}
+
+mpe867_patriarch_tithe_modifier = {
+	icon = stewardship_positive
+	monthly_income = 5
+}
+
+mpe867_hof_tithe_modifier = {
+	icon = stewardship_positive
+	monthly_income = 3
+}

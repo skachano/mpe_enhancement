@@ -1,0 +1,210 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/MPE_title_holders.txt)
+count_theocracy_male_christianity_religion = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 28
+										  
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+count_theocracy_female_christianity_religion = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 28
+										  
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+county_theocracy_christianity_religion = {
+	type = title
+	tier = duchy
+										  
+	priority = 28
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+duke_theocracy_male_christianity_religion = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 27
+										  
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+duke_theocracy_female_christianity_religion = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 32
+										  
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+duchy_theocracy_christianity_religion = {
+	type = title
+	tier = kingdom
+										  
+	priority = 32
+	governments = { theocracy_government ecclesiastical_government }
+	religions = { christianity_religion dualism_religion }
+	flavourization_rules = { 
+		top_liege = no
+	}
+}
+count_feudal_male_k_wales = { # Lord
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 19
+	governments = { feudal_government }
+	de_jure_liege = { e_wales k_cornwall }
+	flavourization_rules = { top_liege = no }
+}
+count_feudal_female_k_wales = { # Lady
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 19
+	governments = { feudal_government }
+	de_jure_liege = { e_wales k_cornwall }
+	flavourization_rules = { top_liege = no }
+}
+county_feudal_k_wales = { # Lordship
+	type = title
+	tier = duchy
+	priority = 19
+	governments = { feudal_government tribal_government }
+	de_jure_liege = { e_wales k_cornwall }
+	flavourization_rules = { top_liege = no }
+}
+
+### Sardinian
+## Feudal
+# Barony
+barony_feudal_sardinian = { # Curadoria
+	type = title
+	tier = county
+	priority = 7
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+baron_feudal_male_sardinian = { # Curadore
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+baron_feudal_female_sardinian = { # Curadora
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 7
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+#County-Curadoria
+curadoria_feudal_sardinian = { # Curadoria
+	type = title
+	tier = duchy
+	priority = 18
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+curadoria_feudal_male_sardinian = { # Curadore
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+curadoria_feudal_female_sardinian = { # Curadora
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 18
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+# County-Duchy
+county_feudal_sardinian = { # Judicadu
+	type = title
+	tier = kingdom
+	priority = 27
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+count_feudal_male_sardinian = { # Judike
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 27
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+count_feudal_female_sardinian = { # Judesa
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 27
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+# Duchy-Kingdom
+duchy_feudal_sardinian = { # Archonate
+	type = title
+	tier = empire
+	priority = 49
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+duke_feudal_male_sardinian = { # Archon
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 47
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}
+duke_feudal_female_sardinian = { # Archonesa
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 47
+	governments = { feudal_government administrative_government }
+	name_lists = { name_list_sardinian }
+}

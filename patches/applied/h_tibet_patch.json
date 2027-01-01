@@ -1,0 +1,1156 @@
+{
+  "target_file": "east_se_asia/h_tibet.json",
+  "summary": "Bottom-up 1 January 867 CE toponym, holding, and border audit for h_tibet: replaced post-867/Phyi dar monasteries (Daklha Gampo 1121, Drigung 1179, Reting 1057, Yangpachen 1490, Riwoqê 1276, Palpung 1727, Dzogchen 1685, Katok 1159, Tongkor 1648, Serkok 1604, Labrang 1709, Larung 1980, Dazha 1748, Tholing 997, Tabo 996, Simbiling 17th c., Lingshet 1440s, Karzok 17th c., Phuktal 12th c.), post-1363/1365 Xigazê/Gyangzê (to Nyang/Nyangchu/Nyangtö), colonial/PRC administrative names (Aksay/Gonghe/Tuanjie/Lenghu/Gainlho/Aksai Chin/Itanagar/Along/Roing/Tezu/Darjeeling/Kalimpong/Thimphu), cleared modern ROC/PRC cultural_names, downgraded anachronistic pre-Phyi dar church_holdings to unsettled_holding, promoted Kongpo for k_nyingchi, and flagged c_jakhu for india/h_pratihara.json.",
+  "create_titles": {},
+  "reparent": {},
+  "set_capital": {},
+  "update_titles": {
+    "k_xigaze": {
+      "english_name": "Nyang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nyang (Myang) Principality of Tsang",
+        "historical_type": "realm",
+        "notes": "Replaced post-1363 Phagmodrupa name Xigazê with Old Tibetan Myang/Nyang district of Tsang."
+      }
+    },
+    "d_xigaze": {
+      "english_name": "Lower Nyang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Nyang (Myang-smad) / Nyangchu Confluence",
+        "historical_type": "county",
+        "notes": "Replaced post-1363 Xigazê with pre-867 Lower Nyang (Myang-smad)."
+      }
+    },
+    "c_xigaze": {
+      "english_name": "Nyangchu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nyangchu Confluence (Lower Nyang)",
+        "historical_type": "settlement",
+        "notes": "Xigazê (Samzhubzê) dzong was founded in 1363; renamed to pre-867 Nyangchu confluence."
+      }
+    },
+    "d_gyangze": {
+      "english_name": "Nyangtö",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Nyang (Myang-stod) Valley",
+        "historical_type": "county",
+        "notes": "Replaced 14th-century Gyangzê fortress name with Old Tibetan Nyangtö (Myang-stod)."
+      }
+    },
+    "c_gyangze": {
+      "english_name": "Nyangtö",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Nyang (Myang-stod) Settlement",
+        "historical_type": "settlement",
+        "notes": "Gyangzê dzong was founded c. 1365; renamed to Old Tibetan Nyangtö (Upper Nyang)."
+      }
+    },
+    "c_shelkar": {
+      "english_name": "Phung Chu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phung Chu (Upper Arun) Valley",
+        "historical_type": "hydronym",
+        "notes": "Shelkar Dzong was founded in 1266; renamed to local hydronym Phung Chu."
+      }
+    },
+    "c_daklha_gampo": {
+      "english_name": "Dakpo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dakpo (Dwags-po) Valley",
+        "historical_type": "topographic",
+        "notes": "Daklha Gampo Monastery was founded in 1121 by Gampopa; reverted to ancient Dakpo region and unsettled_holding."
+      }
+    },
+    "c_drigung": {
+      "english_name": "Drigung Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Drigung ('Bri-gung) River Valley",
+        "historical_type": "hydronym",
+        "notes": "Drigung Thil Monastery was founded in 1179; downgraded to unsettled_holding for 867."
+      }
+    },
+    "c_reting": {
+      "english_name": "Upper Phenpo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Phenpo ('Phan-yul) Valley",
+        "historical_type": "topographic",
+        "notes": "Reting Monastery was founded in 1057 by Dromtön; renamed to ancient Phenpo district and set to unsettled_holding."
+      }
+    },
+    "c_yangpachen": {
+      "english_name": "Nyenchen Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nyenchen Tanglha Southern Valley",
+        "historical_type": "topographic",
+        "notes": "Yangpachen Monastery was founded in 1490–1503; renamed to Nyenchen Valley and set to unsettled_holding."
+      }
+    },
+    "c_doilungdeqen": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tölung Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Tsurphu Monastery was founded in 1189; no major 867 monastery here after Langdarma's suppression."
+      }
+    },
+    "c_quxu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qüxü (Lower Kyichu) Confluence",
+        "historical_type": "unsettled_slot",
+        "notes": "Nyetang Drolma Lhakhang was founded in 1055 by Atiśa; downgraded from church_holding to unsettled_holding."
+      }
+    },
+    "k_nyingchi": {
+      "english_name": "Kongpo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kongpo (rKong-po) Principality",
+        "historical_type": "realm",
+        "notes": "Attested in the c. 800 CE Demo/Kongpo Rock Inscription as the principality of Kongpo (rKong-po)."
+      }
+    },
+    "c_riwoqe": {
+      "english_name": "Dzi Chu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dzi Chu (Upper Mekong Tributary)",
+        "historical_type": "hydronym",
+        "notes": "Riwoqê Monastery was founded in 1276; renamed to local river Dzi Chu and set to unsettled_holding."
+      }
+    },
+    "c_palpung": {
+      "english_name": "Upper Dri Chu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Dri Chu (Jinsha) Valley",
+        "historical_type": "hydronym",
+        "notes": "Palpung Monastery was founded in 1727; renamed to Upper Dri Chu and set to unsettled_holding."
+      }
+    },
+    "c_dzogchen": {
+      "english_name": "Rudam Valley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rudam (Ru-dam) Valley",
+        "historical_type": "topographic",
+        "notes": "Dzogchen Monastery was founded in 1685; renamed to traditional valley name Rudam Valley."
+      }
+    },
+    "c_katok": {
+      "english_name": "Horpo Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Horpo Valley",
+        "historical_type": "topographic",
+        "notes": "Katok Monastery was founded in 1159; renamed to Horpo Valley and set to unsettled_holding."
+      }
+    },
+    "k_aksay": {
+      "english_name": "Haltang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Haltang / Altun Uplands",
+        "historical_type": "tribal_territory",
+        "notes": "Aksay Kazakh Autonomous County was created in 1954; renamed to Haltang for the 867 Tuyuhun/Sumpa upland."
+      }
+    },
+    "d_aksay": {
+      "english_name": "Danghe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Danghe (Tang River) Uplands",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1954 Aksay county with pre-867 Danghe (Tang River) upland."
+      }
+    },
+    "c_gonghe": {
+      "english_name": "Danghe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Danghe Valley Camps",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern ROC/PRC 'Gonghe' (Republic) with Danghe River; retains tribal_holding as settled capital."
+      }
+    },
+    "c_tuanjie": {
+      "english_name": "Altun Pass",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Altun Mountain Pass",
+        "historical_type": "topographic",
+        "notes": "Replaced modern PRC 'Tuanjie' (Unity) with Altun Pass."
+      }
+    },
+    "d_lenghu": {
+      "english_name": "Northern Qaidam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Northern Qaidam / Saishenteng Basin",
+        "historical_type": "topographic",
+        "notes": "Lenghu was an uninhabited salt desert until oil discovery in 1954; renamed to Northern Qaidam."
+      }
+    },
+    "c_lenghu": {
+      "english_name": "Saishenteng",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saishenteng Range",
+        "historical_type": "topographic",
+        "notes": "Lenghu was founded as a 1954 oil town; renamed to local landform Saishenteng."
+      }
+    },
+    "d_gerqen": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gêrqên / Southern Kokonor",
+        "historical_type": "county",
+        "notes": "Cleared modern 1929 ROC cultural name cn_gonghe."
+      }
+    },
+    "c_gerqen": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gêrqên Pasture",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared modern 1929 ROC cultural name cn_gonghe."
+      }
+    },
+    "d_xigortang": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Xigortang / Upper Yellow River Bend",
+        "historical_type": "county",
+        "notes": "Cleared modern 1939 ROC cultural name cn_xinghai."
+      }
+    },
+    "c_haeyan": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ha'êyan Steppe",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared modern 1943 ROC cultural name cn_haiyan."
+      }
+    },
+    "c_tongkor": {
+      "english_name": "Upper Huangshui",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Huangshui Valley",
+        "historical_type": "hydronym",
+        "notes": "Tongkor Monastery was founded in 1648; renamed to Upper Huangshui and set to unsettled_holding."
+      }
+    },
+    "c_serkok": {
+      "english_name": "Datong Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Datong River Valley",
+        "historical_type": "hydronym",
+        "notes": "Serkok (Gönlung) Monastery was founded in 1604; renamed to Datong Valley and set to unsettled_holding."
+      }
+    },
+    "k_gainlho": {
+      "english_name": "Chone",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chone / Upper Taohe Tibetan-Tuyuhun March",
+        "historical_type": "tribal_territory",
+        "notes": "Gainlho/Gannan ('South of Gansu') is a 1953 PRC name derived from post-867 Gansu; renamed to historical Chone (Co-ne)."
+      }
+    },
+    "k_malho": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Malho (rMa-lho) / Rebgong-Yellow River South",
+        "historical_type": "realm",
+        "notes": "Cleared modern 1953 PRC cultural name cn_huangnan."
+      }
+    },
+    "d_rebgong": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rebgong Valley",
+        "historical_type": "county",
+        "notes": "Cleared modern 1929 ROC cultural name cn_tongren."
+      }
+    },
+    "d_mangra": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mangra Valley",
+        "historical_type": "county",
+        "notes": "Cleared modern 1953 PRC cultural name cn_guinan."
+      }
+    },
+    "c_gabasumdo": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gabasumdo Confluence",
+        "historical_type": "settlement",
+        "notes": "Cleared modern 1935 ROC cultural name cn_tongde."
+      }
+    },
+    "c_yegainnyin": {
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yêgainnyin Pasture",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared 1954 PRC Mongol county name cn_henan_yegainnyin and downgraded anachronistic church_holding."
+      }
+    },
+    "d_sangqu": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sangqu (Upper Daxia) Valley",
+        "historical_type": "county",
+        "notes": "Cleared modern 1928 ROC cultural name cn_xiahe."
+      }
+    },
+    "c_sangqu": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sangqu Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared modern 1928 ROC cultural name cn_xiahe."
+      }
+    },
+    "c_tibet_labrang": {
+      "english_name": "Upper Daxia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Daxia (Sangchu) Settlement",
+        "historical_type": "hydronym",
+        "notes": "Labrang Monastery was founded in 1709; renamed to Upper Daxia and cleared cn_labuleng."
+      }
+    },
+    "c_tibet_gakog": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gakog Highland",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared 1960 PRC cultural name cn_hongyuan ('Red Prairie')."
+      }
+    },
+    "c_tibet_jocanggoin": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Minjiang Pass",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared post-867 Ming/Qing temple name cn_chuanzhusi."
+      }
+    },
+    "c_yunglro": {
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yunglro Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Cleared modern PRC cultural name cn_jiuzhaigou and downgraded anachronistic church_holding."
+      }
+    },
+    "c_zoige_dazha": {
+      "english_name": "Upper Bailong",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Bailong River",
+        "historical_type": "hydronym",
+        "notes": "Dazha (Taktsang Lhamo) Monastery was founded in 1748; renamed to Upper Bailong and set to unsettled_holding."
+      }
+    },
+    "c_larung": {
+      "english_name": "Ser Chu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ser Chu Valley",
+        "historical_type": "hydronym",
+        "notes": "Larung Gar Buddhist Academy was founded in 1980; renamed to local river Ser Chu and cleared cn_luoruo."
+      }
+    },
+    "k_aksai_chin": {
+      "english_name": "Karpoyül",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karpoyül / Karakoram High Plateau",
+        "historical_type": "tribal_territory",
+        "notes": "Aksai Chin is a 19th-century Turkic/British colonial name; promoted Tibetan Karpoyül to primary english_name."
+      }
+    },
+    "c_tholing": {
+      "english_name": "Upper Sutlej",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Sutlej (Langqên Zangbo) Gorge",
+        "historical_type": "hydronym",
+        "notes": "Tholing Monastery was founded in 997 by Yeshe-Ö and Rinchen Zangpo; renamed to Upper Sutlej and set to unsettled_holding."
+      }
+    },
+    "c_tabo": {
+      "english_name": "Spiti Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Spiti River Valley",
+        "historical_type": "hydronym",
+        "notes": "Tabo Monastery was founded in 996 by Rinchen Zangpo; renamed to Spiti Valley and set to unsettled_holding."
+      }
+    },
+    "c_simbiling": {
+      "english_name": "Mapcha Tsangpo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mapcha Tsangpo (Upper Karnali) Valley",
+        "historical_type": "hydronym",
+        "notes": "Simbiling Monastery was founded in the 17th century; renamed to Mapcha Tsangpo and set to unsettled_holding."
+      }
+    },
+    "c_labrang": {
+      "english_name": "Drongpa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Drongpa (Upper Tsangpo) Settlement",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 monastic estate term 'Labrang' with Drongpa, matching parent d_zhongba."
+      }
+    },
+    "c_lingshet": {
+      "english_name": "Singe La",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Singe La Mountain Pass",
+        "historical_type": "topographic",
+        "notes": "Lingshet Monastery was founded in the 1440s; renamed to Singe La and set to unsettled_holding."
+      }
+    },
+    "c_karzok": {
+      "english_name": "Tso Moriri",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tso Moriri Salt Lake",
+        "historical_type": "hydronym",
+        "notes": "Karzok Monastery was founded in the 17th–19th century; renamed to Tso Moriri and set to unsettled_holding."
+      }
+    },
+    "c_phuktal": {
+      "english_name": "Tsarap Valley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tsarap Chu Valley",
+        "historical_type": "hydronym",
+        "notes": "Phuktal Monastery was founded in the 12th century; renamed to local river Tsarap Valley."
+      }
+    },
+    "c_thimpu": {
+      "english_name": "Wangchu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wang (Wangchu) Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern capital name Thimphu with pre-867 valley name Wangchu."
+      }
+    },
+    "c_sarpang": {
+      "english_name": "Sankosh Foothills",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Sankosh Foothills",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern southern Bhutanese town Sarpang with Sankosh Foothills."
+      }
+    },
+    "c_darjeeling": {
+      "english_name": "Rangeet Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Rangeet River Valley",
+        "historical_type": "hydronym",
+        "notes": "Darjeeling arose from an 18th-century monastery and 1835 British hill station; renamed to Rangeet Valley and set to unsettled_holding."
+      }
+    },
+    "c_kalimpong": {
+      "english_name": "Lower Teesta",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Teesta Gorge",
+        "historical_type": "hydronym",
+        "notes": "Kalimpong developed in the 17th–18th century under Bhutan; renamed to Lower Teesta and set to unsettled_holding."
+      }
+    },
+    "c_sepla": {
+      "english_name": "Kameng Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kameng River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern administrative town Seppa (Sepla) with Kameng Valley and set to unsettled_holding."
+      }
+    },
+    "d_itanagar": {
+      "english_name": "Subansiri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Subansiri Foothills (Nyishi-Lhoba)",
+        "historical_type": "hydronym",
+        "notes": "Itanagar was founded in 1974 (named after 14th-c. Ita Fort); renamed to Subansiri."
+      }
+    },
+    "c_itanagar": {
+      "english_name": "Subansiri",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Subansiri Foothills Tribal Seat",
+        "historical_type": "tribal_territory",
+        "notes": "Itanagar was founded in 1974; renamed to Subansiri and set to tribal_holding as settled capital."
+      }
+    },
+    "c_ziro": {
+      "english_name": "Apatani Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Apatani Plateau",
+        "historical_type": "topographic",
+        "notes": "Replaced modern town Ziro with Apatani Valley and set to unsettled_holding."
+      }
+    },
+    "c_daporijo": {
+      "english_name": "Upper Subansiri",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Subansiri Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century town Daporijo and anachronistic church_holding with Upper Subansiri."
+      }
+    },
+    "d_along": {
+      "english_name": "Siyom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Siyom River Valley (Adi/Lhoba)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town Along (Aalo) with Siyom River valley."
+      }
+    },
+    "c_along": {
+      "english_name": "Siyom",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Siyom Valley Tribal Seat",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced modern town Along with Siyom and set to tribal_holding as settled capital."
+      }
+    },
+    "c_mechuka": {
+      "english_name": "Yargyap Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yargyap Chu Valley",
+        "historical_type": "hydronym",
+        "notes": "Samten Yongcha Monastery at Mechuka dates to the 14th–17th century; renamed to Yargyap Valley and set to unsettled_holding."
+      }
+    },
+    "c_tuting": {
+      "english_name": "Upper Siang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Siang Gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town Tuting with Upper Siang."
+      }
+    },
+    "c_yingkiong": {
+      "english_name": "Siang Gorge",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Siang Gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century town Yingkiong with Siang Gorge and set to unsettled_holding."
+      }
+    },
+    "d_roing": {
+      "english_name": "Dibang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dibang Valley (Mishmi)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century headquarters Roing with Dibang."
+      }
+    },
+    "c_roing": {
+      "english_name": "Dibang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dibang Valley Tribal Seat",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced modern town Roing with Dibang; retains tribal_holding as settled capital."
+      }
+    },
+    "c_anini": {
+      "english_name": "Upper Dibang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Dibang Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century town Anini with Upper Dibang."
+      }
+    },
+    "d_tezu": {
+      "english_name": "Lohit",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lohit Valley (Mishmi)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century headquarters Tezu with Lohit."
+      }
+    },
+    "c_tezu": {
+      "english_name": "Lohit",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lohit Valley Tribal Seat",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced modern town Tezu with Lohit; retains tribal_holding as settled capital."
+      }
+    },
+    "c_hawai": {
+      "english_name": "Middle Lohit",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Lohit Gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern 20th-century town Hawai with Middle Lohit."
+      }
+    },
+    "c_kibithu": {
+      "english_name": "Upper Lohit",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Lohit Gorge",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern border post Kibithu with Upper Lohit."
+      }
+    },
+    "c_gedang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gedang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qewa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qewa (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_xenkyer": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Xênkyêr (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_banam": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Banam (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_kamru_2": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kamru (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_mainpu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mainpu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_lhagcang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lhagcang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qingtu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qingtü (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_yiqen": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yiqên (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qizhu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qizhu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_arxog": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Arxog (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_riwar": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Riwar (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_xamqu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Xamqu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_jaggang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jaggang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_kangyu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kangyu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qundo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qundo (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_rawu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Rawu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_kagong": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kagong (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_burqug": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Burqug (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_nyangla": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nyangla (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_longbaoco": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Longbaoco (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_derdoin": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Derdoin (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_rongzhub": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Rongzhub (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_tromsa_genma": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tromsa Genma (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qagcheng": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qagchêng (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_takchongrong": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Takchongrong (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_dabba_tibet": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dabba (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_jalhaxi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jalhaxi (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_yagkeng": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yagkeng (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_namtang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Namtang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_sibnak_chenchungo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sibnak Chenchungo (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_marrong": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Marrong (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_damda": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Damda (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_zamtang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zamtang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_ngawa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ngawa (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_kharsa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kharsa (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_shade": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Shadê (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_gyezil": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gyézil (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_nyatsho": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nyatsho (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_gade": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gadê (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_jigzhi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jigzhi (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_hzo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hzö (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_zhugqu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zhugqu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_murje": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Murjé (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_kalpa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kalpa (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_poo": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Poo (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_barma": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Barma (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_penchi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Penchi (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_qulho": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qulho (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_tangtse": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tangtse (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_chusul": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Chusul (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_turtuk": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Turtuk (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_dras": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dras (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_roundu": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Roundu (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_askole": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Askole (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_mongar": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mongar (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_morshing": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Morshing (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_nariyong": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nariyong (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_yumai": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yümai (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    },
+    "c_bokthang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bokthang (pre-Phyi dar valley slot)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic MPE auto-populated church_holding to unsettled_holding for 867 (pre-Second Dissemination / sparse mountain valley)."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "c_jakhu",
+      "target_file": "india/h_pratihara.json",
+      "target_parent": "d_kuninda",
+      "rationale": "Jakhu Hill (Shimla / Mahasu Hills) lies south of the Sutlej-Kinnaur Himalayan divide in the Pahari/Kuninda sphere bordering c_kuninda and c_solan in india/h_pratihara.json, outside 867 Tibetan Ngari/Zhangzhung."
+    }
+  ]
+}

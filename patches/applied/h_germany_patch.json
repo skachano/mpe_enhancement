@@ -1,0 +1,708 @@
+{
+  "target_file": "central_northern_europe/h_germany.json",
+  "summary": "Bottom-up 1 Jan 867 CE structural, border, capital, and toponym audit for h_germany: (1) resolved all 19 fixable non-contiguous d_ counties and all 9 non-contiguous k_ duchies (creating k_maasgau, k_salland, d_storgau, and d_wittlich; noting c_overflakkee is a 0-edge island in h_germany_spatial.json); (2) merged all 8 accidental 1-barony d_ fragments (retiring d_inda, d_arlon, d_diez, d_mersenburg, d_sankt_wendel, d_schwyz, d_wunstorf, plus emptied d_arnstein, d_strijen, d_formbach); (3) fixed all 42 unsettled d_ capitals by assigning existing settled c_ seats or settling authentic pre-867 Carolingian/Roman centers (e.g., Föhring, Cannstatt, Aschaffenburg, Amöneburg, Soulosse, Fürth, Erding, Wolmirstedt, Longwy, Pontarlier); (4) eliminated duplicate sibling c_ names in d_durne and d_oldenburg and replaced post-867 settled c_ names (Amsterdam, Bayreuth, Bern, Bielefeld, Château-Salins, Freiburg, Hagenau, Heidelberg, Klosterneuburg, Landshut, München, Nürnberg, Stuttgart, Wewelsburg, Wolfsberg) with pre-867 seats/hydronyms while clearing stale cultural_names; (5) subdivided e_lotharingia per SPEC.md §5.3 into Lower Lotharingia (e_lotharingia) and Upper Lotharingia (e_upper_lotharingia, continuity_parent: e_lotharingia); (6) logged cross_file_requests for border cases d_cheb (Bohemia/h_west_slavia) and d_aosta (Italy/h_italy).",
+  "create_titles": {
+    "e_upper_lotharingia": {
+      "tier": "e",
+      "parent": "h_germany",
+      "capital": "c_metz",
+      "english_name": "Upper Lotharingia",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "k_lotharingia"
+        ],
+        "historical_entity": "Upper Lotharingia / Moselle Wing of Lotharingia (867; formally partitioned 959)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "e_lotharingia",
+        "sources": [
+          "SPEC.md §5.3 (Confederate Partition Continuity Rule)",
+          "k_audits/lotharingia_867_pagi_v8.json"
+        ],
+        "notes": "Post-867 continuity subdivision of e_lotharingia per SPEC.md §5.3 (Lotharingia -> Upper & Lower Lotharingia): groups the Moselle/Upper Rhine duchies (Upper Lotharingia, Bar/Verdun, Luxembourg/Ardennes, Trier, Alsace) as a peer e_ sibling under h_germany."
+      }
+    },
+    "k_maasgau": {
+      "tier": "k",
+      "parent": "e_lotharingia",
+      "capital": "c_maastricht",
+      "english_name": "Maasgau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_lower_lorraine",
+          "d_gelre"
+        ],
+        "historical_entity": "Pagus Masau / Lower Meuse Duchy (Treaty of Meerssen 870)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Treaty of Meerssen (870)",
+          "k_audits/lotharingia_867_pagi_v8.json"
+        ],
+        "notes": "Created to separate the contiguous Lower Meuse counties (Maastricht, Horne, Kessel, Wassenberg, Heinsberg) from the disconnected Namur/Lomme and Ardennes components of k_lower_lorraine."
+      }
+    },
+    "k_salland": {
+      "tier": "k",
+      "parent": "e_lotharingia",
+      "capital": "c_zwolle",
+      "english_name": "Salland & Twente",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_utrecht",
+          "d_gelre"
+        ],
+        "historical_entity": "Salland, Twente & Drenthe Pagi (Hamaland / IJssel-Vecht sphere, 867)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "k_audits/lotharingia_867_pagi_v8.json"
+        ],
+        "notes": "Created for the contiguous eastern IJssel-Vecht counties (Oversticht/Salland, Twente, Drenthe) prior to Emperor Henry III's 1046 grant of Oversticht to the Bishopric of Utrecht, resolving k_utrecht non-contiguity."
+      }
+    },
+    "d_storgau": {
+      "tier": "d",
+      "parent": "k_holstein",
+      "capital": "c_itzehoe",
+      "english_name": "Störgau",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_holstein",
+          "c_ditmarschen"
+        ],
+        "historical_entity": "Störgau / Esesfelth (Itzehoe) Nordalbingian March (867)",
+        "historical_type": "gau",
+        "continuity_parent": null,
+        "sources": [
+          "Annales Regni Francorum (809–817, Esesfelth fortress on the Stör)"
+        ],
+        "notes": "Created around Charlemagne's 809 fortress at Itzehoe (Esesfelth) to unify the contiguous Stör-Elbe baronies (Itzehoe, Steinburg, Brunsbüttel, Meldorf) and resolve d_ditmarschen non-contiguity."
+      }
+    },
+    "d_wittlich": {
+      "tier": "d",
+      "parent": "k_trier",
+      "capital": "c_trevirensis",
+      "english_name": "Wittlich",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_trier"
+        ],
+        "historical_entity": "Northern Moselle / Wittlich-Bitburg District (Pagus Bedensis / Trier, 867)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "k_audits/lotharingia_867_pagi_v8.json"
+        ],
+        "notes": "Split from oversized 9-barony non-contiguous d_trier to house the 4 contiguous north-bank Moselle baronies (Trevirensis/St. Maximin, Wittlich, Trierweiler, Ramstein)."
+      }
+    }
+  },
+  "reparent": {
+    "c_altmannstein": "d_parsberg",
+    "c_kipfenberg": "d_parsberg",
+    "c_haren": "d_emsgau",
+    "c_barby": "d_magdeburg",
+    "c_arnstein": "d_mansfeld",
+    "c_gerbstedt": "d_mansfeld",
+    "c_apremont": "d_scarpone",
+    "c_jaulny": "d_scarpone",
+    "c_memleben": "d_orlamunde",
+    "c_itzehoe": "d_storgau",
+    "c_steinburg": "d_storgau",
+    "c_brunsbuttel": "d_storgau",
+    "c_meldorf": "d_storgau",
+    "c_remiremont": "d_saintois",
+    "c_aschau": "d_chiemgau",
+    "c_kufstein": "d_chiemgau",
+    "c_koflach": "d_liebnitz",
+    "c_rein_styria": "d_liebnitz",
+    "c_voitsberg": "d_liebnitz",
+    "c_borkum": "d_ostfriesland",
+    "c_koblenz": "d_trechirgau",
+    "c_andenne": "d_condrusia",
+    "c_dinant": "d_condrusia",
+    "c_waldkirchen": "d_hals",
+    "c_formbach": "d_passau",
+    "c_rotthal": "d_passau",
+    "c_pocking": "d_passau",
+    "c_steenbergen": "d_breda",
+    "c_zevenbergen": "d_breda",
+    "c_strijen": "d_zeeland",
+    "c_thionville": "d_luxembourg",
+    "c_gondreville": "d_nancy",
+    "c_ramstein": "d_wittlich",
+    "c_trevirensis": "d_wittlich",
+    "c_trierweiler": "d_wittlich",
+    "c_wittlich": "d_wittlich",
+    "c_emlichheim": "d_drenthe",
+    "c_laar": "d_drenthe",
+    "c_den_burg": "d_westfriesland",
+    "c_wadeilannen": "d_dokkum",
+    "c_kornelimunster": "d_aachen",
+    "c_arlon": "d_chiny",
+    "c_diez": "d_nassau",
+    "c_mersenburg": "d_mansfeld",
+    "c_sankt_wendel": "d_saargau",
+    "c_schwyz": "d_uri",
+    "c_wunsdorf": "d_hannover",
+    "d_oldenburg": "k_angria",
+    "d_lerigau": "k_angria",
+    "d_duffelgau": "k_gelre",
+    "d_groningen": "k_frisia",
+    "d_oversticht": "k_salland",
+    "d_twente": "k_salland",
+    "d_drenthe": "k_salland",
+    "d_amstelland": "k_utrecht",
+    "d_bouillon": "k_luxembourg",
+    "d_laroche": "k_luxembourg",
+    "d_salm": "k_luxembourg",
+    "d_clervaux": "k_luxembourg",
+    "d_maastricht": "k_maasgau",
+    "d_horne": "k_maasgau",
+    "d_kessel": "k_maasgau",
+    "d_wassenberg": "k_maasgau",
+    "d_heinsberg": "k_maasgau",
+    "d_hals": "k_bavaria",
+    "d_bugey": "k_geneva",
+    "k_upper_lorraine": "e_upper_lotharingia",
+    "k_bar": "e_upper_lotharingia",
+    "k_luxembourg": "e_upper_lotharingia",
+    "k_trier": "e_upper_lotharingia",
+    "k_alsace": "e_upper_lotharingia"
+  },
+  "set_capital": {
+    "d_koblenz": "c_andernach",
+    "d_thionville": "c_judicium",
+    "d_aargau": "c_biel",
+    "d_bamberg": "c_bamberg",
+    "d_bern": "c_bern",
+    "d_corvey": "c_corvey",
+    "d_dagsburg": "c_dagsburg",
+    "d_dole": "c_dole",
+    "d_freistadt": "c_spitz",
+    "d_furstenberg": "c_donaueschingen",
+    "d_gleichenstein": "c_muhlhausen",
+    "d_gottingen": "c_gottingen",
+    "d_hohenberg": "c_rottweil",
+    "d_holland": "c_delft",
+    "d_nancy": "c_lunstadt",
+    "d_neuchatel": "c_neuchatel",
+    "d_niddagau": "c_hoenberg",
+    "d_niedgau": "c_faulquemont",
+    "d_ostaargau": "c_lenzburg",
+    "d_parsberg": "c_kelheim",
+    "d_salingau": "c_chateau_salins",
+    "d_sayn": "c_isenburg",
+    "d_sisgau": "c_frohburg",
+    "d_sornegau": "c_delemont",
+    "d_tecklenburg": "c_ibbenburen",
+    "d_trechirgau": "c_boppard",
+    "d_valenciennes": "c_valenciennes",
+    "d_vaucouleurs": "c_vaucouleurs",
+    "d_wassenberg": "c_wassenberg",
+    "d_briey": "c_longwy",
+    "d_dannenberg": "c_ljauci",
+    "d_geisenhausen": "c_erding2",
+    "d_klingenberg": "c_aschaffenburg",
+    "d_marburg": "c_amanaburg",
+    "d_nurnberg": "c_furth_nuremberg",
+    "d_stendal": "c_wolmirstedt",
+    "d_wolpe": "c_nienburg",
+    "d_wurttemberg": "c_cannstadt"
+  },
+  "update_titles": {
+    "e_lotharingia": {
+      "english_name": "Lower Lotharingia",
+      "based_on": {
+        "historical_entity": "Lower Lotharingia / Meuse-Rhine-Frisia Core of Lotharingia (867; formally partitioned 959)",
+        "historical_type": "kingdom",
+        "notes": "Retains the Aachen-Meuse-Rhine-Frisia core of Lotharingia after §5.3 continuity subdivision of Upper Lotharingia (e_upper_lotharingia)."
+      }
+    },
+    "k_cleves": {
+      "english_name": "Lower Rhine & Cleves",
+      "based_on": {
+        "historical_entity": "Left-Bank Lower Rhine Pagi (Xanten / Hattuaria / Moers, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned name after transferring east-bank d_duffelgau to k_gelre for contiguity."
+      }
+    },
+    "k_lower_lorraine": {
+      "english_name": "Namur & Lomme",
+      "based_on": {
+        "historical_entity": "Pagus Lomacensis / Namur & Sambre-Meuse Core (867)",
+        "historical_type": "pagus",
+        "notes": "Aligned to contiguous Namur-Lomme core after grouping Ardennes counties under k_luxembourg and Lower Meuse under k_maasgau."
+      }
+    },
+    "d_koblenz": {
+      "english_name": "Mayengau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mayengau / Maifeld & Andernach Royal Palatinate (867)",
+        "historical_type": "gau",
+        "notes": "Renamed to Mayengau (capital Andernach) after transferring disconnected c_koblenz to d_trechirgau."
+      }
+    },
+    "d_thionville": {
+      "english_name": "Moselgau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Moslensis / Judicium (Yutz-Sierck, 867)",
+        "historical_type": "gau",
+        "notes": "Renamed to Moselgau (capital Judicium) after transferring disconnected c_thionville to d_luxembourg."
+      }
+    },
+    "d_blankenburg": {
+      "english_name": "Harzgau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Harzgau / Eastern Harz Royal Forest (867)",
+        "historical_type": "gau",
+        "notes": "Replaced 12th-century Blankenburg castle name with 867 Harzgau."
+      }
+    },
+    "d_briey": {
+      "english_name": "Woëvre",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Wabrensis (Woëvre / Longwy, 867)",
+        "historical_type": "pagus",
+        "notes": "Replaced 11th-century Briey name with Carolingian Pagus Wabrensis (capital Longwy)."
+      }
+    },
+    "d_dannenberg": {
+      "english_name": "Drawehn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Drawehn / Polabian-Saxon Elbe Frontier (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 12th-century Dannenberg castle name with 867 Drawehn (capital Ljauci/Lüchow)."
+      }
+    },
+    "d_furstenberg": {
+      "english_name": "Baar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bertholdsbaar / Baar Gau (Donaueschingen, 867)",
+        "historical_type": "gau",
+        "notes": "Replaced post-867 Fürstenberg castle name with Carolingian Baar (capital Donaueschingen)."
+      }
+    },
+    "d_geisenhausen": {
+      "english_name": "Erdinggau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Erdinggau / Vils-Sempt District (Ardeoingas, 867)",
+        "historical_type": "gau",
+        "notes": "Aligned with pre-867 settled capital Erding (attested 788)."
+      }
+    },
+    "d_gleichenstein": {
+      "english_name": "Eichsfeld",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eichsfeld / Mühlhausen Royal Estate (867)",
+        "historical_type": "gau",
+        "notes": "Replaced post-867 Gleichenstein castle name with Eichsfeld (attested 897; capital Mühlhausen)."
+      }
+    },
+    "d_hagenau": {
+      "english_name": "Nordgau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Alsatian Nordgau / Moder Basin (867)",
+        "historical_type": "gau",
+        "notes": "Replaced 12th-century Haguenau name with Carolingian Alsatian Nordgau."
+      }
+    },
+    "d_hohenberg": {
+      "english_name": "Rottweil",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rottweil Royal Court / Upper Neckar Baar (867)",
+        "historical_type": "gau",
+        "notes": "Replaced post-867 Hohenberg castle name with Carolingian royal court Rottweil."
+      }
+    },
+    "d_klingenberg": {
+      "english_name": "Aschaffenburg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maingau / Aschaffenburg (Ascapha, 867)",
+        "historical_type": "gau",
+        "notes": "Replaced 12th-century Klingenberg castle name with pre-867 Aschaffenburg."
+      }
+    },
+    "d_leuchtenburg": {
+      "english_name": "Waldnaab",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Waldnaab Valley / Upper Nordgau March (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Leuchtenberg castle name with Waldnaab hydronym."
+      }
+    },
+    "d_marburg": {
+      "english_name": "Amöneburg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Lahngau / Amöneburg Monastery & Fortress (721)",
+        "historical_type": "gau",
+        "notes": "Replaced 12th-century Marburg name with St. Boniface's 721 seat Amöneburg."
+      }
+    },
+    "d_munchen": {
+      "english_name": "Föhring",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Föhring Isar Crossing / Sundergau (750)",
+        "historical_type": "gau",
+        "notes": "Replaced 1158 Munich name with Carolingian Isar crossing Föhring (attested 750)."
+      }
+    },
+    "d_neuchatel": {
+      "english_name": "Nugerol",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nugerol / Upper Burgundian Lake Neuchâtel District (867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_ name with pre-867 capital Nugerol (predating 1011 Neuchâtel)."
+      }
+    },
+    "d_nurnberg": {
+      "english_name": "Pegnitzgau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pegnitz-Rednitz Confluence / Fürth Royal Estate (867)",
+        "historical_type": "gau",
+        "notes": "Replaced c. 1050 Nuremberg name with Pegnitzgau (capital Fürth)."
+      }
+    },
+    "d_parsberg": {
+      "english_name": "Kelheim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kelheim / Lower Altmühl Nordgau (Cheleheim, 866)",
+        "historical_type": "gau",
+        "notes": "Aligned with pre-867 settled capital Kelheim (attested 866)."
+      }
+    },
+    "d_wolpe": {
+      "english_name": "Grinderigau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Grinderigau / Middle Weser District (Nienburg, 867)",
+        "historical_type": "gau",
+        "notes": "Replaced 12th-century Wölpe castle name with Saxon Grinderigau (capital Nienburg)."
+      }
+    },
+    "d_wurttemberg": {
+      "english_name": "Cannstatt",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Neckargau / Cannstatt Royal Court (746)",
+        "historical_type": "gau",
+        "notes": "Replaced 11th-century Wirtemberg name with Carolingian Neckargau center Cannstatt."
+      }
+    },
+    "c_blankenburg": {
+      "english_name": "Bodfeld",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Bodfeld Royal Hunting Lodge / Eastern Harz (Harzgau, 867)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 Blankenburg castle with early Harz royal lodge Bodfeld and settled as Harzgau capital."
+      }
+    },
+    "c_longwy": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Longwy (Longus Vicus) Roman-Carolingian Hillfort (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as authentic pre-867 capital of Woëvre (d_briey)."
+      }
+    },
+    "c_ljauci": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Ljauci (Lüchow) Drawehn Frontier Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of Drawehn (d_dannenberg), replacing 12th-century Dannenberg."
+      }
+    },
+    "c_erding2": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Erding (Ardeoingas, attested 788)",
+        "historical_type": "settlement",
+        "notes": "Settled as authentic pre-867 capital of Erdinggau (d_geisenhausen)."
+      }
+    },
+    "c_aschaffenburg": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Aschaffenburg (Ascapha, attested c. 700 in Ravenna Cosmography)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as authentic pre-867 capital of d_klingenberg (Aschaffenburg)."
+      }
+    },
+    "c_weiden": {
+      "english_name": "Waldnaab",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Waldnaab Valley March Seat (Upper Nordgau, 867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 12th-century Weiden name with Waldnaab hydronym and settled as capital of d_leuchtenburg."
+      }
+    },
+    "c_amanaburg": {
+      "english_name": "Amöneburg",
+      "cultural_names": {},
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Amöneburg Monastery & Fortress (founded 721 by St. Boniface)",
+        "historical_type": "monastery",
+        "notes": "Settled as authentic pre-867 capital of Upper Lahngau (d_marburg)."
+      }
+    },
+    "c_munchen": {
+      "english_name": "Föhring",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Föhring (Feringa, attested 750) Carolingian Isar Crossing",
+        "historical_type": "settlement",
+        "notes": "Replaced 1158 Munich with pre-867 Föhring and settled as capital of d_munchen."
+      }
+    },
+    "c_soulosse": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Soulosse (Roman Solimariaca / Carolingian Pagus Solocensis seat, 867)",
+        "historical_type": "settlement",
+        "notes": "Settled as authentic Roman-Carolingian capital of Soulossois (d_neufchateau)."
+      }
+    },
+    "c_furth_nuremberg": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Fürth (Furti) Carolingian Royal Estate at Rednitz-Pegnitz Confluence (867)",
+        "historical_type": "settlement",
+        "notes": "Settled as pre-867 capital of Pegnitzgau (d_nurnberg), predating c. 1050 Nuremberg."
+      }
+    },
+    "c_pontarlier": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Pontarlier (Roman Ariolica / Pons Aelii Jura Pass, 867)",
+        "historical_type": "settlement",
+        "notes": "Settled as authentic Roman-Burgundian capital of d_pontarlier."
+      }
+    },
+    "c_wolmirstedt": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Wolmirstedt (Walmerstidi, attested 780) Carolingian Elbe-Ohre Fort",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as authentic pre-867 capital of Balsamgau (d_stendal)."
+      }
+    },
+    "c_nienburg": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Nienburg Weser Crossing (Grinderigau, 867)",
+        "historical_type": "settlement",
+        "notes": "Settled as 867 capital of Grinderigau (d_wolpe), replacing 12th-century Wölpe castle."
+      }
+    },
+    "c_cannstadt": {
+      "english_name": "Cannstatt",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Cannstatt (Roman castrum & 746 Carolingian assembly seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Settled as authentic pre-867 capital of Neckargau (d_wurttemberg)."
+      }
+    },
+    "c_durne": {
+      "english_name": "Turninu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Turninu / Dürn (attested 794 in Codex Laureshamensis)",
+        "historical_type": "settlement",
+        "notes": "Resolved duplicate sibling name 'Amorbach' with c_amorbach in d_durne using 794 Lorsch Codex form Turninu."
+      }
+    },
+    "c_oldenburg": {
+      "english_name": "Aldenburg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aldenburg / Hunte Settlement in Ammergau (867)",
+        "historical_type": "settlement",
+        "notes": "Resolved duplicate sibling name 'Rastede' with c_rastede in d_oldenburg using early Saxon form Aldenburg."
+      }
+    },
+    "c_amsterdam": {
+      "english_name": "Amstel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Amstel River Settlement (Aemstelle, predating c. 1275 Amsterdam)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Amsterdam (c. 1275) with pre-867 Amstel river hydronym."
+      }
+    },
+    "c_bayreuth": {
+      "english_name": "Roter Main",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Red Main Valley (predating 1194 Bayreuth clearing)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Bayreuth (first attested 1194) with Roter Main hydronym."
+      }
+    },
+    "c_bern": {
+      "english_name": "Bümpliz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bümpliz (Pimpinis) Royal Villa of Upper Burgundy (predating 1191 Bern)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1191 Zähringer foundation Bern with the adjacent royal villa Bümpliz."
+      }
+    },
+    "c_bielefeld": {
+      "english_name": "Schildesche",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Schildesche Estate (predating 1214 Bielefeld)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1214 town Bielefeld with older adjacent settlement Schildesche."
+      }
+    },
+    "c_chateau_salins": {
+      "english_name": "Vic-sur-Seille",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vic-sur-Seille (Vicus, attested 709; predating 14th-c. Château-Salins)",
+        "historical_type": "settlement",
+        "notes": "Replaced 14th-c. Château-Salins with pre-867 Vic-sur-Seille and cleared stale cn_salzburg cultural_names."
+      }
+    },
+    "c_freiburg": {
+      "english_name": "Dreisam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dreisam Valley (Breisgau, predating 1120 Freiburg im Breisgau)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1120 Zähringer foundation Freiburg with local Dreisam river hydronym."
+      }
+    },
+    "c_haguenau": {
+      "english_name": "Moder",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Moder River / Heiliger Forst (predating c. 1115 Haguenau)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 12th-century Hohenstaufen foundation Haguenau with Moder river hydronym."
+      }
+    },
+    "c_heidelberg": {
+      "english_name": "Bergheim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bergheim (attested 769 in Codex Laureshamensis; predating 1196 Heidelberg)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 Heidelberg (1196) with pre-867 Neckar settlement Bergheim."
+      }
+    },
+    "c_klosterneuburg": {
+      "english_name": "Asturis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Asturis Roman Danube Fort (predating 1114 Klosterneuburg)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1114 Babenberg foundation Klosterneuburg with Roman-early medieval predecessor Asturis."
+      }
+    },
+    "c_landshut": {
+      "english_name": "Ergolding",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ergolding Carolingian Royal Court (attested 822; predating 1204 Landshut)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1204 Wittelsbach foundation Landshut with Carolingian royal court Ergolding."
+      }
+    },
+    "c_nurnberg": {
+      "english_name": "Pegnitz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pegnitz River / Reichswald Forest (predating c. 1050 Nuremberg)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Nürnberg on unsettled slot with local Pegnitz river hydronym."
+      }
+    },
+    "c_wewelsburg": {
+      "english_name": "Alme",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alme River / Almegau (predating 1123 Wewelsburg)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 12th-century Wewelsburg castle with Alme river hydronym."
+      }
+    },
+    "c_wolfsberg": {
+      "english_name": "Lavant",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lavant Valley (Lavantina, attested 888; predating 1178 Wolfsberg)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 12th-century Wolfsberg with Lavant hydronym and cleared stale cn_volsperk cultural_names."
+      }
+    },
+    "c_wurttemberg": {
+      "english_name": "Nesenbach",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nesenbach Valley (predating 950 Stuttgart / 1083 Wirtemberg)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Stuttgart on unsettled slot with Nesenbach tributary hydronym."
+      }
+    }
+  },
+  "retire_titles": [
+    "d_arnstein",
+    "d_arlon",
+    "d_diez",
+    "d_formbach",
+    "d_inda",
+    "d_mersenburg",
+    "d_sankt_wendel",
+    "d_schwyz",
+    "d_strijen",
+    "d_wunstorf"
+  ],
+  "cross_file_requests": [
+    {
+      "title_key": "d_cheb",
+      "target_file": "central_northern_europe/h_west_slavia.json",
+      "target_parent": "k_bohemia",
+      "rationale": "Egerland / Ohře basin (c_cheb is the sole tribal_holding in h_germany.json) was Slavic-settled borderland aligned with Bohemia in 867 CE prior to 11th–12th century Bavarian Nordgau colonization."
+    },
+    {
+      "title_key": "d_aosta",
+      "target_file": "mediterranean_mena/h_italy.json",
+      "target_parent": "k_piedmont",
+      "rationale": "Vallis Augustana (Aosta Valley) was administratively within the Carolingian Kingdom of Italy under Emperor Louis II on 1 Jan 867 CE before Rudolf I annexed it into Upper Burgundy in 888."
+    }
+  ]
+}

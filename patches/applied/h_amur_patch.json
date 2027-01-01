@@ -1,0 +1,661 @@
+{
+  "target_file": "east_se_asia/h_amur.json",
+  "summary": "Bottom-up 867 CE audit of h_amur: resolved non-contiguous counties (d_isawa split into d_isawa + d_hei; d_senboku_dewa split into d_senboku_dewa + d_hinai), split oversized multi-watershed Tohoku counties (d_korehari -> d_korehari + d_taga; d_tokisara -> d_tokisara + d_murayama; d_iwaki -> d_iwaki + d_shirakawa), settled historical 867 capitals for d_shiwa_iwate, d_nukanobu, d_hei, d_senboku_dewa, and d_tokisara, cleaned all MPE 'Fic Eman'/'Eman' placeholder names in e_amur, and removed post-867 anachronisms across Sakhalin, Hokkaido, and Northern Honshu.",
+  "create_titles": {
+    "d_hei": {
+      "tier": "d",
+      "parent": "k_isawa",
+      "capital": "c_hei",
+      "english_name": "Hei",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_hei"
+        ],
+        "historical_entity": "Hei-no-Emishi Sanriku Coast (811 AD Nihon Koki)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": "d_isawa",
+        "sources": [
+          "Nihon Koki (811 AD)",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from non-contiguous d_isawa to group the contiguous northern Sanriku Pacific coast and Kitakami mountain basins (Hei, Tono, Tanohata, Kuji) of the Hei Emishi."
+      }
+    },
+    "d_hinai": {
+      "tier": "d",
+      "parent": "k_nushiro",
+      "capital": "c_hinai_akita",
+      "english_name": "Hinai",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_hinai_akita"
+        ],
+        "historical_entity": "Hinai & Kazuno Upper Yoneshiro Basin (867)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": "d_senboku_dewa",
+        "sources": [
+          "Nihon Sandai Jitsuroku (878 AD Gangyo Disturbance)",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from non-contiguous d_senboku_dewa to separate the northern Yoneshiro River basin (Hinai, Kazuno, Oyu) from the southern Omono/Yokote basin (Okachi, Hiraka, Senboku)."
+      }
+    },
+    "d_murayama": {
+      "tier": "d",
+      "parent": "k_nushiro",
+      "capital": "c_murayama_dewa",
+      "english_name": "Murayama",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_murayama_dewa"
+        ],
+        "historical_entity": "Murayama, Mogami & Okitama Inland Dewa Districts (867)",
+        "historical_type": "county",
+        "continuity_parent": "d_tokisara",
+        "sources": [
+          "Engishiki",
+          "Shoku Nihongi (712 AD)",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized multi-watershed d_tokisara across the Dewa Mountains to separate the inland upper Mogami River basins (Murayama, Okitama, Mogami) from coastal Shonai/Dewa."
+      }
+    },
+    "d_taga": {
+      "tier": "d",
+      "parent": "k_hitakami",
+      "capital": "c_koganeyama_taga",
+      "english_name": "Taga",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_taga",
+          "b_koganeyama_taga"
+        ],
+        "historical_entity": "Taga Castle & Miyagi-Natori Plain (724 AD Heian Mutsu Capital)",
+        "historical_type": "county",
+        "continuity_parent": "d_korehari",
+        "sources": [
+          "Shoku Nihongi (724 AD)",
+          "Engishiki",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized 9-barony d_korehari to separate the core Heian provincial capital at Taga Castle (Koganeyama, Taga, Kami, Natori) from the northern Monou-Korehari frontier."
+      }
+    },
+    "d_shirakawa": {
+      "tier": "d",
+      "parent": "k_hitakami",
+      "capital": "c_shirakawa",
+      "english_name": "Shirakawa",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_shirakawa"
+        ],
+        "historical_entity": "Shirakawa Barrier & Southern Mutsu March (867)",
+        "historical_type": "county",
+        "continuity_parent": "d_iwaki",
+        "sources": [
+          "Shoku Nihongi",
+          "Engishiki",
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Split from oversized 9-barony d_iwaki to separate the southern Shirakawa Barrier and Tamura-Kikuta borderland from the coastal Iwaki-Namekata-Uda districts."
+      }
+    }
+  },
+  "reparent": {
+    "c_hei": "d_hei",
+    "c_tono_isawa": "d_hei",
+    "c_tanohata_isawa": "d_hei",
+    "c_kuji_tsugaru": "d_hei",
+    "c_esashi_oku_roku": "d_isawa",
+    "c_kesen": "d_isawa",
+    "c_hinai_akita": "d_hinai",
+    "c_kazuno_akita": "d_hinai",
+    "c_oyu_akita": "d_hinai",
+    "c_murayama_dewa": "d_murayama",
+    "c_okitama": "d_murayama",
+    "c_mogami": "d_murayama",
+    "c_koganeyama_taga": "d_taga",
+    "c_taga": "d_taga",
+    "c_kami_taga": "d_taga",
+    "c_natori_taga": "d_taga",
+    "c_shirakawa": "d_shirakawa",
+    "c_tamura_iwaki": "d_shirakawa",
+    "c_ishijo_iwaki": "d_shirakawa",
+    "c_kikuta_iwaki": "d_shirakawa"
+  },
+  "set_capital": {
+    "d_korehari": "c_momunofu",
+    "d_senboku_dewa": "c_okachi",
+    "d_tokisara": "c_dewa_dewa"
+  },
+  "update_titles": {
+    "c_eman_boli": {
+      "english_name": "Boli",
+      "based_on": {
+        "historical_entity": "Boli Heishui Mohe Settlement (722 AD Tang Boli-zhou)",
+        "historical_type": "settlement",
+        "notes": "Cleaned MPE 'Eman' prefix to attested Tang-era Heishui Mohe settlement name Boli at the Amur-Ussuri confluence."
+      }
+    },
+    "c_fic_eman_nanshuian": {
+      "english_name": "Lower Ussuri",
+      "based_on": {
+        "historical_entity": "Lower Ussuri River Bank (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Nanshuian' placeholder with geographic hydronym for the southern Amur / lower Ussuri bank."
+      }
+    },
+    "c_fic_eman_alimenan": {
+      "english_name": "Alimen",
+      "based_on": {
+        "historical_entity": "Alimen River Bank (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_khorhe": {
+      "english_name": "Lower Khor",
+      "based_on": {
+        "historical_entity": "Lower Khor River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Khorhe' placeholder with directional hydronym distinct from Khor River."
+      }
+    },
+    "c_eman_molihewen": {
+      "english_name": "Molihewen",
+      "based_on": {
+        "historical_entity": "Molihewen Lower Amur Settlement (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Eman' prefix to align with d_eman_molihewen."
+      }
+    },
+    "c_fic_eman_shangkhor": {
+      "english_name": "Upper Khor",
+      "based_on": {
+        "historical_entity": "Upper Khor River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Shangkhor' placeholder with directional hydronym."
+      }
+    },
+    "c_fic_eman_heishanan": {
+      "english_name": "Heishan",
+      "based_on": {
+        "historical_entity": "Heishan Amur River Bank (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_bolon": {
+      "english_name": "Lake Bolon",
+      "based_on": {
+        "historical_entity": "Lake Bolon Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Bolon' placeholder with pre-867 Lower Amur lake hydronym."
+      }
+    },
+    "c_fic_eman_mohean": {
+      "english_name": "Mohean",
+      "based_on": {
+        "historical_entity": "Mohean Ussuri-Sikhote Foothills (867)",
+        "historical_type": "hydronym",
+        "notes": "Corrected geographically misplaced 'Bureya River' label (province lies east of the Ussuri/Bikin, not on the Bureya) to align with d_eman_mohean."
+      }
+    },
+    "c_fic_eman_wuguijiang": {
+      "english_name": "Wugui River",
+      "based_on": {
+        "historical_entity": "Wugui River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Wuguijiang' placeholder with hydronym."
+      }
+    },
+    "c_fic_eman_yemanshui": {
+      "english_name": "Yeman River",
+      "based_on": {
+        "historical_entity": "Yeman River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Yemanshui' placeholder with hydronym."
+      }
+    },
+    "c_fic_eman_uada_alin": {
+      "english_name": "Uada-Alin",
+      "based_on": {
+        "historical_entity": "Uada-Alin Ridge (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_kuru": {
+      "english_name": "Kur River",
+      "based_on": {
+        "historical_entity": "Kur River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Kuru' placeholder with Kur River hydronym."
+      }
+    },
+    "c_fic_eman_elejiang": {
+      "english_name": "Ele River",
+      "based_on": {
+        "historical_entity": "Ele River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Elejiang' placeholder with hydronym."
+      }
+    },
+    "c_fic_eman_bixinshang": {
+      "english_name": "Upper Bikin",
+      "based_on": {
+        "historical_entity": "Upper Bikin River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Bixinshang' placeholder with directional hydronym."
+      }
+    },
+    "c_fic_eman_shuishanpu": {
+      "english_name": "Shuishan",
+      "based_on": {
+        "historical_entity": "Shuishan Sikhote-Alin Coast (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_xiaoheijiang": {
+      "english_name": "Xiaohei River",
+      "based_on": {
+        "historical_entity": "Xiaohei Coastal River (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Xiaoheijiang' placeholder with hydronym."
+      }
+    },
+    "c_fic_eman_senkele": {
+      "english_name": "Senkele",
+      "based_on": {
+        "historical_entity": "Senkele Coastal Inlet (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_melersuki": {
+      "english_name": "Melersuki",
+      "based_on": {
+        "historical_entity": "Melersuki Tatar Strait Coast (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_silbaki": {
+      "english_name": "Silbaki",
+      "based_on": {
+        "historical_entity": "Silbaki Lower Amur Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_evoron": {
+      "english_name": "Lake Evoron",
+      "based_on": {
+        "historical_entity": "Lake Evoron Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Evoron' placeholder with pre-867 lake hydronym."
+      }
+    },
+    "c_fic_eman_bureya": {
+      "english_name": "East Bureya",
+      "based_on": {
+        "historical_entity": "Eastern Bureya Highlands (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced MPE 'Fic Eman Bureya' placeholder with directional topographic name."
+      }
+    },
+    "c_fic_eman_imelen": {
+      "english_name": "Imelen",
+      "based_on": {
+        "historical_entity": "Imelen River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_dusse_alin": {
+      "english_name": "Dusse-Alin",
+      "based_on": {
+        "historical_entity": "Dusse-Alin Mountain Range (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_chayatin": {
+      "english_name": "Chayatin",
+      "based_on": {
+        "historical_entity": "Chayatin River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_henkon": {
+      "english_name": "Henkon",
+      "based_on": {
+        "historical_entity": "Henkon River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_pilda": {
+      "english_name": "Pilda River",
+      "based_on": {
+        "historical_entity": "Pilda River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Pilda' placeholder with hydronym."
+      }
+    },
+    "c_eman_nurgan": {
+      "english_name": "Amur Estuary",
+      "based_on": {
+        "historical_entity": "Amur Estuary / Liman Nivkh-Tungusic Coast (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 'Eman Nurgan' name with pre-867 geographic hydronym Amur Estuary."
+      }
+    },
+    "d_eman_nurgan": {
+      "english_name": "Amur Estuary",
+      "based_on": {
+        "historical_entity": "Amur Estuary Nivkh-Tungusic Coast (867)",
+        "historical_type": "hydronym",
+        "notes": "Aligned duchy name with pre-867 capital Amur Estuary."
+      }
+    },
+    "c_fic_eman_kamer": {
+      "english_name": "Kamer",
+      "based_on": {
+        "historical_entity": "Kamer Coastal Reach (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_ekiti": {
+      "english_name": "Ekiti",
+      "based_on": {
+        "historical_entity": "Ekiti Tatar Strait Crossing (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_chagal": {
+      "english_name": "Chagal",
+      "based_on": {
+        "historical_entity": "Chagal Amur Estuary Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_chlya": {
+      "english_name": "Lake Chlya",
+      "based_on": {
+        "historical_entity": "Lake Chlya Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Chlya' placeholder with lake hydronym."
+      }
+    },
+    "c_fic_eman_orel": {
+      "english_name": "Lake Orel",
+      "based_on": {
+        "historical_entity": "Lake Orel Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced MPE 'Fic Eman Orel' placeholder with lake hydronym."
+      }
+    },
+    "c_fic_eman_usalgin": {
+      "english_name": "Usalgin",
+      "based_on": {
+        "historical_entity": "Usalgin Bay & River (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_ymila": {
+      "english_name": "Ymila",
+      "based_on": {
+        "historical_entity": "Ymila River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_pichan": {
+      "english_name": "Pichan",
+      "based_on": {
+        "historical_entity": "Pichan / Bidzhan Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_khimin": {
+      "english_name": "Khimin",
+      "based_on": {
+        "historical_entity": "Khimin River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_chulabira": {
+      "english_name": "Chulabira",
+      "based_on": {
+        "historical_entity": "Chulabira River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_kirga": {
+      "english_name": "Kirga",
+      "based_on": {
+        "historical_entity": "Kirga River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_konnovanda": {
+      "english_name": "Konnovanda",
+      "based_on": {
+        "historical_entity": "Konnovanda Highland (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_hulavanda": {
+      "english_name": "Hulavanda",
+      "based_on": {
+        "historical_entity": "Hulavanda Highland (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_hara": {
+      "english_name": "Hara",
+      "based_on": {
+        "historical_entity": "Hara River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_oronmu": {
+      "english_name": "Oronmu",
+      "based_on": {
+        "historical_entity": "Oronmu River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_uroure": {
+      "english_name": "Uroure",
+      "based_on": {
+        "historical_entity": "Uroure River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_molamu": {
+      "english_name": "Molamu",
+      "based_on": {
+        "historical_entity": "Molamu River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_birigugda": {
+      "english_name": "Birigugda",
+      "based_on": {
+        "historical_entity": "Birigugda Highland (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_fic_eman_kulikansiggu": {
+      "english_name": "Kulikansiggu",
+      "based_on": {
+        "historical_entity": "Kulikansiggu River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped MPE 'Fic Eman' placeholder prefix."
+      }
+    },
+    "c_tym_sakhalin": {
+      "english_name": "Tym River",
+      "based_on": {
+        "historical_entity": "Tym River Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Removed post-867 'Sakhalin' exonym suffix; Tym is the indigenous northern Sakhalin hydronym."
+      }
+    },
+    "c_iskar_hokkaido": {
+      "english_name": "Iskar",
+      "based_on": {
+        "historical_entity": "Iskar River Satsumon-Ainu Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed anachronistic 1869 Meiji 'Hokkaido' suffix."
+      }
+    },
+    "c_aptapet_ainu": {
+      "english_name": "Aptapet",
+      "based_on": {
+        "historical_entity": "Aptapet Coastal Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Removed redundant 'Ainu' key disambiguator suffix."
+      }
+    },
+    "k_menas": {
+      "cultural_names": {
+        "name_list_emishi": "cn_east_oshima"
+      },
+      "based_on": {
+        "historical_entity": "Menas Eastern Satsumon-Okhotsk Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Cleared anachronistic 1869 Meiji cultural name cn_east_hokkaido."
+      }
+    },
+    "k_sum": {
+      "cultural_names": {
+        "name_list_emishi": "cn_west_oshima"
+      },
+      "based_on": {
+        "historical_entity": "Sum Western Satsumon-Ainu Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Cleared anachronistic 1869 Meiji cultural name cn_west_hokkaido."
+      }
+    },
+    "d_korehari": {
+      "cultural_names": {
+        "name_list_yamato": "cn_kurihara"
+      },
+      "based_on": {
+        "historical_entity": "Korehari & Monou Northern Mutsu Frontier (867)",
+        "historical_type": "county",
+        "notes": "Updated cultural_names from cn_taga to cn_kurihara after splitting off d_taga."
+      }
+    },
+    "c_yama_iwase": {
+      "english_name": "Yama",
+      "based_on": {
+        "historical_entity": "Yama District & Enichi-ji Temple (807 AD)",
+        "historical_type": "monastery",
+        "notes": "Removed redundant MPE 'Iwase' key suffix; Yama-gun hosted Tokuitsu's Enichi-ji temple founded in 807 AD."
+      }
+    },
+    "c_shiwa_oku_roku": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Shiwa & Tokutan Castles (803/812 AD Heian Mutsu Forts)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital for d_shiwa_iwate: Shiwa-jo (803 AD) and Tokutan-jo (812 AD) were the Heian northern Kitakami frontier forts."
+      }
+    },
+    "c_nukanobu": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Nukanobu Emishi Confederacy (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to settled tribal_holding capital for d_nukanobu representing the pre-867 northeastern Mutsu Emishi."
+      }
+    },
+    "c_nejo_tsugaru": {
+      "english_name": "Mabechi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mabechi River Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 'Nejo' (Nanbu clan castle founded 1334 AD) with pre-867 Mabechi River hydronym."
+      }
+    },
+    "c_shichinohe_tsugaru": {
+      "english_name": "Oirase",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oirase River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Kamakura-era numbered pasture name 'Shichinohe' with pre-867 Oirase River hydronym."
+      }
+    },
+    "c_hei": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Hei-no-Emishi Coastal Territory (811 AD Nihon Koki)",
+        "historical_type": "tribal_territory",
+        "notes": "Promoted to settled tribal_holding capital for newly created d_hei; Hei Emishi are attested in the 811 AD Nihon Koki."
+      }
+    },
+    "c_okachi": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Okachi Castle (759 AD Nara/Heian Dewa Fortress)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital for d_senboku_dewa; Okachi-jo was built in 759 AD as the southern inland Dewa fortress."
+      }
+    },
+    "d_senboku_dewa": {
+      "english_name": "Okachi",
+      "based_on": {
+        "historical_entity": "Okachi-Hiraka-Yamamoto Inland Dewa Districts (867)",
+        "historical_type": "county",
+        "notes": "Renamed from 'Senboku-Hinai' to 'Okachi' after splitting off d_hinai; aligns with 867 fortress capital c_okachi."
+      }
+    },
+    "c_dewa_dewa": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Dewa Kokufu / Kinowa-no-saku (867 Dewa Provincial Seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled castle_holding capital for coastal d_tokisara representing the Heian Dewa provincial headquarters on the Shonai plain."
+      }
+    },
+    "d_tokisara": {
+      "english_name": "Dewa",
+      "based_on": {
+        "historical_entity": "Coastal Dewa / Shonai Plain (Dewa, Akumi, Tagawa, 867)",
+        "historical_type": "county",
+        "notes": "Aligned duchy name with coastal Dewa provincial capital c_dewa_dewa after splitting inland d_murayama."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

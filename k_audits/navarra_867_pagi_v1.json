@@ -1,0 +1,200 @@
+{
+  "target_kingdom": "k_navarra",
+  "description": "867 Navarra v1: retains d_navarra (7c, 28b), d_najera (2c, 9b), and d_viscaya (3c, 18b); c_lower_navarra remains staged under k_aquitaine.d_gascogne without a full Gascony kingdom claim.",
+  "gascony_staging_note": "c_lower_navarra stays in k_aquitaine.d_gascogne; no de jure or pressed kingdom claim on Gascony.",
+  "duchies": {
+    "d_navarra": {
+      "capital": "c_navarra",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_navarra": {
+          "color": [
+            140,
+            130,
+            0
+          ],
+          "baronies": [
+            "b_pamplona",
+            "b_gares",
+            "b_artajona",
+            "b_aribe",
+            "b_amaiur",
+            "b_ultzama"
+          ]
+        },
+        "c_sanguesa": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_sanguesa",
+            "b_leyre",
+            "b_isaba"
+          ]
+        },
+        "c_viana": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_viana",
+            "b_lizarra",
+            "b_zuniga",
+            "b_lerin",
+            "b_los_arcos"
+          ]
+        },
+        "c_olite": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_peralta_olite",
+            "b_tafalla",
+            "b_olite",
+            "b_valtierra"
+          ]
+        },
+        "c_tudela": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_alfaro",
+            "b_tudela",
+            "b_tudilen",
+            "b_monteagudo2"
+          ]
+        },
+        "c_tarazona": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_tarazona",
+            "b_agreda",
+            "b_gomara"
+          ]
+        },
+        "c_calahorra": {
+          "color": [
+            155,
+            145,
+            15
+          ],
+          "baronies": [
+            "b_calahorra",
+            "b_arnedo",
+            "b_autol"
+          ]
+        }
+      }
+    },
+    "d_najera": {
+      "capital": "c_najera",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_najera": {
+          "color": [
+            130,
+            125,
+            25
+          ],
+          "baronies": [
+            "b_najera",
+            "b_haro",
+            "b_berceo",
+            "b_cardenas"
+          ]
+        },
+        "c_logrono": {
+          "color": [
+            50,
+            125,
+            25
+          ],
+          "baronies": [
+            "b_lodosa",
+            "b_logrono",
+            "b_cameros",
+            "b_viguera",
+            "b_navarrete"
+          ]
+        }
+      }
+    },
+    "d_viscaya": {
+      "capital": "c_viscaya",
+      "color": [
+        235,
+        205,
+        130
+      ],
+      "counties": {
+        "c_viscaya": {
+          "color": [
+            115,
+            90,
+            0
+          ],
+          "baronies": [
+            "b_bilibio",
+            "b_bermeo",
+            "b_onate",
+            "b_amurrio",
+            "b_durango",
+            "b_ondarroa"
+          ]
+        },
+        "c_alava": {
+          "color": [
+            105,
+            100,
+            20
+          ],
+          "baronies": [
+            "b_heredia",
+            "b_laguardia",
+            "b_trevino",
+            "b_gasteiz",
+            "b_alava"
+          ]
+        },
+        "c_ipuskoa": {
+          "color": [
+            105,
+            100,
+            20
+          ],
+          "baronies": [
+            "b_irun",
+            "b_tolosa",
+            "b_izurum",
+            "b_gorriti",
+            "b_alsasua",
+            "b_arantza",
+            "b_orio"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# k_catalonia retired to titular/formable shell for 867 E1 + K2 pass.
+# Live duchies reassigned: d_barcelona & d_urgell -> k_gothia; d_catalunya_nova -> k_aragon v3; d_rossello (0c/0b) dropped.
+k_catalonia = {
+	color = { 210 110 55 }
+	capital = c_barcelona
+	definite_form = yes
+}

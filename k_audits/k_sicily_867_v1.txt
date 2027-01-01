@@ -1,0 +1,2186 @@
+	k_sicily = {
+		color = { 180 160 80 }
+
+		capital = c_palermo
+
+		d_val_di_mazara = {
+			color = { 135 205 185 }
+			capital = c_palermo
+
+			c_palermo = {
+				color = { 155 254 86 }
+				b_palermo = {
+					province = 2635
+					
+					color = { 155 254 86 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_balarm
+						name_list_butr = cn_balarm
+						name_list_baranis = cn_balarm
+						name_list_zaghawa = cn_balarm
+						name_list_levantine = cn_balarm
+						name_list_egyptian = cn_balarm
+						name_list_maghrebi = cn_balarm
+						name_list_andalusian = cn_balarm
+						name_list_yemeni = cn_balarm
+						name_list_greek = cn_panormos
+						#name_list_siculo_arabic = cn_balarm
+						name_list_carthaginian = cn_panormus
+					}
+				}
+				b_carini = {
+					province = 17927
+
+					color = { 155 254 86 }
+				}
+				b_solanto = {
+					province = 17928
+
+					color = { 155 254 86 }
+				}
+				b_monreale = {
+					province = 17929
+
+					color = { 155 254 86 }
+				}
+				b_misilmeri = {
+					province = 17930
+
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_manzil_al_amir
+						name_list_levantine = cn_manzil_al_amir
+						name_list_egyptian = cn_manzil_al_amir
+						name_list_maghrebi = cn_manzil_al_amir
+						name_list_andalusian = cn_manzil_al_amir
+						name_list_butr = cn_manzil_al_amir
+						name_list_baranis = cn_manzil_al_amir
+						name_list_zaghawa = cn_manzil_al_amir
+						name_list_yemeni = cn_manzil_al_amir
+						#name_list_siculo_arabic = cn_manzil_al_amir
+					}
+				}
+			}
+			c_mazara = {
+				color = { 155 254 86 }
+				b_salemi = {
+					province = 17931
+
+					color = { 155 254 86 }
+				}
+				b_mazara = {
+					province = 2644
+
+					color = { 155 254 86 }
+				}
+				b_sciacca = {
+					province = 17932
+
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_ash_shaqah
+						name_list_levantine = cn_ash_shaqah
+						name_list_egyptian = cn_ash_shaqah
+						name_list_maghrebi = cn_ash_shaqah
+						name_list_andalusian = cn_ash_shaqah
+						name_list_butr = cn_ash_shaqah
+						name_list_baranis = cn_ash_shaqah
+						name_list_zaghawa = cn_ash_shaqah
+						name_list_yemeni = cn_ash_shaqah
+						#name_list_siculo_arabic = cn_ash_shaqah
+						name_list_greek = cn_thermai
+					}
+				}
+				b_bivona = {
+					province = 17933
+
+					color = { 155 254 86 }
+				}
+				b_corleone = {
+					province = 2645
+					
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_qurliyun
+						name_list_levantine = cn_qurliyun
+						name_list_egyptian = cn_qurliyun
+						name_list_maghrebi = cn_qurliyun
+						name_list_andalusian = cn_qurliyun
+						name_list_butr = cn_qurliyun
+						name_list_baranis = cn_qurliyun
+						name_list_zaghawa = cn_qurliyun
+						name_list_yemeni = cn_qurliyun
+						#name_list_siculo_arabic = cn_qurliyun
+						name_list_greek = cn_kurilionon
+					}
+				}
+				b_entella = {
+					province = 17934
+					
+					color = { 155 254 86 }
+				}
+				b_castelvetrano = {
+					province = 17935
+					
+					color = { 155 254 86 }
+				}
+			}
+			c_marsala = {
+				color = { 155 254 86 }
+				b_trapani = {
+					province = 17936
+
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_atrabansh
+						name_list_levantine = cn_atrabansh
+						name_list_egyptian = cn_atrabansh
+						name_list_maghrebi = cn_atrabansh
+						name_list_andalusian = cn_atrabansh
+						name_list_butr = cn_atrabansh
+						name_list_baranis = cn_atrabansh
+						name_list_zaghawa = cn_atrabansh
+						name_list_yemeni = cn_atrabansh
+						#name_list_siculo_arabic = cn_atrabansh
+					}
+				}
+				b_marsala = {
+					province = 2636
+					
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_marsa_ali
+						name_list_levantine = cn_marsa_ali
+						name_list_egyptian = cn_marsa_ali
+						name_list_maghrebi = cn_marsa_ali
+						name_list_andalusian = cn_marsa_ali
+						name_list_butr = cn_marsa_ali
+						name_list_baranis = cn_marsa_ali
+						name_list_zaghawa = cn_marsa_ali
+						name_list_yemeni = cn_marsa_ali
+						#name_list_siculo_arabic = cn_marsa_ali
+					}
+				}
+				b_calatafimi = {
+					province = 17937
+
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_qalat_fimi
+						name_list_levantine = cn_qalat_fimi
+						name_list_egyptian = cn_qalat_fimi
+						name_list_maghrebi = cn_qalat_fimi
+						name_list_andalusian = cn_qalat_fimi
+						name_list_butr = cn_qalat_fimi
+						name_list_baranis = cn_qalat_fimi
+						name_list_zaghawa = cn_qalat_fimi
+						name_list_yemeni = cn_qalat_fimi
+						#name_list_siculo_arabic = cn_qalat_fimi
+					}
+				}
+				b_erice = {
+					province = 17938
+
+					color = { 155 254 86 }
+				}
+				b_pantelleria = {
+					province = 17939
+
+					color = { 155 254 86 }
+				}
+				b_faugnana = {
+					province = 17940
+
+					color = { 155 254 86 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_jazira_al_rahib
+						name_list_levantine = cn_jazira_al_rahib
+						name_list_egyptian = cn_jazira_al_rahib
+						name_list_maghrebi = cn_jazira_al_rahib
+						name_list_andalusian = cn_jazira_al_rahib
+						name_list_butr = cn_jazira_al_rahib
+						name_list_baranis = cn_jazira_al_rahib
+						name_list_zaghawa = cn_jazira_al_rahib
+						name_list_yemeni = cn_jazira_al_rahib
+						#name_list_siculo_arabic = cn_jazira_al_rahib
+					}
+				}
+				b_motya = {
+					province = 17941
+
+					color = { 155 254 86 }
+				}
+				b_alcamo = {
+					province = 17942
+
+					color = { 155 254 86 }
+				}
+			}
+			c_geraci = {
+				color = { 160 210 100 }
+				b_geraci = {
+					province = 17962
+					
+					color = { 160 210 100 }
+				}
+				b_cefalu = {
+					province = 2634
+					
+					color = { 160 210 100 }
+				}
+				b_collesano = {
+					province = 17963
+
+					color = { 155 254 86 }
+				}
+				b_termini = {
+					province = 17964
+
+					color = { 155 254 86 }
+				}
+			}
+			c_agrigento = {
+				color = { 125 230 110 }
+				b_agricento = {
+					province = 2637
+					
+					color = { 125 230 110 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_jirjant
+						name_list_levantine = cn_jirjant
+						name_list_egyptian = cn_jirjant
+						name_list_maghrebi = cn_jirjant
+						name_list_andalusian = cn_jirjant
+						name_list_butr = cn_jirjant
+						name_list_baranis = cn_jirjant
+						name_list_zaghawa = cn_jirjant
+						name_list_yemeni = cn_jirjant
+						#name_list_siculo_arabic = cn_jirjant
+					}
+				}				
+				b_cammarata = {
+					province = 17978
+					
+					color = { 125 230 110 }
+				}
+				b_naro = {
+					province = 17979
+					
+					color = { 125 230 110 }
+				}
+				b_siculiana = {
+					province = 17980
+					
+					color = { 125 230 110 }
+				}
+				b_mussomeli = {
+					province = 17981
+					
+					color = { 125 230 110 }
+				}
+			}
+			c_butera = {
+				color = { 115 195 85 }
+				b_butera = {
+					province = 2642
+					
+					color = { 115 195 85 }
+				}
+				b_licata = { 
+					province = 17970
+					
+					color = { 125 230 110 }
+				}
+				b_caltagirone = {
+					province = 17971
+					
+					color = { 115 195 85 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_qalat_jirar
+						name_list_levantine = cn_qalat_jirar
+						name_list_egyptian = cn_qalat_jirar
+						name_list_maghrebi = cn_qalat_jirar
+						name_list_andalusian = cn_qalat_jirar
+						name_list_butr = cn_qalat_jirar
+						name_list_baranis = cn_qalat_jirar
+						name_list_zaghawa = cn_qalat_jirar
+						name_list_yemeni = cn_qalat_jirar
+						#name_list_siculo_arabic = cn_qalat_jirar
+					}
+				}
+				b_gela = {
+					province = 17972
+					
+					color = { 115 195 85 }
+				}
+			}
+			c_modica = {
+				color = { 115 195 85 }
+				b_modica = {
+					province = 17973
+					
+					color = { 115 195 85 }
+				}
+				b_gulfi = {
+					province = 17974
+					
+					color = { 115 195 85 }
+				}
+				b_camerina = {
+					province = 17975
+					
+					color = { 115 195 85 }
+				}
+				b_ragusa_sicily = {
+					province = 17976
+					
+					color = { 115 195 85 }
+				}
+				b_mineo = {
+					province = 17977
+					
+					color = { 115 195 85 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_qalat_minaw
+						name_list_levantine = cn_qalat_minaw
+						name_list_egyptian = cn_qalat_minaw
+						name_list_maghrebi = cn_qalat_minaw
+						name_list_andalusian = cn_qalat_minaw
+						name_list_butr = cn_qalat_minaw
+						name_list_baranis = cn_qalat_minaw
+						name_list_zaghawa = cn_qalat_minaw
+						name_list_yemeni = cn_qalat_minaw
+						name_list_greek = cn_menainon
+						#name_list_siculo_arabic = cn_qalat_minaw
+					}
+				}
+			}
+			c_malta = {
+				color = { 120 255 60 }
+				b_malta = {
+					province = 2646
+					
+					color = { 120 255 60 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_mdina
+						name_list_levantine = cn_mdina
+						name_list_egyptian = cn_mdina
+						name_list_maghrebi = cn_mdina
+						name_list_andalusian = cn_mdina
+						name_list_yemeni = cn_mdina
+						name_list_greek = cn_melita
+						#name_list_siculo_arabic = cn_mdina
+						name_list_carthaginian = cn_maleth
+					}
+				}
+				b_gozo2 = {
+					province = 17986
+					
+					color = { 120 255 60 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_xevkija
+						name_list_levantine = cn_xevkija
+						name_list_egyptian = cn_xevkija
+						name_list_maghrebi = cn_xevkija
+						name_list_andalusian = cn_xevkija
+						name_list_yemeni = cn_xevkija
+						name_list_greek = cn_gaulos
+						#name_list_siculo_arabic = cn_xevkija
+					}
+				}
+				b_valetta = {
+					province = 17987
+					
+					color = { 120 255 60 }
+				}
+				b_lampedusa = {
+					province = 17988
+					
+					color = { 120 255 60 }
+				}
+			}
+		}
+		d_val_demone = {
+			color = { 110 185 165 }
+			capital = c_messina
+
+			c_messina = {
+				color = { 160 210 100 }
+				b_messina = {
+					province = 2633
+					
+					color = { 160 210 100 }
+				}
+				b_milazzo = {
+					province = 17943
+					
+					color = { 160 210 100 }
+				}
+				b_scaletta = {
+					province = 17944
+					
+					color = { 160 210 100 }
+				}
+				b_lipari = {
+					province = 17945
+					
+					color = { 160 210 100 }
+				}
+			}
+			c_catania = {
+				color = { 160 210 100 }
+				b_catania = {
+					province = 17946
+					
+					color = { 160 210 100 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_qataniyah
+						name_list_levantine = cn_qataniyah
+						name_list_egyptian = cn_qataniyah
+						name_list_maghrebi = cn_qataniyah
+						name_list_andalusian = cn_qataniyah
+						name_list_butr = cn_qataniyah
+						name_list_baranis = cn_qataniyah
+						name_list_zaghawa = cn_qataniyah
+						name_list_yemeni = cn_qataniyah
+						#name_list_siculo_arabic = cn_qataniyah
+					}
+				}
+				b_judica = {
+					province = 2643
+					
+					color = { 115 195 85 }
+				}
+				b_aidone = {
+					province = 17947
+					
+					color = { 125 230 110 }
+				}
+				b_xirumi = {
+					province = 17948
+					
+					color = { 160 210 100 }
+				}
+			}
+			c_demona = {
+				color = { 160 210 100 }
+				b_demenna = {
+					province = 17949
+					
+					color = { 160 210 100 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_damannash
+						name_list_levantine = cn_damannash
+						name_list_egyptian = cn_damannash
+						name_list_maghrebi = cn_damannash
+						name_list_andalusian = cn_damannash
+						name_list_butr = cn_damannash
+						name_list_baranis = cn_damannash
+						name_list_zaghawa = cn_damannash
+						name_list_yemeni = cn_damannash
+						name_list_greek = cn_demenna
+						#name_list_siculo_arabic = cn_damannash
+					}
+				}
+				b_mistretta = {
+					province = 17950
+					
+					color = { 160 210 100 }
+				}
+				b_naso = {
+					province = 17951
+					
+					color = { 160 210 100 }
+				}
+				b_fragala = {
+					province = 17952
+					
+					color = { 160 210 100 }
+				}
+			}
+			c_paterno = {
+				color = { 160 210 100 }
+				b_paterno2 = {
+					province = 17953
+					
+					color = { 160 210 100 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_batarnu
+						name_list_levantine = cn_batarnu
+						name_list_egyptian = cn_batarnu
+						name_list_maghrebi = cn_batarnu
+						name_list_andalusian = cn_batarnu
+						name_list_butr = cn_batarnu
+						name_list_baranis = cn_batarnu
+						name_list_zaghawa = cn_batarnu
+						name_list_yemeni = cn_batarnu
+						name_list_greek = cn_paternon
+						#name_list_siculo_arabic = cn_batarnu
+					}
+				}
+				b_centuripe = {
+					province = 2639
+					
+					color = { 160 210 100 }
+				}
+				b_troina = {
+					province = 17954
+					
+					color = { 125 230 110 }
+				}
+			}
+			c_taormina = {
+				color = { 160 210 100 }
+				b_taormina = {
+					province = 17955
+					
+					color = { 160 210 100 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_tabarmim
+						name_list_levantine = cn_tabarmim
+						name_list_egyptian = cn_tabarmim
+						name_list_maghrebi = cn_tabarmim
+						name_list_andalusian = cn_tabarmim
+						name_list_butr = cn_tabarmim
+						name_list_baranis = cn_tabarmim
+						name_list_zaghawa = cn_tabarmim
+						name_list_yemeni = cn_tabarmim
+						name_list_greek = cn_tauromenion
+						#name_list_siculo_arabic = cn_tabarmim
+					}
+				}
+				b_mascali = {
+					province = 17956
+					
+					color = { 160 210 100 }
+				}
+				b_aci = {
+					province = 17957
+					
+					color = { 115 195 85 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_al_yaj
+						name_list_levantine = cn_al_yaj
+						name_list_egyptian = cn_al_yaj
+						name_list_maghrebi = cn_al_yaj
+						name_list_andalusian = cn_al_yaj
+						name_list_butr = cn_al_yaj
+						name_list_baranis = cn_al_yaj
+						name_list_zaghawa = cn_al_yaj
+						name_list_yemeni = cn_al_yaj
+						name_list_greek = cn_akis
+						#name_list_siculo_arabic = cn_al_yaj
+					}
+				}
+			}
+			c_aderno = {
+				color = { 160 210 100 }
+				b_aderno = {
+					province = 17958
+					
+					color = { 160 210 100 }
+				}
+				b_randazzo = {
+					province = 17959
+					
+					color = { 160 210 100 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_randalus
+						name_list_levantine = cn_randalus
+						name_list_egyptian = cn_randalus
+						name_list_maghrebi = cn_randalus
+						name_list_andalusian = cn_randalus
+						name_list_butr = cn_randalus
+						name_list_baranis = cn_randalus
+						name_list_zaghawa = cn_randalus
+						name_list_yemeni = cn_randalus
+						name_list_greek = cn_rhandakion
+						#name_list_siculo_arabic = cn_randalus
+					}
+				}
+				b_mankarru = {
+					province = 17960
+					
+					color = { 160 210 100 }
+				}
+				b_patti = {
+					province = 17961
+					
+					color = { 160 210 100 }
+				}
+			}
+			c_siracusa = {
+				color = { 115 195 85 }
+				b_syracusa = {
+					province = 2638
+					
+					cultural_names = {
+						name_list_bedouin = cn_sarqusa
+						name_list_levantine = cn_sarqusa
+						name_list_egyptian = cn_sarqusa
+						name_list_maghrebi = cn_sarqusa
+						name_list_andalusian = cn_sarqusa
+						name_list_butr = cn_sarqusa
+						name_list_baranis = cn_sarqusa
+						name_list_zaghawa = cn_sarqusa
+						name_list_yemeni = cn_sarqusa
+						#name_list_siculo_arabic = cn_sarqusa
+					}
+					
+					color = { 115 195 85 }
+				}
+				b_lentini = {
+					province = 17965
+					
+					color = { 115 195 85 }
+				}
+				b_agosta = {
+					province = 17966
+					
+					color = { 115 195 85 }
+				}
+			}
+			c_noto_sicily = {
+				color = { 115 195 85 }
+				b_noto = {
+					province = 17967
+					
+					color = { 115 195 85 }
+				}
+				b_pantalica = {
+					province = 17968
+					
+					color = { 115 195 85 }
+				}
+				b_pachina = {
+					province = 17969
+					
+					color = { 115 195 85 }
+					
+					cultural_names = {
+						name_list_greek = cn_pachynos
+					}
+				}
+			}
+			c_henna = {
+				color = { 125 230 110 }
+				b_castrogiovanni = { 
+					province = 2641
+					
+					color = { 125 230 110 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_qasriyana
+						name_list_levantine = cn_qasriyana
+						name_list_egyptian = cn_qasriyana
+						name_list_maghrebi = cn_qasriyana
+						name_list_andalusian = cn_qasriyana
+						name_list_yemeni = cn_qasriyana
+						name_list_butr = cn_qasriyana
+						name_list_baranis = cn_qasriyana
+						name_list_zaghawa = cn_qasriyana
+						name_list_greek = cn_enna
+						#name_list_siculo_arabic = cn_enna
+					}
+				}
+				b_caltavuturo = { 
+					province = 17982
+					
+					color = { 125 230 110 }
+				}
+				b_cerami = {
+					province = 2640
+					
+					color = { 125 230 110 }
+				}
+				b_petralia = {
+					province = 17983
+					
+					color = { 125 230 110 }
+				}
+				b_mazzarino = {
+					province = 17984
+					
+					color = { 125 230 110 }
+				}
+				b_caltanisetta = { #Caltanissetta
+					province = 17985
+					
+					color = { 125 230 110 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_qalat_al_nisa
+						name_list_levantine = cn_qalat_al_nisa
+						name_list_egyptian = cn_qalat_al_nisa
+						name_list_maghrebi = cn_qalat_al_nisa
+						name_list_andalusian = cn_qalat_al_nisa
+						name_list_yemeni = cn_qalat_al_nisa
+						name_list_butr = cn_qalat_al_nisa
+						name_list_baranis = cn_qalat_al_nisa
+						name_list_zaghawa = cn_qalat_al_nisa
+						name_list_greek = cn_nikias
+						#name_list_siculo_arabic = cn_qalat_al_nisa
+					}
+				}
+			}
+		}
+		d_benevento = {
+			color = { 170 215 145 }
+			capital = c_benevento
+
+			c_benevento = {
+				color = { 189 150 55 }
+				b_benevento = {
+					province = 2609
+					
+					color = { 189 150 55 }
+				}
+				b_tocco = {
+					province = 27015
+					
+					color = { 189 150 55 }
+				}
+			}
+			c_irpinia = {
+				color = { 189 150 55 }
+				b_avellino = {
+					province = 17989
+					
+					color = { 189 150 55 }
+				}
+				b_conza = {
+					province = 2615
+					
+					color = { 189 150 55 }
+				}
+				b_ariano = {
+					province = 8757
+					
+					color = { 189 150 55 }
+				}
+				b_nusco = {
+					province = 17990
+					
+					color = { 189 150 55 }
+				}
+				b_aquilonia = {
+					province = 17991
+					
+					color = { 189 150 55 }
+				}
+				b_foiano = {
+					province = 17992
+					
+					color = { 189 150 55 }
+				}
+				b_montefusco = {
+					province = 27014
+					
+					color = { 189 150 55 }
+				}
+			}
+			c_samnium = {
+				color = { 189 140 55 }
+				b_campobasso = {
+					province = 17993
+					
+					color = { 189 150 55 }
+				}
+				b_trivento = {
+					province = 17994
+					
+					color = { 169 150 45 }
+				}
+				b_montecorvino = {
+					province = 17995
+					
+					color = { 169 150 45 }
+				}
+				b_sepino = {
+					province = 17996
+					
+					color = { 169 150 45 }
+				}
+				b_faifoli = {
+					province = 17997
+					
+					color = { 169 150 45 }
+				}
+			}
+			c_loritello = {
+				color = { 189 150 55 }
+				b_loritello = {
+					province = 2605
+					
+					color = { 169 150 45 }
+				}
+				b_termoli = {
+					province = 17998
+					
+					color = { 169 150 45 }
+				}
+				b_larino = {
+					province = 17999
+					
+					color = { 169 150 45 }
+				}
+				b_civitate = {
+					province = 18000
+					
+					color = { 169 150 45 }
+				}
+			}
+			c_alife = {
+				color = { 189 150 55 }
+				b_alife = {
+					province = 2669
+					
+					color = { 189 150 55 }
+				}
+				b_telese = {
+					province = 18001
+					
+					color = { 189 150 55 }
+				}
+				b_caiatia = {
+					province = 18002
+					
+					color = { 189 150 55 }
+				}
+			}
+			c_molise = {
+				color = { 189 150 55 }
+				b_bojano = {
+					province = 18003
+					
+					color = { 189 150 55 }
+				}
+				b_isernia = {
+					province = 2607
+					
+					color = { 189 150 55 }
+				}
+				b_miranda = {
+					province = 18004
+					
+					color = { 169 150 45 }
+				}
+			}
+			c_foggia = {
+				color = { 169 150 45 }
+				b_monte_santangelo = {
+					province = 18005
+					
+					color = { 169 150 45 }
+				}
+				b_lesina = {
+					province = 18006
+					
+					color = { 169 150 45 }
+				}
+				b_vieste = {
+					province = 8758
+					
+					color = { 169 150 45 }
+				}
+				b_gargano = {
+					province = 18007
+					
+					color = { 169 150 45 }
+				}
+			}
+			c_lucera = {
+				color = { 189 150 55 }
+				b_lucera = {
+					province = 2610
+					
+					color = { 169 150 45 }
+				}
+				b_fiorentino = {
+					province = 18008
+					
+					color = { 169 150 45 }
+				}
+				b_rignano = {
+					province = 18009
+					
+					color = { 169 150 45 }
+				}
+				b_draconaria = {
+					province = 18010
+					
+					color = { 169 150 45 }
+				}
+			}
+			c_capitanata = {
+				color = { 162 157 48 }
+				b_siponto = {
+					province = 18011
+					
+					color = { 162 157 48 }
+				}
+				b_cerignola = {
+					province = 18012
+					
+					color = { 162 157 48 }
+				}				
+				b_foggia = {
+					province = 2614
+					
+					color = { 162 157 48 }
+				}
+				b_salapia = {
+					province = 18013
+					
+					color = { 162 157 48 }
+				}
+				b_ordona = {
+					province = 18014
+					
+					color = { 162 157 48 }
+				}
+				b_cannae = {
+					province = 18015
+					
+					color = { 162 157 48 }
+				}
+			}
+			c_bovino = {
+				color = { 152 147 48 }
+				b_troia = {
+					province = 18016
+					
+					color = { 162 157 48 }
+				}
+				b_ascoli = {
+					province = 18017
+					
+					color = { 162 157 48 }
+				}
+				b_bovino = {
+					province = 18018
+					
+					color = { 162 157 48 }
+				}
+			}
+		}
+		d_capua = {
+			color = { 235 205 130 }
+			capital = c_capua
+
+			c_capua = {
+				color = { 240 209 100 }
+				b_capua = {
+					province = 2606
+					
+					color = { 240 209 100 }
+				}
+				b_caserta = {
+					province = 18019
+					
+					color = { 240 209 100 }
+				}
+				b_sessa = {
+					province = 18020
+					
+					color = { 240 209 100 }
+				}
+				b_cales = {
+					province = 18021
+					
+					color = { 240 209 100 }
+				}
+				b_sinuessa = {
+					province = 18022
+					
+					color = { 240 209 100 }
+				
+					cultural_names = {
+						name_list_norman = cn_mondragone
+					}
+				}
+			}
+			c_teano = {
+				color = { 240 209 100 }
+				b_teano = {
+					province = 18023
+					
+					color = { 240 209 100 }
+				}
+				b_cassino = {
+					province = 18024
+					
+					color = { 240 209 100 }
+				}
+				b_san_vincenzo = {
+					province = 18025
+					
+					color = { 240 209 100 }
+				}
+				b_venafro = {
+					province = 18026
+					
+					color = { 240 209 100 }
+				}
+			}
+			c_aquino = {
+				color = { 240 209 100 }
+				b_aquino = {
+					province = 2602
+					
+					color = { 240 209 100 }
+				}
+				b_atina = {
+					province = 18027
+					
+					color = { 240 209 100 }
+				}
+				b_sora = {
+					province = 18028
+					
+					color = { 240 209 100 }
+				}
+				b_arce = {
+					province = 18029
+					
+					color = { 240 209 100 }
+				}
+			}
+		}
+		d_gaeta = {
+			color = { 150 185 225 }
+			capital = c_gaeta
+
+			c_gaeta = {
+				color = { 240 209 100 }
+				b_gaeta = {
+					province = 2593
+					
+					color = { 240 209 100 }
+				}
+				b_minturno = {
+					province = 18030
+					
+					color = { 240 209 100 }
+				}
+				b_formia = {
+					province = 18031
+					
+					color = { 240 209 100 }
+				}
+			}
+			c_pontecorvo = {
+				color = { 230 219 100 }
+				b_pontecorvo = {
+					province = 18032
+					
+					color = { 240 209 100 }
+				}
+				b_fratte = {
+					province = 18033
+					
+					color = { 240 209 100 }
+				}
+			}
+			c_fondi = {
+				color = { 240 219 100 }
+				b_fondi = {
+					province = 18034
+
+					color = { 252 253 136 }
+				}
+				b_itri = {
+					province = 18035
+					
+					color = { 240 209 100 }
+				}
+				b_sperlonga = {
+					province = 18036
+					
+					color = { 240 209 100 }
+				}
+			}
+		}
+		d_napoli = {
+			color = { 220 155 195 }
+			capital = c_napoli
+
+			c_napoli = {
+				color = { 230 225 90 }
+				b_napoli = {
+					province = 2608
+					
+					color = { 230 225 90 }
+				}
+				b_ischia = {
+					province = 18037
+					
+					color = { 230 225 90 }
+				}
+				b_puteoli = {
+					province = 18038
+					
+					color = { 230 225 90 }
+				}
+				b_cumae = {
+					province = 18039
+					
+					color = { 230 225 90 }
+				}
+			}
+			c_nola = {
+				color = { 230 225 90 }
+				b_nola = {
+					province = 18040
+					
+					color = { 230 225 90 }
+				}
+				b_nocera = {
+					province = 18041
+					
+					color = { 230 225 90 }
+				}
+			}
+			c_sarno = {
+				color = { 220 225 90 }
+				b_sarno = {
+					province = 18042
+					
+					color = { 230 225 90 }
+				}
+				b_vietri = {
+					province = 18043
+					
+					color = { 230 225 90 }
+				}
+				b_rota = {
+					province = 18044
+					
+					color = { 230 225 90 }
+				
+					cultural_names = {
+						name_list_norman = cn_san_severino
+					}
+				}
+			}
+			c_acerra = {
+				color = { 230 225 90 }
+				b_acerra = {
+					province = 18045
+					
+					color = { 230 225 90 }
+				}
+				b_montesarchio = {
+					province = 18046
+					
+					color = { 230 225 90 }
+				}
+				b_santagata = {
+					province = 18047
+					
+					color = { 230 225 90 }
+				}
+			}
+			c_aversa = {
+				color = { 240 209 100 }
+				b_aversa = {
+					province = 8756
+					
+					color = { 230 225 90 }
+				}
+				b_castelvolturno = {
+					province = 18048
+					
+					color = { 240 209 100 }
+				}
+				b_pantano = {
+					province = 18049
+					
+					color = { 240 209 100 }
+				}
+			}
+			c_sorrento = {
+				color = { 210 225 90 }
+				b_sorrento = {
+					province = 18052
+					
+					color = { 230 225 90 }
+				}
+				b_stabia = {
+					province = 18053
+					
+					color = { 230 225 90 }
+				}
+				b_ieranto = {
+					province = 18054
+					
+					color = { 230 225 90 }
+				}
+			}
+		}
+		d_amalfi = {
+			color = { 225 135 140 }
+			capital = c_amalfi
+
+			c_amalfi = {
+				color = { 230 225 90 }
+				b_praiano = {
+					province = 18050
+					
+					color = { 230 225 90 }
+				}
+				b_amalfi = {
+					province = 2611
+					
+					color = { 230 225 90 }
+				}
+				b_capri = {
+					province = 18051
+					
+					color = { 230 225 90 }
+				}
+			}
+		}
+		d_apulia = {
+			color = { 235 165 135 }
+			capital = c_apulia
+
+			c_apulia = {
+				color = { 152 157 48 }
+				b_trani = {
+					province = 2619
+					
+					color = { 152 157 48 }
+				}
+				b_corato = {
+					province = 18055
+					
+					color = { 152 157 48 }
+				}
+				b_molfetta = {
+					province = 18056
+					
+					color = { 152 157 48 }
+				}
+				b_spinazzola = {
+					province = 18057
+					
+					color = { 152 157 48 }
+				}
+			}
+			c_andria = {
+				color = { 152 157 48 }
+				b_andria = {
+					province = 2618
+					
+					color = { 152 157 48 }
+				}
+				b_barletta = {
+					province = 18058
+					
+					color = { 152 157 48 }
+				}
+				b_canosa = {
+					province = 18059
+					
+					color = { 152 157 48 }
+				}
+			}
+			c_acerenza = {
+				color = { 152 157 48 }
+				b_acerenza = {
+					province = 2617
+					
+					color = { 152 157 48 }
+				}
+				b_genzano = {
+					province = 18060
+					
+					color = { 152 157 48 }
+				}
+				b_montepeloso = {
+					province = 18061
+					
+					color = { 152 157 48 }
+				}
+			}
+			c_gravina = {
+				color = { 152 157 48 }
+				b_gravina = {
+					province = 18062
+					
+					color = { 152 157 48 }
+				}
+				b_altamura = {
+					province = 18063
+					
+					color = { 152 157 48 }
+				}
+				b_matera = {
+					province = 2624
+					
+					color = { 152 157 48 }
+				}
+			}
+			c_bari = {
+				color = { 167 182 83 }
+				b_bari = {
+					province = 2623
+					
+					color = { 167 182 83 }
+				}
+				b_gioia = {
+					province = 18064
+					
+					color = { 167 182 83 }
+				}
+				b_bitonto = {
+					province = 18065
+					
+					color = { 167 182 83 }
+				}
+			}
+			c_conversano = {
+				color = { 167 182 83 }
+				b_conversano = {
+					province = 18066
+					
+					color = { 167 182 83 }
+				}
+				b_mola = {
+					province = 18067
+					
+					color = { 167 182 83 }
+				}
+				b_monopoli = {
+					province = 18068
+					
+					color = { 167 182 83 }
+				}
+			}
+			c_taranto = {
+				color = { 167 182 83 }
+				b_taranto = {
+					province = 2621
+					
+					color = { 167 182 83 }
+				}
+				b_oria = {
+					province = 18069
+					
+					color = { 167 182 83 }
+				}
+				b_ginosa = {
+					province = 18070
+					
+					color = { 167 182 83 }
+				}
+				b_pulsano = {
+					province = 18071
+					
+					color = { 167 182 83 }
+				}
+				b_castellaneta = {
+					province = 18072
+					
+					color = { 167 182 83 }
+				}
+				b_manduria = {
+					province = 18073
+					
+					color = { 167 182 83 }
+				}
+				b_ceglie = {
+					province = 18074
+					
+					color = { 167 182 83 }
+				}
+			}
+			c_lecce = {
+				color = { 187 172 83 }
+				b_lecce = {
+					province = 8755
+					
+					color = { 187 172 83 }
+				
+					cultural_names = {
+						name_list_greek = cn_lupiai
+						name_list_roman = cn_lupiae
+					}
+				}
+				b_nardo = {
+					province = 18075
+					
+					color = { 187 172 83 }
+				}
+				b_avetrano = {
+					province = 18076
+					
+					color = { 187 172 83 }
+				}
+				b_soleto = {
+					province = 18077
+					
+					color = { 187 172 83 }
+				}
+				b_copertino = {
+					province = 18078
+					
+					color = { 187 172 83 }
+				}
+			}
+			c_otranto = {
+				color = { 167 172 83 }
+				b_castro = {
+					province = 18079
+					
+					color = { 187 172 83 }
+				}
+				b_orlanto = {
+					province = 2620
+					
+					color = { 187 172 83 }
+				
+					cultural_names = {
+						name_list_greek = cn_hydrentos
+						name_list_roman = cn_hydruntum
+					}
+				}
+				b_gallipoli = {
+					province = 18080
+					
+					color = { 187 172 83 }
+				}
+				b_alessano = {
+					province = 18081
+					
+					color = { 187 172 83 }
+				}
+				b_ugento = {
+					province = 18082
+					
+					color = { 187 172 83 }
+				}
+			}
+			c_brindisi = {
+				color = { 187 172 83 }
+				b_brindisi = {
+					province = 2622
+					
+					color = { 187 172 83 }
+					
+					cultural_names = {
+						name_list_greek = cn_brindesion
+					}
+				}
+				b_ostuni = {
+					province = 18083
+					
+					color = { 187 172 83 }
+				}
+				b_valesio = {
+					province = 18084
+					
+					color = { 187 172 83 }
+				}
+				b_mesagne = {
+					province = 18085
+					
+					color = { 187 172 83 }
+				}
+			}
+			c_vulture = {
+				color = { 197 172 83 }
+				b_melfi = {
+					province = 18086
+					
+					color = { 197 172 83 }
+				}
+				b_venosa = {
+					province = 18087
+					
+					color = { 197 172 83 }
+				}
+				b_lavello = {
+					province = 18088
+					
+					color = { 197 172 83 }
+				}
+				b_atella = {
+					province = 27013
+					
+					color = { 197 172 83 }
+				}
+			}
+		}
+		d_salerno = {
+			color = { 220 190 125 }
+			capital = c_salerno
+
+			c_salerno = {
+				color = { 245 194 199 }
+				b_salerno = {
+					province = 18089
+					
+					color = { 245 194 199 }
+				}
+				b_agropoli = {
+					province = 2612
+					
+					color = { 245 194 199 }
+				}
+				b_cilento = {
+					province = 18090
+					
+					color = { 245 194 199 }
+				}
+				b_eboli = {
+					province = 18091
+					
+					color = { 245 194 199 }
+				}
+				b_capaccio = {
+					province = 18092
+					
+					color = { 245 194 199 }
+				}
+				b_buccino = {
+					province = 18093
+					
+					color = { 245 194 199 }
+				}
+				b_pesto = {
+					province = 18094
+					
+					color = { 245 194 199 }
+					
+					cultural_names = {
+						name_list_greek = cn_poseidonia
+						name_list_roman = cn_paestum
+					}
+				}
+			}
+			c_marsico = {
+				color = { 250 215 205 }
+				b_marsico = {
+					province = 18095
+					
+					color = { 245 194 199 }
+				}
+				b_diano = {
+					province = 18096
+					
+					color = { 245 194 199 }
+				}
+				b_grumento = {
+					province = 18097
+					
+					color = { 245 194 199 }
+				}
+				b_santarcangelo = {
+					province = 18098
+					
+					color = { 245 194 199 }
+				}
+			}
+			c_policastro = {
+				color = { 250 215 205 }
+				b_policastro = {
+					province = 8754
+					
+					color = { 245 194 199 }
+				}
+				b_maratea = {
+					province = 2613
+					
+					color = { 245 194 199 }
+				}
+				b_molpa = {
+					province = 18099
+					
+					color = { 245 194 199 }
+				}
+				b_laino = {
+					province = 18100
+					
+					color = { 245 194 199 }
+				}
+			}
+			c_camarda = {
+				color = { 250 215 205 }
+				b_camarda = {
+					province = 2631
+					
+					color = { 250 215 205 }
+				}
+				b_amendolara = {
+					province = 18101
+					
+					color = { 250 215 205 }
+				}
+				b_policoro = {
+					province = 18102
+					
+					color = { 250 215 205 }
+				}
+				b_tursi = {
+					province = 18103
+					
+					color = { 250 215 205 }
+				}
+				b_pisticci = {
+					province = 18104
+					
+					color = { 250 215 205 }
+				}
+				b_anglona_tursi = {
+					province = 18105
+					
+					color = { 250 215 205 }
+				}
+			}
+			c_potenza = {
+				color = { 250 215 205 }
+				b_potenza = {
+					province = 18106
+					
+					color = { 250 215 205 }
+				}
+				b_muro_lucano = {
+					province = 18107
+					
+					color = { 197 172 83 }
+				}
+				b_lagopesole = {
+					province = 2616
+					
+					color = { 197 172 83 }
+				}
+			}
+			c_tricarico = {
+				color = { 250 215 205 }
+				b_tricarico = {
+					province = 18108
+					
+					color = { 250 215 205 }
+				}
+				b_stigliano = {
+					province = 2632
+					
+					color = { 250 215 205 }
+				}
+				b_anxia = {
+					province = 18109
+					
+					color = { 250 215 205 }
+				}
+			}
+		}
+		d_calabria = {
+			color = { 165 205 225 }
+			capital = c_reggio_calabria
+
+			c_reggio_calabria = {
+				color = { 165 150 95 }
+				b_reggio_calabria = {
+					province = 2627
+					
+					color = { 165 150 95 }
+				
+					cultural_names = {
+						name_list_greek = cn_region
+					
+						name_list_bedouin = cn_riyyah
+						name_list_butr = cn_riyyah
+						name_list_baranis = cn_riyyah
+						name_list_zaghawa = cn_riyyah
+						name_list_levantine = cn_riyyah
+						name_list_egyptian = cn_riyyah
+						name_list_maghrebi = cn_riyyah
+						name_list_andalusian = cn_riyyah
+						name_list_yemeni = cn_riyyah
+						name_list_turkish = cn_riyyah
+						#name_list_siculo_arabic = cn_riyyah
+					}
+				}
+				b_gerace = {
+					province = 18110
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_ierax
+					}
+				}
+				b_bova = {
+					province = 18111
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_boua
+					}
+				}
+				b_bagnara = {
+					province = 18112
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_skyla
+					}
+				}
+				b_santo_niceto = {
+					province = 18113
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_hagios_niketos
+					}
+				}
+			}
+			c_squillace = {
+				color = { 170 132 80 }
+				b_stilo = {
+					province = 18114
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_stylos
+					}
+				}
+				b_squilluce = {
+					province = 2626
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_squillace
+						name_list_bedouin = cn_asjilasah
+						name_list_butr = cn_asjilasah
+						name_list_baranis = cn_asjilasah
+						name_list_zaghawa = cn_asjilasah
+						name_list_levantine = cn_asjilasah
+						name_list_egyptian = cn_asjilasah
+						name_list_maghrebi = cn_asjilasah
+						name_list_andalusian = cn_asjilasah
+						name_list_yemeni = cn_asjilasah
+						name_list_turkish = cn_asjilasah
+						#name_list_siculo_arabic = cn_asjilasah
+					}
+				}
+				b_nicastro = {
+					province = 18115
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_neokastron
+					}
+				}
+				b_roccella = {
+					province = 18116
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_amphissa
+					}
+				}
+			}
+			c_mileto = {
+				color = { 170 132 80 }
+				b_mileto = {
+					province = 18117
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_miletos
+					}
+				}
+				b_tropea = {
+					province = 18118
+					
+					color = { 165 150 95 }
+				
+					cultural_names = {
+						name_list_greek = cn_trapeia
+						name_list_bedouin = cn_atrabiyah
+						name_list_butr = cn_atrabiyah
+						name_list_baranis = cn_atrabiyah
+						name_list_zaghawa = cn_atrabiyah
+						name_list_levantine = cn_atrabiyah
+						name_list_egyptian = cn_atrabiyah
+						name_list_maghrebi = cn_atrabiyah
+						name_list_andalusian = cn_atrabiyah
+						name_list_yemeni = cn_atrabiyah
+						name_list_turkish = cn_atrabiyah
+						#name_list_siculo_arabic = cn_atrabiyah
+					}
+				}
+				b_oppido = {
+					province = 18119
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_mamertion
+					}
+				}
+				b_nicotera = {
+					province = 8751
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_nikotera
+					}
+				}
+				b_tauriana = {
+					province = 18120
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_tauriane
+					}
+				}
+				b_vibo = {
+					province = 18121
+					
+					color = { 165 150 95 }
+					
+					cultural_names = {
+						name_list_greek = cn_hipponion
+					}
+				}
+			}
+			c_cosenza = {
+				color = { 170 132 80 }
+				b_cosenza = {
+					province = 2628
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_konstantia
+						name_list_bedouin = cn_kashnatah
+						name_list_butr = cn_kashnatah
+						name_list_baranis = cn_kashnatah
+						name_list_zaghawa = cn_kashnatah
+						name_list_levantine = cn_kashnatah
+						name_list_egyptian = cn_kashnatah
+						name_list_maghrebi = cn_kashnatah
+						name_list_andalusian = cn_kashnatah
+						name_list_yemeni = cn_kashnatah
+						name_list_turkish = cn_kashnatah
+						#name_list_siculo_arabic = cn_kashnatah
+					}
+				}
+				b_amantea = {
+					province = 18122
+					
+					color = { 170 132 80 }
+					
+					cultural_names = {
+						name_list_bedouin = cn_al_mantiah
+						name_list_butr = cn_al_mantiah
+						name_list_baranis = cn_al_mantiah
+						name_list_zaghawa = cn_al_mantiah
+						name_list_levantine = cn_al_mantiah
+						name_list_egyptian = cn_al_mantiah
+						name_list_maghrebi = cn_al_mantiah
+						name_list_andalusian = cn_al_mantiah
+						name_list_yemeni = cn_al_mantiah
+						name_list_turkish = cn_al_mantiah
+						
+						name_list_greek = cn_amanteia
+						#name_list_siculo_arabic = cn_al_mantiah
+					}
+				}
+				b_aiello = {
+					province = 18123
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_klithos
+					}
+				}
+				b_acri = {
+					province = 18124
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_akra
+					}
+				}
+			}
+			c_bisignano = {
+				color = { 150 125 80 }
+				b_bisignano = {
+					province = 18125
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_bisounianon
+					}
+				}
+				b_scalea = {
+					province = 18126
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_skalia
+					}
+				}
+				b_paola = {
+					province = 18127
+					
+					color = { 170 132 80 }
+				}
+				b_belvedere = {
+					province = 8752
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_belviderion
+					}
+				}
+				b_tarsia = {
+					province = 18128
+					
+					color = { 170 132 80 }
+				}
+				b_san_marco_argentano = {
+					province = 18129
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_hagios_markos
+					}
+				}
+			}
+			c_cassano = {
+				color = { 150 125 80 }
+				b_cassano = {
+					province = 18130
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_kasanos
+					}
+				}
+				b_stridula = {
+					province = 18131
+					
+					color = { 170 132 80 }
+				}
+				b_castrovillari = {
+					province = 2630
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_hagia_maria
+					}
+				}
+				b_thuria = {
+					province = 18132
+					
+					color = { 170 132 80 }
+				
+					cultural_names = {
+						name_list_greek = cn_thourion
+					}
+				}
+			}
+			c_rossano = {
+				color = { 150 125 80 }
+				b_rossano = {
+					province = 2629
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_rousianon
+						name_list_bedouin = cn_rusyanah
+						name_list_butr = cn_rusyanah
+						name_list_baranis = cn_rusyanah
+						name_list_zaghawa = cn_rusyanah
+						name_list_levantine = cn_rusyanah
+						name_list_egyptian = cn_rusyanah
+						name_list_maghrebi = cn_rusyanah
+						name_list_andalusian = cn_rusyanah
+						name_list_yemeni = cn_rusyanah
+						name_list_turkish = cn_rusyanah
+						#name_list_siculo_arabic = cn_rusyanah
+					}
+				}
+				b_cariati = {
+					province = 18133
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_kariates
+					}
+				}
+				b_cerenzia = {
+					province = 18134
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_akerentia
+					}
+				}
+				b_corigliano = {
+					province = 18135
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_ausonia
+					}
+				}
+			}
+			c_crotone = {
+				color = { 150 125 80 }
+				b_strongoli = {
+					province = 18136
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_petelia
+					}
+				}
+				b_santa_severina = {
+					province = 18137
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_hagia_seberine
+					}
+				}
+				b_cotrone = { #Crotone
+					province = 2625
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_kroton
+						name_list_bedouin = cn_qatrunah
+						name_list_butr = cn_qatrunah
+						name_list_baranis = cn_qatrunah
+						name_list_zaghawa = cn_qatrunah
+						name_list_levantine = cn_qatrunah
+						name_list_egyptian = cn_qatrunah
+						name_list_maghrebi = cn_qatrunah
+						name_list_andalusian = cn_qatrunah
+						name_list_yemeni = cn_qatrunah
+						name_list_turkish = cn_qatrunah
+						#name_list_siculo_arabic = cn_qatrunah
+					}
+				}
+				b_ciro = {
+					province = 18138
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_krimisa
+					}
+				}
+				b_cutro = {
+					province = 18139
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_kyterion
+					}
+				}
+			}
+			c_catanzaro = {
+				color = { 150 125 80 }
+				b_polykastro = {
+					province = 18140
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_polykastro
+					}
+				}
+				b_tiriolo = {
+					province = 18141
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_tryoros
+					}
+				}
+				b_catanzaro = {
+					province = 8753
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_katantzarion
+						name_list_bedouin = cn_qatansar
+						name_list_butr = cn_qatansar
+						name_list_baranis = cn_qatansar
+						name_list_zaghawa = cn_qatansar
+						name_list_levantine = cn_qatansar
+						name_list_egyptian = cn_qatansar
+						name_list_maghrebi = cn_qatansar
+						name_list_andalusian = cn_qatansar
+						name_list_yemeni = cn_qatansar
+						name_list_turkish = cn_qatansar
+						#name_list_siculo_arabic = cn_qatansar
+					}
+				}
+				b_mesoraca = {
+					province = 18142
+					
+					color = { 150 125 80 }
+					
+					cultural_names = {
+						name_list_greek = cn_mesorachion
+					}
+				}
+			}
+		}
+	}

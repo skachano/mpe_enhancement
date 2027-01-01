@@ -1,0 +1,966 @@
+{
+  "target_file": "mediterranean_mena/h_italy.json",
+  "summary": "Bottom-up 1 January 867 CE audit of h_italy: resolves spatial discontiguities in d_adria/k_romagna (moving c_pomposa and c_arian to d_comacchio and reparenting d_adria to k_verona) and d_fiesole (moving c_montevarchi to d_firenze); splits oversized multi-district counties into authentic 867 units (d_susa from d_turin, d_trets from d_provence, d_vence from d_nice, d_foligno from d_spoleto); aligns 867 capitals and county/duchy names (Lucca for Tuscany, Porto Torres for Logudoro/Torres, Tharros for Arborea, Olbia for Gallura, Roselle for Grosseto, Populonia for Piombino, Acqui, Reggio, Trieste, Savona, Lodi, Chieri, Ivrea, Pedona, Aix, Sisteron, Digne, Antibes, Nyons, Perugia, Sutri, Anagni, Terracina, Forli, Rieti, Marsi, Furcona, Adiacium, Mantinum, Bonifacio); replaces post-867 barony foundations and bare Latin adjectival diocese names with pre-867 settlements, churches, or hydronyms; sets post-867 castle/city slots (Fraxinet, Monaco, Mirandola, Cuneo, Mondovi, Iglesias, Alghero, Fruttuaria, Camaldoli, Sansepolcro, Menton) to unsettled_holding; and flags d_caorle (Caorle & Eraclea) as a cross-file request to h_byzantium (Duchy of Venice).",
+  "create_titles": {
+    "d_susa": {
+      "tier": "d",
+      "parent": "k_piedmonte",
+      "capital": "c_canavese",
+      "english_name": "Susa",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_canavese",
+          "c_novalesa",
+          "c_avigliana",
+          "c_perosa"
+        ],
+        "historical_entity": "Comitatus Secusinus (Valley of Susa & Mont Cenis Pass, 867)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Chronicon Novaliciense",
+          "Carolingian Capitularies (Regnum Italiae)"
+        ],
+        "notes": "Split from oversized 9-barony d_turin to separate the Alpine Susa/Novalesa corridor from the Turin plain."
+      }
+    },
+    "d_trets": {
+      "tier": "d",
+      "parent": "k_provence",
+      "capital": "c_meyrargues",
+      "english_name": "Trets",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_meyrargues",
+          "c_peyrolles",
+          "c_trets",
+          "c_greoux"
+        ],
+        "historical_entity": "Pagus Tritiensis / Middle Durance & Upper Arc (867)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Cartulaire de l'Abbaye de Saint-Victor de Marseille"
+        ],
+        "notes": "Split from oversized 10-barony d_provence (Aix) to form the eastern Upper Arc / Middle Durance district."
+      }
+    },
+    "d_vence": {
+      "tier": "d",
+      "parent": "k_provence",
+      "capital": "c_vence",
+      "english_name": "Vence",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_vence",
+          "c_puget",
+          "c_beuil"
+        ],
+        "historical_entity": "Civitas & Pagus Vintiensis (Diocese of Vence, 867)",
+        "historical_type": "pagus",
+        "continuity_parent": null,
+        "sources": [
+          "Notitia Galliarum",
+          "Gallia Christiana (Provence)"
+        ],
+        "notes": "Split from oversized 9-barony d_nice to represent the historic bishopric and pagus of Vence and the upper Var."
+      }
+    },
+    "d_foligno": {
+      "tier": "d",
+      "parent": "k_spoleto",
+      "capital": "c_foligno",
+      "english_name": "Foligno",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_foligno",
+          "c_assissi",
+          "c_bevagna",
+          "c_trevi"
+        ],
+        "historical_entity": "Gastaldato of Foligno & Assisi (Duchy of Spoleto, 867)",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "Regesto di Farfa",
+          "Liber Pontificalis"
+        ],
+        "notes": "Split from oversized 9-barony d_spoleto to separate the northern Valle Umbra (Foligno, Assisi, Bevagna, Trevi) from Spoleto-Terni."
+      }
+    }
+  },
+  "reparent": {
+    "c_pomposa": "d_comacchio",
+    "c_arian": "d_comacchio",
+    "d_adria": "k_verona",
+    "c_montevarchi": "d_firenze",
+    "c_canavese": "d_susa",
+    "c_novalesa": "d_susa",
+    "c_avigliana": "d_susa",
+    "c_perosa": "d_susa",
+    "c_meyrargues": "d_trets",
+    "c_peyrolles": "d_trets",
+    "c_trets": "d_trets",
+    "c_greoux": "d_trets",
+    "c_vence": "d_vence",
+    "c_puget": "d_vence",
+    "c_beuil": "d_vence",
+    "c_foligno": "d_foligno",
+    "c_assissi": "d_foligno",
+    "c_bevagna": "d_foligno",
+    "c_trevi": "d_foligno"
+  },
+  "set_capital": {
+    "k_toscana": "c_lucca",
+    "k_logudoro": "c_porto_torres",
+    "k_arborea": "c_tharros",
+    "k_gallura": "c_olbia",
+    "d_bosco": "c_acqui",
+    "d_gonzaga": "c_luzzara",
+    "d_reggio": "c_reggio_emilia",
+    "d_trieste": "c_trieste",
+    "d_savona": "c_savona",
+    "d_lodi": "c_lodi",
+    "d_chieri": "c_chieri",
+    "d_grosseto": "c_roselle",
+    "d_chiusi": "c_chiusi",
+    "d_cortona": "c_cortona",
+    "d_orbetello": "c_orbetello",
+    "d_montalcino": "c_montalcino",
+    "d_este": "c_este",
+    "d_montalbon": "c_nyons",
+    "d_forli": "c_forli",
+    "d_perugia": "c_perugia",
+    "d_sutri": "c_sutri",
+    "d_anagni": "c_anagni",
+    "d_terracina": "c_terracina",
+    "d_rieti": "c_rieti",
+    "d_marsi": "c_marsi",
+    "d_sassari": "c_porto_torres",
+    "d_cixerri": "c_cixerri",
+    "d_arborea": "c_tharros",
+    "d_civita": "c_olbia"
+  },
+  "update_titles": {
+    "k_piedmonte": {
+      "english_name": "Turin & Ivrea",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Carolingian Marches of Turin & Ivrea (Subalpine Regnum Italiae, 867)",
+        "historical_type": "realm",
+        "notes": "Replaces 12th-13th c. Savoyard regional name 'Piedmonte' with 867 Carolingian subalpine counties/marches."
+      }
+    },
+    "k_pisa": {
+      "based_on": {
+        "historical_entity": "Maritime Tuscany / Pisa & Populonia (continuity subdivision of March of Tuscany)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "k_toscana",
+        "notes": "Explicitly links k_pisa as a §5.3 continuity subdivision of the 867 March of Tuscany."
+      }
+    },
+    "d_mondovi": {
+      "english_name": "Ceva",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Bredulensis & Ceva (Upper Tanaro, 867)",
+        "historical_type": "pagus",
+        "notes": "Mondovi was founded in 1198; aligned d_ name with its settled 867 capital c_ceva."
+      }
+    },
+    "d_bosco": {
+      "english_name": "Acqui",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Aquensis (Diocese & County of Acqui, 867)",
+        "historical_type": "pagus",
+        "notes": "Bosco was a late-11th c. Aleramici marquisate; Acqui (Aquae Statiellae) was the 867 county and episcopal seat."
+      }
+    },
+    "d_carretto": {
+      "english_name": "Cairo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Bormida / Carium (867)",
+        "historical_type": "pagus",
+        "notes": "Del Carretto was a 12th c. Aleramici marquisate; aligned with pre-867 Roman/early-medieval Carium (Cairo)."
+      }
+    },
+    "d_canossa": {
+      "english_name": "Bismantova",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Castrum Bismantum / Reggian Apennines (867)",
+        "historical_type": "pagus",
+        "notes": "Canossa castle was built c. 940-950; replaced with early-medieval fortress district of Bismantova."
+      }
+    },
+    "d_gonzaga": {
+      "english_name": "Luzzara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Curtis Luciaria / Oltrepo Mantovano (867)",
+        "historical_type": "pagus",
+        "notes": "Gonzaga is first attested 962; Luzzara (Luciaria, attested 781) was the Carolingian royal curtis."
+      }
+    },
+    "d_gorz": {
+      "english_name": "Gorizia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Isonzo-Vipava Frontier District (March of Friuli, 867)",
+        "historical_type": "pagus",
+        "notes": "Corrected spelling typo 'Goriza' to 'Gorizia' and cleared late-medieval German exonyms."
+      }
+    },
+    "d_ventimiglia": {
+      "english_name": "Ventimiglia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Vintimilii (Diocese & County of Ventimiglia, 867)",
+        "historical_type": "pagus",
+        "notes": "Replaced duplicate regional name 'Liguria' with 867 county seat Ventimiglia."
+      }
+    },
+    "d_istria": {
+      "english_name": "Piran",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Piran-Umag Coastal District (March of Istria, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_istria with its capital c_piran to avoid duplicating k_istria ('Istria')."
+      }
+    },
+    "d_lombardia": {
+      "english_name": "Milan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Mediolanensis (County of Milan, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_lombardia with its capital c_milano to avoid duplicating k_lombardia ('Lombardy')."
+      }
+    },
+    "d_piedmonte": {
+      "english_name": "Pedona",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Pedonensis (Abbey & District of Pedona, 867)",
+        "historical_type": "pagus",
+        "notes": "Replaced anachronistic 12th-13th c. name 'Piedmonte' with its 867 capital and county seat Pedona."
+      }
+    },
+    "d_turin": {
+      "english_name": "Turin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Taurinensis (County of Turin, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_turin with its capital c_turin after splitting Val di Susa into d_susa."
+      }
+    },
+    "d_canavese": {
+      "english_name": "Ivrea",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Eporediensis (County of Ivrea, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_canavese with its 867 Carolingian county seat Ivrea (Eporedia)."
+      }
+    },
+    "d_piombino": {
+      "english_name": "Populonia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Diocese & Maritime Territory of Populonia (867)",
+        "historical_type": "pagus",
+        "notes": "In 867 Populonia was still the episcopal and maritime center before Piombino eclipsed it."
+      }
+    },
+    "d_firenze": {
+      "english_name": "Florence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Florentinus (County of Florence, 867)",
+        "historical_type": "pagus",
+        "notes": "Standardized English name to match capital c_firenze ('Florence')."
+      }
+    },
+    "d_grosseto": {
+      "english_name": "Roselle",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Diocese & County of Roselle (Rusellae, 867)",
+        "historical_type": "pagus",
+        "notes": "Roselle was the episcopal seat of the Maremma in 867; the see only moved to Grosseto in 1138."
+      }
+    },
+    "d_eppan": {
+      "english_name": "Val di Non",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Anaunia / Val di Non & Appiano (Duchy of Trent, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_eppan with its capital c_cles (Cles in Val di Non / Anaunia)."
+      }
+    },
+    "d_forcalquier": {
+      "english_name": "Sisteron",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Segestericus (County & Diocese of Sisteron, 867)",
+        "historical_type": "pagus",
+        "notes": "County of Forcalquier emerged in the late 11th c.; Sisteron was the 867 Carolingian county and bishopric."
+      }
+    },
+    "d_provence": {
+      "english_name": "Aix",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Aquensis (County & Archdiocese of Aix, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_provence with its capital c_aix after splitting d_trets, avoiding duplication with k_provence."
+      }
+    },
+    "d_castellane": {
+      "english_name": "Digne",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Diniensis (County & Diocese of Digne, 867)",
+        "historical_type": "pagus",
+        "notes": "Castellane lordship emerged in the 10th-11th c.; Digne (Dinia) was the 867 episcopal civitas and capital."
+      }
+    },
+    "d_grasse": {
+      "english_name": "Antibes",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Antipolitanus (Diocese & County of Antibes, 867)",
+        "historical_type": "pagus",
+        "notes": "Antibes was the 867 episcopal seat and capital; the bishopric moved to Grasse only in 1244."
+      }
+    },
+    "d_regensis": {
+      "english_name": "Riez",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus Regensis (Diocese & County of Riez, 867)",
+        "historical_type": "pagus",
+        "notes": "Replaced Latin adjectival name 'Regensis' with standard English 'Riez'."
+      }
+    },
+    "d_montalbon": {
+      "english_name": "Nyons",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pagus of Nyons & Upper Ouvèze (867)",
+        "historical_type": "pagus",
+        "notes": "Replaced 12th-13th c. feudal 'Baronnies of Montauban' with pre-867 Nyons (Noiomagus)."
+      }
+    },
+    "d_roma": {
+      "english_name": "Rome",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ducatus Romanus (City & Territory of Rome, 867)",
+        "historical_type": "pagus",
+        "notes": "Standardized English name to match capital c_roma ('Rome')."
+      }
+    },
+    "d_abruzzi": {
+      "english_name": "Furcona",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Comitatus Furconensis (Diocese & County of Furcona, 867)",
+        "historical_type": "county",
+        "notes": "Replaced 13th c. Hohenstaufen 'Abruzzi' with 867 Carolingian/Lombard county seat Furcona."
+      }
+    },
+    "d_ajaccio": {
+      "english_name": "Adiacium",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Diocese & District of Adiacium (Corsica, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_ajaccio with its 867 capital c_ajaccio ('Adiacium'; modern Ajaccio founded 1492)."
+      }
+    },
+    "d_bastia": {
+      "english_name": "Mantinum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mantinum & Mariana Coastal District (Corsica, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_bastia with its 867 capital c_bastia ('Mantinum'; Bastia founded 1378)."
+      }
+    },
+    "d_vecchio": {
+      "english_name": "Bonifacio",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Fortress & Strait Territory of Bonifacio (Corsica, 867)",
+        "historical_type": "pagus",
+        "notes": "Aligned d_vecchio with its 867 capital c_bonifacio (founded 828-833); Porto-Vecchio founded 1539."
+      }
+    },
+    "d_sassari": {
+      "english_name": "Torres",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Turris Libisonis / Curatoria of Romangia & Nurra (867)",
+        "historical_type": "pagus",
+        "notes": "Porto Torres (Turris Libisonis) was the 867 seat of Logudoro; Sassari is first attested 1131."
+      }
+    },
+    "c_mondovi": {
+      "english_name": "Bredolo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Curtis Bredulum (Pre-1198 Predecessor of Mondovi)",
+        "historical_type": "unsettled_slot",
+        "notes": "Mondovi was founded in 1198 (diocese 1388); replaced with pre-867 Bredolo and set unsettled."
+      }
+    },
+    "c_carretto": {
+      "english_name": "Cairo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Carium (Roman & Early Medieval Station on Via Aemilia Scauri)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 12th c. Aleramici castle name 'Carretto' with ancient/early-medieval Carium (Cairo)."
+      }
+    },
+    "c_canossa": {
+      "english_name": "Bismantova",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Castrum Bismantum (Early Medieval Apennine Fortress)",
+        "historical_type": "fortress_seat",
+        "notes": "Canossa castle was built c. 940-950; replaced with Byzantine/Lombard frontier fortress Bismantova."
+      }
+    },
+    "c_gonzaga": {
+      "english_name": "Secchia",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Secchia River Plain",
+        "historical_type": "hydronym",
+        "notes": "Castrum Gonzagae first attested 962; replaced with Secchia river hydronym and set unsettled."
+      }
+    },
+    "c_poggio_rusco": {
+      "english_name": "Revere",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ripa / Revere (Po River Crossing)",
+        "historical_type": "unsettled_slot",
+        "notes": "Polirone Abbey was founded in 1007; replaced with early-medieval Po crossing Revere."
+      }
+    },
+    "c_mirandola": {
+      "english_name": "Quarantoli",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Curtis Quarantula (Pre-12th c. Predecessor of Mirandola)",
+        "historical_type": "unsettled_slot",
+        "notes": "Mirandola is first attested 1102; replaced with Carolingian curtis/pieve Quarantoli and set unsettled."
+      }
+    },
+    "c_finale_emilia": {
+      "english_name": "Finale",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Panaro Marshland / Finalis",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed modern 1862 administrative suffix 'Emilia'."
+      }
+    },
+    "c_reggio_emilia": {
+      "english_name": "Reggio",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Regium Lepidi (Episcopal City & County Seat, 867)",
+        "historical_type": "monastery",
+        "notes": "Removed modern 19th c. suffix 'Emilia'; Reggio was the 867 episcopal city."
+      }
+    },
+    "c_novellara": {
+      "english_name": "Crostolo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Crostolo River Basin",
+        "historical_type": "hydronym",
+        "notes": "Novellara was founded in 1354 by Feltrino Gonzaga; replaced with Crostolo hydronym."
+      }
+    },
+    "c_torrechiara": {
+      "english_name": "Langhirano",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Parma Valley / Langhirano",
+        "historical_type": "unsettled_slot",
+        "notes": "Torrechiara castle was built 1448-1460; replaced with valley settlement name Langhirano."
+      }
+    },
+    "c_gorizia": {
+      "english_name": "Gorizia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gorizia / Lower Isonzo Crossing",
+        "historical_type": "fortress_seat",
+        "notes": "Corrected spelling typo 'Goriza' to 'Gorizia'."
+      }
+    },
+    "c_spilimbergo": {
+      "english_name": "Pinzano",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pincianum (Tagliamento River Crossing)",
+        "historical_type": "unsettled_slot",
+        "notes": "Spilimbergo (Spengenberg) was an 11th-12th c. German foundation; replaced with Pinzano and cleared German exonyms."
+      }
+    },
+    "c_naulensis": {
+      "english_name": "San Paragorio",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Early Christian Church & Baptistery of San Paragorio (Noli)",
+        "historical_type": "monastery",
+        "notes": "Diocese of Noli (Naulensis) was created in 1239; replaced with the attested pre-867 baptistery of San Paragorio."
+      }
+    },
+    "c_milano": {
+      "english_name": "Milan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mediolanum / Milan (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Standardized English name to 'Milan'."
+      }
+    },
+    "c_mediolanensis": {
+      "english_name": "Sant'Ambrogio",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Basilica & Benedictine Abbey of Sant'Ambrogio (founded 379 / 784)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival diocese name 'Mediolanensis' with the major 867 abbey of Sant'Ambrogio."
+      }
+    },
+    "c_cuneo": {
+      "english_name": "Caraglio",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Carallium (Roman & Early Medieval Settlement)",
+        "historical_type": "unsettled_slot",
+        "notes": "Cuneo was founded in 1198; replaced with ancient Caraglio and set unsettled."
+      }
+    },
+    "c_fossano": {
+      "english_name": "Romanisio",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Curtis Romanisii (Carolingian Royal Curtis on the Stura)",
+        "historical_type": "unsettled_slot",
+        "notes": "Fossano was founded in 1236; replaced with its Carolingian predecessor Romanisio."
+      }
+    },
+    "c_verbania": {
+      "english_name": "Pallanza",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Palantia (Roman & Early Medieval Lake Maggiore Settlement)",
+        "historical_type": "unsettled_slot",
+        "notes": "Verbania was created in 1939 by merging Intra and Pallanza; replaced with pre-867 Pallanza."
+      }
+    },
+    "c_fruttuaria": {
+      "english_name": "Volpiano",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Vulpianum (Carolingian Woodland Curtis)",
+        "historical_type": "unsettled_slot",
+        "notes": "Fruttuaria Abbey was founded in 1003; replaced with pre-existing Volpiano and set unsettled."
+      }
+    },
+    "c_livorno": {
+      "english_name": "Triturrita",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Triturrita (Late Antique Coastal Station)",
+        "historical_type": "unsettled_slot",
+        "notes": "Livorno is first attested 1017 and developed under the Medici; replaced with antique Triturrita."
+      }
+    },
+    "c_piombino": {
+      "english_name": "Populonia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Populonia (Etruscan/Roman City & 867 Episcopal Seat)",
+        "historical_type": "fortress_seat",
+        "notes": "In 867 Populonia was the active coastal fortress and diocese before Piombino replaced it."
+      }
+    },
+    "c_vallombrosa": {
+      "english_name": "Acquabella",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Aqua Bella (Pre-1036 Site of Vallombrosa)",
+        "historical_type": "topographic",
+        "notes": "Vallombrosa Abbey was founded in 1036; replaced with its pre-1036 place name Acquabella."
+      }
+    },
+    "c_camaldoli": {
+      "english_name": "Fontebuono",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Fons Bonus (Pre-1012 Valley Spring in Casentino)",
+        "historical_type": "topographic",
+        "notes": "Camaldoli Hermitage was founded in 1012; replaced with Fontebuono and set unsettled."
+      }
+    },
+    "c_roselle": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Diocese & City of Rusellae (867 Episcopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Promoted to settled church_holding as the active 867 episcopal capital of the Maremma before the 1138 move to Grosseto."
+      }
+    },
+    "c_cittadella": {
+      "english_name": "Brenta",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Brenta River (Medoacus)",
+        "historical_type": "hydronym",
+        "notes": "Cittadella was founded in 1220 by Padua; replaced with the Brenta river hydronym."
+      }
+    },
+    "c_castelmassa": {
+      "english_name": "Massa Superiore",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Massa Superiore (Early Medieval Po Estate)",
+        "historical_type": "unsettled_slot",
+        "notes": "Modern name 'Castelmassa' dates to 1867; restored medieval name Massa Superiore."
+      }
+    },
+    "c_saint_antoine": {
+      "english_name": "La Motte-aux-Bois",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mota / La Motte-aux-Bois (Pre-1095 Site)",
+        "historical_type": "unsettled_slot",
+        "notes": "Saint-Antoine-l'Abbaye was founded in 1095; restored its pre-1095 name La Motte-aux-Bois."
+      }
+    },
+    "c_gratianopolitana": {
+      "english_name": "Saint-Laurent",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Church & Priory of Saint-Laurent de Grenoble (6th-8th c.)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival diocese name 'Gratianopolitana' with Merovingian/Carolingian Saint-Laurent."
+      }
+    },
+    "c_vizzile": {
+      "english_name": "Vizille",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vigilia / Vizille (Roman & Carolingian Station)",
+        "historical_type": "unsettled_slot",
+        "notes": "Corrected spelling typo 'Vizzile' to 'Vizille'."
+      }
+    },
+    "c_viennensis": {
+      "english_name": "Saint-Maurice",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Saint-Maurice de Vienne (867 Archiepiscopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Viennensis' with Vienne's 867 cathedral."
+      }
+    },
+    "c_barcelonnette": {
+      "english_name": "Ubaye",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ubaye River Valley",
+        "historical_type": "hydronym",
+        "notes": "Barcelonnette was founded in 1231 by Ramon Berenguer IV; replaced with the Ubaye river hydronym."
+      }
+    },
+    "c_vapincensis": {
+      "english_name": "Notre-Dame de Gap",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Notre-Dame de Gap (867 Episcopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival diocese name 'Vapincensis' with Gap's cathedral."
+      }
+    },
+    "c_lugdunensis": {
+      "english_name": "Insula Barbara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbey of Insula Barbara (founded 5th c., major Carolingian abbey)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Lugdunensis' with the historic Carolingian abbey of Insula Barbara."
+      }
+    },
+    "c_bage": {
+      "english_name": "Balgiacum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balgiacum (Bresse)",
+        "historical_type": "city",
+        "notes": "Corrected 'Baugé' (Anjou confusion) to Carolingian Latin 'Balgiacum' in Bresse."
+      }
+    },
+    "c_aquensis": {
+      "english_name": "Saint-Sauveur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Saint-Sauveur d'Aix (5th-9th c. Episcopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Aquensis' with Aix's 867 cathedral."
+      }
+    },
+    "c_arelatensis": {
+      "english_name": "Saint-Étienne",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Saint-Étienne d'Arles (867 Archiepiscopal Seat, renamed Saint-Trophime 1152)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Arelatensis' with Arles's pre-1152 cathedral dedication."
+      }
+    },
+    "c_fraxinet": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Fraxinetum (Wooded Coastal Headland, Pre-889)",
+        "historical_type": "unsettled_slot",
+        "notes": "The Andalusian fortress of Fraxinetum was not established until c. 889 CE; set to unsettled_holding in 867."
+      }
+    },
+    "c_vence": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Civitas Vintiensium (Episcopal Seat of Vence, 867)",
+        "historical_type": "monastery",
+        "notes": "Promoted to church_holding as the active 867 bishopric and capital of newly split d_vence."
+      }
+    },
+    "c_nicensis": {
+      "english_name": "Cimiez",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cemenelum & Abbey of Saint-Pons de Cimiez (founded 775)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Nicensis' with Cimiez / Saint-Pons."
+      }
+    },
+    "c_monaco": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Portus Herculis Monoeci (Unfortified Coastal Rock in 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "The Genoese fortress of Monaco was not built until 1215; set to unsettled_holding in 867."
+      }
+    },
+    "c_menton": {
+      "english_name": "Lumone",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lumone (Roman Station on Via Julia Augusta)",
+        "historical_type": "unsettled_slot",
+        "notes": "Menton is first attested 1262; replaced with antique coastal station Lumone and set unsettled."
+      }
+    },
+    "c_tolonensis": {
+      "english_name": "Sainte-Marie de Toulon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Sainte-Marie-de-la-Seds (5th-9th c. Episcopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Tolonensis' with Toulon's cathedral."
+      }
+    },
+    "c_riez": {
+      "english_name": "Riez",
+      "cultural_names": {
+        "name_list_occitan": "cn_ries",
+        "name_list_catalan": "cn_ries"
+      },
+      "based_on": {
+        "historical_entity": "Reii Apollinares / Diocese of Riez (867)",
+        "historical_type": "monastery",
+        "notes": "Normalized English name from Occitan 'Riés' to 'Riez' while preserving Occitan/Catalan cultural names."
+      }
+    },
+    "c_valentinensis": {
+      "english_name": "Saint-Apollinaire",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cathedral of Saint-Apollinaire de Valence (6th-9th c. Episcopal Seat)",
+        "historical_type": "monastery",
+        "notes": "Replaced bare Latin adjectival name 'Valentinensis' with Valence's cathedral."
+      }
+    },
+    "c_tricastin_bishop": {
+      "english_name": "Saint-Paul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Diocese of Saint-Paul-Trois-Châteaux (Augusta Tricastinorum, 867)",
+        "historical_type": "monastery",
+        "notes": "Replaced Latin phrase 'Sancti Pauli Tricastinorum' with concise English/French 'Saint-Paul'."
+      }
+    },
+    "c_montalban": {
+      "english_name": "Ouvèze",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Ouvèze Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced Spanish-spelled 'Montalbán' (12th c. barony of Montauban-sur-l'Ouvèze) with Ouvèze hydronym and set unsettled."
+      }
+    },
+    "c_loreto": {
+      "english_name": "Potentia",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Potentia (Roman Coastal City & River Mouth)",
+        "historical_type": "unsettled_slot",
+        "notes": "Loreto shrine/town dates from after 1294; replaced with antique Potentia."
+      }
+    },
+    "c_fabriano": {
+      "english_name": "Attidium",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Attidium (Ancient Umbrian/Roman Municipium)",
+        "historical_type": "unsettled_slot",
+        "notes": "Fabriano is first attested 1040; replaced with its antique predecessor Attidium."
+      }
+    },
+    "c_macerata": {
+      "english_name": "Helvia Recina",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Helvia Recina (Roman Municipium, Predecessor of Macerata)",
+        "historical_type": "unsettled_slot",
+        "notes": "Macerata was founded in 1138; replaced with antique Helvia Recina."
+      }
+    },
+    "c_san_benedetto": {
+      "english_name": "Truentum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Castrum Truentinum (Ancient & Early Medieval Tronto Mouth)",
+        "historical_type": "monastery",
+        "notes": "San Benedetto del Tronto is first attested 998; replaced with ancient/early-medieval Truentum."
+      }
+    },
+    "c_sansepolcro": {
+      "english_name": "Biturgia",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Biturgia / Upper Tiber Valley (Pre-10th c. Site)",
+        "historical_type": "unsettled_slot",
+        "notes": "Sansepolcro Abbey was founded c. 934-1012; replaced with antique Biturgia and set unsettled."
+      }
+    },
+    "c_civitavecchia": {
+      "english_name": "Centumcellae",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Centumcellae / Leopolis (867 Papal Port & Fortress)",
+        "historical_type": "city",
+        "notes": "In 867 the site was known as Centumcellae (with Leo IV's inland refuge Leopolis founded 854), prior to the name Civitavecchia."
+      }
+    },
+    "c_foligno": {
+      "holding_867": "city_holding",
+      "based_on": {
+        "historical_entity": "Fulginiae / Foligno (Roman Municipium & 867 Umbrian Episcopal City)",
+        "historical_type": "city",
+        "notes": "Promoted to settled city_holding as the 867 capital of newly split d_foligno."
+      }
+    },
+    "c_alghero": {
+      "english_name": "Carbia",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Carbia (Roman Coastal Station near Alghero)",
+        "historical_type": "unsettled_slot",
+        "notes": "Alghero was founded in 1102 by the Genoese Doria family; replaced with antique Carbia and set unsettled."
+      }
+    },
+    "c_castelsardo": {
+      "english_name": "Coghinas",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Coghinas River Mouth (Northern Sardinia)",
+        "historical_type": "hydronym",
+        "notes": "Castelsardo (Castelgenovese) was founded in 1102 by the Doria family; replaced with Coghinas hydronym."
+      }
+    },
+    "c_iglesias": {
+      "english_name": "Metalla",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Metalla (Roman Mining District in the Cixerri Valley)",
+        "historical_type": "unsettled_slot",
+        "notes": "Iglesias (Villa di Chiesa) was founded c. 1272; replaced with antique Metalla and set unsettled."
+      }
+    },
+    "c_san_gavino_monreale": {
+      "english_name": "San Gavino",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "San Gavino (Early Medieval Campidano Village & Church)",
+        "historical_type": "monastery",
+        "notes": "Removed post-867 'Monreale' suffix (13th c. castle / 1862 municipal addition)."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_caorle",
+      "target_file": "mediterranean_mena/h_byzantium.json",
+      "target_parent": "k_venice",
+      "rationale": "In 867 CE, Caorle (Caprulae) and Eraclea (Civitas Nova / Heracliana, the original seat of the Venetian doges) were core lagoon territories of the Byzantine Duchy of Venice, directly bordering Venetian Equilio (c_equilio) in h_byzantium.json."
+    }
+  ]
+}

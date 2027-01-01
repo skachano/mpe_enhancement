@@ -1,0 +1,19 @@
+# k_moravia compiled for 867 CE baseline (extracted from 00_landed_titles_1.txt)
+	k_moravia = {
+		color = { 158 102 36 }
+
+		capital = c_brno # Brno
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = culture:czech
+				}
+				add = @correct_culture_primary_score
+			}
+		}
+
+		#allow = {
+		#	k_bohemia = { has_holder = no }
+		#}
+	}

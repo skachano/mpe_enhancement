@@ -1,0 +1,1689 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "macro_region": "africa",
+  "baseline_counts": {
+    "h": 5,
+    "e": 26,
+    "c": 1468
+  },
+  "post_audit_counts": {
+    "h": 5,
+    "e": 26,
+    "c": 1477
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_abyssinia",
+      "tier": "h",
+      "baseline_macro_region": "africa",
+      "baseline_parent": null,
+      "baseline_english_name": "Abyssinia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_abyssinia"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Post-Aksumite Abyssinia, Christian Nubia, Beja, and Horn of Africa macro-zone; valid for 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "al-Ya'qubi Kitab al-Buldan (872 CE)"
+      ]
+    },
+    {
+      "baseline_key": "e_abyssinia",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_abyssinia",
+      "baseline_english_name": "Abyssinia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_abyssinia"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_gondar -> k_dembiya (Gondar founded 1636 CE).",
+        "Renamed k_lasta -> k_roha (Roha / Bugna, pre-1181 eponym)."
+      ],
+      "rationale_867": "Post-Aksumite Christian Ethiopian kingdom attested by al-Ya'qubi (872 CE) at Ku'bar and Aksum.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_adal",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_abyssinia",
+      "baseline_english_name": "Adal",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_zeila"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_adal -> k_harla (Harla)."
+      ],
+      "rationale_867": "Adal Sultanate emerged c. 1415; replaced with 867 Zeila-Awdal (al-Ya'qubi 872 CE) & Afar-Harla sphere.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_blemmyia",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_abyssinia",
+      "baseline_english_name": "Blemmyia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_blemmyia"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated display name from classical Greco-Roman 'Blemmyia' to contemporary 867 Arabic/Nubian ethnonym 'Beja' (Naqis, Baqlin, Bazin).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_damot",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_abyssinia",
+      "baseline_english_name": "Damot",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_ennarea"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_damot -> k_innarya (Ennarea)."
+      ],
+      "rationale_867": "Kingdom of Damot rose in 11th–12th c.; replaced with 867 Sidama-Ennarea & Omotic Highland chiefdoms.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_nubia",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_abyssinia",
+      "baseline_english_name": "Nubia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_nubia"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_sennar -> k_upper_alodia (Sennar founded 1504 CE)."
+      ],
+      "rationale_867": "Christian Nubian kingdoms of Makuria-Nobatia (Old Dongola) and Alodia/Alwa (Soba) in 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_azania",
+      "tier": "h",
+      "baseline_macro_region": "africa",
+      "baseline_parent": null,
+      "baseline_english_name": "Azania",
+      "disposition": "retained",
+      "target_keys": [
+        "h_azania"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Swahili Zanj coast, Benadir ports, and Shabelle-Bale interior; valid for 867 (scrubbed anachronistic e_ajuraan cultural_names entry).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "al-Ya'qubi Kitab al-Buldan (872 CE)"
+      ]
+    },
+    {
+      "baseline_key": "e_ajuraan",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_azania",
+      "baseline_english_name": "Benadir",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_benadir"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_west_ajuraan -> k_upper_benadir."
+      ],
+      "rationale_867": "Ajuran Sultanate emerged in the 13th c.; renamed key and realm to 867 Benadir (Maqdishu-Marka-Barawa coastal sphere).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_bale",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_azania",
+      "baseline_english_name": "Bale",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_bale"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated display name to 'Shabelle-Bale' to reflect the 867 Upper Shabelle, Hadiya-Bali, and Cushitic pastoral frontier prior to the medieval Bale sultanate.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_zanj",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_azania",
+      "baseline_english_name": "Zanj",
+      "disposition": "retained",
+      "target_keys": [
+        "e_zanj"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Land of Zanj (Bilad al-Zanj) attested in 9th-c. Arabic sources and archaeologically at Pate, Shanga, Tumbe, and Unguja Ukuu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_guinea",
+      "tier": "h",
+      "baseline_macro_region": "africa",
+      "baseline_parent": null,
+      "baseline_english_name": "Guinea",
+      "disposition": "retained",
+      "target_keys": [
+        "h_guinea"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Lower and Upper Guinea forest and savanna polities (Ile-Ife, Igodomigodo, Igbo-Ukwu, Bono-Akan, Borgu, Voltaic-Gur, Kru); valid for 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "al-Ya'qubi Kitab al-Buldan (872 CE)"
+      ]
+    },
+    {
+      "baseline_key": "e_akan",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Akan",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_akan"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_ashanti -> k_twifo_adanse (Asante founded c. 1701 CE)."
+      ],
+      "rationale_867": "Updated to 'Bono-Akan' (capital Bono Manso) to reflect 867 proto-Akan goldfield urban centers.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_borgu",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Borgu",
+      "disposition": "retained",
+      "target_keys": [
+        "e_borgu"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Bariba/Borgu and Aja-Ewe chiefdoms between the Niger Bend and Slave Coast; valid for 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_guinea",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Guinea",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_guinea"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated display name to 'Upper Guinea' to distinguish the Temne/Mel/Kru coastal sphere from macro-zone h_guinea.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_gur",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Gur",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_gur"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_wagadugu -> k_gurunsi (Mossi Wagadugu 15th c.)."
+      ],
+      "rationale_867": "Updated display name to 'Voltaic-Gur' for pre-1000 Gur, Gurunsi, and Guan chiefdoms prior to Mossi-Dagomba consolidation.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_igbo-benue",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Igbo-Benue",
+      "disposition": "retained",
+      "target_keys": [
+        "e_igbo-benue"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "9th-c. Igbo-Ukwu/Nri bronze-working sacred polity alongside Nupe, Igala, and Kwararafa/Jukun; valid for 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kong",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Kong",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_worodugu"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_kong -> k_senufo (Kong Empire founded c. 1710 CE)."
+      ],
+      "rationale_867": "Kong Empire was founded c. 1710 CE; replaced with 867 Worodugu-Comoé (Senufo, Lobi, and Mandé-Dyula savanna-forest chiefdoms).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_yorubaland",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_guinea",
+      "baseline_english_name": "Yoruba",
+      "disposition": "retained",
+      "target_keys": [
+        "e_yorubaland"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_ibadan -> k_egba (Ibadan founded c. 1829 CE)."
+      ],
+      "rationale_867": "Sacred Yoruba center of Ile-Ife and Ogiso-era Edo kingdom of Igodomigodo (Benin); valid for 867.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_kanem_bornu",
+      "tier": "h",
+      "baseline_macro_region": "africa",
+      "baseline_parent": null,
+      "baseline_english_name": "Kanem-Bornu",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_kanem"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Bornu only became the Sayfawa seat after their late-14th c. migration across Lake Chad; reframed to 867 Duguwa-dynasty Kanem (h_kanem).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "al-Ya'qubi Kitab al-Buldan (872 CE)"
+      ]
+    },
+    {
+      "baseline_key": "e_darfur",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_kanem_bornu",
+      "baseline_english_name": "Darfur",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_darfur"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "867 Daju highland chiefdoms of Jebel Marra/Kordofan and Zaghawa confederations of Wadai; reparented under h_kanem.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_hausaland",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_kanem_bornu",
+      "baseline_english_name": "Hausa",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_hausaland"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_gobir capital c_alkalawa -> c_tahoua (and c_alkalawa -> Gulbin Rima)."
+      ],
+      "rationale_867": "Early Hausa Bakwai (Daura-Kano-Katsina) walled towns and Ader marches; reparented under h_kanem.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kanem",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_kanem_bornu",
+      "baseline_english_name": "Kanem",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_kanem"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_bornu -> k_komadugu (late-14th c. Bornu anachronism).",
+        "Integrated k_tibesti (Tubu/Teda Tibesti-Borkou-Bodele) from mediterranean_mena and updated based_on."
+      ],
+      "rationale_867": "867 Duguwa Kingdom of Kanem (attested by al-Ya'qubi 872 CE); reparented under h_kanem.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_sao",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_kanem_bornu",
+      "baseline_english_name": "Sao",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_sao"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "1st-millennium Sao walled mound civilization of the Chari-Logone basin; reparented under h_kanem.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "h_mali",
+      "tier": "h",
+      "baseline_macro_region": "africa",
+      "baseline_parent": null,
+      "baseline_english_name": "Mali",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_wagadu"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Mali Empire rose in the 13th century; reframed to 867 Soninke Empire of Wagadu (Ghana, capital Kumbi), dominant Sahelian hegemon.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "al-Ya'qubi Kitab al-Buldan (872 CE)"
+      ]
+    },
+    {
+      "baseline_key": "e_ghana",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Ghana",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_ghana"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Wagadu (Ghana) Soninke royal core of Awkar and Sanhaja Awdaghost corridor; reparented under h_wagadu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_gurma",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Gurma",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_gurma"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_yatenga -> k_bandiagara (Mossi Yatenga founded c. 1540 CE)."
+      ],
+      "rationale_867": "Gurma, Kurumba, Sorko, and Bandiagara escarpment chiefdoms; reparented under h_wagadu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_jenne",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Jenne",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_jenne"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_bobo capital c_sikasso -> c_bena (and c_sikasso -> Bagoé)."
+      ],
+      "rationale_867": "Updated display name to 'Jenne-Jeno' (archaeological urban zenith c. 800–1000 CE) and reparented under h_wagadu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_kaabu",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Kaabu",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_bainuk"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_kaabu -> k_gabou."
+      ],
+      "rationale_867": "Kaabu Empire rose in the 16th c.; replaced with 867 Bainuk (Bainuk, Kasanga, Serer, and Gambia-Casamance riverine chiefdoms).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_mali",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Mali",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_manding"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_futa_jalon capital c_labe -> c_timbi_tunni (and c_labe -> Jalon)."
+      ],
+      "rationale_867": "Mali Empire rose in the 13th c.; replaced with 867 Manding (Upper Niger Mandé kafu confederations and Bambuk goldfields).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_songhay",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Songhay",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_kawkaw"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_timbuktu -> k_tirakka (Timbuktu founded c. 1100 CE)."
+      ],
+      "rationale_867": "Songhay Empire rose in the 15th c.; replaced with 867 Kingdom of Kawkaw (Gao, attested by al-Ya'qubi 872 CE) and Kukiya.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    },
+    {
+      "baseline_key": "e_takrur",
+      "tier": "e",
+      "baseline_macro_region": "africa",
+      "baseline_parent": "h_mali",
+      "baseline_english_name": "Takrūr",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_takrur"
+      ],
+      "target_macro_regions": [
+        "africa"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_djolof -> k_kayor (Jolof Empire c. 1350 CE)."
+      ],
+      "rationale_867": "867 Senegal River kingdoms of Takrur and Silla alongside early Wolof-Serer chiefdoms; reparented under h_wagadu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json",
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "e_abyssinia",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": "h_abyssinia",
+      "capital": "c_aksum",
+      "english_name": "Abyssinia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_abyssinia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_aksum",
+        "k_dahlaks",
+        "k_roha",
+        "k_dembiya",
+        "k_gojjam",
+        "k_showa"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 23,
+        "c": 91
+      },
+      "rationale_867": "Post-Aksumite Christian Ethiopian kingdom attested by al-Ya'qubi (872 CE) under the Najashi at Ku'bar with Aksum as ancient metropolis; shifted from MPE k_abyssinia."
+    },
+    {
+      "key": "e_akan",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_bono_manso",
+      "english_name": "Bono-Akan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_akan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_twifo_adanse",
+        "k_adiukru",
+        "k_gyaman",
+        "k_brong",
+        "k_eweland"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 17,
+        "c": 57
+      },
+      "rationale_867": "867 forest goldfield and forest-margin Akan polities anchored by Bono Manso/Begho, Twifo-Adanse, Guan, and Ewe chiefdoms predating 17th-c. Asante; shifted from MPE k_akan."
+    },
+    {
+      "key": "e_bainuk",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_kasa",
+      "english_name": "Bainuk",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kaabu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gabou",
+        "k_wuli",
+        "k_kasa"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 8,
+        "c": 27
+      },
+      "rationale_867": "Renamed from 16th-c. e_kaabu to 867 Bainuk; Gambia-Casamance-Geba riverine chiefdoms (Bainuk, Kasanga, Serer Saalum, Wuli) predating the 16th-c. Kaabu Empire."
+    },
+    {
+      "key": "e_bale",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_azania.json",
+      "parent": "h_azania",
+      "capital": "c_dumali",
+      "english_name": "Shabelle-Bale",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_bale"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_shabelle",
+        "k_bali",
+        "k_samalo"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 9,
+        "c": 30
+      },
+      "rationale_867": "867 Cushitic and Omotic pastoralist sphere spanning Upper Shabelle, Hadiya-Bali highlands, and northern Kenyan corridors prior to the medieval Bale sultanate; shifted from MPE k_bale."
+    },
+    {
+      "key": "e_benadir",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_azania.json",
+      "parent": "h_azania",
+      "capital": "c_mogadishu",
+      "english_name": "Benadir",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_ajuraan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hafun",
+        "k_mogadishu",
+        "k_upper_benadir"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 46
+      },
+      "rationale_867": "Renamed from 13th-c. e_ajuraan to e_benadir for 867 (Ajuran Sultanate emerged 13th c.); covers early Benadir ports (Mogadishu/Maqdishu, Marka, Barawa) and Somali pastoral clans."
+    },
+    {
+      "key": "e_blemmyia",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": "h_abyssinia",
+      "capital": "c_aydhab",
+      "english_name": "Beja",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_blemmyia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_naqis",
+        "k_bazin",
+        "k_baqlin"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 16,
+        "c": 60
+      },
+      "rationale_867": "867 pastoral Kushitic Beja confederations (al-Buja: Naqis, Baqlin, Bazin, Qata'a) between the Nile and Red Sea, attested in 831/855 Abbasid treaties and al-Ya'qubi (872 CE); display name updated from classical Blemmyia to 867 Beja."
+    },
+    {
+      "key": "e_borgu",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_nikki",
+      "english_name": "Borgu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_borgu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_borgu",
+        "k_savalu"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 9,
+        "c": 28
+      },
+      "rationale_867": "867 Bariba/Wassangari, Sorko, and Aja-Ewe chiefdoms between the Niger bend and Slave Coast; shifted from MPE k_borgu."
+    },
+    {
+      "key": "e_darfur",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_kanem.json",
+      "parent": "h_kanem",
+      "capital": "c_el_fasher",
+      "english_name": "Darfur",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_darfur"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_darfur",
+        "k_west_darfur",
+        "k_wadai",
+        "k_kordofan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 17,
+        "c": 57
+      },
+      "rationale_867": "867 Daju highland chiefdoms of Jebel Marra/Sila/Kordofan and Zaghawa pastoralists of Wadai/Ennedi; shifted from MPE k_darfur; reparented under h_kanem."
+    },
+    {
+      "key": "e_ennarea",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": "h_abyssinia",
+      "capital": "c_gambo",
+      "english_name": "Sidama-Ennarea",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_damot"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_innarya",
+        "k_kaffa",
+        "k_sharka"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 11,
+        "c": 39
+      },
+      "rationale_867": "Renamed from 11th–12th c. e_damot to e_ennarea for 867; southwestern Ethiopian highland chiefdoms of Ennarea, Kaffa, Wolayta, Sidama, and Hadiya."
+    },
+    {
+      "key": "e_ghana",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_kumbi",
+      "english_name": "Ghana",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_ghana"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_wagadu",
+        "k_mema",
+        "k_tagant",
+        "k_diafunu",
+        "k_kaniaga"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 16,
+        "c": 51
+      },
+      "rationale_867": "867 Soninke core kingdom of Wagadu (attested in 8th–9th c. Arabic sources as Ghana, capital Kumbi/Awkar) with Mema, Diafunu, and Sanhaja Tagant/Awdaghost corridor; reparented under h_wagadu."
+    },
+    {
+      "key": "e_guinea",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_benna",
+      "english_name": "Upper Guinea",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_guinea"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sapi",
+        "k_kono",
+        "k_bassa",
+        "k_toro",
+        "k_wenyon",
+        "k_kru"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 21,
+        "c": 66
+      },
+      "rationale_867": "867 coastal rice-farming and forest chiefdoms of Temne/Sapi, Mel, Kru, and upper Mandé Toro polities; shifted from MPE k_guinea."
+    },
+    {
+      "key": "e_gur",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_bawku",
+      "english_name": "Voltaic-Gur",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gur"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dagomba",
+        "k_gurunsi",
+        "k_mamprusi"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 8,
+        "c": 27
+      },
+      "rationale_867": "867 Voltaic Gur, Gurunsi, Guan, and Kurumba/Nyonnyosi chiefdoms prior to post-1000 Mossi-Dagomba state consolidation; shifted from MPE k_gur."
+    },
+    {
+      "key": "e_gurma",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_bilanga",
+      "english_name": "Gurma",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_gurma"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_lower_gurma",
+        "k_upper_gurma",
+        "k_bandiagara"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 11,
+        "c": 40
+      },
+      "rationale_867": "867 Gurma, Kurumba, Sorko, Marka, and Bandiagara escarpment chiefdoms south of the Niger Bend; reparented under h_wagadu."
+    },
+    {
+      "key": "e_hausaland",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_kanem.json",
+      "parent": "h_kanem",
+      "capital": "c_kano",
+      "english_name": "Hausa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_hausaland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kano",
+        "k_katsina",
+        "k_kebbi",
+        "k_gobir"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 14,
+        "c": 67
+      },
+      "rationale_867": "867 emerging Hausa walled town-chiefdoms (Daura, Kano, Rano, Katsina, Gobir) and Ader Tuareg-Hausa marches; shifted from MPE k_hausaland; reparented under h_kanem."
+    },
+    {
+      "key": "e_igbo-benue",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_igbo-ukwu",
+      "english_name": "Igbo-Benue",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_igbo-benue"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_igboland",
+        "k_nupe",
+        "k_kwararafa"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 28,
+        "c": 108
+      },
+      "rationale_867": "867 Lower Niger and Benue sphere featuring the Igbo-Ukwu/Nri bronze-working sacred polity, Nupe riverine chiefdoms, Igala, and Kwararafa/Jukun; shifted from MPE k_igbo-benue."
+    },
+    {
+      "key": "e_jenne",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_jenne-jeno",
+      "english_name": "Jenne-Jeno",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_jenne"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_jenne",
+        "k_bobo"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 6,
+        "c": 21
+      },
+      "rationale_867": "867 urban cluster of Jenne-Jeno (at its archaeological zenith c. 800–1000 CE) in the Inland Niger Delta with neighboring Bobo/Bwa chiefdoms; reparented under h_wagadu."
+    },
+    {
+      "key": "e_kanem",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_kanem.json",
+      "parent": "h_kanem",
+      "capital": "c_kanem",
+      "english_name": "Kanem",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kanem"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kanem",
+        "k_komadugu",
+        "k_kagha",
+        "k_tibesti"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 24,
+        "c": 87
+      },
+      "rationale_867": "867 Kingdom of Kanem under the Duguwa dynasty (attested by al-Ya'qubi 872 CE) and its western Lake Chad frontier; shifted from MPE k_kanem; reparented under h_kanem."
+    },
+    {
+      "key": "e_kawkaw",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_gao",
+      "english_name": "Kawkaw",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_songhay"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kawkaw",
+        "k_tirakka",
+        "k_dendi"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 9,
+        "c": 34
+      },
+      "rationale_867": "Renamed from 15th-c. e_songhay to 867 Kingdom of Kawkaw (Gao, attested by al-Ya'qubi 872 CE) and ancient Za seat at Kukiya, plus Tirakka/Arawan Niger-bend corridor."
+    },
+    {
+      "key": "e_manding",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_niani",
+      "english_name": "Manding",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_mali"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_manding",
+        "k_bambuk",
+        "k_futa_jalon",
+        "k_loma"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 16,
+        "c": 65
+      },
+      "rationale_867": "Renamed from post-867 13th-c. e_mali to 867 Manding; Upper Niger Mandé kafu chiefdoms (Niani, Dakajalan, Kangaba, Tabon, Bambuk goldfields) and Futa Jalon/Loma highlands."
+    },
+    {
+      "key": "e_nubia",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": "h_abyssinia",
+      "capital": "c_old_dongola",
+      "english_name": "Nubia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_nubia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_nobatia",
+        "k_makuria",
+        "k_abwab",
+        "k_shamir",
+        "k_alwa",
+        "k_upper_alodia"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 29,
+        "c": 133
+      },
+      "rationale_867": "867 Christian Nile kingdoms of Makuria-Nobatia (centered at Old Dongola) and Alodia (centered at Soba); shifted from MPE k_nubia."
+    },
+    {
+      "key": "e_sao",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_kanem.json",
+      "parent": "h_kanem",
+      "capital": "c_massenya",
+      "english_name": "Sao",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sao"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_baguirmi",
+        "k_salamat",
+        "k_wandala"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 18,
+        "c": 52
+      },
+      "rationale_867": "867 Chari-Logone floodplain walled mound settlements of the Sao, Kotoko, and Mandara/Wandala chiefdoms; shifted from MPE k_sao; reparented under h_kanem."
+    },
+    {
+      "key": "e_takrur",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": "h_wagadu",
+      "capital": "c_takrur",
+      "english_name": "Takrūr",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_takrur"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_takrur",
+        "k_silla",
+        "k_kayor"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 16,
+        "c": 47
+      },
+      "rationale_867": "867 Senegal River kingdoms of Takrur and Silla alongside early Wolof-Serer coastal chiefdoms (pre-1350 Jolof); reparented under h_wagadu."
+    },
+    {
+      "key": "e_worodugu",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_worodugu",
+      "english_name": "Worodugu-Comoé",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kong"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_worodugu",
+        "k_senufo",
+        "k_lobi"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 11,
+        "c": 43
+      },
+      "rationale_867": "Renamed from 18th-c. e_kong to e_worodugu for 867 (Kong Empire founded c. 1710 CE); Volta-Bandama-Comoé savanna-forest chiefdoms of Senufo, Lobi, and Worodugu Mandé corridors."
+    },
+    {
+      "key": "e_yorubaland",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": "h_guinea",
+      "capital": "c_ile-ife",
+      "english_name": "Yoruba",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_yorubaland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_egba",
+        "k_oyo",
+        "k_ife",
+        "k_benin"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 26,
+        "c": 80
+      },
+      "rationale_867": "867 Yoruba urban-ritual sphere centered at Ile-Ife alongside the Ogiso-era Edo kingdom of Igodomigodo (Benin); shifted from MPE k_yorubaland."
+    },
+    {
+      "key": "e_zanj",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_azania.json",
+      "parent": "h_azania",
+      "capital": "c_unguja_ukuu",
+      "english_name": "Zanj",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_zanj"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_pate",
+        "k_mombasa",
+        "k_bonde_la_ufa",
+        "k_zanzibar"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 17,
+        "c": 54
+      },
+      "rationale_867": "867 Swahili Indian Ocean trade emporia (Pate, Shanga, Lamu, Mombasa, Malindi, Pemba Tumbe, Unguja Ukuu) and East Bantu interior; shifted from MPE k_zanj."
+    },
+    {
+      "key": "e_zeila",
+      "tier": "e",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": "h_abyssinia",
+      "capital": "c_zaila",
+      "english_name": "Zeila-Awdal",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_adal"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dawaro",
+        "k_harla",
+        "k_mora",
+        "k_danakil",
+        "k_zaila",
+        "k_sanaag"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 19,
+        "c": 67
+      },
+      "rationale_867": "Renamed from 15th-c. e_adal to e_zeila for 867 (Adal Sultanate rose c. 1415); encompasses Gulf of Aden ports (Zeila/Zayla' attested by al-Ya'qubi 872 CE, Berbera), Afar Dankali coast, and Harla plateau."
+    },
+    {
+      "key": "h_abyssinia",
+      "tier": "h",
+      "macro_region": "africa",
+      "file": "africa/h_abyssinia.json",
+      "parent": null,
+      "capital": "c_aksum",
+      "english_name": "Abyssinia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_abyssinia"
+      ],
+      "e_children": [
+        "e_abyssinia",
+        "e_blemmyia",
+        "e_ennarea",
+        "e_nubia",
+        "e_zeila"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 24,
+        "d": 98,
+        "c": 390
+      },
+      "rationale_867": "867 macro-zone spanning Post-Aksumite Abyssinia (Kubur/Aksum/Lasta-Roha), Christian Nubia (Nobatia, Makuria, Alodia), Beja confederations, and early Somali/Afar littoral."
+    },
+    {
+      "key": "h_azania",
+      "tier": "h",
+      "macro_region": "africa",
+      "file": "africa/h_azania.json",
+      "parent": null,
+      "capital": "c_mogadishu",
+      "english_name": "Azania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_azania"
+      ],
+      "e_children": [
+        "e_bale",
+        "e_benadir",
+        "e_zanj"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 10,
+        "d": 40,
+        "c": 130
+      },
+      "rationale_867": "867 East African macro-zone uniting Swahili coast city-states (Pate, Lamu, Mombasa, Malindi, Pemba Tumbe, Unguja Ukuu), Benadir ports (Mogadishu), and Bantu/Cushitic interior chiefdoms."
+    },
+    {
+      "key": "h_guinea",
+      "tier": "h",
+      "macro_region": "africa",
+      "file": "africa/h_guinea.json",
+      "parent": null,
+      "capital": "c_ile-ife",
+      "english_name": "Guinea",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_guinea"
+      ],
+      "e_children": [
+        "e_akan",
+        "e_borgu",
+        "e_guinea",
+        "e_gur",
+        "e_igbo-benue",
+        "e_worodugu",
+        "e_yorubaland"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 26,
+        "d": 120,
+        "c": 409
+      },
+      "rationale_867": "867 Lower and Upper Guinea macro-zone anchored by Yoruba sacred centers (Ile-Ife), Benin (Igodomigodo), Igbo (Nri/Igbo-Ukwu), Proto-Akan goldfields, Borgu, Gur, and Kru chiefdoms."
+    },
+    {
+      "key": "h_kanem",
+      "tier": "h",
+      "macro_region": "africa",
+      "file": "africa/h_kanem.json",
+      "parent": null,
+      "capital": "c_manan",
+      "english_name": "Kanem",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_kanem_bornu"
+      ],
+      "e_children": [
+        "e_darfur",
+        "e_hausaland",
+        "e_kanem",
+        "e_sao"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 15,
+        "d": 73,
+        "c": 263
+      },
+      "rationale_867": "Reframed from h_kanem_bornu to 867 h_kanem (Bornu emerged only after the late-14th c. Sayfawa migration across Lake Chad); led by the Duguwa dynasty of Kanem (capital Manan), flanked by Sao chiefdoms, early Hausa towns, and Daju-Zaghawa Darfur/Wadai."
+    },
+    {
+      "key": "h_wagadu",
+      "tier": "h",
+      "macro_region": "africa",
+      "file": "africa/h_wagadu.json",
+      "parent": null,
+      "capital": "c_kumbi",
+      "english_name": "Wagadu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_mali"
+      ],
+      "e_children": [
+        "e_bainuk",
+        "e_ghana",
+        "e_gurma",
+        "e_jenne",
+        "e_kawkaw",
+        "e_manding",
+        "e_takrur"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 23,
+        "d": 82,
+        "c": 285
+      },
+      "rationale_867": "Reframed from post-867 13th-c. h_mali to 867 Soninke Empire of Wagadu (Ghana, capital Kumbi), spanning Awkar, Kawkaw (Gao), Takrur, Jenne-Jeno, Bainuk, Gurma, and Manding kafu confederations."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "action": "renamed",
+      "old_key": "k_timbuktu",
+      "new_key": "k_tirakka",
+      "parent_e": "e_kawkaw",
+      "rationale_867": "Timbuktu was founded c. 1100 CE; Tirakka was the attested 9th–10th c. Niger-bend caravan center."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_kaabu",
+      "new_key": "k_gabou",
+      "parent_e": "e_bainuk",
+      "rationale_867": "Kaabu Empire rose in the 16th c.; Gabou/Bajar reflects the 867 Bainuk-Mandé riverine kafu."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_djolof",
+      "new_key": "k_kayor",
+      "parent_e": "e_takrur",
+      "rationale_867": "Jolof Empire consolidated c. 1350 CE; Kayor-Waalo represents the earlier Wolof-Serer coastal chiefdoms."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_yatenga",
+      "new_key": "k_bandiagara",
+      "parent_e": "e_gurma",
+      "rationale_867": "Mossi Kingdom of Yatenga was founded c. 1540 CE; Bandiagara reflects the 867 Tellem/Dogon and Kurumba escarpment sphere."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_bornu",
+      "new_key": "k_komadugu",
+      "parent_e": "e_kanem",
+      "rationale_867": "Bornu/Birni Ngazargamo dates to the late-14th/15th c. Sayfawa migration; Komadugu reflects the 867 Yobe-Chad marches."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_west_ajuraan",
+      "new_key": "k_upper_benadir",
+      "parent_e": "e_benadir",
+      "rationale_867": "Ajuran Sultanate rose in the 13th c.; Upper Benadir eliminates the post-867 dynastic key."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_gondar",
+      "new_key": "k_dembiya",
+      "parent_e": "e_abyssinia",
+      "rationale_867": "Gondar was founded in 1636 CE; Dembiya reflects the 867 Lake Tana highland province."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_adal",
+      "new_key": "k_harla",
+      "parent_e": "e_zeila",
+      "rationale_867": "Adal Sultanate dates to the 15th c.; Harla reflects the pre-Adal plateau population."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_damot",
+      "new_key": "k_innarya",
+      "parent_e": "e_ennarea",
+      "rationale_867": "Kingdom of Damot emerged in the 11th–12th c.; Ennarea (Innarya) reflects the 867 Omotic-Cushitic highland sphere."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_sennar",
+      "new_key": "k_upper_alodia",
+      "parent_e": "e_nubia",
+      "rationale_867": "Sennar was founded in 1504 CE by the Funj; Upper Alodia reflects the 867 Christian Alodian sphere."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_kong",
+      "new_key": "k_senufo",
+      "parent_e": "e_worodugu",
+      "rationale_867": "Kong Empire was founded c. 1710 CE; Senufo-Comoé reflects the 867 indigenous Senufo/Bandama-Comoé chiefdoms."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_wagadugu",
+      "new_key": "k_gurunsi",
+      "parent_e": "e_gur",
+      "rationale_867": "Mossi Wagadugu dates to the 15th c.; Gurunsi reflects the 867 Voltaic Gur/Nyonnyosi substrate."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_ashanti",
+      "new_key": "k_twifo_adanse",
+      "parent_e": "e_akan",
+      "rationale_867": "Asante Confederacy was founded c. 1701 CE; Twifo-Adanse reflects the proto-Akan forest chiefdoms."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_ibadan",
+      "new_key": "k_egba",
+      "parent_e": "e_yorubaland",
+      "rationale_867": "Ibadan was founded c. 1829 CE; Egba-Ona reflects the earlier Egba/Ketu/Awori chiefdoms."
+    },
+    {
+      "action": "renamed",
+      "old_key": "k_lasta",
+      "new_key": "k_roha",
+      "parent_e": "e_abyssinia",
+      "rationale_867": "Lasta/Lalibela is a post-867 eponym (1181 CE); Roha / Bugna reflects the 867 highland principality."
+    },
+    {
+      "action": "reframed_transfer",
+      "old_key": "k_tibesti",
+      "new_key": "k_tibesti",
+      "parent_e": "e_kanem",
+      "rationale_867": "Updated transferred k_tibesti (and d_ain_galakka/d_bodele/d_tibesti) based_on from Berber/Saharan boilerplate to Tubu/Teda Confederation of Tibesti-Borkou-Bodele linked to Duguwa Kanem."
+    },
+    {
+      "action": "capital_and_county_update",
+      "old_key": "k_gobir",
+      "new_key": "k_gobir",
+      "parent_e": "e_hausaland",
+      "rationale_867": "Moved k_gobir capital from 18th-c. c_alkalawa to settled pre-867 Ader seat c_tahoua; replaced c_alkalawa display name with Gulbin Rima."
+    },
+    {
+      "action": "capital_and_county_update",
+      "old_key": "k_bobo",
+      "new_key": "k_bobo",
+      "parent_e": "e_jenne",
+      "rationale_867": "Moved k_bobo capital from 19th-c. c_sikasso to settled c_bena; replaced c_sikasso/d_sikasso display name with Bagoé."
+    },
+    {
+      "action": "capital_and_county_update",
+      "old_key": "k_futa_jalon",
+      "new_key": "k_futa_jalon",
+      "parent_e": "e_manding",
+      "rationale_867": "Moved k_futa_jalon capital from 18th-c. c_labe to settled Jalonke highland seat c_timbi_tunni; replaced c_labe display name with Jalon."
+    }
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "mediterranean_mena",
+      "to_region": "africa",
+      "title_keys": [
+        "k_tibesti"
+      ],
+      "target_parent": "e_kanem",
+      "rationale_867": "k_tibesti (d_tibesti, d_bodele, d_ain_galakka) spans the Tubu/Teda Borkou-Bodele-Tibesti corridor immediately north of Lake Chad, historically and culturally linked to Duguwa Kanem and Zaghawa rather than Maghrebi Berber confederations."
+    }
+  ]
+}

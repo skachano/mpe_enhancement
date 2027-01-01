@@ -1,0 +1,13 @@
+﻿# MPE 867: Unsettled Barony Holding (CK3 1.21 District/Parameter syntax)
+
+unsettled_holding = {
+	primary_district = unsettled_holding_district
+	counts_toward_domain_limit_if_disabled = no
+	can_be_inherited = yes
+
+	parameters = {
+		no_sprawl
+		no_buildings
+		no_levies
+	}
+}

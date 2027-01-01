@@ -1,0 +1,289 @@
+{
+  "target_kingdom": "k_aragon",
+  "description": "867 Aragon / Upper March v3 (purist 867 seam): moves c_huesca (Washqa) from d_aragon into d_zaragoza to align d_aragon strictly with the 867 Christian Pyrenean comitatus (Alto Aragon, Sobrarbe, Ribagorza) and d_zaragoza + d_catalunya_nova with al-Thaghr al-A'la / Taifa of Zaragoza.",
+  "frontier_staging_notes": {
+    "d_zaragoza": "Core of al-Thaghr al-A'la (Upper March) and later Taifa of Zaragoza, now including c_huesca (Washqa / Barbashtru).",
+    "d_catalunya_nova": "Transferred from k_catalonia remainder; shares Ebro-Segre corridor and Banu Qasi / Taifa of Zaragoza orbit (Lleida, Tortosa, Tarragona).",
+    "d_aragon": "Strict 867 Christian Pyrenean comital rim (Alto Aragon, Sobrarbe, Ribagorza); watch seam with k_gothia.d_urgell."
+  },
+  "duchies": {
+    "d_zaragoza": {
+      "capital": "c_zaragoza",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_zaragoza": {
+          "color": [
+            160,
+            90,
+            20
+          ],
+          "baronies": [
+            "b_zaragoza",
+            "b_borgia",
+            "b_cortes",
+            "b_alcala_de_ebro",
+            "b_epila",
+            "b_cadrete",
+            "b_muel",
+            "b_rueda",
+            "b_alagon"
+          ]
+        },
+        "c_zuera": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_almudevar",
+            "b_zuera",
+            "b_granen",
+            "b_alfajarin",
+            "b_castellar_ebro",
+            "b_gurrea",
+            "b_juslibol"
+          ]
+        },
+        "c_egea": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_luna",
+            "b_sadaba",
+            "b_ejea",
+            "b_tauste",
+            "b_castillo_de_sora",
+            "b_fustinana"
+          ]
+        },
+        "c_albarracin": {
+          "color": [
+            135,
+            70,
+            20
+          ],
+          "baronies": [
+            "b_albarracin",
+            "b_sierradesanjust",
+            "b_paracense",
+            "b_alfambra",
+            "b_cella"
+          ]
+        },
+        "c_belchite": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_belchite",
+            "b_alloza",
+            "b_carinena",
+            "b_fuentes",
+            "b_hijar",
+            "b_quinto"
+          ]
+        },
+        "c_calatayud": {
+          "color": [
+            125,
+            85,
+            5
+          ],
+          "baronies": [
+            "b_calatayud",
+            "b_daroca",
+            "b_moncayo",
+            "b_cutanda",
+            "b_alhamadearagon"
+          ]
+        },
+        "c_fraga": {
+          "color": [
+            175,
+            75,
+            15
+          ],
+          "baronies": [
+            "b_monzon",
+            "b_fraga",
+            "b_argavieso",
+            "b_soses",
+            "b_cinca"
+          ]
+        },
+        "c_sastago": {
+          "color": [
+            155,
+            115,
+            50
+          ],
+          "baronies": [
+            "b_sastago",
+            "b_candasnos",
+            "b_sarinena",
+            "b_castejon_de_monegros",
+            "b_pina_de_ebro"
+          ]
+        },
+        "c_alcaniz": {
+          "color": [
+            155,
+            115,
+            50
+          ],
+          "baronies": [
+            "b_alcaniz",
+            "b_mequinenza",
+            "b_caspe",
+            "b_morella",
+            "b_valderrobles",
+            "b_calaceite",
+            "b_calanda",
+            "b_scatro",
+            "b_gandesa"
+          ]
+        },
+        "c_huesca": {
+          "color": [
+            120,
+            84,
+            38
+          ],
+          "baronies": [
+            "b_huesca",
+            "b_barbastro",
+            "b_alquezar",
+            "b_lupinen",
+            "b_peralta"
+          ]
+        }
+      }
+    },
+    "d_aragon": {
+      "capital": "c_alto_aragon",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_alto_aragon": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_jaca",
+            "b_alto_aragon",
+            "b_uncastillo",
+            "b_siresa",
+            "b_ruesta",
+            "b_carcastillo"
+          ]
+        },
+        "c_sobrarbe": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_sabinanigo",
+            "b_loarre",
+            "b_boltana",
+            "b_biescas",
+            "b_bielsa",
+            "b_ainsa"
+          ]
+        },
+        "c_ribagorza": {
+          "color": [
+            110,
+            65,
+            20
+          ],
+          "baronies": [
+            "b_roda",
+            "b_ribagorza",
+            "b_graus",
+            "b_benasque",
+            "b_ovarra",
+            "b_castillo_de_sos"
+          ]
+        }
+      }
+    },
+    "d_catalunya_nova": {
+      "capital": "c_lleida",
+      "color": [
+        235,
+        205,
+        130
+      ],
+      "counties": {
+        "c_lleida": {
+          "color": [
+            160,
+            80,
+            65
+          ],
+          "baronies": [
+            "b_lleida",
+            "b_maials",
+            "b_binefar",
+            "b_falset",
+            "b_alguaire",
+            "b_bell_iloc",
+            "b_malda",
+            "b_aspa"
+          ]
+        },
+        "c_tarragona": {
+          "color": [
+            155,
+            90,
+            55
+          ],
+          "baronies": [
+            "b_tarragona",
+            "b_prades",
+            "b_tarrega",
+            "b_valls",
+            "b_reus",
+            "b_cervera",
+            "b_montblanch",
+            "b_tamarit"
+          ]
+        },
+        "c_tortosa_spain": {
+          "color": [
+            155,
+            90,
+            55
+          ],
+          "baronies": [
+            "b_moradebro",
+            "b_tortosa",
+            "b_xerta",
+            "b_amposta",
+            "b_flix",
+            "b_miravet",
+            "b_ulldecona",
+            "b_pratdip"
+          ]
+        }
+      }
+    }
+  }
+}

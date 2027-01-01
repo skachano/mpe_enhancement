@@ -1,0 +1,1234 @@
+{
+  "target_file": "east_se_asia/h_kambuja.json",
+  "summary": "Bottom-up 867 CE audit of h_kambuja: fixed three non-contiguous duchy groupings (moved d_dong_si_mahosot to k_chandhrapura and d_dviradapura to k_angkor_borey); split oversized counties d_baigaur (creating d_go_cong), d_mueang_phra_rot (creating d_sri_phalo), and d_khorat/d_surin (creating d_phnom_rong); split oversized duchies k_angkor (creating k_isanapura) and k_canasapura (creating k_sikhottabong); realigned 867 capitals (c_hariharalaya for k_angkor, c_baigaur for k_baigaur, c_muang_khoun for k_muang_phuan, c_panduranga for k_vijaya); replaced post-867 Vietnamese, Thai, Lao, and Cambodian administrative/modern toponyms and numbered placeholders with pre-867 Khmer, Cham, Mon-Dvaravati, and local hydronym/topographic names, cleared stale post-867 cultural_names, fixed mojibake/typos, and demoted anachronistic tribal/post-867 church_holding slots to unsettled_holding.",
+  "create_titles": {
+    "d_go_cong": {
+      "tier": "d",
+      "parent": "k_baigaur",
+      "capital": "c_go_cong",
+      "english_name": "Vam Co",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_go_cong",
+          "b_my_tho",
+          "b_dinh_tuong",
+          "b_kien_tuong"
+        ],
+        "historical_entity": "Vam Co & Lower Tien River Estuary (867)",
+        "historical_type": "hydronym",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/03_seasia.txt"
+        ],
+        "notes": "Split from oversized 8-barony d_baigaur to separate the Vam Co / Lower Tien estuary from the Lower Dong Nai (Prey Nokor) basin."
+      }
+    },
+    "d_sri_phalo": {
+      "tier": "d",
+      "parent": "k_chandhrapura",
+      "capital": "c_bang_lamung_thai",
+      "english_name": "Sri Phalo",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_sri_phalo",
+          "b_bang_lamung_thai",
+          "b_rayong",
+          "b_klaeng"
+        ],
+        "historical_entity": "Sri Phalo & Eastern Gulf Dvaravati-Khmer Littoral (867)",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/03_seasia.txt"
+        ],
+        "notes": "Split from oversized 8-barony d_mueang_phra_rot to separate the Gulf littoral (Sri Phalo / Rayong coast) from the inland Bang Pakong plain."
+      }
+    },
+    "d_phnom_rong": {
+      "tier": "d",
+      "parent": "k_sreshtapura",
+      "capital": "c_buri_ram",
+      "english_name": "Phnom Rung",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "b_buri_ram",
+          "b_phnom_rong",
+          "b_prasat_muang_tam",
+          "b_prasat_phimai"
+        ],
+        "historical_entity": "Phnom Rung Volcanic Ridge & Lam Plai Mat Basin (867)",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/03_seasia.txt"
+        ],
+        "notes": "Split from oversized 7-barony d_khorat and d_surin to group the Phanom Rung / Muang Tam / Lam Plai Mat volcanic ridge into a contiguous 4-barony county."
+      }
+    },
+    "k_isanapura": {
+      "tier": "k",
+      "parent": "e_angkor",
+      "capital": "c_isanapura_khmer",
+      "english_name": "Isanapura",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_isanapura",
+          "c_sambhupura",
+          "c_prei_nokor",
+          "c_phnom_dek"
+        ],
+        "historical_entity": "Isanapura-Sambhupura Middle Mekong & Stung Sen Heartland (867)",
+        "historical_type": "realm",
+        "continuity_parent": "k_angkor",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/03_seasia.txt"
+        ],
+        "notes": "Split from oversized 9-county k_angkor to represent the historic pre-Angkorian and early Angkorian Isanapura (Sambor Prei Kuk) and Sambhupura domain."
+      }
+    },
+    "k_sikhottabong": {
+      "tier": "k",
+      "parent": "e_sikhottabong",
+      "capital": "c_sikhottabong",
+      "english_name": "Sikhottabong",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_sikhottabong",
+          "c_mukdahan",
+          "c_nong_khai",
+          "c_muang_fa_daet",
+          "c_yavadvipa",
+          "c_ubon_ratchathani"
+        ],
+        "historical_entity": "Sikhottabong (Sri Gotapura) & Lower Chi-Mun Mekong Polities (867)",
+        "historical_type": "realm",
+        "continuity_parent": "k_canasapura",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/03_seasia.txt"
+        ],
+        "notes": "Split from oversized 11-county k_canasapura to separate the Middle Mekong / Lower Chi (Sikhottabong, Bhavapura, Mun-Chi) from Upper Chi-Mun Canasapura."
+      }
+    }
+  },
+  "reparent": {
+    "d_dong_si_mahosot": "k_chandhrapura",
+    "d_dviradapura": "k_angkor_borey",
+    "c_go_cong": "d_go_cong",
+    "c_my_tho": "d_go_cong",
+    "c_dinh_tuong": "d_go_cong",
+    "c_kien_tuong": "d_go_cong",
+    "c_bang_lamung_thai": "d_sri_phalo",
+    "c_sri_phalo": "d_sri_phalo",
+    "c_rayong": "d_sri_phalo",
+    "c_klaeng": "d_sri_phalo",
+    "c_buri_ram": "d_phnom_rong",
+    "c_phnom_rong": "d_phnom_rong",
+    "c_prasat_muang_tam": "d_phnom_rong",
+    "c_prasat_phimai": "d_phnom_rong",
+    "d_isanapura": "k_isanapura",
+    "d_sambhupura": "k_isanapura",
+    "d_prei_nokor": "k_isanapura",
+    "d_phnom_dek": "k_isanapura",
+    "d_sikhottabong": "k_sikhottabong",
+    "d_nong_khai": "k_sikhottabong",
+    "d_mukdahan": "k_sikhottabong",
+    "d_muang_fa_daet": "k_sikhottabong",
+    "d_yavadvipa": "k_sikhottabong",
+    "d_ubon_ratchathani": "k_sikhottabong"
+  },
+  "set_capital": {
+    "k_angkor": "c_hariharalaya",
+    "k_baigaur": "c_baigaur",
+    "k_muang_phuan": "c_muang_khoun",
+    "k_vijaya": "c_panduranga"
+  },
+  "update_titles": {
+    "k_baigaur": {
+      "english_name": "Prey Nokor",
+      "based_on": {
+        "historical_entity": "Prey Nokor & Lower Mekong Delta (867)",
+        "historical_type": "realm",
+        "notes": "Aligned 867 duchy name and capital with Prey Nokor (c_baigaur) rather than late-attested Baigaur."
+      }
+    },
+    "d_ca_mau": {
+      "english_name": "Toek Khmau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Toek Khmau Coastal Delta (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 Vietnamese name Ca Mau with Khmer Toek Khmau and cleared stale Vietnamese cultural_names."
+      }
+    },
+    "c_ca_mau": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared stale post-867 Vietnamese cultural_names (cn_ca_mau) on Toek Khmau."
+      }
+    },
+    "c_soc_trang": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_soc_trang) on pre-867 Khmer Khleang."
+      }
+    },
+    "c_bac_lieu": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_bac_lieu) on Khmer Pol Leav."
+      }
+    },
+    "d_baigaur": {
+      "english_name": "Prey Nokor",
+      "based_on": {
+        "historical_entity": "Prey Nokor / Lower Dong Nai Basin (867)",
+        "historical_type": "county",
+        "notes": "Aligned county name with its 867 capital Prey Nokor after splitting Vam Co into d_go_cong."
+      }
+    },
+    "c_thu_dau_mot": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_thu_dau_mot) on Khmer Tuol Ta Mouk."
+      }
+    },
+    "c_ba_ria": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_ba_ria) on Khmer Preah Suokea."
+      }
+    },
+    "c_phuoc_tuy": {
+      "english_name": "Thi Vai Coast",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Thi Vai-Long Hai Coastal Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1956 RVN province name Phuoc Tuy with local Thi Vai Coast and demoted sparse coastal slot to unsettled_holding."
+      }
+    },
+    "c_go_cong": {
+      "english_name": "Vam Co",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vam Co Estuary Port (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Vietnamese name Go Cong with local hydronym Vam Co."
+      }
+    },
+    "c_kien_tuong": {
+      "english_name": "Moc Hoa Marsh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Plain of Reeds / Moc Hoa Marsh (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1956 RVN province name Kien Tuong with Plain of Reeds marshland toponym."
+      }
+    },
+    "c_dinh_tuong": {
+      "english_name": "Lower Tien",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Tien River Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1832 Nguyen province name Dinh Tuong with Lower Tien river reach."
+      }
+    },
+    "c_my_tho": {
+      "english_name": "Me Sa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Me Sa / Pre-1679 Khmer Delta Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1679 Vietnamese name My Tho with pre-Vietnamese Khmer toponym Me Sa."
+      }
+    },
+    "c_oc_eo": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared modern Vietnamese cultural_names (cn_oc_eo) on pre-867 Kottinagara."
+      }
+    },
+    "c_can_tho": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_can_tho) on Khmer Prek Roessei."
+      }
+    },
+    "c_rach_gia": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_rach_gia) on Khmer Kramuon Sa."
+      }
+    },
+    "d_binh_dai": {
+      "english_name": "Ba Lai",
+      "based_on": {
+        "historical_entity": "Ba Lai & Lower Mekong Distributaries (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Vietnamese name Binh Dai with Ba Lai Estuary."
+      }
+    },
+    "c_binh_dai": {
+      "english_name": "Ba Lai",
+      "based_on": {
+        "historical_entity": "Ba Lai Mekong Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Applied 867 replacement Ba Lai (from Binh Dai) to english_name."
+      }
+    },
+    "c_ba_tri": {
+      "english_name": "Ham Luong",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ham Luong Mekong Distributary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Vietnamese clearing name Ba Tri with Ham Luong distributary and demoted to unsettled_holding."
+      }
+    },
+    "c_tra_vinh": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_tra_vinh) on Khmer Preah Trapeang."
+      }
+    },
+    "c_thanh_phu": {
+      "english_name": "Co Chien",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Co Chien Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Vietnamese district name Thanh Phu with Co Chien river estuary."
+      }
+    },
+    "c_vinh_long": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_vinh_long) on Khmer Long Haor."
+      }
+    },
+    "c_thap_muoi": {
+      "english_name": "Prasat Pram Loveng",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Prasat Pram Loveng / Plain of Reeds Sanctuary (867)",
+        "historical_type": "monastery",
+        "notes": "Replaced Vietnamese Thap Muoi with pre-Angkorian Khmer brick temple site Prasat Pram Loveng (Go Thap, 6th-8th c.)."
+      }
+    },
+    "c_kien_phong": {
+      "english_name": "Upper Plain of Reeds",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Plain of Reeds / Dong Thap Muoi (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1956 RVN province name Kien Phong with topographic Upper Plain of Reeds."
+      }
+    },
+    "c_indrapura_khmer": {
+      "english_name": "Indrapura",
+      "based_on": {
+        "historical_entity": "Indrapura (Banteay Prei Nokor, Jayavarman II Seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Removed internal disambiguator 'Khmer' from display name Indrapura."
+      }
+    },
+    "c_tay_ninh": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_tay_ninh) on Khmer Rong Damrei."
+      }
+    },
+    "c_binh_long_3": {
+      "english_name": "Upper Vam Co Dong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Vam Co Dong River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced numbered placeholder Binh Long 3 with local hydronym Upper Vam Co Dong."
+      }
+    },
+    "d_binh_long": {
+      "english_name": "Upper Dong Nai",
+      "based_on": {
+        "historical_entity": "Upper Dong Nai & Be River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1956 RVN province name Binh Long with Upper Dong Nai."
+      }
+    },
+    "c_binh_long": {
+      "english_name": "Upper Dong Nai",
+      "based_on": {
+        "historical_entity": "Upper Dong Nai-Be River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Applied 867 replacement Upper Dong Nai (from Binh Long) to english_name."
+      }
+    },
+    "c_binh_long_2": {
+      "english_name": "Song Be",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Song Be River Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced numbered placeholder Binh Long 2 with Song Be hydronym and demoted sparse upland slot to unsettled_holding."
+      }
+    },
+    "c_xuan_loc": {
+      "english_name": "La Nga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "La Nga Valley / Pre-867 Dong Nai Upland (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. Vietnamese name Xuan Loc with La Nga river valley."
+      }
+    },
+    "d_angkor": {
+      "english_name": "Siem Reap",
+      "based_on": {
+        "historical_entity": "Upper Siem Reap & Amarendrapura Plain (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Angkor (Yasodharapura founded c. 889) with Siem Reap plain."
+      }
+    },
+    "c_angkor": {
+      "english_name": "Upper Siem Reap",
+      "based_on": {
+        "historical_entity": "Upper Siem Reap / Pre-Yasodharapura Plain (867)",
+        "historical_type": "hydronym",
+        "notes": "Applied 867 replacement Upper Siem Reap (pre-889 Yasodharapura) to english_name."
+      }
+    },
+    "c_krung_poi_pet": {
+      "english_name": "Stung Mongkol Borei",
+      "based_on": {
+        "historical_entity": "Upper Stung Mongkol Borei Crossing (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern border town Krung Poi Pet with local Stung Mongkol Borei river corridor."
+      }
+    },
+    "c_sisophon": {
+      "english_name": "Serei Saophoan",
+      "based_on": {
+        "historical_entity": "Stung Sisophon / Western Tonle Sap Approach (867)",
+        "historical_type": "settlement",
+        "notes": "Updated modern French-era spelling Sisophon to Khmer Serei Saophoan."
+      }
+    },
+    "d_koh_ker": {
+      "english_name": "Upper Stung Sen",
+      "based_on": {
+        "historical_entity": "Upper Stung Sen Forest Basin (Pre-921 Koh Ker)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Koh Ker (capital founded 921 CE by Jayavarman IV) with Upper Stung Sen."
+      }
+    },
+    "c_koh_ker": {
+      "english_name": "Upper Stung Sen",
+      "based_on": {
+        "historical_entity": "Upper Stung Sen Forest Basin (Pre-921 Koh Ker)",
+        "historical_type": "hydronym",
+        "notes": "Applied 867 replacement Upper Stung Sen (from Koh Ker) to english_name."
+      }
+    },
+    "d_khorat": {
+      "english_name": "Khorakapura",
+      "based_on": {
+        "historical_entity": "Khorakapura / Upper Mun Basin (867)",
+        "historical_type": "county",
+        "notes": "Aligned county name with pre-867 capital Khorakapura instead of late Nakhon Ratchasima/Khorat."
+      }
+    },
+    "c_pak_khorat": {
+      "english_name": "Lam Takhong",
+      "based_on": {
+        "historical_entity": "Lam Takhong Upper Mun Tributary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Pak Chong / Pak with local hydronym Lam Takhong."
+      }
+    },
+    "c_khon_buri": {
+      "english_name": "Upper Mun",
+      "based_on": {
+        "historical_entity": "Upper Mun River Headwaters (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Thai district Khon Buri with Upper Mun hydronym."
+      }
+    },
+    "c_prasat_phimai": {
+      "english_name": "Lam Plai Mat",
+      "based_on": {
+        "historical_entity": "Lam Plai Mat River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced duplicate/post-867 temple name Prasat Phimai (distinct from c_phimai) with Lam Plai Mat hydronym."
+      }
+    },
+    "c_phnom_rong": {
+      "english_name": "Phnom Rung",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phnom Rung Volcanic Ridge (867)",
+        "historical_type": "topographic",
+        "notes": "Standardized spelling to Phnom Rung and cleared late Tai cultural_names."
+      }
+    },
+    "c_buri_ram": {
+      "english_name": "Muang Phlapphla",
+      "based_on": {
+        "historical_entity": "Phnom Rung / Muang Phlapphla Early Khmer Center (867)",
+        "historical_type": "city",
+        "notes": "Replaced 1776 town name Buri Ram with pre-867 Khmer-Dvaravati plain name Muang Phlapphla."
+      }
+    },
+    "d_surin": {
+      "english_name": "Khu Prathai",
+      "based_on": {
+        "historical_entity": "Khu Prathai / Middle Mun Khmer Plain (867)",
+        "historical_type": "county",
+        "notes": "Replaced 1763 name Surin with pre-867 Khmer/Kui plain name Khu Prathai."
+      }
+    },
+    "c_surin": {
+      "english_name": "Khu Prathai",
+      "based_on": {
+        "historical_entity": "Khu Prathai (Pre-1763 Surin Plain)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1763 royal-charter name Surin with historic Khu Prathai."
+      }
+    },
+    "c_prasat_ta_krabei": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names on Khmer Dangrek pass Prasat Ta Krabei."
+      }
+    },
+    "c_sangkha_surin": {
+      "english_name": "Huai Thap Than",
+      "based_on": {
+        "historical_entity": "Huai Thap Than Tributary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1763 town name Sangkha with local Mun tributary Huai Thap Than."
+      }
+    },
+    "c_sikhoraphum": {
+      "english_name": "Huai Samran",
+      "based_on": {
+        "historical_entity": "Huai Samran Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 12th-c. temple/modern town Sikhoraphum with local hydronym Huai Samran."
+      }
+    },
+    "c_chum_phuang": {
+      "english_name": "Lower Lam Plai Mat",
+      "based_on": {
+        "historical_entity": "Lower Lam Plai Mat Confluence (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern district Chum Phuang with Lower Lam Plai Mat hydronym."
+      }
+    },
+    "d_si_sa_ket": {
+      "english_name": "Khukhan-Mun",
+      "based_on": {
+        "historical_entity": "Khukhan / Middle Mun Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1782 town name Si Sa Ket with Khukhan-Mun."
+      }
+    },
+    "c_si_sa_ket": {
+      "english_name": "Huai Khayung",
+      "based_on": {
+        "historical_entity": "Huai Khayung / Pre-1782 Si Sa Ket Plain (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1782 town name Si Sa Ket with local Mun tributary Huai Khayung."
+      }
+    },
+    "c_rattanaburi": {
+      "english_name": "Middle Mun",
+      "based_on": {
+        "historical_entity": "Middle Mun River Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1760s town name Rattanaburi with Middle Mun hydronym."
+      }
+    },
+    "c_kantharalak": {
+      "english_name": "Northern Dangrek",
+      "based_on": {
+        "historical_entity": "Northern Dangrek Escarpment (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Thai district Kantharalak with topographic Northern Dangrek."
+      }
+    },
+    "c_kanthararom": {
+      "english_name": "Lower Huai Thap Than",
+      "based_on": {
+        "historical_entity": "Lower Huai Thap Than Confluence (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Thai district Kanthararom with local hydronym Lower Huai Thap Than."
+      }
+    },
+    "d_det_udom": {
+      "english_name": "Lam Dom Yai",
+      "based_on": {
+        "historical_entity": "Lam Dom Yai River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1845 town name Det Udom with Lam Dom Yai hydronym."
+      }
+    },
+    "c_det_udom": {
+      "english_name": "Lam Dom Yai",
+      "based_on": {
+        "historical_entity": "Lam Dom Yai Basin (Pre-1845 Det Udom)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1845 town name Det Udom with local hydronym Lam Dom Yai."
+      }
+    },
+    "c_phibun_mangsahan": {
+      "english_name": "Lower Mun",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Mun Rapids (Pre-1863 Phibun Mangsahan)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1863 town name Phibun Mangsahan with Lower Mun hydronym and demoted post-867 slot to unsettled_holding."
+      }
+    },
+    "k_ratanakiri": {
+      "english_name": "Srepok Highlands",
+      "based_on": {
+        "historical_entity": "Srepok-Sesan & Jarai-Bahnar Central Highlands (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1959 Cambodian province name Ratanakiri with Srepok Highlands."
+      }
+    },
+    "d_ratanakiri": {
+      "english_name": "Srepok-Sesan",
+      "based_on": {
+        "historical_entity": "Srepok-Sesan Highland Tribal Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1959 province name Ratanakiri with Srepok-Sesan."
+      }
+    },
+    "c_ea_sup": {
+      "english_name": "Upper Srepok",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Srepok Highland Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1977 Vietnamese district Ea Sup with Upper Srepok and demoted animist highland church_holding to unsettled_holding."
+      }
+    },
+    "c_mondulkiri": {
+      "english_name": "Chhlong Plateau",
+      "based_on": {
+        "historical_entity": "Chhlong / Southern Mondulkiri Plateau (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1961 Cambodian province name Mondulkiri with Chhlong Plateau."
+      }
+    },
+    "c_sambor": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Demoted duplicate/secondary Sambor slot near Sambhupura to unsettled_holding in 867."
+      }
+    },
+    "d_pleiku": {
+      "english_name": "Plei Ko",
+      "based_on": {
+        "historical_entity": "Plei Ko / Jarai Central Highlands (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with 867 Plei Ko Highlands."
+      }
+    },
+    "c_phu_bon": {
+      "english_name": "Ayun Pa",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ayun-Ba Highland Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1962 RVN province name Phu Bon with Jarai Ayun Pa valley and demoted animist highland church_holding to unsettled_holding."
+      }
+    },
+    "c_peam": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-1708 Vietnamese cultural_names (cn_ha_tien) on Khmer Peam."
+      }
+    },
+    "c_koh_tral": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-1700 Vietnamese cultural_names (cn_phu_quoc) on Khmer Koh Tral."
+      }
+    },
+    "c_phnom_penh": {
+      "english_name": "Chaktomuk",
+      "based_on": {
+        "historical_entity": "Chaktomuk Four-Rivers Confluence (Pre-14th c. Phnom Penh)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th/15th-c. name Phnom Penh with Khmer Chaktomuk confluence toponym."
+      }
+    },
+    "c_longvek": {
+      "english_name": "Lower Tonle Sap",
+      "based_on": {
+        "historical_entity": "Lower Tonle Sap West Bank (Pre-16th c. Longvek)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. post-Angkorian capital Longvek with Lower Tonle Sap hydronym."
+      }
+    },
+    "c_udong": {
+      "english_name": "Phnom Preah Reach Troap",
+      "based_on": {
+        "historical_entity": "Phnom Preah Reach Troap Ridge (Pre-17th c. Udong)",
+        "historical_type": "topographic",
+        "notes": "Replaced 17th-c. royal capital Udong with local ridge toponym Phnom Preah Reach Troap."
+      }
+    },
+    "k_chandhrapura": {
+      "english_name": "Candhrapura",
+      "based_on": {
+        "historical_entity": "Candhrapura, Mueang Phra Rot & Western Khmer March (867)",
+        "historical_type": "realm",
+        "notes": "Removed anachronistic Lavo hyphenation and standardized spelling to Candhrapura."
+      }
+    },
+    "c_kabin_buri": {
+      "english_name": "Upper Bang Pakong",
+      "based_on": {
+        "historical_entity": "Upper Bang Pakong / Prachin River Headwaters (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. town name Kabin Buri with Upper Bang Pakong hydronym."
+      }
+    },
+    "c_bang_lamung_thai": {
+      "english_name": "Chon Coast",
+      "based_on": {
+        "historical_entity": "Eastern Gulf Coast / Pre-Ayutthaya Bang Lamung (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced Ayutthaya-era Bang Lamung with Chon Coast."
+      }
+    },
+    "c_rayong": {
+      "english_name": "Klaeng-Rayong Coast",
+      "based_on": {
+        "historical_entity": "Eastern Gulf Coastal Plain (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced Ayutthaya-era Rayong with topographic coastal name."
+      }
+    },
+    "c_sanam_chai": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Demoted sparse inland Bang Pakong slot Sanam Chai to unsettled_holding in 867."
+      }
+    },
+    "c_chachoengsoo": {
+      "english_name": "Lower Bang Pakong",
+      "based_on": {
+        "historical_entity": "Lower Bang Pakong Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Ayutthaya-era/misspelled Chachoengsoo with Lower Bang Pakong hydronym."
+      }
+    },
+    "d_candhrapura": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names (cn_chanthaburi) on 867 Khmer-Dvaravati Candhrapura."
+      }
+    },
+    "c_candhrapura": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names (cn_chanthaburi) on 867 Candhrapura."
+      }
+    },
+    "c_trat": {
+      "english_name": "Trat Coast",
+      "based_on": {
+        "historical_entity": "Cardamom-Gulf Coastal Bay (867)",
+        "historical_type": "topographic",
+        "notes": "Reframed Ayutthaya-era Trat as topographic Trat Coast."
+      }
+    },
+    "c_pailin": {
+      "english_name": "Stung Sangkae Headwaters",
+      "based_on": {
+        "historical_entity": "Cardamom-Stung Sangkae Uplands (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. Shan gem-mining name Pailin with Stung Sangkae Headwaters."
+      }
+    },
+    "d_sa_kaeo": {
+      "english_name": "Jyesthapura",
+      "based_on": {
+        "historical_entity": "Jyesthapura / Eastern Prachin-Dangrek Corridor (867)",
+        "historical_type": "county",
+        "notes": "Replaced 18th-c. name Sa Kaeo with attested pre-Angkorian/early Angkorian toponym Jyesthapura."
+      }
+    },
+    "c_sa_kaeo": {
+      "english_name": "Klong Phra Sathung",
+      "based_on": {
+        "historical_entity": "Klong Phra Sathung Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. town name Sa Kaeo with local hydronym Klong Phra Sathung."
+      }
+    },
+    "k_muang_phuan": {
+      "english_name": "Muang Phuan",
+      "based_on": {
+        "historical_entity": "Muang Phuan & Left-Bank Middle Mekong Polities (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Cleaned display name to Muang Phuan and moved capital to historical seat c_muang_khoun."
+      }
+    },
+    "d_sanasomboon": {
+      "english_name": "Sekong-Sedone",
+      "based_on": {
+        "historical_entity": "Sekong & Sedone River Basins (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Lao district Sanasomboon with Sekong-Sedone hydronym."
+      }
+    },
+    "c_pakse": {
+      "english_name": "Sedone Confluence",
+      "based_on": {
+        "historical_entity": "Sedone-Mekong Confluence (Pre-1905 Pakse)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1905 French-founded town Pakse with Sedone Confluence."
+      }
+    },
+    "c_attapeu": {
+      "english_name": "Upper Sekong",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Sekong Highland Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Attapeu with Upper Sekong and demoted tribal highland church_holding to unsettled_holding."
+      }
+    },
+    "c_salavan": {
+      "english_name": "Bolaven North",
+      "based_on": {
+        "historical_entity": "Northern Bolaven Plateau (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 Salavan with topographic Bolaven North."
+      }
+    },
+    "d_savannakhet": {
+      "english_name": "Sebanghiang",
+      "based_on": {
+        "historical_entity": "Sebanghiang River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1895 colonial/modern name Savannakhet with Sebanghiang river basin."
+      }
+    },
+    "c_xanakharm": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Demoted upper Mekong tribal slot Xanakharm from church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_ban_nathan": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Demoted highland tribal Laos slot Ban Nathan from church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_thakhek": {
+      "english_name": "Nam Hinboun Mouth",
+      "based_on": {
+        "historical_entity": "Nam Hinboun-Mekong Confluence (Pre-1911 Thakhek)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1911 French colonial town Thakhek with Nam Hinboun Mouth."
+      }
+    },
+    "d_canasha": {
+      "english_name": "Canasapura",
+      "based_on": {
+        "historical_entity": "Canasapura / Upper Chi Basin (867)",
+        "historical_type": "county",
+        "notes": "Standardized spelling from Canasha to attested 9th-c. Canasapura."
+      }
+    },
+    "c_chaiyaphum": {
+      "english_name": "Upper Chi",
+      "based_on": {
+        "historical_entity": "Upper Chi River Plain (Pre-1817 Chaiyaphum)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1817 town name Chaiyaphum with Upper Chi hydronym."
+      }
+    },
+    "d_phimai": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names (cn_phimai) on 867 Bhimapura."
+      }
+    },
+    "c_phimai": {
+      "english_name": "Bhimapura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bhimapura (Pre-Angkorian/Early Angkorian Phimai)",
+        "historical_type": "monastery",
+        "notes": "Used 867 Sanskrit-Khmer name Bhimapura and cleared late Tai cultural_names."
+      }
+    },
+    "c_udon_thani": {
+      "english_name": "Huai Luang",
+      "based_on": {
+        "historical_entity": "Huai Luang Basin (Pre-1893 Udon Thani)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1893 town name Udon Thani with local hydronym Huai Luang."
+      }
+    },
+    "d_loei": {
+      "english_name": "Loei Basin",
+      "based_on": {
+        "historical_entity": "Loei River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Reframed modern province Loei as Loei Basin hydronym."
+      }
+    },
+    "c_nong_bua": {
+      "english_name": "Upper Nam Phong",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Nam Phong Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Nong Bua with Upper Nam Phong and demoted sparse slot to unsettled_holding."
+      }
+    },
+    "c_nong_bua_lam_phu": {
+      "english_name": "Nam Phong",
+      "based_on": {
+        "historical_entity": "Nam Phong Basin (Pre-18th c. Nong Bua Lam Phu)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. town name Nong Bua Lam Phu with Nam Phong hydronym."
+      }
+    },
+    "d_nong_khai": {
+      "english_name": "Songkhram-Mekong",
+      "based_on": {
+        "historical_entity": "Upper Songkhram-Mekong Bank (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1827 town name Nong Khai with Songkhram-Mekong."
+      }
+    },
+    "c_nong_khai": {
+      "english_name": "Viang Kuk",
+      "based_on": {
+        "historical_entity": "Viang Kuk / Pre-1827 Middle Mekong Crossing (867)",
+        "historical_type": "city",
+        "notes": "Replaced 1827 town name Nong Khai with pre-existing historic river settlement Viang Kuk."
+      }
+    },
+    "d_mukdahan": {
+      "english_name": "Gotupura",
+      "based_on": {
+        "historical_entity": "Gotupura / Middle Mekong Corridor (867)",
+        "historical_type": "county",
+        "notes": "Retained 867 Gotupura name; moved to k_sikhottabong."
+      }
+    },
+    "c_gotupura": {
+      "english_name": "Gotupura",
+      "based_on": {
+        "historical_entity": "Sri Gotapura / Middle Mekong Corridor (867)",
+        "historical_type": "settlement",
+        "notes": "Removed modern Mukdahan from english_name (using historic Gotupura)."
+      }
+    },
+    "c_mukdahan": {
+      "english_name": "Huai Muk",
+      "based_on": {
+        "historical_entity": "Huai Muk Tributary (Pre-1770 Mukdahan)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1770 town name Mukdahan with local hydronym Huai Muk."
+      }
+    },
+    "c_sakhon_nakhon": {
+      "english_name": "Nong Han Luang",
+      "based_on": {
+        "historical_entity": "Nong Han Luang Lake Basin (Pre-1838 Sakhon Nakhon)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1838 town name Sakhon Nakhon with historic lake/settlement name Nong Han Luang."
+      }
+    },
+    "c_bueng_kan": {
+      "english_name": "Upper Mekong Bank",
+      "based_on": {
+        "historical_entity": "Middle-Upper Mekong Right Bank (Pre-2011 Bueng Kan)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 2011 province name Bueng Kan with Mekong bank hydronym."
+      }
+    },
+    "d_ubon_ratchathani": {
+      "english_name": "Mun-Chi",
+      "based_on": {
+        "historical_entity": "Mun-Chi Confluence (Pre-1786 Ubon Ratchathani)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1786 town name Ubon Ratchathani with Mun-Chi."
+      }
+    },
+    "c_ubon_ratchathani_northwest": {
+      "english_name": "Lower Chi",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Chi River Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced directional placeholder Ubon Ratchathani Northwest with Lower Chi and demoted to unsettled_holding."
+      }
+    },
+    "c_khemarat": {
+      "english_name": "Mekong Rapids",
+      "based_on": {
+        "historical_entity": "Middle Mekong Rapids (Pre-1814 Khemarat)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1814 town name Khemarat with Mekong Rapids."
+      }
+    },
+    "d_muang_fa_daet": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names on 867 Bhavapura."
+      }
+    },
+    "c_muang_fa_daet": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names on 867 Bhavapura."
+      }
+    },
+    "c_yasothon": {
+      "english_name": "Middle Chi",
+      "based_on": {
+        "historical_entity": "Middle Chi River Plain (Pre-1814 Yasothon)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1814 town name Yasothon with Middle Chi."
+      }
+    },
+    "c_saket_nakhon": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Tai cultural_names (cn_roi_et) on Saket Nakhon."
+      }
+    },
+    "c_kalasin": {
+      "english_name": "Lam Pao",
+      "based_on": {
+        "historical_entity": "Lam Pao Tributary Basin (Pre-1793 Kalasin)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1793 town name Kalasin with local hydronym Lam Pao."
+      }
+    },
+    "d_yavadvipa": {
+      "english_name": "Champasri",
+      "based_on": {
+        "historical_entity": "Champasri / Dvaravati-Chenla Moated City Sphere (867)",
+        "historical_type": "county",
+        "notes": "Fixed UTF-8 mojibake ('YavadvÄ«pa') and aligned county name with its 867 capital Champasri."
+      }
+    },
+    "c_maha_sarakham": {
+      "english_name": "Upper Lam Pao",
+      "based_on": {
+        "historical_entity": "Chi-Lam Pao Plain (Pre-1865 Maha Sarakham)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1865 town name Maha Sarakham with local hydronym Upper Lam Pao."
+      }
+    },
+    "c_khon_kaen": {
+      "english_name": "Nam Chi",
+      "based_on": {
+        "historical_entity": "Nam Chi Middle Basin (Pre-1797 Khon Kaen)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1797 town name Khon Kaen with Nam Chi hydronym."
+      }
+    },
+    "k_indrapura": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_dong_duong) on 867 Cham Indrapura."
+      }
+    },
+    "d_indrapura": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_dong_duong) on 867 Cham Indrapura."
+      }
+    },
+    "c_dong_duong": {
+      "english_name": "Sri Indrapura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Indrapura / Dong Duong Cham Royal Seat (867)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced modern Vietnamese village name Dong Duong with 9th-c. Cham capital Sri Indrapura (distinct from sibling c_indrapura_champa 'Indrapura')."
+      }
+    },
+    "c_my_son": {
+      "english_name": "Mahaparvata",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "My Son / Mahaparvata Cham Royal Sanctuary (867)",
+        "historical_type": "monastery",
+        "notes": "Used 9th-c. Cham/Sanskrit sanctuary name Mahaparvata and cleared redundant cultural_names."
+      }
+    },
+    "c_danak_champa": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Vietnamese cultural_names (cn_danang) on Cham Danak."
+      }
+    },
+    "c_quang_ngai": {
+      "english_name": "Bingi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bingi / Cham Amaravati Coast (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-1471 Vietnamese name Quang Ngai with Cham name Bingi."
+      }
+    },
+    "c_sa_huynh": {
+      "english_name": "Sa Huynh",
+      "based_on": {
+        "historical_entity": "Sa Huynh Coastal Lagoon (867)",
+        "historical_type": "topographic",
+        "notes": "Corrected spelling typo 'Sa Hoang' to Sa Huynh."
+      }
+    },
+    "c_sepon_champa": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "notes": "Demoted sparse Annamite highland pass Sepon from church_holding to unsettled_holding in 867."
+      }
+    },
+    "c_hve": {
+      "english_name": "Kandarapura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kandarapura / Northern Cham Citadel (867)",
+        "historical_type": "city",
+        "notes": "Used 9th-c. Cham name Kandarapura instead of Vietnamese Hve."
+      }
+    },
+    "c_quang_tri_champa": {
+      "english_name": "Thach Han",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Thach Han River Valley (Pre-1558 Quang Tri)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1558 Vietnamese name Quang Tri with Thach Han river valley."
+      }
+    },
+    "c_hue_champa": {
+      "english_name": "Huong Estuary",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Huong River Estuary / Northern Cham Port (Pre-14th c. Hue)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-1306 Vietnamese name Hue with Huong Estuary."
+      }
+    },
+    "k_vijaya": {
+      "english_name": "Panduranga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Champa — Panduranga & Kauthara Principalities (867)",
+        "historical_type": "realm",
+        "notes": "In 867 CE Panduranga (not Vijaya, capital only from c. 1000 CE) was the southern Cham royal center; cleared post-15th c. Vietnamese cultural_names."
+      }
+    },
+    "d_vijaya": {
+      "english_name": "Chaban",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chaban / Vijaya Coastal Basin (867)",
+        "historical_type": "county",
+        "notes": "Fixed typo 'Viyaja' and aligned with 867 pre-capital name Chaban; cleared Vietnamese cultural_names."
+      }
+    },
+    "c_vijaya": {
+      "english_name": "Chaban",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chaban / Binh Dinh Cham Coastal Polity (867)",
+        "historical_type": "settlement",
+        "notes": "Applied 867 replacement Chaban (pre-1000 Vijaya) to english_name and cleared Vietnamese cultural_names."
+      }
+    },
+    "c_tay_son": {
+      "english_name": "Upper Kon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Kon River Valley (Pre-18th c. Tay Son)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Vietnamese name Tay Son with Upper Kon hydronym."
+      }
+    },
+    "c_banh_it": {
+      "english_name": "Rajatagopurani",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rajatagopurani / Cham Sanctuary (867)",
+        "historical_type": "monastery",
+        "notes": "Used Cham/Sanskrit sanctuary name Rajatagopurani instead of Vietnamese Banh It."
+      }
+    },
+    "d_phanrik": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-17th c. Vietnamese cultural_names (cn_phan_ri) on Cham Phanrik."
+      }
+    },
+    "c_phanrik": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-17th c. Vietnamese cultural_names (cn_phan_ri) on Cham Phanrik."
+      }
+    },
+    "d_malithit": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-17th c. Vietnamese cultural_names (cn_phan_thiet) on Cham Malithit."
+      }
+    },
+    "c_malithit": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-17th c. Vietnamese cultural_names (cn_phan_thiet) on Cham Malithit."
+      }
+    },
+    "c_ladik_champa": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-17th c. Vietnamese cultural_names (cn_la_gi) on Cham Ladik."
+      }
+    },
+    "c_djiring_champa": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-19th c. Vietnamese cultural_names (cn_di_linh) on highland Djiring."
+      }
+    },
+    "c_binh_tuy": {
+      "english_name": "Phan Coast",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Cham Coastal Plain (Pre-1956 Binh Tuy)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1956 RVN province name Binh Tuy with Phan Coast."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

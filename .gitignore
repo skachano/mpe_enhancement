@@ -1,0 +1,28 @@
+# Third-party Steam Workshop mods (do not redistribute)
+existing_mods/
+
+# Temporary / scratch run outputs
+tmp_gemini_runs/
+
+# Local Windows mod descriptor with personal absolute path
+mod/mpe867_windows.mod
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite build outputs
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

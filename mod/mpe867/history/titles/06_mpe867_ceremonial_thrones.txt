@@ -1,0 +1,120 @@
+﻿# MPE 867: Restored Ceremonial Throne History (Japan & Korea)
+
+k_chrysanthemum_throne = { # Ceremonial Emperor/Ten'nō
+	500.1.1 = {
+		liege = h_japan
+		government = japan_administrative_government
+		effect = {
+			set_variable = {
+				name = ceremonial_title
+				value = title:h_japan
+			}
+		}
+	}
+	503.3.3 = {
+		holder = japanese_yamato_192 # Keitai
+		effect = {
+			if = { # Chinese influence on bureaucracy and literature
+				limit = {
+					exists = holder
+					has_dlc_feature = royal_court
+				}
+				holder = { set_court_language = language_chinese }
+			}
+		}
+	}
+	531.3.10 = { holder = japanese_yamato_193 } # Ankan
+	536.1.25 = { holder = japanese_yamato_194 } # Senka
+	539.12.30 = { holder = japanese_yamato_1 } # Kinmei
+	572.4.30 = { holder = japanese_yamato_3 } # Bidatsu
+	585.10.3 = { holder = japanese_yamato_4 } # Yomei
+	587.9.9 = { holder = japanese_yamato_2 } # Sushun
+	593.1.15 = { holder = japanese_yamato_5 } # Suiko
+	629.2.2 = { holder = japanese_yamato_7 } # Jomei
+	642.2.9 = { holder = japanese_yamato_11 } # Kogyoku
+	645.7.12 = { holder = japanese_yamato_12 } # Kotoku
+	655.2.14 = { holder = japanese_yamato_11 } # Kogyoku (Saimei)
+	661.1.3 = { holder = japanese_yamato_8 } # Tenji
+	672.1.9 = { holder = japanese_yamato_14 } # Kobun
+	673.3.20 = { holder = japanese_yamato_9 } # Tenmu
+	690.2.14 = { holder = japanese_yamato_15 } # Jito
+	697.8.22 = { holder = japanese_yamato_17 } # Monmu
+	707.8.18 = { holder = japanese_yamato_18 } # Genmei
+	715.10.3 = { holder = japanese_yamato_19 } # Gensho
+	724.3.3 = { holder = japanese_yamato_20 } # Shomu
+	749.8.19 = { holder = japanese_yamato_21 } # Koken
+	758.9.7 = { holder = japanese_yamato_180 } # Junnin
+	764.11.6 = { holder = japanese_yamato_21 } # Koken (Shōtoku)
+	770.10.23 = { holder = japanese_yamato_23 } # Konin
+	781.4.3 = { holder = japanese_yamato_24 } # Kanmu
+	806.4.9 = { holder = japanese_yamato_25 } # Heizei
+	809.5.18 = { holder = japanese_yamato_26 } # Saga
+	829.5.29 = { holder = japanese_yamato_27 } # Junna
+	833.3.22 = { holder = japanese_yamato_28 } # Ninmyo
+	850.5.4 = { holder = japanese_yamato_29 } # Montoku
+	858.10.7 = { holder = japanese_yamato_30 } # Seiwa (Korehito)
+	867.1.1 = {
+		effect = {
+			add_title_law = single_heir_succession_law # Regency inherited separately
+		}
+	}
+	876.12.18 = { holder = japanese_yamato_31 } # Yozei
+	884.3.5 = { holder = japanese_yamato_32 } # Koko
+	887.9.17 = { holder = japanese_yamato_33 } # Uda
+	897.8.4 = { holder = japanese_yamato_34 } # Daigo
+	930.10.16 = { holder = japanese_yamato_35 } # Suzaku
+	946.5.23 = { holder = japanese_yamato_36 } # Murakami
+	967.7.5 = { holder = japanese_yamato_37 } # Reizei
+	969.9.27 = { holder = japanese_yamato_38 } # Enyu
+	984.9.24 = { holder = japanese_yamato_39 } # Kazan
+	986.7.31 = { holder = japanese_yamato_40 } # Ichijo
+	1011.7.16 = { holder = japanese_yamato_41 } # Sanjo
+	1016.3.10 = { holder = japanese_yamato_42 } # Go-Ichijo
+	1036.5.15 = { holder = japanese_yamato_43 } # Go-Suzaku
+	1045.2.5 = {
+		holder = japanese_yamato_44 # Go-Reizei (Chikahito)
+		effect = {
+			if = {
+				limit = {
+					exists = holder
+					has_dlc_feature = royal_court
+				}
+				holder = { set_court_language = language_japonic }
+			}
+		}
+	}
+	1068.5.22 = { holder = japanese_yamato_45 } # Go-Sanjo
+	1073.1.18 = { holder = japanese_yamato_46 } # Shirakawa
+	1087.1.3 = { holder = japanese_yamato_47 } # Horikawa
+	1107.8.9 = { holder = japanese_yamato_48 } # Toba
+	1123.2.25 = { holder = japanese_yamato_49 } # Sutoku
+	1142.1.5 = { holder = japanese_yamato_50 } # Konoe
+	1155.8.23 = { holder = japanese_yamato_51 } # Go-Shirakawa
+	1158.9.5 = { holder = japanese_yamato_52 } # Nijo
+	1165.8.3 = { holder = japanese_yamato_53 } # Rokujo
+	1168.3.30 = { holder = japanese_yamato_54 } # Takakura (Norihito)
+	1180.3.18 = { holder = japanese_yamato_56 } # Antoku
+}
+
+k_yongson_throne = {
+	1170.9.2 = {
+		government = meritocratic_government
+		liege = h_samhan
+		holder = korean_wang_goryeo_21 # Myeong_jong
+		effect = {
+			add_title_law = single_heir_succession_law # Regency inherited separately
+			set_variable = {
+				name = ceremonial_title
+				value = title:h_samhan
+			}
+			if = { # Chinese influence on bureaucracy and literature
+				limit = {
+					exists = holder
+					has_dlc_feature = royal_court
+				}
+				holder = { set_court_language = language_chinese }
+			}
+		}
+	}
+}
+

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "macro_region": "western_europe",
+  "file_id": "titular_hegemonies",
+  "start_date": "867-01-01",
+  "status": "reviewed",
+  "revision": 3,
+  "last_updated": "2026-12-27",
+  "titles": {
+    "h_carolingian": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        37,
+        47,
+        188
+      ],
+      "is_titular": true,
+      "is_true_hegemony": true,
+      "english_name": "Carolingian Empire",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "h_carolingian"
+        ],
+        "historical_entity": "Carolingian Empire (Treaty of Verdun / Mersen, 867)",
+        "historical_type": "hegemony",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt"
+        ],
+        "notes": "Decision-formed titular super-hegemony uniting the Carolingian successor realms (West Francia, Lotharingia, East Francia, Italy); 0 de jure provinces in 867."
+      },
+      "historicity_867": null,
+      "children": []
+    }
+  }
+}

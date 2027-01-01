@@ -1,0 +1,345 @@
+{
+  "target_file": "central_northern_europe/h_west_slavia.json",
+  "update_titles": {
+    "c_sedlec": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Sedlec, chief gord of the Bohemian Sedličané tribe; 867 capital of d_loket."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_sedlec",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1086,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_loket; Sedlec represents the early medieval Sedličané tribal center (archaeologically attested prior to its 1086 written charter).",
+        "source_url": "https://cs.wikipedia.org/wiki/Sedlec_(Karlovy_Vary)"
+      }
+    },
+    "c_caslav": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Hrádek u Čáslavi is an excavated 9th-c. Bohemian hillfort; 867 capital of d_caslav."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_caslav",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1264,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_caslav; stands in for the adjacent 9th-century excavated Slavic hillfort of Hrádek u Čáslavi preceding the c. 1264 royal town.",
+        "source_url": "https://en.wikipedia.org/wiki/%C4%8C%C3%A1slav"
+      }
+    },
+    "c_jihlava": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Early Moravian border settlement on the Jihlava river; 867 capital of d_jihlava."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_jihlava",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1233,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_jihlava; used as the 867 river-corridor border seat (Jihlava hydronym) on the Bohemian-Moravian frontier prior to the 1233–1240 mining town.",
+        "source_url": "https://en.wikipedia.org/wiki/Jihlava"
+      }
+    },
+    "c_sacz": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Early Vistulanian hillfort in the Dunajec valley (Podegrodzie/Stary Sącz); 867 capital of d_sacz."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_sacz",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1257,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_sacz; represents the 9th-century Vistulanian hillfort complex at Podegrodzie/Stary Sącz in the Dunajec valley prior to the 1257 town charter.",
+        "source_url": "https://en.wikipedia.org/wiki/Stary_S%C4%85cz"
+      }
+    },
+    "c_stezyca": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Vistula-Wieprz confluence settlement; 867 capital of d_stezycka."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_stezyca",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1325,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_stezycka; retained as the 867 Middle Vistula–Wieprz confluence crossing slot prior to its first written mention in 1325.",
+        "source_url": "https://en.wikipedia.org/wiki/St%C4%99%C5%BCyca,_Lublin_Voivodeship"
+      }
+    },
+    "c_srem": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Śrem, major 9th-10th c. Polanian gord on the Warta; 867 capital of d_wschowska."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_srem",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1136,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_wschowska; early medieval Polanian gord on the Warta predating its 1136 mention in the Bull of Gniezno.",
+        "source_url": "https://en.wikipedia.org/wiki/%C5%9Arem"
+      }
+    },
+    "c_zawkrze": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Szreńsk, early Mazovian hillfort on the Mławka/Wkra; 867 capital of d_zawkrze."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_zawkrze",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1383,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_zawkrze; represents the pre-charter Mazovian Wkra-basin hillfort continuity prior to the 1383 territorial organization.",
+        "source_url": "https://en.wikipedia.org/wiki/Szre%C5%84sk"
+      }
+    },
+    "c_brodno": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Stare Bródno, excavated 9th-10th c. Mazovian gord on the right bank of the Vistula; 867 capital of d_liw."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_brodno",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1414,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_liw; Stare Bródno is an archaeologically excavated 9th–10th century Mazovian gord predating its 1414 written record.",
+        "source_url": "https://en.wikipedia.org/wiki/Br%C3%B3dno"
+      }
+    },
+    "c_gostynin": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Early Mazovian Skrwa-valley gord; 867 capital of d_gostyninska."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_gostynin",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1240,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_gostyninska; retained as the 867 Skrwa-valley Mazovian gord seat predating its 1240 written attestation.",
+        "source_url": "https://en.wikipedia.org/wiki/Gostynin"
+      }
+    },
+    "c_rawa": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Mazovian settlement on the Rawka; 867 capital of d_rawa."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_rawa",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1228,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_rawa; retained as the 867 Rawka-river crossing settlement prior to its first written mention in 1228.",
+        "source_url": "https://en.wikipedia.org/wiki/Rawa_Mazowiecka"
+      }
+    },
+    "c_lomza": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Stara Łomża, 9th-10th c. Mazovian gord on the Narew; 867 capital of d_lomzynska."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_lomza",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1400,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_lomzynska; represents the excavated 9th–10th century Mazovian gord at Stara Łomża on the Narew predating the 1400 town charter.",
+        "source_url": "https://en.wikipedia.org/wiki/%C5%81om%C5%BCa"
+      }
+    },
+    "c_nur": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Mazovian Bug-river crossing; 867 capital of d_nur."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_nur",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1377,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_nur; retained as the 867 Bug-river crossing settlement prior to its first written mention in 1377.",
+        "source_url": "https://en.wikipedia.org/wiki/Nur,_Masovian_Voivodeship"
+      }
+    },
+    "c_rozan": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Mazovian Narew crossing; 867 capital of d_rozan."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_rozan",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1378,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_rozan; retained as the 867 Narew-river crossing settlement prior to its first written mention in 1378.",
+        "source_url": "https://en.wikipedia.org/wiki/R%C3%B3%C5%BCan"
+      }
+    },
+    "c_brzeg": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Slavic Oder crossing; 867 settled capital of d_brzeg."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_brzeg",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1234,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_brzeg; represents the pre-charter Slavic Oder riverside settlement (High Bank / Brzeg) prior to the 1234–1248 town charter.",
+        "source_url": "https://en.wikipedia.org/wiki/Brzeg"
+      }
+    },
+    "c_strehlitz": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "settlement",
+        "notes": "Early Opolanian settlement; 867 capital of d_strzelce."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_strehlitz",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1235,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled capital of d_strzelce; retained as the 867 Opolanian settlement seat prior to its 1235 town charter.",
+        "source_url": "https://en.wikipedia.org/wiki/Strzelce_Opolskie"
+      }
+    },
+    "c_miliez": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Milicz, major 9th-10th c. Silesian gord on the Barycz; 867 capital of d_miliez."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_miliez",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1136,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_miliez; early medieval Silesian gord on the Barycz predating its 1136 mention in the Bull of Gniezno.",
+        "source_url": "https://en.wikipedia.org/wiki/Milicz"
+      }
+    },
+    "c_crossen": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Krosno Odrzańskie, major 9th-c. Bobrzanie/Dziadoszanie gord at the Bober-Oder confluence."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_crossen",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1005,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_grunberg (renamed Krosno); major 9th–10th century Bobrzanie/Dziadoszanie gord at the Bober–Oder confluence predating Thietmar's 1005 mention.",
+        "source_url": "https://en.wikipedia.org/wiki/Krosno_Odrza%C5%84skie"
+      }
+    },
+    "c_sadowel": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Sądowel, major 9th-10th c. right-bank Silesian gord on the Barycz; 867 capital of d_scinawa after c_scinawa moved across Oder."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_sadowel",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1103,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_scinawa (renamed Sądowel); excavated 9th–10th century right-bank Silesian gord on the Barycz predating its 1103 written mention.",
+        "source_url": "https://pl.wikipedia.org/wiki/S%C4%85dowel"
+      }
+    },
+    "c_ostroh": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Ostroh, early Volhynian hillfort on the Horyn; 867 capital of d_zaslavl."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_ostroh",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1100,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_zaslavl (renamed Ostroh); early Volhynian Horyn-valley hillfort predating its 1100 chronicle mention.",
+        "source_url": "https://en.wikipedia.org/wiki/Ostroh"
+      }
+    },
+    "c_sambir": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_type": "fortress_seat",
+        "notes": "Staryi Sambir, early White Croatian upper-Dniester hillfort; 867 capital of d_sambor."
+      },
+      "historicity_867": {
+        "tarraconian_audit_match": "b_sambir",
+        "anachronism_type": "high_late_medieval_attestation",
+        "is_historical_at_867": false,
+        "first_mention_year": 1241,
+        "pre_867_historical_names": [],
+        "replacement_applied": null,
+        "exception_reason": "Required settled tribal capital of d_sambor; represents the early White Croatian upper-Dniester hillfort at Staryi Sambir prior to its 1241 written mention.",
+        "source_url": "https://en.wikipedia.org/wiki/Staryi_Sambir"
+      }
+    }
+  }
+}

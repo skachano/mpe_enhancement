@@ -1,0 +1,1015 @@
+{
+  "target_file": "india/h_pratihara.json",
+  "summary": "Bottom-up 867 CE audit of h_pratihara: resolved all discontiguous d_/k_/e_ titles (d_burhanpur, d_dasapura, d_kota, k_mathura, k_medapata, e_medapata) by reassigning misplaced border baronies and creating k_antarvedi for the Ganga-Yamuna Doab; balanced oversized d_karur and d_mankera along river/valley lines; replaced post-867 Sultanate, Mughal, Rajput, and British barony/county toponyms and capitals (Attak, Rawalpindi, Bhuj, Lal Kot, Saharanpur, Hisar, Ajayameru, Jaisalmer, Burhanpur, Jhalawar, Larkana, Sargodha, Hoshiarpur, etc.) with authentic pre-867 seats and hydronyms; added cross-file requests for Khandesh (d_burhanpur, d_thalner) to india/h_deccan.json.",
+  "create_titles": {
+    "k_antarvedi": {
+      "tier": "k",
+      "parent": "e_kanyakubja",
+      "capital": "c_kol",
+      "english_name": "Antarvedi",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "d_kol",
+          "d_etah",
+          "d_etawah"
+        ],
+        "historical_entity": "Antarvedi (Ganga-Yamuna Middle Doab)",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "e_kanyakubja",
+        "sources": [
+          "Pratihara inscriptions (Antarvedi-visaya)",
+          "Al-Biruni"
+        ],
+        "notes": "Separates the contiguous Ganga-Yamuna Doab counties (d_kol, d_etah, d_etawah) from west-Yamuna k_mathura, restoring 100% contiguity to k_mathura while reflecting the classical Sanskrit administrative region of Antarvedi under Pratihara Kanyakubja."
+      }
+    }
+  },
+  "reparent": {
+    "c_yawal": "d_asirgarh",
+    "c_vatapadraka": "d_dadhipadra",
+    "c_baran_raj": "d_candhoba",
+    "c_nimola": "d_candhoba",
+    "d_kol": "k_antarvedi",
+    "d_etah": "k_antarvedi",
+    "d_etawah": "k_antarvedi",
+    "c_askhanda": "d_tulamba",
+    "c_vehari": "d_tulamba",
+    "c_khushab": "d_bhera",
+    "c_khatwan": "d_bhera"
+  },
+  "set_capital": {
+    "d_burhanpur": "c_changdev",
+    "d_gandhara": "c_takshashila",
+    "d_kutch": "c_koteshwar",
+    "d_delhi": "c_dhilika",
+    "d_bhera": "c_bhera",
+    "d_kangra": "c_nagarkot"
+  },
+  "update_titles": {
+    "d_attak": {
+      "english_name": "Nilab-Chach",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nilab and Chach plain",
+        "historical_type": "county",
+        "notes": "Attock fort was founded by Akbar in 1581 CE; Nilab was the pre-Mughal Indus crossing below the Chach plain."
+      }
+    },
+    "d_khambat": {
+      "english_name": "Bharukaccha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bharukaccha (Bharuch) littoral",
+        "historical_type": "county",
+        "notes": "c_khambhat lies in d_khetaka rather than d_khambat; renamed after ancient Bharukaccha (c_bharuch) within this county."
+      }
+    },
+    "d_garwhal": {
+      "english_name": "Kedarakhanda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kedarakhanda (Upper Alakananda / Garhwal)",
+        "historical_type": "county",
+        "notes": "Replaces misspelled late-medieval 'Garwhal' (Panwar era) with the pre-867 Skanda Purana / Katyuri regional name Kedarakhanda."
+      }
+    },
+    "d_hisar": {
+      "english_name": "Asigarh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Asigarh (Hansi) district",
+        "historical_type": "county",
+        "notes": "Hisar was founded in 1354 CE by Firuz Shah Tughluq; aligned with its authentic 867 fortress capital Asigarh (c_asigarh)."
+      }
+    },
+    "d_delhi": {
+      "english_name": "Dhilika",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dhilika (Tomara seat)",
+        "historical_type": "county",
+        "notes": "Aligned with the pre-867 Tomara settlement Dhilika (c_dhilika) rather than the 11th-c. Lal Kot citadel."
+      }
+    },
+    "d_saharanpur": {
+      "english_name": "Srughna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Srughna (upper Yamuna-Doab)",
+        "historical_type": "county",
+        "notes": "Saharanpur was founded c. 1340 CE; renamed after the classical pre-867 city and janapada of Srughna attested by Xuanzang."
+      }
+    },
+    "d_burhanpur": {
+      "english_name": "Erandavalli",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Erandavalli (Middle Tapti / Khandesh)",
+        "historical_type": "county",
+        "notes": "Burhanpur was founded in 1399-1400 CE by Nasir Khan Faruqi; renamed after ancient Erandavalli (Erandol) with settled capital at Changdev."
+      }
+    },
+    "d_jhalawar": {
+      "english_name": "Jirapur",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jirapur-Chandravati tract",
+        "historical_type": "county",
+        "notes": "Jhalawar was founded in 1838 CE; aligned with its settled capital Jirapur (c_jirapur)."
+      }
+    },
+    "d_ajayameru": {
+      "english_name": "Shakambhari",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shakambhari (Chahamana seat)",
+        "historical_type": "county",
+        "notes": "Ajayameru (Ajmer) was founded c. 1113 CE by Ajayadeva; aligned with the actual 867 Chahamana capital Shakambhari (c_shakambhari)."
+      }
+    },
+    "d_larkana": {
+      "english_name": "Chandka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chandka (upper western Sindh)",
+        "historical_type": "county",
+        "notes": "Larkana is an 18th-c. Kalhora town; Chandka was the pre-modern historical name of the tract."
+      }
+    },
+    "c_attak": {
+      "english_name": "Nilab",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nilab Indus crossing",
+        "historical_type": "city",
+        "notes": "Attock fort dates to 1581 CE; Nilab was the pre-Mughal Indus crossing immediately downstream."
+      }
+    },
+    "c_rawalpindi": {
+      "english_name": "Gajipur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gajipur (pre-Gakhar Rawalpindi site)",
+        "historical_type": "unsettled_slot",
+        "notes": "Rawalpindi was named in the 14th-15th c. by the Gakhars; shifted capital to ancient Takshashila."
+      }
+    },
+    "c_takshashila": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Takshashila (Taxila)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled 867 capital of d_gandhara in place of post-867 Rawalpindi."
+      }
+    },
+    "c_nowshera": {
+      "english_name": "Kubha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kubha (Kabul River reach)",
+        "historical_type": "hydronym",
+        "notes": "Nowshera (Persian Nau-Shahr) is a 16th-c. foundation; replaced with classical Sanskrit hydronym Kubha."
+      }
+    },
+    "c_shergarh": {
+      "english_name": "Takht-i-Bahi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Takht-i-Bahi Gandharan ridge",
+        "historical_type": "topographic",
+        "notes": "Shergarh is a post-867 Persian/Surid fort name; replaced with the pre-867 Gandharan monastic ridge Takht-i-Bahi."
+      }
+    },
+    "c_mardan": {
+      "english_name": "Varusha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Varusha (Shahbazgarhi)",
+        "historical_type": "unsettled_slot",
+        "notes": "Mardan is named after late-medieval Pir Mardan Shah; replaced with ancient Varusha (Shahbazgarhi)."
+      }
+    },
+    "c_kalabagh": {
+      "english_name": "Mari",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mari Indus (Hindu Shahi temple-fort)",
+        "historical_type": "city",
+        "notes": "Kalabagh is a post-867 Turkic-Persian name; Mari Indus across the river was a pre-867 Hindu Shahi center."
+      }
+    },
+    "c_chakwal": {
+      "english_name": "Dhann",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dhann plateau",
+        "historical_type": "topographic",
+        "notes": "Chakwal was founded in the Mughal era by Chaku Khan; Dhann is the traditional pre-Mughal name of the tract."
+      }
+    },
+    "c_bhuj": {
+      "english_name": "Bhujanga",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bhujanga hill",
+        "historical_type": "topographic",
+        "notes": "Bhuj town was founded in 1510-1549 CE; replaced with the pre-existing Bhujanga hill and shifted d_kutch capital to ancient Koteshwar."
+      }
+    },
+    "c_koteshwar": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Koteshwar (Kiesha)",
+        "historical_type": "fortress_seat",
+        "notes": "Ancient pre-867 port and shrine of western Kutch attested by Xuanzang; promoted to settled capital of d_kutch."
+      }
+    },
+    "c_mandvi": {
+      "english_name": "Rukmavati",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rukmavati River",
+        "historical_type": "hydronym",
+        "notes": "Mandvi was founded in 1580 CE by Rao Khengarji I; replaced with local river Rukmavati."
+      }
+    },
+    "c_kandla": {
+      "english_name": "Kaccha-Tira",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaccha littoral",
+        "historical_type": "topographic",
+        "notes": "Kandla port dates to the 1930s-1950s; replaced with topographic Kaccha-Tira."
+      }
+    },
+    "c_halvad": {
+      "english_name": "Machchhu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Machchhu River",
+        "historical_type": "hydronym",
+        "notes": "Halvad was founded in 1488 CE; replaced with local river Machchhu."
+      }
+    },
+    "c_wankaner": {
+      "english_name": "Aji",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Aji River",
+        "historical_type": "hydronym",
+        "notes": "Wankaner was founded in 1605 CE; replaced with local river Aji."
+      }
+    },
+    "c_lakhota": {
+      "english_name": "Gop",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gop (Maitraka settlement)",
+        "historical_type": "city",
+        "notes": "Lakhota fort in Jamnagar dates to 1540 CE; replaced with pre-867 Maitraka settlement Gop."
+      }
+    },
+    "c_bharuch": {
+      "english_name": "Bharukaccha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bharukaccha",
+        "historical_type": "monastery",
+        "notes": "Uses the classical 867 Sanskrit form Bharukaccha."
+      }
+    },
+    "c_rajpipla": {
+      "english_name": "Nandipuri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nandipuri (Nandod)",
+        "historical_type": "unsettled_slot",
+        "notes": "Rajpipla is a 14th-c. Gohil state; Nandipuri was the pre-867 Gurjara seat in the lower Narmada hills."
+      }
+    },
+    "c_dharampur": {
+      "english_name": "Damanganga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Damanganga River",
+        "historical_type": "hydronym",
+        "notes": "Dharampur is a post-867 Sisodia state; replaced with local river Damanganga."
+      }
+    },
+    "c_siddhapura": {
+      "english_name": "Sristhala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sristhala",
+        "historical_type": "unsettled_slot",
+        "notes": "Renamed Siddhapura only in the 12th c. after Siddharaja Jayasimha; Sristhala was its pre-867 name."
+      }
+    },
+    "c_garwhal": {
+      "english_name": "Alakananda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alakananda River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaces misspelled late-medieval 'Garwhal' with the Alakananda hydronym."
+      }
+    },
+    "c_dehradun": {
+      "english_name": "Kalsi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kalsi (Doon Valley)",
+        "historical_type": "city",
+        "notes": "Dehradun takes its name from Guru Ram Rai's 1676 CE dera; Kalsi is the ancient pre-867 Doon settlement."
+      }
+    },
+    "c_almora": {
+      "english_name": "Dwarahat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dwarahat (Katyuri seat)",
+        "historical_type": "city",
+        "notes": "Almora was founded in 1568 CE by Kalyan Chand; Dwarahat was an ancient Katyuri center in Kumaon."
+      }
+    },
+    "c_tanakpur": {
+      "english_name": "Sharda-Ghat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sharda River crossing",
+        "historical_type": "hydronym",
+        "notes": "Tanakpur was founded in the 1880s; replaced with the Sharda River crossing."
+      }
+    },
+    "c_rajbiraj": {
+      "english_name": "Saptari",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Saptari Terai",
+        "historical_type": "topographic",
+        "notes": "Rajbiraj was founded in 1937-1938 CE; replaced with regional name Saptari as an unsettled slot."
+      }
+    },
+    "c_bharatpur": {
+      "english_name": "Devghat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Devghat confluence",
+        "historical_type": "city",
+        "notes": "Bharatpur in Chitwan is a 20th-c. town; Devghat is the ancient pilgrimage confluence nearby."
+      }
+    },
+    "c_kirtipur": {
+      "english_name": "Matatirtha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Matatirtha (Licchavi valley town)",
+        "historical_type": "city",
+        "notes": "Kirtipur was founded in 1099 CE by Sivadeva; replaced with pre-867 Licchavi settlement Matatirtha."
+      }
+    },
+    "c_hamirpur": {
+      "english_name": "Vetravati-Sangam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vetravati-Yamuna confluence",
+        "historical_type": "hydronym",
+        "notes": "Hamirpur was founded in the 11th c. by Hamira Deva; replaced with the Betwa (Vetravati)-Yamuna confluence."
+      }
+    },
+    "c_rewa": {
+      "english_name": "Tamasa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tamasa (Tons) River valley",
+        "historical_type": "hydronym",
+        "notes": "Rewa was founded in 1554-1617 CE by the Baghelas; replaced with the Tamasa hydronym."
+      }
+    },
+    "c_pratapgarh": {
+      "english_name": "Sai-Nadi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sai River",
+        "historical_type": "hydronym",
+        "notes": "Pratapgarh was founded in 1617 CE; replaced with local river Sai-Nadi."
+      }
+    },
+    "c_gauriganj": {
+      "english_name": "Gomati-South",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Gomati plain",
+        "historical_type": "hydronym",
+        "notes": "Gauriganj is a 19th-c. market town; replaced with Gomati-South."
+      }
+    },
+    "c_lalganj": {
+      "english_name": "Dalmau",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dalmau Ganga crossing",
+        "historical_type": "unsettled_slot",
+        "notes": "Lalganj is an early-modern market town; replaced with ancient Dalmau on the Ganga."
+      }
+    },
+    "c_raniganj": {
+      "english_name": "Bakulahi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bakulahi River",
+        "historical_type": "hydronym",
+        "notes": "Raniganj is an early-modern market town; replaced with local river Bakulahi."
+      }
+    },
+    "c_faizabad": {
+      "english_name": "Saketa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saketa (ancient Ayodhya twin)",
+        "historical_type": "unsettled_slot",
+        "notes": "Faizabad was founded in 1730 CE by Saadat Ali Khan; replaced with classical Saketa."
+      }
+    },
+    "c_dariyabad": {
+      "english_name": "Satrikh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Satrikh (ancient Kosala town)",
+        "historical_type": "city",
+        "notes": "Dariyabad was founded in 1444 CE by Darya Khan; replaced with ancient Satrikh."
+      }
+    },
+    "c_jagdishpur": {
+      "english_name": "Kalyani",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kalyani River",
+        "historical_type": "hydronym",
+        "notes": "Jagdishpur is an early-modern town; replaced with local river Kalyani."
+      }
+    },
+    "c_khairabad": {
+      "english_name": "Maswasi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maswasi (pre-Islamic Khairabad)",
+        "historical_type": "city",
+        "notes": "Khairabad is a Sultanate-era name; Maswasi was its pre-Islamic name."
+      }
+    },
+    "c_lakhimpur": {
+      "english_name": "Chauka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chauka (Sharda) River",
+        "historical_type": "hydronym",
+        "notes": "Lakhimpur is an early-modern name; replaced with local river Chauka."
+      }
+    },
+    "c_puranpur": {
+      "english_name": "Gomati-Head",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gomati headwaters",
+        "historical_type": "hydronym",
+        "notes": "Puranpur is an early-modern town; the Gomati River originates here."
+      }
+    },
+    "c_gorakhpur": {
+      "english_name": "Sohgaura",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sohgaura (Aciravati valley)",
+        "historical_type": "city",
+        "notes": "Gorakhpur is named after 11th-12th c. Guru Gorakhnath; replaced with ancient Mauryan-Gupta town Sohgaura."
+      }
+    },
+    "c_gulmarg": {
+      "english_name": "Gaurimarg",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gaurimarg highland meadow",
+        "historical_type": "topographic",
+        "notes": "Renamed Gulmarg only in the 16th c. by Yusuf Shah Chak; Gaurimarg was its pre-867 name."
+      }
+    },
+    "c_hisar": {
+      "english_name": "Agroha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Agroha (Agreya)",
+        "historical_type": "unsettled_slot",
+        "notes": "Hisar was founded in 1354 CE; Agroha is the ancient pre-867 city nearby."
+      }
+    },
+    "c_dhilika": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Dhilika (Tomara seat)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to settled 867 capital of d_delhi (Dhilika) in place of 11th-c. Lal Kot."
+      }
+    },
+    "c_lal_kot": {
+      "english_name": "Mihiravali",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mihiravali (Mehrauli)",
+        "historical_type": "unsettled_slot",
+        "notes": "Lal Kot was built c. 1052-1060 CE by Anangpal II; replaced with pre-867 Mihiravali (Mehrauli)."
+      }
+    },
+    "c_jahanpanah": {
+      "english_name": "Hindon",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hindon River",
+        "historical_type": "hydronym",
+        "notes": "Jahanpanah was built in 1326-1327 CE by Muhammad bin Tughluq; replaced with local river Hindon."
+      }
+    },
+    "c_saharanpur": {
+      "english_name": "Srughna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Srughna",
+        "historical_type": "fortress_seat",
+        "notes": "Saharanpur dates to c. 1340 CE; replaced with classical pre-867 Srughna."
+      }
+    },
+    "c_ludhiana": {
+      "english_name": "Sunet",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sunet (Sunetra)",
+        "historical_type": "unsettled_slot",
+        "notes": "Ludhiana was founded in 1480 CE by the Lodis; Sunet is the ancient pre-867 town on the site."
+      }
+    },
+    "c_malerkotla": {
+      "english_name": "Ghaggar-North",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ghaggar plain",
+        "historical_type": "hydronym",
+        "notes": "Malerkotla was founded in 1454 CE; replaced with Ghaggar-North hydronym."
+      }
+    },
+    "c_firozabad": {
+      "english_name": "Chandwar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chandwar (Chandravara)",
+        "historical_type": "monastery",
+        "notes": "Firozabad was founded in 1566 CE under Akbar; Chandwar was the pre-Mughal seat on the Yamuna."
+      }
+    },
+    "c_kaimganj": {
+      "english_name": "Patiyali",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Patiyali",
+        "historical_type": "city",
+        "notes": "Kaimganj was founded in 1713 CE; Patiyali is the ancient Ganga-bank town nearby."
+      }
+    },
+    "c_kasganj": {
+      "english_name": "Atranjikhera",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Atranjikhera (Kali Nadi)",
+        "historical_type": "unsettled_slot",
+        "notes": "Kasganj was founded in the 18th c.; Atranjikhera is the ancient pre-867 site on the Kali Nadi."
+      }
+    },
+    "c_sadabad": {
+      "english_name": "Karwan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Karwan River",
+        "historical_type": "hydronym",
+        "notes": "Sadabad was founded in the 17th c. under Shah Jahan; replaced with local river Karwan."
+      }
+    },
+    "c_pilibhit": {
+      "english_name": "Deoha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Deoha River",
+        "historical_type": "hydronym",
+        "notes": "Pilibhit is an 18th-c. Rohilla town; replaced with local river Deoha."
+      }
+    },
+    "c_bareily": {
+      "english_name": "Ramganga",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ramganga River",
+        "historical_type": "hydronym",
+        "notes": "Bareilly was founded in 1537 CE; replaced with local river Ramganga and promoted ancient Ahichhatra."
+      }
+    },
+    "c_ahichatra": {
+      "holding_867": "city_holding",
+      "based_on": {
+        "historical_entity": "Ahichhatra (North Panchala)",
+        "historical_type": "city",
+        "notes": "Ancient Panchala city still active in the early medieval period; promoted in place of post-867 Bareilly."
+      }
+    },
+    "c_burhanpur": {
+      "english_name": "Tapi-Gap",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Burhanpur / Tapti corridor",
+        "historical_type": "topographic",
+        "notes": "Burhanpur was founded in 1399-1400 CE by Nasir Khan Faruqi; replaced with topographic Tapi-Gap."
+      }
+    },
+    "c_banswara": {
+      "english_name": "Vagada",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vagada (Mahi hills)",
+        "historical_type": "topographic",
+        "notes": "Banswara was founded in 1518 CE; Vagada was the pre-867 Sanskrit name of the region."
+      }
+    },
+    "c_jhalawar": {
+      "english_name": "Chandravati-Malwa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chandravati (Jhalrapatan temple town)",
+        "historical_type": "monastery",
+        "notes": "Jhalawar was founded in 1838 CE; Chandravati (Jhalrapatan) was a prominent 7th-9th c. temple city right beside it."
+      }
+    },
+    "c_bhojpur": {
+      "english_name": "Betwa-Head",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Betwa valley",
+        "historical_type": "hydronym",
+        "notes": "Bhojpur was founded in the 11th c. by Paramara King Bhoja; replaced with Betwa-Head."
+      }
+    },
+    "c_bhojpal": {
+      "english_name": "Kaliasot",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaliasot River",
+        "historical_type": "hydronym",
+        "notes": "Bhojpal is named after 11th-c. King Bhoja; replaced with local river Kaliasot."
+      }
+    },
+    "c_jhansi": {
+      "english_name": "Balwantnagar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balwantnagar",
+        "historical_type": "city",
+        "notes": "Jhansi fort was built in 1613 CE by Bir Singh Deo; Balwantnagar was the earlier settlement on the site."
+      }
+    },
+    "c_ajayameru": {
+      "english_name": "Bithli",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bithli hill",
+        "historical_type": "topographic",
+        "notes": "Ajayameru (Ajmer) was founded c. 1113 CE; Bithli was the pre-existing hill, while sacred Pushkar was the settled shrine."
+      }
+    },
+    "c_pushkar": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "Pushkar Tirtha",
+        "historical_type": "monastery",
+        "notes": "Ancient pre-867 pilgrimage center promoted in place of post-867 Ajayameru."
+      }
+    },
+    "c_jaisalmer": {
+      "english_name": "Trikuta-Maru",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Trikuta sandstone mesa",
+        "historical_type": "topographic",
+        "notes": "Jaisalmer was founded in 1156 CE by Rawal Jaisal; Ludrava was the 867 Bhati capital."
+      }
+    },
+    "c_kasara": {
+      "english_name": "Vaghel",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vaghel",
+        "historical_type": "city",
+        "notes": "Radhanpur is a 17th-c. name; Vaghel is an early-medieval settlement in the same tract (avoids duplicating c_kasara2 'Kasara')."
+      }
+    },
+    "c_sirohi": {
+      "english_name": "Arbuda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Arbuda (Mount Abu foothills)",
+        "historical_type": "topographic",
+        "notes": "Sirohi was founded in 1425 CE; replaced with classical Arbuda."
+      }
+    },
+    "c_ranakpur": {
+      "english_name": "Maghai",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Maghai River gorge",
+        "historical_type": "hydronym",
+        "notes": "Ranakpur temple was built in 1437 CE under Rana Kumbha; replaced with local river Maghai."
+      }
+    },
+    "c_shikarpur": {
+      "english_name": "Lakhi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lakhi plain",
+        "historical_type": "topographic",
+        "notes": "Shikarpur was founded in 1617 CE by the Daudpotas; replaced with pre-modern Lakhi."
+      }
+    },
+    "c_kalhora": {
+      "english_name": "Ghar-Indus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ghar Indus channel",
+        "historical_type": "hydronym",
+        "notes": "Kalhora is an 18th-c. dynasty name; replaced with local Indus channel Ghar-Indus."
+      }
+    },
+    "c_ratodero": {
+      "english_name": "Kirthar-East",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Kirthar piedmont",
+        "historical_type": "topographic",
+        "notes": "Ratodero is an 18th-c. settlement; replaced with topographic Kirthar-East."
+      }
+    },
+    "c_larkana": {
+      "english_name": "Chandka",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Chandka plain",
+        "historical_type": "unsettled_slot",
+        "notes": "Larkana is an 18th-c. Kalhora foundation; replaced with Chandka."
+      }
+    },
+    "c_rajanpur": {
+      "english_name": "Panjnad-West",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Panjnad bank",
+        "historical_type": "hydronym",
+        "notes": "Rajanpur was founded in 1732 CE; replaced with Panjnad-West."
+      }
+    },
+    "c_shahbandar": {
+      "english_name": "Kori-Creek",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kori Creek",
+        "historical_type": "hydronym",
+        "notes": "Shahbandar was founded in 1759 CE by Ghulam Shah Kalhora; replaced with Kori-Creek."
+      }
+    },
+    "c_kolachi": {
+      "english_name": "Krokola",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Krokola harbour",
+        "historical_type": "unsettled_slot",
+        "notes": "Kolachi is an 18th-c. fishing village; replaced with classical pre-867 harbour name Krokola."
+      }
+    },
+    "c_mirpur_khas": {
+      "english_name": "Kahu-jo-Daro",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kahu-jo-Daro (ancient Buddhist city)",
+        "historical_type": "city",
+        "notes": "Mirpur Khas was founded in 1806 CE; Kahu-jo-Daro is the pre-867 city and stupa complex at the same site."
+      }
+    },
+    "c_khudabad": {
+      "english_name": "Manchar",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lake Manchar",
+        "historical_type": "hydronym",
+        "notes": "Khudabad was founded in 1701 CE by the Kalhoras; replaced with nearby Lake Manchar."
+      }
+    },
+    "c_sargodha": {
+      "english_name": "Kirana-Bar",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kirana Bar upland",
+        "historical_type": "topographic",
+        "notes": "Sargodha was founded in 1903 CE as a British canal colony; shifted d_bhera capital to ancient Bhera."
+      }
+    },
+    "c_bhera": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Bhera (Jhelum crossing fortress)",
+        "historical_type": "fortress_seat",
+        "notes": "Ancient pre-867 fortified city of the Punjab promoted to settled capital of d_bhera."
+      },
+      "historicity_867": {
+        "exception_reason": "867 capital exception: ancient pre-867 Jhelum crossing fortress promoted to castle_holding as the settled capital of d_bhera (replacing 1903 colonial Sargodha)."
+      }
+    },
+    "c_amritsar": {
+      "english_name": "Majha",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Majha interfluve",
+        "historical_type": "topographic",
+        "notes": "Amritsar was founded in 1577 CE; replaced with historic regional name Majha."
+      }
+    },
+    "c_eminabad": {
+      "english_name": "Degh-Nala",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Degh Nala stream",
+        "historical_type": "hydronym",
+        "notes": "Eminabad was named in the 1540s by Sher Shah Suri; replaced with local stream Degh-Nala."
+      }
+    },
+    "c_shahkot": {
+      "english_name": "Sandal-Bar-North",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Northern Sandal Bar",
+        "historical_type": "topographic",
+        "notes": "Shahkot is a post-867 Persianate name; replaced with Sandal-Bar-North."
+      }
+    },
+    "c_jaranwala": {
+      "english_name": "Sandal-Bar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sandal Bar upland",
+        "historical_type": "topographic",
+        "notes": "Jaranwala is a 1900s British canal colony town; replaced with Sandal-Bar."
+      }
+    },
+    "c_dijkot": {
+      "english_name": "Ravi-Bar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ravi Bar plain",
+        "historical_type": "topographic",
+        "notes": "Dijkot is an early-modern/colonial bar settlement; replaced with Ravi-Bar."
+      }
+    },
+    "c_dera_ghazi_khan": {
+      "english_name": "Sindhu-West",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Western Indus piedmont",
+        "historical_type": "hydronym",
+        "notes": "Dera Ghazi Khan was founded in 1474 CE; replaced with Sindhu-West as an unsettled slot."
+      }
+    },
+    "c_derajat": {
+      "english_name": "Gomal-Plain",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gomal River plain",
+        "historical_type": "topographic",
+        "notes": "Derajat is a 15th-c. Balochi name; replaced with Gomal-Plain."
+      }
+    },
+    "c_fatehpur": {
+      "english_name": "Thal-South",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Thal Desert",
+        "historical_type": "topographic",
+        "notes": "Fatehpur is a post-867 Persianate name; replaced with Thal-South."
+      }
+    },
+    "c_bahawalpur": {
+      "english_name": "Sutlej-South",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Southern Sutlej bank",
+        "historical_type": "hydronym",
+        "notes": "Bahawalpur was founded in 1748 CE; replaced with Sutlej-South."
+      }
+    },
+    "c_bahawalnagar": {
+      "english_name": "Hakra-East",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Hakra channel",
+        "historical_type": "hydronym",
+        "notes": "Bahawalnagar is a 20th-c. town; replaced with Hakra-East."
+      }
+    },
+    "c_hasilpur": {
+      "english_name": "Hakra-North",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Northern Hakra margin",
+        "historical_type": "hydronym",
+        "notes": "Hasilpur was founded in 1752 CE; replaced with Hakra-North."
+      }
+    },
+    "c_khairpur": {
+      "english_name": "Cholistan-West",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Cholistan fringe",
+        "historical_type": "topographic",
+        "notes": "Khairpur Tamewali is an 18th-c. foundation; replaced with Cholistan-West."
+      }
+    },
+    "c_nurpur": {
+      "english_name": "Dhameri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dhameri (pre-1622 Nurpur)",
+        "historical_type": "unsettled_slot",
+        "notes": "Renamed Nurpur only in 1622 CE after Nur Jahan; Dhameri was its authentic pre-867 name."
+      }
+    },
+    "c_hoshiarpur": {
+      "english_name": "Siwalik-Beas",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Siwalik-Beas foothills",
+        "historical_type": "topographic",
+        "notes": "Hoshiarpur dates to the 14th c.; shifted d_kangra capital to ancient Nagarkot."
+      }
+    },
+    "c_nagarkot": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Nagarkot (Kangra fortress)",
+        "historical_type": "fortress_seat",
+        "notes": "Ancient pre-867 fortress capital of Trigarta/Kangra promoted to settled capital of d_kangra."
+      }
+    },
+    "c_bilaspur": {
+      "english_name": "Satadru-Hills",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Satadru (Sutlej) hill gorge",
+        "historical_type": "hydronym",
+        "notes": "Bilaspur was founded in 1663 CE; replaced with Satadru-Hills."
+      }
+    },
+    "c_phulnagar": {
+      "english_name": "Bist-Doab-East",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Bist Doab",
+        "historical_type": "topographic",
+        "notes": "Phulnagar is a modern/early-modern name; replaced with Bist-Doab-East."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_burhanpur",
+      "target_file": "india/h_deccan.json",
+      "target_parent": "k_khandesh",
+      "rationale": "Erandavalli (d_burhanpur, minus north-of-Tapti c_yawal) lies south of the Satpura range in the Tapti valley (Khandesh/Rishika) and borders india/h_deccan.json (c_ajanta, c_valkha, c_akola, c_gawilgarh), falling within the Rashtrakuta sphere in 867 CE."
+    },
+    {
+      "title_key": "d_thalner",
+      "target_file": "india/h_deccan.json",
+      "target_parent": "k_khandesh",
+      "rationale": "Thalner lies in the western Tapti valley (Khandesh/Rishika) bordering india/h_deccan.json (c_baglana, c_jhodga, c_malegaon, c_valkha) and belonged to the Rashtrakuta Deccan sphere in 867 CE."
+    }
+  ]
+}

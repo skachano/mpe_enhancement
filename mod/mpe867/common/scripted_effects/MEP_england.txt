@@ -1,0 +1,635 @@
+﻿MEP_england_effect = {
+
+	title:k_somerset = { set_de_jure_liege_title = title:k_wessex}
+	title:k_bedford = { set_de_jure_liege_title = title:k_mercia}
+	title:k_sussex = { set_de_jure_liege_title = title:k_wessex}
+	title:d_essex = { set_de_jure_liege_title = title:k_wessex}
+	title:k_canterbury = { set_de_jure_liege_title = title:k_wessex}
+	title:k_mercia_west = { set_de_jure_liege_title = title:k_mercia}
+	title:k_gloucester = { set_de_jure_liege_title = title:k_mercia}
+	title:d_middle_anglia = { set_de_jure_liege_title = title:k_mercia}
+	title:d_north_mercia = { set_de_jure_liege_title = title:k_mercia}
+	title:d_lincolnshire = { set_de_jure_liege_title = title:k_mercia}
+	title:k_norfolk = { set_de_jure_liege_title = title:k_east_anglia}
+	title:k_york = { set_de_jure_liege_title = title:k_northumbria}
+	title:k_lothian = { set_de_jure_liege_title = title:k_northumbria}
+	title:k_northumberland = { set_de_jure_liege_title = title:k_northumbria}
+	title:k_northumbria = { set_de_jure_liege_title = title:h_britannia}
+	title:k_east_anglia = { set_de_jure_liege_title = title:h_britannia}
+	title:k_mercia = { set_de_jure_liege_title = title:h_britannia}
+	title:k_wessex = { set_de_jure_liege_title = title:h_britannia}
+	#title:c_rugen = { set_de_jure_liege_title = title:d_rugen }
+	#title:c_barth = { set_de_jure_liege_title = title:d_rugen }
+	#title:c_wolgast = { set_de_jure_liege_title = title:d_rugen }
+	#title:d_rugen = { set_de_jure_liege_title = title:k_pomerania }
+	title:k_prussia = { set_de_jure_liege_title = title:e_prussia }
+	title:k_galindia = { set_de_jure_liege_title = title:e_prussia }
+	title:d_scalovia = { set_de_jure_liege_title = title:k_prussia }
+	title:e_prussia = { set_de_jure_liege_title = title:e_wendish_empire }
+	title:k_gotland = { set_de_jure_liege_title = title:e_gutes }
+	title:e_gutes = { set_de_jure_liege_title = title:h_scandinavia }
+	#title:c_winchcombe = { set_de_jure_liege_title = title:d_hereford }
+	title:d_oxfordshire = { set_de_jure_liege_title = title:k_bedford }
+	title:d_northamptonshire = { set_de_jure_liege_title = title:k_bedford }
+	title:d_huntingdonshire = { set_de_jure_liege_title = title:k_bedford }
+	title:d_essex = { set_de_jure_liege_title = title:d_essex }
+	title:d_lundenwic = { set_de_jure_liege_title = title:d_essex }
+	title:d_berecingas = { set_de_jure_liege_title = title:d_essex }
+	title:d_hertfordshire = { set_de_jure_liege_title = title:d_essex }
+	title:d_lincolnshire = { set_de_jure_liege_title = title:d_lincolnshire }
+	title:d_kesteven = { set_de_jure_liege_title = title:d_lincolnshire }
+	title:d_lindsey_fens = { set_de_jure_liege_title = title:d_lincolnshire }
+	title:d_derby = { set_de_jure_liege_title = title:k_mercia_west }
+	title:d_cheshire = { set_de_jure_liege_title = title:k_mercia_west }
+	title:d_leyland = { set_de_jure_liege_title = title:k_mercia_west }
+	title:d_salford = { set_de_jure_liege_title = title:k_mercia_west }
+	title:d_wokingham_berks = { set_de_jure_liege_title = title:k_somerset }
+	title:d_wiltshire = { set_de_jure_liege_title = title:k_somerset }
+	#character:163104 = {set_primary_title_to = title:d_strathclyde}
+	title:d_montaigu = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_tiffauges = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_herbauges = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_fontenay = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_mauges = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_retz = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_clisson = { set_de_jure_liege_title = title:d_herbauges }
+	title:d_monteil = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_valentinois = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_diois = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_tricastin = { set_de_jure_liege_title = title:k_provence }
+	title:d_orange = { set_de_jure_liege_title = title:k_provence }
+	title:d_montalbon = { set_de_jure_liege_title = title:k_provence }
+	title:d_venaissin = { set_de_jure_liege_title = title:k_provence }
+	title:d_forcalquier = { set_de_jure_liege_title = title:k_provence }
+	title:d_gap = { set_de_jure_liege_title = title:k_provence }
+	title:d_embrun = { set_de_jure_liege_title = title:k_provence }
+	title:d_briancon = { set_de_jure_liege_title = title:k_provence }
+	title:d_hasbania = { set_de_jure_liege_title = title:d_hasbania }
+	title:d_maastricht = { set_de_jure_liege_title = title:d_hasbania }
+	title:d_horne = { set_de_jure_liege_title = title:d_hasbania }
+	#title:c_liege = { set_de_jure_liege_title = title:d_hasbania }
+	title:d_antwerpen = { set_de_jure_liege_title = title:d_toxandria }
+	title:d_kempen = { set_de_jure_liege_title = title:d_toxandria }
+	title:d_den_bosch = { set_de_jure_liege_title = title:d_toxandria }
+	title:d_breda = { set_de_jure_liege_title = title:d_toxandria }
+	title:d_hainaut = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_avesnes = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_cambray = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_valenciennes = { set_de_jure_liege_title = title:d_hainaut }
+	#title:c_cleves = { set_de_jure_liege_title = title:d_koln }
+	character:163065 = {set_primary_title_to = title:d_troyes}
+	character:70382 = {set_realm_capital = title:d_preslav}
+	title:k_svealand = { set_de_jure_liege_title = title:k_svear }
+	title:k_sodermannaland = { set_de_jure_liege_title = title:k_svear }
+	title:k_bergslagen = { set_de_jure_liege_title = title:k_svear }
+	title:k_norrland = { set_de_jure_liege_title = title:k_svear }
+	title:k_ostergotland = { set_de_jure_liege_title = title:k_geats }
+	title:k_varmland = { set_de_jure_liege_title = title:k_geats }
+	title:k_vastergotland = { set_de_jure_liege_title = title:k_geats }
+	title:k_smaland = { set_de_jure_liege_title = title:k_geats }
+	character:90107 = { set_designated_heir = character:42019}
+	
+	title:d_nantes = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_ancenis = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_guerande = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_la_mee = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_rennes = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_vendelais = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_guerchais = { set_de_jure_liege_title = title:d_breton_march}
+	title:d_coglais = { set_de_jure_liege_title = title:d_breton_march}
+	
+	title:d_longford = { set_de_jure_liege_title = title:k_meath }
+	title:d_cliu = { set_de_jure_liege_title = title:k_munster }
+	title:d_rheged_north = { set_de_jure_liege_title = title:d_cumbria }
+	title:d_annandale = { set_de_jure_liege_title = title:d_cumbria }
+	title:d_allerdale = { set_de_jure_liege_title = title:d_cumbria }
+	title:k_strathclyde = { set_de_jure_liege_title = title:k_cumbria }
+	title:k_galloway = { set_de_jure_liege_title = title:k_cumbria }
+	title:k_the_isles = { set_de_jure_liege_title = title:k_cumbria }
+	title:k_western_isles = { set_de_jure_liege_title = title:k_ellan_vanin }
+	title:k_hebrides = { set_de_jure_liege_title = title:k_ellan_vanin }
+	title:k_argyll = { set_de_jure_liege_title = title:k_ellan_vanin }
+	
+	title:e_arabia = { set_title_name = d_najd }
+	character:168138 = {set_primary_title_to = title:d_melgueil}
+	character:168138 = {set_realm_capital = title:d_melgueil}
+	
+	title:d_salm = { set_de_jure_liege_title = title:k_liege }
+	title:d_chiny = { set_de_jure_liege_title = title:k_lower_lorraine }
+	title:c_arlon = { set_de_jure_liege_title = title:k_lower_lorraine }
+	title:d_thionville = { set_de_jure_liege_title = title:k_upper_lorraine }
+	
+	#title:c_seisyllwg = { set_de_jure_liege_title = title:d_seisyllwg }
+	#title:c_cydweli = { set_de_jure_liege_title = title:d_seisyllwg }
+	#title:c_cardiganshire = { set_de_jure_liege_title = title:d_seisyllwg }
+	#title:c_penweddig = { set_de_jure_liege_title = title:d_seisyllwg }
+	#title:c_emlyn = { set_de_jure_liege_title = title:d_seisyllwg }
+	
+	#title:c_pembrokeshire = { set_de_jure_liege_title = title:d_dyfed }
+	#title:c_rhos = { set_de_jure_liege_title = title:d_dyfed }
+	#title:c_cemais = { set_de_jure_liege_title = title:d_dyfed }
+	#title:c_pebidiog = { set_de_jure_liege_title = title:d_dyfed }
+	#title:c_carmarthenshire = { set_de_jure_liege_title = title:d_dyfed }
+	
+	###GAU Names
+	title:k_holstein = { set_title_name = d_nordalbingia }
+	title:d_huckeswagen = { set_title_name = c_hatterun }
+	title:d_mark = { set_title_name = c_westfalen }
+	title:d_wittgenstein = { set_title_name = c_ittergau }
+	title:d_waldeck = { set_title_name = c_nethegau }
+	title:d_ziegenhain = { set_title_name = c_pfirnihgau }
+	title:d_marburg = { set_title_name = c_perfgau }
+	title:d_kassel = { set_title_name = c_hessengau }
+	title:d_wartenberg = { set_title_name = c_buchengau }
+	title:d_rieneck = { set_title_name = c_waltsazigau }
+	title:d_maingau = { set_title_name = c_rodgau }
+	title:d_erbach = { set_title_name = c_bachgau }
+	title:d_klingenberg = { set_title_name = c_maingau }
+	title:d_wurzburg = { set_title_name = c_gotzfeldgau }
+	title:d_wiltberg = { set_title_name = c_hassgau }
+	title:d_coburg = { set_title_name = c_banzgau }
+	title:d_lichtenfels = { set_title_name = c_knetzgau }
+	title:d_bamberg = { set_title_name = c_radenzgau }
+	title:d_greiffenst = { set_title_name = c_radenzgau }
+	title:d_gleiberg = { set_title_name = c_oberlahngau }
+	title:d_solms = { set_title_name = c_erdagau }
+	title:d_lahngau = { set_title_name = c_haigergau }
+	title:d_bergh = { set_title_name = c_deutzgau }
+	title:d_dortmund = { set_title_name = c_brukterergau }
+	title:d_munster = { set_title_name = c_dreingau }
+	title:d_bentheim = { set_title_name = c_bursibant }
+	title:d_arnsberg = { set_title_name = c_angerngau }
+	title:d_oldenburg = { set_title_name = c_ammergau }
+	title:d_ravensberg = { set_title_name = c_graingau }
+	title:d_osnabruck = { set_title_name = c_threcwitigau }
+	title:d_paderborn = { set_title_name = c_padergau }
+	title:d_everstein = { set_title_name = c_tilithigau }
+	title:d_lippe = { set_title_name = c_wetigau }
+	title:d_corvey = { set_title_name = c_augau }
+	title:d_tecklenburg = { set_title_name = c_venkigau }
+	title:d_hoya = { set_title_name = c_largau }
+	title:d_verden = { set_title_name = c_sturmigau }
+	title:d_diepholz = { set_title_name = c_entergau }
+	title:d_bruchhausen = { set_title_name = c_dervegau }
+	title:d_wolpe = { set_title_name = c_grindergau }
+	title:d_schauenburg = { set_title_name = c_bukkigau }
+	title:d_hannover = { set_title_name = c_marstemgau }
+	title:d_minden = { set_title_name = c_angria }
+	title:d_hildesheim = { set_title_name = c_hastfala }
+	title:d_brunswick = { set_title_name = c_liergau }
+	title:d_depenau = { set_title_name = c_flutwide }
+	title:d_supplingburg = { set_title_name = c_derlingau }
+	title:d_haldensleben = { set_title_name = c_nordthuringgau }
+	title:d_halberstadt = { set_title_name = c_hartingau }
+	title:d_magdeburg = { set_title_name = c_nordthuringgau }
+	title:d_ballenstedt = { set_title_name = c_schwabengau }
+	title:c_arnstein = { set_title_name = c_schwabengau }
+	title:d_mansfeld = { set_title_name = c_friesenfeld }
+	title:c_mersenburg = { set_title_name = c_hassegau }
+	title:d_blankenburg = { set_title_name = c_valothungau }
+	title:d_beichlingen = { set_title_name = c_engilin }
+	title:d_querfurt = { set_title_name = c_wiehegau }
+	title:d_gleichen = { set_title_name = c_ostergau }
+	title:d_orlamunde = { set_title_name = c_husitingau }
+	title:d_kefernburg = { set_title_name = c_langwitzgau }
+	title:d_schwarzburg = { set_title_name = c_orlagau }
+	title:d_lobdaburg = { set_title_name = c_orlagau }
+	title:d_gleichenstein = { set_title_name = c_altgau }
+	title:d_hanstein = { set_title_name = c_eichsfeld }
+	title:d_hohenstein = { set_title_name = c_helmegau }
+	title:d_sondershausen = { set_title_name = c_wippergau }
+	title:d_klettenberg = { set_title_name = c_nabelgau }
+	title:d_dillingen = { set_title_name = c_riesgau }
+	title:d_nordlingen = { set_title_name = c_riesgau }
+	title:d_hellenstein = { set_title_name = c_albgau }
+	title:d_ulm = { set_title_name = c_albgau }
+	title:d_truhendingen = { set_title_name = c_sualafeldgau }
+	title:d_lechsgemund = { set_title_name = c_sualafeldgau }
+	title:d_ansbach = { set_title_name = c_rangau }
+	title:d_abenberg = { set_title_name = c_rangau }
+	title:d_tubingen = { set_title_name = c_sulchgau }
+	title:d_teck = { set_title_name = c_swiggerstal }
+	title:d_urach = { set_title_name = c_pfullichgau }
+	title:d_kirchberg = { set_title_name = c_rammachgau }
+	title:d_berge = { set_title_name = c_folcholtsbaar }
+	title:d_grunningen = { set_title_name = c_eritgau }
+	title:d_sigmaringen = { set_title_name = c_apphagau }
+	title:d_baden = { set_title_name = c_ufgau }
+	title:d_eberstein = { set_title_name = c_waldgau }
+	title:d_hohenberg = { set_title_name = c_scherragau }
+	title:d_furstenberg = { set_title_name = c_adelhardsbaar }
+	title:d_zollern = { set_title_name = c_bertoldsbaar }
+	title:d_ulm = { set_title_name = c_albuinsbaar }
+	title:d_schelklingen = { set_title_name = c_ostbaar }
+	title:d_basel = { set_title_name = c_augstgau }
+	title:d_augsburg = { set_title_name = c_augstgau }
+	title:d_kyburg = { set_title_name = c_zurichgau }
+	title:d_henneberg = { set_title_name = c_grapefeldgau }
+	title:d_hohenlohe = { set_title_name = c_taubergau }
+	title:d_leuchtenburg = { set_title_name = c_culmgau }
+	title:d_hohenburg = { set_title_name = c_nabburgmark }
+	title:d_parsberg = { set_title_name = c_nordgau }
+	title:d_hirschberg = { set_title_name = c_sulzgau }
+	title:d_eichstadt = { set_title_name = c_ruppmannsburggau }
+	title:d_abensberg = { set_title_name = c_kelsgau }
+	title:d_ingolstadt = { set_title_name = c_kelsgau }
+	title:d_deggendorf = { set_title_name = c_schweinachgau }
+	title:d_hals = { set_title_name = c_schweinachgau }
+	title:d_linz = { set_title_name = c_schweinachgau }
+	title:d_ortenburg = { set_title_name = c_kunziggau }
+	title:d_leonsberg = { set_title_name = c_kunziggau }
+	title:d_eschenlohe = { set_title_name = c_walchengau }
+	title:d_andechs = { set_title_name = c_huosigau }
+	title:d_munchen = { set_title_name = c_sundergau }
+	title:d_isengau = { set_title_name = c_cidalaregau }
+	title:d_frontenhausen = { set_title_name = c_isengau }
+	title:d_geisenhausen = { set_title_name = c_isengau }
+	title:d_scheyern = { set_title_name = c_westergau }
+	title:d_freising = { set_title_name = c_westergau }
+	title:d_wasserburg = { set_title_name = c_chiemgau }
+	title:d_falkenstein = { set_title_name = c_chiemgau }
+	title:d_arnhem = { set_title_name = c_veluwe }
+	title:d_groningen = { set_title_name = c_threante }
+	title:d_oversticht = { set_title_name = c_islego }
+	title:d_zutphen = { set_title_name = c_hamaland }
+	title:d_hamaland = { set_title_name = c_skopingau }
+	title:d_durne = { set_title_name = c_wingarteiba }
+	title:d_wertheim = { set_title_name = c_badanachgau }
+	title:d_vaihingen = { set_title_name = c_enzgau }
+	title:d_elsenzgau = { set_title_name = c_anglachgau }
+	title:d_laufen = { set_title_name = c_elsenzgau }
+	title:c_rotterdam = { set_title_name = b_vlaardingen }
+	
+	title:d_nevers = { set_de_jure_liege_title = title:k_burgundy }
+	title:d_donzy = { set_de_jure_liege_title = title:k_burgundy }
+	title:d_auxerre = { set_de_jure_liege_title = title:k_burgundy }
+	title:c_joigny = { set_de_jure_liege_title = title:k_burgundy }
+	
+	title:d_orkney = { set_de_jure_liege_title = title:d_orkney }
+	title:d_faereyar = { set_de_jure_liege_title = title:d_faereyar }
+	title:d_shetland = { set_de_jure_liege_title = title:d_shetland }
+	###
+	title:d_dublin.holder = { get_title = title:d_dublin}
+	
+	title:k_ellan_vanin.holder = {
+		save_scope_as = suzerain
+		title:d_dublin.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+	}
+	title:d_dublin.holder = {
+		save_scope_as = suzerain
+		title:d_wexford.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_waterford.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_cork.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_limerick.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+	}
+	
+	title:d_ormond.holder = { get_title = title:k_ormond}
+	title:d_oriel.holder = { get_title = title:k_oriel}
+	title:d_desmond.holder = { get_title = title:k_desmond}
+	
+	create_title_and_vassal_change = {
+		type = swear_fealty
+		save_scope_as = change
+	}
+	title:d_waterford2.holder = {
+		change_liege = {
+			liege = title:k_ormond.holder
+			change = scope:change
+		}
+	}
+	title:d_liathain.holder = {
+		change_liege = {
+			liege = title:k_ormond.holder
+			change = scope:change
+		}
+	}
+	title:d_louth.holder = {
+		change_liege = {
+			liege = title:k_oriel.holder
+			change = scope:change
+		}
+	}
+	title:d_tyrone.holder = {
+		change_liege = {
+			liege = title:k_oriel.holder
+			change = scope:change
+		}
+	}
+	title:d_monaghan.holder = {
+		change_liege = {
+			liege = title:k_oriel.holder
+			change = scope:change
+		}
+	}
+	title:d_kerry.holder = {
+		change_liege = {
+			liege = title:k_desmond.holder
+			change = scope:change
+		}
+	}
+	title:d_glendamnach.holder = {
+		change_liege = {
+			liege = title:k_desmond.holder
+			change = scope:change
+		}
+	}
+	title:d_muskerry.holder = {
+		change_liege = {
+			liege = title:k_desmond.holder
+			change = scope:change
+		}
+	}
+	title:d_carbery.holder = {
+		change_liege = {
+			liege = title:k_desmond.holder
+			change = scope:change
+		}
+	}
+	title:d_bhearra.holder = {
+		change_liege = {
+			liege = title:k_desmond.holder
+			change = scope:change
+		}
+	}
+	resolve_title_and_vassal_change = scope:change
+	
+	title:k_connacht.holder = {
+		save_scope_as = suzerain
+		title:d_aidhne.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_tir_amhalghadha.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_umhaill.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_conmhaicne_mara.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_west_connacht.holder = {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+	}
+}
+
+justify_england_decision_scripted_effect = {
+	every_sub_realm_county = {
+		limit = { kingdom = title:k_wessex } duchy = { set_de_jure_liege_title = title:e_england } }
+	every_sub_realm_county = {
+		limit = { kingdom = title:k_mercia } duchy = { set_de_jure_liege_title = title:e_england } }
+	every_sub_realm_county = {
+		limit = { kingdom = title:k_east_anglia } duchy = { set_de_jure_liege_title = title:e_england } }
+	every_sub_realm_county = {
+		limit = { kingdom = title:k_northumbria } duchy = { set_de_jure_liege_title = title:e_england } }
+
+#	title:d_hereford = { set_de_jure_liege_title = title:k_england}
+#	title:d_lothian = { set_de_jure_liege_title = title:k_scotland}
+#	title:d_norfolk = { set_de_jure_liege_title = title:k_england}
+}
+
+historic_danelaw_decision_scripted_effect = {
+
+		title:k_somerset = { set_de_jure_liege_title = title:e_england}
+		title:k_sussex = { set_de_jure_liege_title = title:e_england}
+		title:k_canterbury = { set_de_jure_liege_title = title:e_england}
+		title:k_mercia_west = { set_de_jure_liege_title = title:e_england}
+		title:k_gloucester = { set_de_jure_liege_title = title:e_england}
+		title:d_middle_anglia = { set_de_jure_liege_title = title:e_england}
+		title:d_north_mercia = { set_de_jure_liege_title = title:e_england}
+		title:k_york = { set_de_jure_liege_title = title:e_england}
+		title:d_buckinghamshire = { set_de_jure_liege_title = title:d_middle_anglia}
+		title:d_oxfordshire = { set_de_jure_liege_title = title:d_middle_anglia}
+		
+		title:k_york = { set_de_jure_liege_title = title:e_danelaw}
+		title:d_lincolnshire = { set_de_jure_liege_title = title:e_danelaw}
+		title:k_lancaster = { set_de_jure_liege_title = title:e_danelaw}
+		title:k_bedford = { set_de_jure_liege_title = title:e_danelaw}
+		title:d_essex = { set_de_jure_liege_title = title:e_danelaw}
+		title:k_norfolk = { set_de_jure_liege_title = title:e_danelaw}
+		
+		title:d_north_mercia = { set_de_jure_liege_title = title:e_danelaw}
+		title:d_leicestershire = { set_de_jure_liege_title = title:d_north_mercia}
+		title:d_rutland = { set_de_jure_liege_title = title:d_north_mercia}
+		title:d_derby = { set_de_jure_liege_title = title:d_north_mercia}
+		title:d_nottinghamshire = { set_de_jure_liege_title = title:d_north_mercia}
+		title:d_salford = { set_de_jure_liege_title = title:k_lancaster}
+		title:d_leyland = { set_de_jure_liege_title = title:k_lancaster}
+		
+		title:e_england = { set_de_jure_liege_title = title:h_britannia}
+		
+		#title:d_lothian = { set_de_jure_liege_title = title:k_scotland}
+		#title:d_northumberland = { set_de_jure_liege_title = title:k_england}
+}
+
+MEP_found_england_effect = {
+	create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_england = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+
+		title:k_somerset = { set_de_jure_liege_title = title:e_england}
+		title:k_bedford = { set_de_jure_liege_title = title:e_england}
+		title:k_sussex = { set_de_jure_liege_title = title:e_england}
+		title:k_canterbury = { set_de_jure_liege_title = title:e_england}
+		title:k_mercia_west = { set_de_jure_liege_title = title:e_england}
+		title:k_gloucester = { set_de_jure_liege_title = title:e_england}
+		title:d_middle_anglia = { set_de_jure_liege_title = title:e_england}
+		title:d_north_mercia = { set_de_jure_liege_title = title:e_england}
+		title:d_lincolnshire = { set_de_jure_liege_title = title:e_england}
+		title:k_norfolk = { set_de_jure_liege_title = title:e_england}
+		title:k_york = { set_de_jure_liege_title = title:e_england}
+		title:k_lothian = { set_de_jure_liege_title = title:e_scotland}
+		title:k_northumberland = { set_de_jure_liege_title = title:e_england}
+		title:e_england = { set_de_jure_liege_title = title:h_britannia}
+		title:d_essex = { set_de_jure_liege_title = title:e_england}
+		title:k_lancaster = { set_de_jure_liege_title = title:k_cumbria}
+		
+    resolve_title_and_vassal_change = scope:title_change
+	
+	if = {
+        limit = { exists = title:k_mercia }
+        limit = { exists = title:k_east_anglia }
+		limit = { exists = title:k_northumbria }
+		limit = { exists = title:k_wessex }
+        destroy_title = title:k_mercia
+        destroy_title = title:k_east_anglia
+        destroy_title = title:k_northumbria
+		destroy_title = title:k_wessex
+    }
+	    
+    # Prestige
+    add_prestige = 850
+}
+MEP_found_ireland_effect = {
+	create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_ireland = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    } 
+    resolve_title_and_vassal_change = scope:title_change
+    # Prestige
+    add_prestige = 850
+}
+
+MEP_1066_setup_effect = {
+	
+	title:d_monteil = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_valentinois = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_diois = { set_de_jure_liege_title = title:k_dauphine }
+	title:d_tricastin = { set_de_jure_liege_title = title:k_provence }
+	title:d_orange = { set_de_jure_liege_title = title:k_provence }
+	title:d_montalbon = { set_de_jure_liege_title = title:k_provence }
+	title:d_venaissin = { set_de_jure_liege_title = title:k_provence }
+	title:d_forcalquier = { set_de_jure_liege_title = title:k_provence }
+	title:d_gap = { set_de_jure_liege_title = title:k_provence }
+	title:d_embrun = { set_de_jure_liege_title = title:k_provence }
+	title:d_briancon = { set_de_jure_liege_title = title:k_provence }
+	title:d_hainaut = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_avesnes = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_cambray = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_valenciennes = { set_de_jure_liege_title = title:d_hainaut }
+	
+	title:k_swabia = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_augsburg = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_currezia = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_alsace = { set_de_jure_liege_title = title:e_swabia_herzog }
+	
+	title:k_angria = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_westfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_ostfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_holstein = { set_de_jure_liege_title = title:e_saxony_herzog }
+	
+	title:k_bavaria = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_nordgau = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_traungau = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_salzburg = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_norital = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	
+	title:k_marcha_orientalis = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_carantanian_march = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_carinthia = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_krain = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_istria = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:d_gorz = { set_de_jure_liege_title = title:k_krain }
+	
+	title:k_upper_lorraine = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_bar = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_luxembourg = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_trier = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:e_upper_lorraine = { set_de_jure_liege_title = title:h_hre }
+	
+	title:k_lower_lorraine = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_brabant = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_julich = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_koln = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hainaut = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hasbania = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_toxandria = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_cleves = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_liege = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:e_lower_lorraine = { set_de_jure_liege_title = title:h_hre }
+	
+	title:e_arabia = { set_title_name = d_najd }
+	
+	title:k_spoleto = { set_de_jure_liege_title = title:e_romagna }
+	title:d_mainwenden = { set_de_jure_liege_title = title:k_east_franconia }
+	title:d_bayreuth = { set_de_jure_liege_title = title:k_east_franconia }
+	title:d_greiffenst = { set_de_jure_liege_title = title:k_east_franconia }
+	
+	title:k_prussia = { set_de_jure_liege_title = title:e_prussia }
+	title:k_galindia = { set_de_jure_liege_title = title:e_prussia }
+	title:d_scalovia = { set_de_jure_liege_title = title:k_prussia }
+	title:e_prussia = { set_de_jure_liege_title = title:e_wendish_empire }
+}
+
+MEP_1178_setup_effect = {
+	every_living_character = {every_held_title = {update_dynamic_coa = yes}}
+	title:d_mauges = { set_de_jure_liege_title = title:k_anjou }
+	title:d_hainaut = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_avesnes = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_cambray = { set_de_jure_liege_title = title:d_hainaut }
+	title:d_valenciennes = { set_de_jure_liege_title = title:d_hainaut }
+	
+	title:k_swabia = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_augsburg = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_currezia = { set_de_jure_liege_title = title:e_swabia_herzog }
+	title:k_alsace = { set_de_jure_liege_title = title:e_swabia_herzog }
+	
+	title:k_angria = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_westfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_ostfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_holstein = { set_de_jure_liege_title = title:e_saxony_herzog }
+	
+	title:k_bavaria = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_nordgau = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_traungau = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_salzburg = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_norital = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	
+	title:k_marcha_orientalis = { set_de_jure_liege_title = title:e_bavaria_herzog }
+	title:k_carantanian_march = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_carinthia = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_krain = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_istria = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	
+	title:k_upper_lorraine = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_bar = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_luxembourg = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_trier = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:e_upper_lorraine = { set_de_jure_liege_title = title:h_hre }
+	
+	title:k_lower_lorraine = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_brabant = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_julich = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_koln = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hainaut = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hasbania = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_toxandria = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_cleves = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_liege = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:e_lower_lorraine = { set_de_jure_liege_title = title:h_hre }
+	
+	title:e_arabia = { set_title_name = d_najd }
+	
+	title:k_spoleto = { set_de_jure_liege_title = title:e_romagna }
+	
+	title:d_sandomiersk = { set_de_jure_liege_title = title:e_polania }
+	title:d_sandomierska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_stezycka = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_radomska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_zarnow = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_tarnowska = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_wislica = { set_de_jure_liege_title = title:d_sandomiersk }
+	title:d_lubelska = { set_de_jure_liege_title = title:d_sandomiersk }
+	
+	title:k_prussia = { set_de_jure_liege_title = title:e_prussia }
+	title:k_galindia = { set_de_jure_liege_title = title:e_prussia }
+	title:d_scalovia = { set_de_jure_liege_title = title:k_prussia }
+	title:e_prussia = { set_de_jure_liege_title = title:e_wendish_empire }
+}

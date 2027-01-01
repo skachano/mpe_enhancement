@@ -1,0 +1,7 @@
+# k_asturias kept as titular/historical shell for 867 E1 + K2 pass.
+# Active 867 Christian core resides under k_leon (d_asturias + d_leon); k_asturias is formable/titular.
+k_asturias = {
+	color = { 45 110 185 }
+	capital = c_asturias_de_oviedo
+	definite_form = yes
+}

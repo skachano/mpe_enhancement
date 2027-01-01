@@ -1,0 +1,334 @@
+	k_spanish_galicia = {
+		color = { 130 175 195 }
+
+		capital = c_coruna
+
+		d_galicia = {
+			color = { 235 204 74 }
+			capital = c_coruna
+
+			c_coruna = {
+				color = { 235 204 74 }
+				b_corunna = {
+					province = 1787
+
+					color = { 235 204 74 }
+				}
+				b_ferrol = {
+					province =  1788
+
+					color = { 235 204 74 }
+				}
+				b_cedeira = {
+					province =  18783
+
+					color = { 235 204 74 }
+				}
+				b_betanzos = {
+					province =  18784
+
+					color = { 235 204 74 }
+				}
+				b_eume = {
+					province =  18785
+
+					color = { 235 204 74 }
+				}
+				b_aranga = {
+					province = 18786
+
+					color = { 235 204 74 }
+				}
+			}
+			c_santiago = {
+				color = { 240 180 75 }
+				b_santiago = {
+					province = 1785
+
+					color = { 240 180 75 }
+				}
+				b_padron = {
+					province = 1783
+
+					color = { 240 180 75 }
+				}
+				b_tabeiros = {
+					province = 18787
+
+					color = { 240 180 75 }
+				}
+				b_ordes = {
+					province = 18788
+
+					color = { 240 180 75 }
+				}
+				b_arzua = {
+					province = 18789
+
+					color = { 240 180 75 }
+				}
+				b_pontevedra = {
+					province = 18790
+
+					color = { 240 180 75 }
+				}
+			}
+			c_altamira = {
+				color = { 215 200 100 }
+				b_noia = {
+					province = 18791
+
+					color = { 240 180 75 }
+				}
+				b_santa_comba = {
+					province = 18792
+
+					color = { 240 180 75 }
+				}
+				b_barcala = {
+					province = 18793
+
+					color = { 240 180 75 }
+				}
+				b_barbanza = {
+					province = 18794
+
+					color = { 240 180 75 }
+				}
+			}
+			c_mondonedo = {
+				color = { 215 200 100 }
+				b_mondonedo = {
+					province =  1789
+
+					color = { 235 204 74 }
+				}
+				b_vilalba = {
+					province =  1790
+
+					color = { 235 204 74 }
+				}
+				b_viveiro = {
+					province =  18795
+
+					color = { 235 204 74 }
+				}
+				b_carballido = {
+					province = 1793
+
+					color = { 215 85 0 }
+				}
+				b_bretona = {
+					province = 18796
+
+					color = { 215 85 0 }
+				}
+				b_ribadeo = {
+					province = 18797
+
+					color = { 215 85 0 }
+				}
+				b_arros = {
+					province = 18798
+
+					color = { 215 85 0 }
+				}
+			}
+			c_melide = {
+				color = { 215 200 100 }
+				b_ulloa = {
+					province = 18799
+
+					color = { 240 180 75 }
+				}
+				b_melide = {
+					province = 1791
+
+					color = { 240 180 75 }
+				}
+				b_parga_galicia = {
+					province =  18800
+
+					color = { 235 204 74 }
+				}
+			}
+			c_soneira = {
+				color = { 215 200 100 }
+				b_trava = {
+					province = 18801
+
+					color = { 240 180 75 }
+				}
+				b_vimianzo = {
+					province = 1786
+
+					color = { 240 180 75 }
+				}
+				b_malpica_galicia = {
+					province = 18802
+
+					color = { 240 180 75 }
+				}
+				b_duio = {
+					province = 18803
+
+					color = { 240 180 75 }
+				}
+				b_carballo = {
+					province =  18804
+
+					color = { 235 204 74 }
+				}
+				b_muros = {
+					province = 18805
+
+					color = { 240 180 75 }
+				}
+			}
+			c_tui = {
+				color = { 215 200 100 }
+				b_baiona = {
+					province = 18806
+
+					color = { 215 200 100 }
+				}
+				b_tui = {
+					province = 1781
+
+					color = { 215 200 100 }
+				}
+				b_vigo = {
+					province = 1782
+
+					color = { 215 200 100 }
+				}
+				b_sobroso = {
+					province = 18807
+
+					color = { 215 200 100 }
+				}
+				b_paradanta = {
+					province = 18808
+
+					color = { 215 200 100 }
+				}
+				b_ribadavia = {
+					province = 18809
+
+					color = { 215 200 100 }
+				}
+			}
+			c_deza = {
+				color = { 255 225 70 }
+				b_monte_faro = {
+					province = 1784
+
+					color = { 215 200 100 }
+				}
+				b_lalin = {
+					province = 18810
+
+					color = { 215 200 100 }
+				}
+				b_pambre = {
+					province = 18811
+
+					color = { 240 180 75 }
+				}
+			}
+			c_lugo = {
+				color = { 255 225 70 }
+				b_castroverde_galicia = {
+					province = 1821
+
+					color = { 255 225 70 }
+				}
+				b_sarria = {
+					province = 18812
+
+					color = { 255 225 70 }
+				}
+				b_fonsagrada = {
+					province = 18813
+
+					color = { 255 225 70 }
+				}
+				b_lugo = {
+					province = 1792
+
+					color = { 255 225 70 }
+				}
+				b_rabade = {
+					province = 18814
+
+					color = { 255 225 70 }
+				}
+				b_meira = {
+					province = 18815
+
+					color = { 255 225 70 }
+				}
+				b_ancares = {
+					province = 18816
+
+					color = { 255 225 70 }
+				}
+				b_ferreira = {
+					province = 18817
+
+					color = { 255 225 70 }
+				}
+			}
+			c_lemos = {
+				color = { 255 225 70 }
+				b_monfortedelemos = {
+					province = 1819
+
+					color = { 255 225 70 }
+				}
+				b_chantada = {
+					province = 18818
+
+					color = { 255 225 70 }
+				}
+				b_ourense = {
+					province = 1799
+
+					color = { 255 225 70 }
+				}
+				b_peroxa = {
+					province = 18819
+
+					color = { 255 225 70 }
+				}
+				b_quiroga = {
+					province = 18820
+
+					color = { 255 225 70 }
+				}
+			}
+			c_monterrei = {
+				color = { 235 230 120 }
+				b_monterrei = {
+					province = 1818
+
+					color = { 235 230 120 }
+				}
+				b_sanabria = {
+					province = 18823
+
+					color = { 235 230 120 }
+				}
+				b_bibei = {
+					province = 18824
+
+					color = { 235 230 120 }
+				}
+				b_limia = {
+					province = 1800
+
+					color = { 235 230 120 }
+				}
+			}
+		}
+	}

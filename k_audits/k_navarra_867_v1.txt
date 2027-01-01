@@ -1,0 +1,355 @@
+	k_navarra = {
+		color = { 175 65 85 }
+
+		capital = c_navarra
+
+		d_navarra = {
+			color = { 135 205 185 }
+			capital = c_navarra
+
+			c_navarra = {
+				color = { 140 130 0 }
+				b_pamplona = {
+					province = 1806
+
+					color = { 140 130 0 }
+
+					cultural_names = {
+						name_list_bedouin = cn_banbalunah
+						name_list_baranis = cn_banbalunah
+						name_list_butr = cn_banbalunah
+						name_list_zaghawa = cn_banbalunah
+						name_list_levantine = cn_banbalunah
+						name_list_egyptian = cn_banbalunah
+						name_list_maghrebi = cn_banbalunah
+						name_list_andalusian = cn_banbalunah
+						name_list_yemeni = cn_banbalunah
+						name_list_basque = cn_iruna
+					}
+				}
+				b_gares = {
+					province = 18687
+
+					color = { 140 130 0 }
+				}
+				b_artajona = {
+					province = 18688
+
+					color = { 140 130 0 }
+				}
+				b_aribe = {
+					province = 18689
+
+					color = { 140 130 0 }
+				}
+				b_amaiur = {
+					province = 18690
+
+					color = { 105 100 20 }
+				}
+				b_ultzama = {
+					province = 18691
+
+					color = { 140 130 0 }
+				}
+			}
+			c_sanguesa = {
+				color = { 155 145 15 }
+				b_sanguesa = {
+					province = 18692
+
+					color = { 140 130 0 }
+				}
+				b_leyre = {
+					province = 18693
+
+					color = { 140 130 0 }
+				}
+				b_isaba = {
+					province = 18694
+
+					color = { 110 65 20 }
+				}
+			}
+			c_viana = {
+				color = { 155 145 15 }
+				b_viana = {
+					province = 18695
+
+					color = { 140 130 0 }
+				}
+				b_lizarra = {
+					province = 1809
+
+					color = { 140 130 0 }
+				}
+				b_zuniga = {
+					province = 18696
+
+					color = { 140 130 0 }
+				}
+				b_lerin = {
+					province = 18697
+
+					color = { 140 130 0 }
+				}
+				b_los_arcos = {
+					province = 18698
+
+					color = { 140 130 0 }
+				}
+			}
+			c_olite = {
+				color = { 155 145 15 }
+				b_peralta_olite = {
+					province = 18699
+
+					color = { 140 130 0 }
+				}
+				b_tafalla = {
+					province = 18700
+
+					color = { 140 130 0 }
+				}
+				b_olite = {
+					province = 1889
+
+					color = { 140 130 0 }
+				}
+				b_valtierra = {
+					province = 18701
+
+					color = { 140 130 0 }
+				}
+			}
+			c_tudela = {
+				color = { 155 145 15 }
+				b_alfaro = {
+					province = 18702
+
+					color = { 155 145 15 }
+				}
+				b_tudela = {
+					province = 1890
+
+					color = { 155 145 15 }
+				}
+				b_tudilen = {
+					province = 18703
+
+					color = { 155 145 15 }
+				}
+				b_monteagudo2 = {
+					province = 18704
+
+					color = { 155 145 15 }
+				}
+			}
+			c_tarazona = {
+				color = { 155 145 15 }
+				b_tarazona = {
+					province = 1902
+
+					color = { 155 145 15 }
+				}
+				b_agreda = {
+					province = 18705
+
+					color = { 155 145 15 }
+				}
+				b_gomara = {
+					province = 18706
+
+					color = { 155 145 15 }
+				}
+			}
+			c_calahorra = {
+				color = { 155 145 15 }
+				b_calahorra = {
+					province = 18707
+
+					color = { 155 145 15 }
+				}
+				b_arnedo = {
+					province = 18708
+
+					color = { 155 145 15 }
+				}
+				b_autol = {
+					province = 18709
+
+					color = { 155 145 15 }
+				}
+			}
+		}
+		d_najera = {
+			color = { 170 215 145 }
+			capital = c_najera
+
+			c_najera = {
+				color = { 130 125 25 }
+				b_najera = {
+					province = 1811
+
+					color = { 130 125 25 }
+				}
+				b_haro = {
+					province = 18710
+
+					color = { 130 125 25 }
+				}
+				b_berceo = {
+					province = 18711
+
+					color = { 130 125 25 }
+				}
+				b_cardenas = {
+					province = 18712
+
+					color = { 130 125 25 }
+				}
+			}
+			c_logrono = {
+				color = { 50 125 25 }
+				b_lodosa = {
+					province = 18713
+
+					color = { 50 125 25 }
+				}
+				b_logrono = {
+					province = 1810
+
+					color = { 50 125 25 }
+				}
+				b_cameros = {
+					province = 1903
+
+					color = { 50 125 25 }
+				}
+				b_viguera = {
+					province = 18714
+
+					color = { 50 125 25 }
+				}
+				b_navarrete = {
+					province = 18715
+
+					color = { 50 125 25 }
+				}
+			}
+		}
+		d_viscaya = {
+			color = { 235 205 130 }
+			capital = c_viscaya
+
+			c_viscaya = {
+				color = { 115 90 0 }
+				b_bilibio = { #Vizcaya
+					province = 1803
+
+					color = { 115 90 0 }
+				}
+				b_bermeo = {
+					province = 18716
+
+					color = { 115 90 0 }
+				}
+				b_onate = {
+					province = 18717
+
+					color = { 230 180 20 }
+				}
+				b_amurrio = {
+					province = 18718
+
+					color = { 230 180 20 }
+				}
+				b_durango = {
+					province = 18719
+
+					color = { 230 180 20 }
+				}
+				b_ondarroa = {
+					province = 18720
+
+					color = { 230 180 20 }
+				}
+			}
+			c_alava = {
+				color = { 105 100 20 }
+				b_heredia = {
+					province = 18721
+
+					color = { 115 90 0 }
+				}
+				b_laguardia = {
+					province = 18722
+
+					color = { 230 180 20 }
+				}
+				b_trevino = {
+					province = 18723
+
+					color = { 230 180 20 }
+				}
+				b_gasteiz = {
+					province = 1808
+
+					color = { 115 90 0 }
+				}
+				b_alava = {
+					province = 18724
+
+					color = { 115 90 0 }
+				}
+			}
+			c_ipuskoa = {
+				color = { 105 100 20 }
+				b_irun = {
+					province = 1805
+
+					color = { 105 100 20 }
+				}
+				b_tolosa = {
+					province = 1804
+
+					color = { 105 100 20 }
+				}
+				b_izurum = {
+					province = 18725
+
+					color = { 105 100 20 }
+					
+					cultural_names = {
+						name_list_castilian = cn_sansebastian 
+						name_list_portuguese = cn_sansebastian 
+						name_list_visigothic = cn_sansebastian 
+						name_list_galician = cn_sansebastian 
+						name_list_asturleonese = cn_sansebastian 
+						name_list_aragonese = cn_sansebastian 
+						name_list_suebi = cn_sansebastian 
+					}
+				}
+				b_gorriti = {
+					province = 18726
+
+					color = { 105 100 20 }
+				}
+				b_alsasua = {
+					province = 18727
+
+					color = { 105 100 20 }
+				}
+				b_arantza = {
+					province = 18728
+
+					color = { 105 100 20 }
+				}
+				b_orio = {
+					province = 18729
+
+					color = { 105 100 20 }
+				}
+			}
+		}
+	}

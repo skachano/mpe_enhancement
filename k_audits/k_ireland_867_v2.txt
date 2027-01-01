@@ -1,0 +1,4113 @@
+	k_ireland = {
+		color = { 6 127 2 }
+
+		capital = c_dublin
+
+		d_meath = {
+			color = { 49 249 72 }
+			capital = c_meath
+
+			c_meath = {
+				color = { 40 230 65 }
+				b_uisneach = {
+					province = 14468
+
+					color = { 40 230 65 }
+				}
+				b_mullingar = {
+					province = 36
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_mullingar
+						name_list_gaelic = cn_mullingar
+						name_list_welsh = cn_mullingar
+						name_list_cornish = cn_mullingar
+						name_list_cumbrian = cn_mullingar
+						name_list_pictish = cn_mullingar
+						name_list_breton = cn_mullingar
+					}
+				}
+				b_kells = {
+					province = 14469
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_ceanannas
+						name_list_gaelic = cn_ceanannas
+						name_list_welsh = cn_ceanannas
+						name_list_cornish = cn_ceanannas
+						name_list_cumbrian = cn_ceanannas
+						name_list_pictish = cn_ceanannas
+						name_list_breton = cn_ceanannas
+					}
+				}
+				b_fore = {
+					province = 14470
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_fore
+						name_list_gaelic = cn_fore
+						name_list_welsh = cn_fore
+						name_list_cornish = cn_fore
+						name_list_cumbrian = cn_fore
+						name_list_pictish = cn_fore
+						name_list_breton = cn_fore
+					}
+				}
+				b_clonard = { #historical note: monastery/important church
+					province = 31
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_clonard
+						name_list_gaelic = cn_clonard
+						name_list_welsh = cn_clonard
+						name_list_cornish = cn_clonard
+						name_list_cumbrian = cn_clonard
+						name_list_pictish = cn_clonard
+						name_list_breton = cn_clonard
+					}
+				}
+				b_delvin = {
+					province = 14471
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_dealbhna
+						name_list_gaelic = cn_dealbhna
+						name_list_welsh = cn_dealbhna
+						name_list_cornish = cn_dealbhna
+						name_list_cumbrian = cn_dealbhna
+						name_list_pictish = cn_dealbhna
+						name_list_breton = cn_dealbhna
+					}
+				}
+			}
+			c_dublin = {
+				color = { 55 250 85 }
+				b_dublin = {
+					province = 28
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_norse = cn_dyflinn
+						name_list_norwegian = cn_dyflinn
+						name_list_danish = cn_dyflinn
+						name_list_swedish = cn_dyflinn
+						name_list_irish = cn_dubhlinn
+						name_list_gaelic = cn_dubhlinn
+						name_list_welsh = cn_dulyn
+						name_list_cornish = cn_dulyn
+						name_list_cumbrian = cn_dulyn
+						name_list_pictish = cn_dulyn
+						name_list_breton = cn_dulyn
+					}
+				}
+				b_leixlip = {
+					province = 14472
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_norse = cn_lax_hlaup
+						name_list_norwegian = cn_lax_hlaup
+						name_list_danish = cn_lax_hlaup
+						name_list_swedish = cn_lax_hlaup
+						name_list_irish = cn_leim_an_bhradain
+						name_list_gaelic = cn_leim_an_bhradain
+						name_list_welsh = cn_leim_an_bhradain
+						name_list_cornish = cn_leim_an_bhradain
+						name_list_cumbrian = cn_leim_an_bhradain
+						name_list_pictish = cn_leim_an_bhradain
+						name_list_breton = cn_leim_an_bhradain
+					}
+				}
+			}
+			c_brega = {
+				color = { 55 230 85 }
+				b_teamhair = {
+					province = 14473
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_teamhair
+						name_list_gaelic = cn_teamhair
+						name_list_welsh = cn_teamhair
+						name_list_cornish = cn_teamhair
+						name_list_cumbrian = cn_teamhair
+						name_list_pictish = cn_teamhair
+						name_list_breton = cn_teamhair
+					}
+				}
+				b_brega = {
+					province = 14474
+
+					color = { 55 250 85 }
+				}
+				b_drogheda = {
+					province = 32
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_droichead_atha
+						name_list_gaelic = cn_droichead_atha
+						name_list_welsh = cn_droichead_atha
+						name_list_cornish = cn_droichead_atha
+						name_list_cumbrian = cn_droichead_atha
+						name_list_pictish = cn_droichead_atha
+						name_list_breton = cn_droichead_atha
+					}
+				}
+				b_knowth = {
+					province = 14475
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_knowth
+						name_list_gaelic = cn_knowth
+						name_list_welsh = cn_knowth
+						name_list_cornish = cn_knowth
+						name_list_cumbrian = cn_knowth
+						name_list_pictish = cn_knowth
+						name_list_breton = cn_knowth
+					}
+				}
+			}
+			c_south_brega = {
+				color = { 55 230 85 }
+				b_lagore = {
+					province = 14476
+
+					color = { 55 250 85 }
+
+					cultural_names = {
+						name_list_irish = cn_loch_gabhar
+						name_list_gaelic = cn_loch_gabhar
+						name_list_welsh = cn_loch_gabhar
+						name_list_cornish = cn_loch_gabhar
+						name_list_cumbrian = cn_loch_gabhar
+						name_list_pictish = cn_loch_gabhar
+						name_list_breton = cn_loch_gabhar
+					}
+				}
+				b_maynooth = {
+					province = 14477
+
+					color = { 55 250 85 }
+
+					cultural_names = {
+						name_list_irish = cn_maynooth
+						name_list_gaelic = cn_maynooth
+						name_list_welsh = cn_maynooth
+						name_list_cornish = cn_maynooth
+						name_list_cumbrian = cn_maynooth
+						name_list_pictish = cn_maynooth
+						name_list_breton = cn_maynooth
+					}
+				}
+				b_clontarf = {
+					province = 14478
+
+					color = { 55 250 85 }
+
+					cultural_names = {
+						name_list_irish = cn_clontarf
+						name_list_gaelic = cn_clontarf
+						name_list_welsh = cn_clontarf
+						name_list_cornish = cn_clontarf
+						name_list_cumbrian = cn_clontarf
+						name_list_pictish = cn_clontarf
+						name_list_breton = cn_clontarf
+					}
+				}
+				b_trim = {
+					province = 14479
+
+					color = { 55 250 85 }
+
+					cultural_names = {
+						name_list_irish = cn_baile_atha_troim
+						name_list_gaelic = cn_baile_atha_troim
+						name_list_welsh = cn_baile_atha_troim
+						name_list_cornish = cn_baile_atha_troim
+						name_list_cumbrian = cn_baile_atha_troim
+						name_list_pictish = cn_baile_atha_troim
+						name_list_breton = cn_baile_atha_troim
+					}
+				}
+			}
+			c_luighne = {
+				color = { 65 234 65 }
+				b_slane = {
+					province = 14480
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_slane
+						name_list_gaelic = cn_slane
+						name_list_welsh = cn_slane
+						name_list_cornish = cn_slane
+						name_list_cumbrian = cn_slane
+						name_list_pictish = cn_slane
+						name_list_breton = cn_slane
+					}
+				}
+				b_castlerahan = {
+					province = 14481
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlerahan
+						name_list_gaelic = cn_castlerahan
+						name_list_welsh = cn_castlerahan
+						name_list_cornish = cn_castlerahan
+						name_list_cumbrian = cn_castlerahan
+						name_list_pictish = cn_castlerahan
+						name_list_breton = cn_castlerahan
+					}
+				}
+			}
+			c_ciannachta = {
+				color = { 45 234 75 }
+				b_linns = {
+					province = 14482
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_linn_duachaill
+						name_list_gaelic = cn_linn_duachaill
+						name_list_welsh = cn_linn_duachaill
+						name_list_cornish = cn_linn_duachaill
+						name_list_cumbrian = cn_linn_duachaill
+						name_list_pictish = cn_linn_duachaill
+						name_list_breton = cn_linn_duachaill
+					}
+				}
+				b_ardee = {
+					province = 19
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_baile_atha_fhirdhia
+						name_list_gaelic = cn_baile_atha_fhirdhia
+						name_list_welsh = cn_baile_atha_fhirdhia
+						name_list_cornish = cn_baile_atha_fhirdhia
+						name_list_cumbrian = cn_baile_atha_fhirdhia
+						name_list_pictish = cn_baile_atha_fhirdhia
+						name_list_breton = cn_baile_atha_fhirdhia
+					}
+				}
+			}
+			c_athlone = {
+				color = { 49 210 65 }
+				b_athlone = {
+					province = 34
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_atha_luain
+						name_list_gaelic = cn_atha_luain
+						name_list_welsh = cn_atha_luain
+						name_list_cornish = cn_atha_luain
+						name_list_cumbrian = cn_atha_luain
+						name_list_pictish = cn_atha_luain
+						name_list_breton = cn_atha_luain
+					}
+				}
+				b_birr = { #Historical note: monastery
+					province = 33
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_baile_atha_bui
+						name_list_gaelic = cn_baile_atha_bui
+						name_list_welsh = cn_baile_atha_bui
+						name_list_cornish = cn_baile_atha_bui
+						name_list_cumbrian = cn_baile_atha_bui
+						name_list_pictish = cn_baile_atha_bui
+						name_list_breton = cn_baile_atha_bui
+					}
+				}
+				b_tullamore = {
+					province = 14483
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_tullamore
+						name_list_gaelic = cn_tullamore
+						name_list_welsh = cn_tullamore
+						name_list_cornish = cn_tullamore
+						name_list_cumbrian = cn_tullamore
+						name_list_pictish = cn_tullamore
+						name_list_breton = cn_tullamore
+					}
+				}
+				b_clonmacnoise = {
+					province = 14484
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_clonmacnoise
+						name_list_gaelic = cn_clonmacnoise
+						name_list_welsh = cn_clonmacnoise
+						name_list_cornish = cn_clonmacnoise
+						name_list_cumbrian = cn_clonmacnoise
+						name_list_pictish = cn_clonmacnoise
+						name_list_breton = cn_clonmacnoise
+					}
+				}
+			}
+		}
+		d_ulster = {
+			color = { 5 222 31 }
+			capital = c_ulster
+
+			c_ulster = {
+				color = { 25 230 35 }
+				b_dufferin = {
+					province = 14485
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_duibhthrian
+						name_list_gaelic = cn_duibhthrian
+						name_list_welsh = cn_duibhthrian
+						name_list_cornish = cn_duibhthrian
+						name_list_cumbrian = cn_duibhthrian
+						name_list_pictish = cn_duibhthrian
+						name_list_breton = cn_duibhthrian
+					}
+				}
+				b_downpatrick = {
+					province = 15
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_strangfjordr
+						name_list_swedish = cn_strangfjord
+						name_list_danish = cn_strangfjord
+						name_list_norse = cn_strangfjordr
+						name_list_irish = cn_dun_padraig
+						name_list_gaelic = cn_dun_padraig
+						name_list_welsh = cn_dun_padraig
+						name_list_cornish = cn_dun_padraig
+						name_list_cumbrian = cn_dun_padraig
+						name_list_pictish = cn_dun_padraig
+						name_list_breton = cn_dun_padraig
+					}
+				}
+				b_bangor = {
+					province = 8741
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_beannchar
+						name_list_gaelic = cn_beannchar
+						name_list_welsh = cn_beannchar
+						name_list_cornish = cn_beannchar
+						name_list_cumbrian = cn_beannchar
+						name_list_pictish = cn_beannchar
+						name_list_breton = cn_beannchar
+					}
+				}
+				b_castlereagh = {
+					province = 14486
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlereagh
+						name_list_gaelic = cn_castlereagh
+						name_list_welsh = cn_castlereagh
+						name_list_cornish = cn_castlereagh
+						name_list_cumbrian = cn_castlereagh
+						name_list_pictish = cn_castlereagh
+						name_list_breton = cn_castlereagh
+					}
+				}
+				b_ards = {
+					province = 14487
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_aird_uladh
+						name_list_gaelic = cn_aird_uladh
+						name_list_welsh = cn_aird_uladh
+						name_list_cornish = cn_aird_uladh
+						name_list_cumbrian = cn_aird_uladh
+						name_list_pictish = cn_aird_uladh
+						name_list_breton = cn_aird_uladh
+					}
+				}
+			}
+			c_iveagh = {
+				color = { 25 230 35 }
+				b_newry = {
+					province = 14488
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_newry
+						name_list_gaelic = cn_newry
+						name_list_welsh = cn_newry
+						name_list_cornish = cn_newry
+						name_list_cumbrian = cn_newry
+						name_list_pictish = cn_newry
+						name_list_breton = cn_newry
+					}
+				}
+				b_dromore = {
+					province = 14489
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_droim_mor
+						name_list_gaelic = cn_droim_mor
+						name_list_welsh = cn_droim_mor
+						name_list_cornish = cn_droim_mor
+						name_list_cumbrian = cn_droim_mor
+						name_list_pictish = cn_droim_mor
+						name_list_breton = cn_droim_mor
+					}
+				}
+				b_rathfriland = {
+					province = 14490
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_rath_fraoileann
+						name_list_gaelic = cn_rath_fraoileann
+						name_list_welsh = cn_rath_fraoileann
+						name_list_cornish = cn_rath_fraoileann
+						name_list_cumbrian = cn_rath_fraoileann
+						name_list_pictish = cn_rath_fraoileann
+						name_list_breton = cn_rath_fraoileann
+					}
+				}
+				b_mourne = {
+					province = 14491
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_murna
+						name_list_gaelic = cn_murna
+						name_list_welsh = cn_murna
+						name_list_cornish = cn_murna
+						name_list_cumbrian = cn_murna
+						name_list_pictish = cn_murna
+						name_list_breton = cn_murna
+					}
+				}
+				b_kinelarty = {
+					province = 14492
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cineal_fhagh
+						name_list_gaelic = cn_cineal_fhagh
+						name_list_welsh = cn_cineal_fhagh
+						name_list_cornish = cn_cineal_fhagh
+						name_list_cumbrian = cn_cineal_fhagh
+						name_list_pictish = cn_cineal_fhagh
+						name_list_breton = cn_cineal_fhagh
+					}
+				}
+			}
+			c_antrim = {
+				color = { 25 230 35 }
+				b_antrim = {
+					province = 14493
+
+					color = { 25 230 35 }
+				}
+				b_larne = {
+					province = 14494
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_larne
+						name_list_gaelic = cn_larne
+						name_list_welsh = cn_larne
+						name_list_cornish = cn_larne
+						name_list_cumbrian = cn_larne
+						name_list_pictish = cn_larne
+						name_list_breton = cn_larne
+						
+						name_list_norse = cn_ulfreksfjordr
+						name_list_norwegian = cn_ulfreksfjordr
+						name_list_swedish = cn_ulfreksfjordr
+						name_list_danish = cn_ulfreksfjordr
+					}
+				}
+				b_carrickfergus = {
+					province = 14
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_carraig_fhearghais
+						name_list_gaelic = cn_carraig_fhearghais
+						name_list_welsh = cn_carraig_fhearghais
+						name_list_cornish = cn_carraig_fhearghais
+						name_list_cumbrian = cn_carraig_fhearghais
+						name_list_pictish = cn_carraig_fhearghais
+						name_list_breton = cn_carraig_fhearghais
+					}
+				}
+				b_connor = {
+					province = 14495
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_con_doire
+						name_list_gaelic = cn_con_doire
+						name_list_welsh = cn_con_doire
+						name_list_cornish = cn_con_doire
+						name_list_cumbrian = cn_con_doire
+						name_list_pictish = cn_con_doire
+						name_list_breton = cn_con_doire
+					}
+				}
+			}
+			c_dal_riata = {
+				color = { 25 230 35 }
+				b_rathlin = {
+					province = 14496
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_rathlin
+						name_list_gaelic = cn_rathlin
+						name_list_welsh = cn_rathlin
+						name_list_cornish = cn_rathlin
+						name_list_cumbrian = cn_rathlin
+						name_list_pictish = cn_rathlin
+						name_list_breton = cn_rathlin
+					}
+				}
+				b_slemish = {
+					province = 13
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_sliabh_mis
+						name_list_gaelic = cn_sliabh_mis
+						name_list_welsh = cn_sliabh_mis
+						name_list_cornish = cn_sliabh_mis
+						name_list_cumbrian = cn_sliabh_mis
+						name_list_pictish = cn_sliabh_mis
+						name_list_breton = cn_sliabh_mis
+					}
+				}
+				b_dunluce = {
+					province = 14497
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dunluce
+						name_list_gaelic = cn_dunluce
+						name_list_welsh = cn_dunluce
+						name_list_cornish = cn_dunluce
+						name_list_cumbrian = cn_dunluce
+						name_list_pictish = cn_dunluce
+						name_list_breton = cn_dunluce
+					}
+				}
+				b_dunseverick = {
+					province = 14498
+
+					color = { 25 230 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_sobhairce
+						name_list_gaelic = cn_dun_sobhairce
+						name_list_welsh = cn_dun_sobhairce
+						name_list_cornish = cn_dun_sobhairce
+						name_list_cumbrian = cn_dun_sobhairce
+						name_list_pictish = cn_dun_sobhairce
+						name_list_breton = cn_dun_sobhairce
+					}
+				}
+			}
+		}
+		d_oriel = {
+			color = { 30 180 45 }
+			capital = c_oriel
+
+			c_oriel = {
+				color = { 30 180 45 }
+				b_airthir = {
+					province = 14499
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_english = cn_orior
+						name_list_norman = cn_orior
+						name_list_scottish = cn_orior
+					}
+				}
+				b_armagh = {
+					province = 17
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_ard_mhacha
+						name_list_gaelic = cn_ard_mhacha
+						name_list_welsh = cn_ard_mhacha
+						name_list_cornish = cn_ard_mhacha
+						name_list_cumbrian = cn_ard_mhacha
+						name_list_pictish = cn_ard_mhacha
+						name_list_breton = cn_ard_mhacha
+					}
+				}
+				b_threana = {
+					province = 14500
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_english = cn_tiranny
+						name_list_norman = cn_tiranny
+						name_list_scottish = cn_tiranny
+					}
+				}
+			}
+			c_louth = {
+				color = { 66 157 22 }
+				b_dundalk = {
+					province = 18
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_dealgan
+						name_list_gaelic = cn_dun_dealgan
+						name_list_welsh = cn_dun_dealgan
+						name_list_cornish = cn_dun_dealgan
+						name_list_cumbrian = cn_dun_dealgan
+						name_list_pictish = cn_dun_dealgan
+						name_list_breton = cn_dun_dealgan
+					}
+				}
+				b_louth_ireland = {
+					province = 14501
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_louth_ireland
+						name_list_gaelic = cn_louth_ireland
+						name_list_welsh = cn_louth_ireland
+						name_list_cornish = cn_louth_ireland
+						name_list_cumbrian = cn_louth_ireland
+						name_list_pictish = cn_louth_ireland
+						name_list_breton = cn_louth_ireland
+					}
+				}
+				b_cairlinn = {
+					province = 14502
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_norse = cn_kerlingfjordr
+						name_list_swedish = cn_kerlingfjordr
+						name_list_danish = cn_kerlingfjordr
+						name_list_norwegian = cn_kerlingfjordr
+						name_list_english = cn_carlingford
+						name_list_norman = cn_carlingford
+						name_list_scottish = cn_carlingford
+					}
+				}
+			}
+			c_tyrone = {
+				color = { 66 157 22 }
+				b_dungannon = {
+					province = 8743
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_geanainn
+						name_list_gaelic = cn_dun_geanainn
+						name_list_welsh = cn_dun_geanainn
+						name_list_cornish = cn_dun_geanainn
+						name_list_cumbrian = cn_dun_geanainn
+						name_list_pictish = cn_dun_geanainn
+						name_list_breton = cn_dun_geanainn
+					}
+				}
+				b_omagh = {
+					province = 14503
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_omagh
+						name_list_gaelic = cn_omagh
+						name_list_welsh = cn_omagh
+						name_list_cornish = cn_omagh
+						name_list_cumbrian = cn_omagh
+						name_list_pictish = cn_omagh
+						name_list_breton = cn_omagh
+					}
+				}
+				b_loughinsholin = {
+					province = 14504
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_loughinsholin
+						name_list_gaelic = cn_loughinsholin
+						name_list_welsh = cn_loughinsholin
+						name_list_cornish = cn_loughinsholin
+						name_list_cumbrian = cn_loughinsholin
+						name_list_pictish = cn_loughinsholin
+						name_list_breton = cn_loughinsholin
+					}
+				}
+				b_donnagrenan = {
+					province = 14505
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_na_grianan
+						name_list_gaelic = cn_dun_na_grianan
+						name_list_welsh = cn_dun_na_grianan
+						name_list_cornish = cn_dun_na_grianan
+						name_list_cumbrian = cn_dun_na_grianan
+						name_list_pictish = cn_dun_na_grianan
+						name_list_breton = cn_dun_na_grianan
+					}
+				}
+				b_tullyhogue = {
+					province = 14506
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_tulach_oc
+						name_list_gaelic = cn_tulach_oc
+						name_list_welsh = cn_tulach_oc
+						name_list_cornish = cn_tulach_oc
+						name_list_cumbrian = cn_tulach_oc
+						name_list_pictish = cn_tulach_oc
+						name_list_breton = cn_tulach_oc
+					}
+				}
+			}
+			c_monaghan = {
+				color = { 66 157 22 }
+				b_monaghan = {
+					province = 14507
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_monaghan
+						name_list_gaelic = cn_monaghan
+						name_list_welsh = cn_monaghan
+						name_list_cornish = cn_monaghan
+						name_list_cumbrian = cn_monaghan
+						name_list_pictish = cn_monaghan
+						name_list_breton = cn_monaghan
+					}
+				}
+				b_clogher = {
+					province = 8742
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_clochar
+						name_list_gaelic = cn_clochar
+						name_list_welsh = cn_clochar
+						name_list_cornish = cn_clochar
+						name_list_cumbrian = cn_clochar
+						name_list_pictish = cn_clochar
+						name_list_breton = cn_clochar
+					}
+				}
+				b_clones = {
+					province = 14508
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_english = cn_clones
+						name_list_norman = cn_clones
+						name_list_scottish = cn_clones
+					}
+				}
+				b_crich_mugdornd = {
+					province = 14509
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_english = cn_cremorne
+						name_list_norman = cn_cremorne
+						name_list_scottish = cn_cremorne
+					}
+				}
+			}
+		}
+		d_ailech = {
+			color = { 66 157 22 }
+			capital = c_ailech
+
+			c_ailech = {
+				color = { 66 157 22 }
+				b_ailech = {
+					province = 14510
+
+					color = { 30 180 45 }
+				}
+				b_raphoe = { #historical note: monastery
+					province = 10
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_rath_bhoth
+						name_list_gaelic = cn_rath_bhoth
+						name_list_pictish = cn_rath_bhoth
+						name_list_welsh = cn_rath_bhoth
+						name_list_cumbrian = cn_rath_bhoth
+						name_list_cornish = cn_rath_bhoth
+						name_list_breton = cn_rath_bhoth
+					}
+				}
+				b_fahan = {
+					province = 11
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_fathain
+						name_list_gaelic = cn_fathain
+						name_list_pictish = cn_fathain
+						name_list_welsh = cn_fathain
+						name_list_cumbrian = cn_fathain
+						name_list_cornish = cn_fathain
+						name_list_breton = cn_fathain
+					}
+				}
+				b_kilmacrenan = {
+					province = 14511
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_mhic_reanain
+						name_list_gaelic = cn_cill_mhic_reanain
+						name_list_pictish = cn_cill_mhic_reanain
+						name_list_welsh = cn_cill_mhic_reanain
+						name_list_cumbrian = cn_cill_mhic_reanain
+						name_list_cornish = cn_cill_mhic_reanain
+						name_list_breton = cn_cill_mhic_reanain
+					}
+				}
+				b_inishowen = {
+					province = 14512
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_inishowen
+						name_list_gaelic = cn_inishowen
+						name_list_pictish = cn_inishowen
+						name_list_welsh = cn_inishowen
+						name_list_cumbrian = cn_inishowen
+						name_list_cornish = cn_inishowen
+						name_list_breton = cn_inishowen
+					}
+				}
+				b_fanad = {
+					province = 14513
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_fanaid
+						name_list_gaelic = cn_fanaid
+						name_list_pictish = cn_fanaid
+						name_list_welsh = cn_fanaid
+						name_list_cumbrian = cn_fanaid
+						name_list_cornish = cn_fanaid
+						name_list_breton = cn_fanaid
+					}
+				}
+				b_bredach = {
+					province = 14514
+					
+					color = { 66 157 22 }
+				}
+				b_carrickabraghy = {
+					province = 14515
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_charraig_bhrachai
+						name_list_gaelic = cn_charraig_bhrachai
+						name_list_pictish = cn_charraig_bhrachai
+						name_list_welsh = cn_charraig_bhrachai
+						name_list_cumbrian = cn_charraig_bhrachai
+						name_list_cornish = cn_charraig_bhrachai
+						name_list_breton = cn_charraig_bhrachai
+					}
+				}
+			}
+			c_tyrconnell = {
+				color = { 66 157 22 }
+				b_donegal = {
+					province = 9
+
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_na_ngall
+						name_list_gaelic = cn_dun_na_ngall
+						name_list_pictish = cn_dun_na_ngall
+						name_list_welsh = cn_dun_na_ngall
+						name_list_cumbrian = cn_dun_na_ngall
+						name_list_cornish = cn_dun_na_ngall
+						name_list_breton = cn_dun_na_ngall
+					}
+				}
+				b_toraigh = {
+					province = 14516
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_english = cn_tory
+						name_list_norman = cn_tory
+						name_list_scottish = cn_tory
+					}
+				}
+				b_tirhugh = {
+					province = 14517
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_tir_aodha
+						name_list_gaelic = cn_tir_aodha
+						name_list_pictish = cn_tir_aodha
+						name_list_welsh = cn_tir_aodha
+						name_list_cumbrian = cn_tir_aodha
+						name_list_cornish = cn_tir_aodha
+						name_list_breton = cn_tir_aodha
+					}
+				}
+				b_banagh = {
+					province = 14518
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_banagh
+						name_list_gaelic = cn_banagh
+						name_list_pictish = cn_banagh
+						name_list_welsh = cn_banagh
+						name_list_cumbrian = cn_banagh
+						name_list_cornish = cn_banagh
+						name_list_breton = cn_banagh
+					}
+				}
+				b_dungloe = {
+					province = 14519
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_clochan_liath
+						name_list_gaelic = cn_an_clochan_liath
+						name_list_pictish = cn_an_clochan_liath
+						name_list_welsh = cn_an_clochan_liath
+						name_list_cumbrian = cn_an_clochan_liath
+						name_list_cornish = cn_an_clochan_liath
+						name_list_breton = cn_an_clochan_liath
+					}
+				}
+				b_boylagh = {
+					province = 14520
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_baollaigh
+						name_list_gaelic = cn_baollaigh
+						name_list_pictish = cn_baollaigh
+						name_list_welsh = cn_baollaigh
+						name_list_cumbrian = cn_baollaigh
+						name_list_cornish = cn_baollaigh
+						name_list_breton = cn_baollaigh
+					}
+				}
+				b_killybegs = {
+					province = 14521
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_na_cealla_beaga
+						name_list_gaelic = cn_na_cealla_beaga
+						name_list_pictish = cn_na_cealla_beaga
+						name_list_welsh = cn_na_cealla_beaga
+						name_list_cumbrian = cn_na_cealla_beaga
+						name_list_cornish = cn_na_cealla_beaga
+						name_list_breton = cn_na_cealla_beaga
+					}
+				}
+			}
+			c_ardstraw = {
+				color = { 100 195 145 }
+				b_castlederg = {
+					province = 14522
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlederg
+						name_list_gaelic = cn_castlederg
+						name_list_pictish = cn_castlederg
+						name_list_welsh = cn_castlederg
+						name_list_cumbrian = cn_castlederg
+						name_list_cornish = cn_castlederg
+						name_list_breton = cn_castlederg
+					}
+				}
+				b_ardstraw = {
+					province = 14523
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_ardstraw
+						name_list_gaelic = cn_ardstraw
+						name_list_pictish = cn_ardstraw
+						name_list_welsh = cn_ardstraw
+						name_list_cumbrian = cn_ardstraw
+						name_list_cornish = cn_ardstraw
+						name_list_breton = cn_ardstraw
+					}
+				}
+				b_strabane = {
+					province = 14524
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_strabane
+						name_list_gaelic = cn_strabane
+						name_list_pictish = cn_strabane
+						name_list_welsh = cn_strabane
+						name_list_cumbrian = cn_strabane
+						name_list_cornish = cn_strabane
+						name_list_breton = cn_strabane
+					}
+				}
+				b_stranorlar = {
+					province = 14525
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_srath_an_urlair
+						name_list_gaelic = cn_srath_an_urlair
+						name_list_pictish = cn_srath_an_urlair
+						name_list_welsh = cn_srath_an_urlair
+						name_list_cumbrian = cn_srath_an_urlair
+						name_list_cornish = cn_srath_an_urlair
+						name_list_breton = cn_srath_an_urlair
+					}
+				}
+			}
+			c_derry = {
+				color = { 66 157 22 }
+				b_coleraine = {
+					province = 14526
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_coleraine
+						name_list_gaelic = cn_coleraine
+						name_list_pictish = cn_coleraine
+						name_list_welsh = cn_coleraine
+						name_list_cumbrian = cn_coleraine
+						name_list_cornish = cn_coleraine
+						name_list_breton = cn_coleraine
+					}
+				}
+				b_derry = {
+					province = 12
+					
+					color = { 66 157 22 }
+					
+					cultural_names = {
+						name_list_irish = cn_daire_coluimb_chille
+						name_list_gaelic = cn_daire_coluimb_chille
+						name_list_pictish = cn_daire_coluimb_chille
+						name_list_welsh = cn_daire_coluimb_chille
+						name_list_cumbrian = cn_daire_coluimb_chille
+						name_list_cornish = cn_daire_coluimb_chille
+						name_list_breton = cn_daire_coluimb_chille
+						name_list_norse = cn_ulfkelsfjordr
+						name_list_norwegian = cn_ulfkelsfjordr
+						name_list_swedish = cn_ulfkelsfjordr
+						name_list_danish = cn_ulfkelsfjordr
+					}
+				}
+				b_dungiven = {
+					province = 14527
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_geimhin
+						name_list_gaelic = cn_dun_geimhin
+						name_list_pictish = cn_dun_geimhin
+						name_list_welsh = cn_dun_geimhin
+						name_list_cumbrian = cn_dun_geimhin
+						name_list_cornish = cn_dun_geimhin
+						name_list_breton = cn_dun_geimhin
+					}
+				}
+				b_moycosquin = {
+					province = 14528
+
+					color = { 30 180 45 }
+					
+					cultural_names = {
+						name_list_irish = cn_maigh_choscain
+						name_list_gaelic = cn_maigh_choscain
+						name_list_pictish = cn_maigh_choscain
+						name_list_welsh = cn_maigh_choscain
+						name_list_cumbrian = cn_maigh_choscain
+						name_list_cornish = cn_maigh_choscain
+						name_list_breton = cn_maigh_choscain
+					}
+				}
+			}
+			c_fermanagh = {
+				color = { 95 221 121 }
+				b_lisnaskea = {
+					province = 25
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_liosnasceithe
+						name_list_gaelic = cn_liosnasceithe
+						name_list_pictish = cn_liosnasceithe
+						name_list_welsh = cn_liosnasceithe
+						name_list_cumbrian = cn_liosnasceithe
+						name_list_cornish = cn_liosnasceithe
+						name_list_breton = cn_liosnasceithe
+					}
+				}
+				b_ballyshannon = {
+					province = 14529
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_beal_atha_seanaidh
+						name_list_gaelic = cn_beal_atha_seanaidh
+						name_list_pictish = cn_beal_atha_seanaidh
+						name_list_welsh = cn_beal_atha_seanaidh
+						name_list_cumbrian = cn_beal_atha_seanaidh
+						name_list_cornish = cn_beal_atha_seanaidh
+						name_list_breton = cn_beal_atha_seanaidh
+					}
+				}
+				b_enniskillen = {
+					province = 14530
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_enniskillen
+						name_list_gaelic = cn_enniskillen
+						name_list_pictish = cn_enniskillen
+						name_list_welsh = cn_enniskillen
+						name_list_cumbrian = cn_enniskillen
+						name_list_cornish = cn_enniskillen
+						name_list_breton = cn_enniskillen
+					}
+				}
+				b_fermanagh = {
+					province = 14531
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_fermanagh
+						name_list_gaelic = cn_fermanagh
+						name_list_pictish = cn_fermanagh
+						name_list_welsh = cn_fermanagh
+						name_list_cumbrian = cn_fermanagh
+						name_list_cornish = cn_fermanagh
+						name_list_breton = cn_fermanagh
+					}
+				}
+				b_belleek = {
+					province = 14532
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_beal_leice
+						name_list_gaelic = cn_beal_leice
+						name_list_pictish = cn_beal_leice
+						name_list_welsh = cn_beal_leice
+						name_list_cumbrian = cn_beal_leice
+						name_list_cornish = cn_beal_leice
+						name_list_breton = cn_beal_leice
+					}
+				}
+			}
+		}
+		d_connacht = {
+			color = { 43 229 108 }
+			capital = c_cruachan
+
+			c_cruachan = {
+				color = { 15 190 70 }
+				# 867 historical redraw from c_mayo
+				b_cruachu = {
+					province = 8745
+
+					color = { 15 190 70 }
+				}
+				b_carrick_mcdermott = {
+					province = 14533
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_carraig_mhic_dhiarmada
+						name_list_gaelic = cn_carraig_mhic_dhiarmada
+						name_list_pictish = cn_carraig_mhic_dhiarmada
+						name_list_welsh = cn_carraig_mhic_dhiarmada
+						name_list_cumbrian = cn_carraig_mhic_dhiarmada
+						name_list_cornish = cn_carraig_mhic_dhiarmada
+						name_list_breton = cn_carraig_mhic_dhiarmada
+					}
+				}
+				b_elphin = {
+					province = 14534
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_ail_finn
+						name_list_gaelic = cn_ail_finn
+						name_list_pictish = cn_ail_finn
+						name_list_welsh = cn_ail_finn
+						name_list_cumbrian = cn_ail_finn
+						name_list_cornish = cn_ail_finn
+						name_list_breton = cn_ail_finn
+					}
+				}
+				b_roscommon = {
+					province = 14535
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_roscommon
+						name_list_gaelic = cn_roscommon
+						name_list_pictish = cn_roscommon
+						name_list_welsh = cn_roscommon
+						name_list_cumbrian = cn_roscommon
+						name_list_cornish = cn_roscommon
+						name_list_breton = cn_roscommon
+					}
+				}
+			}
+			c_connacht = {
+				color = { 45 230 70 }
+				b_ballinasloe = {
+					province = 8747
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_beal_atha
+						name_list_gaelic = cn_beal_atha
+						name_list_pictish = cn_beal_atha
+						name_list_welsh = cn_beal_atha
+						name_list_cumbrian = cn_beal_atha
+						name_list_cornish = cn_beal_atha
+						name_list_breton = cn_beal_atha
+					}
+				}
+				b_da_chainoc = {
+					province = 14536
+
+					color = { 45 230 70 }
+				}
+				b_athenry = {
+					province = 23
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_atha_na_riogh
+						name_list_gaelic = cn_atha_na_riogh
+						name_list_pictish = cn_atha_na_riogh
+						name_list_welsh = cn_atha_na_riogh
+						name_list_cumbrian = cn_atha_na_riogh
+						name_list_cornish = cn_atha_na_riogh
+						name_list_breton = cn_atha_na_riogh
+					}
+				}
+				b_clonfert = {
+					province = 14537
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_cluain_fearta
+						name_list_gaelic = cn_cluain_fearta
+						name_list_pictish = cn_cluain_fearta
+						name_list_welsh = cn_cluain_fearta
+						name_list_cumbrian = cn_cluain_fearta
+						name_list_cornish = cn_cluain_fearta
+						name_list_breton = cn_cluain_fearta
+					}
+				}
+				b_clontuskert = {
+					province = 14538
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_cluain_tuaiscirt
+						name_list_gaelic = cn_cluain_tuaiscirt
+						name_list_pictish = cn_cluain_tuaiscirt
+						name_list_welsh = cn_cluain_tuaiscirt
+						name_list_cumbrian = cn_cluain_tuaiscirt
+						name_list_cornish = cn_cluain_tuaiscirt
+						name_list_breton = cn_cluain_tuaiscirt
+					}
+				}
+			}
+			c_west_connacht = {
+				color = { 55 210 120 }
+				b_oughterard = {
+					province = 20
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_uachtar_ard
+						name_list_gaelic = cn_uachtar_ard
+						name_list_pictish = cn_uachtar_ard
+						name_list_welsh = cn_uachtar_ard
+						name_list_cumbrian = cn_uachtar_ard
+						name_list_cornish = cn_uachtar_ard
+						name_list_breton = cn_uachtar_ard
+					}
+				}
+				b_moycullen = {
+					province = 14539
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_moycullen
+						name_list_gaelic = cn_moycullen
+						name_list_pictish = cn_moycullen
+						name_list_welsh = cn_moycullen
+						name_list_cumbrian = cn_moycullen
+						name_list_cornish = cn_moycullen
+						name_list_breton = cn_moycullen
+					}
+				}
+				b_cong = {
+					province = 14540
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_cunga_fheichin
+						name_list_gaelic = cn_cunga_fheichin
+						name_list_pictish = cn_cunga_fheichin
+						name_list_welsh = cn_cunga_fheichin
+						name_list_cumbrian = cn_cunga_fheichin
+						name_list_cornish = cn_cunga_fheichin
+						name_list_breton = cn_cunga_fheichin
+					}
+				}
+				b_galway = {
+					province = 14541
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_bhun_na_gaillimhe
+						name_list_gaelic = cn_dun_bhun_na_gaillimhe
+						name_list_pictish = cn_dun_bhun_na_gaillimhe
+						name_list_welsh = cn_dun_bhun_na_gaillimhe
+						name_list_cumbrian = cn_dun_bhun_na_gaillimhe
+						name_list_cornish = cn_dun_bhun_na_gaillimhe
+						name_list_breton = cn_dun_bhun_na_gaillimhe
+					}
+				}
+			}
+			c_maigh_seola = {
+				color = { 60 210 125 }
+				b_tuam = {
+					province = 8746
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_tuaim_da_ghualann
+						name_list_gaelic = cn_tuaim_da_ghualann
+						name_list_pictish = cn_tuaim_da_ghualann
+						name_list_welsh = cn_tuaim_da_ghualann
+						name_list_cumbrian = cn_tuaim_da_ghualann
+						name_list_cornish = cn_tuaim_da_ghualann
+						name_list_breton = cn_tuaim_da_ghualann
+					}
+				}
+				b_annaghdown = {
+					province = 14542
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_eanach_dhuin
+						name_list_gaelic = cn_eanach_dhuin
+						name_list_pictish = cn_eanach_dhuin
+						name_list_welsh = cn_eanach_dhuin
+						name_list_cumbrian = cn_eanach_dhuin
+						name_list_cornish = cn_eanach_dhuin
+						name_list_breton = cn_eanach_dhuin
+					}
+				}
+				b_knockmoy = {
+					province = 14543
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_chnoc_muaidhe
+						name_list_gaelic = cn_chnoc_muaidhe
+						name_list_pictish = cn_chnoc_muaidhe
+						name_list_welsh = cn_chnoc_muaidhe
+						name_list_cumbrian = cn_chnoc_muaidhe
+						name_list_cornish = cn_chnoc_muaidhe
+						name_list_breton = cn_chnoc_muaidhe
+					}
+				}
+				b_roscam = {
+					province = 14544
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_ros_cam
+						name_list_gaelic = cn_ros_cam
+						name_list_pictish = cn_ros_cam
+						name_list_welsh = cn_ros_cam
+						name_list_cumbrian = cn_ros_cam
+						name_list_cornish = cn_ros_cam
+						name_list_breton = cn_ros_cam
+					}
+				}
+			}
+			c_soghain = {
+				color = { 35 195 70 }
+				b_dunmore = {
+					province = 14545
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_soghain
+						name_list_gaelic = cn_soghain
+						name_list_pictish = cn_soghain
+						name_list_welsh = cn_soghain
+						name_list_cumbrian = cn_soghain
+						name_list_cornish = cn_soghain
+						name_list_breton = cn_soghain
+					}
+				}
+				b_castlerea = {
+					province = 14546
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlerea
+						name_list_gaelic = cn_castlerea
+						name_list_pictish = cn_castlerea
+						name_list_welsh = cn_castlerea
+						name_list_cumbrian = cn_castlerea
+						name_list_cornish = cn_castlerea
+						name_list_breton = cn_castlerea
+					}
+				}
+				b_dun_iomain = {
+					province = 14547
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_english = cn_dunamon
+						name_list_gaelic = cn_dunamon
+						name_list_pictish = cn_dunamon
+					}
+				}
+			}
+			c_aidhne = {
+				color = { 15 195 70 }
+				b_gort = {
+					province = 14548
+
+					color = { 32 115 30 }
+				}
+				b_siol_anmchadha = {
+					province = 14549
+
+					color = { 32 115 30 }
+				}
+				b_kinvarra = {
+					province = 14550
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_cinn_mhara
+						name_list_gaelic = cn_cinn_mhara
+						name_list_pictish = cn_cinn_mhara
+						name_list_welsh = cn_cinn_mhara
+						name_list_cumbrian = cn_cinn_mhara
+						name_list_cornish = cn_cinn_mhara
+						name_list_breton = cn_cinn_mhara
+					}
+				}
+				b_loughrea = {
+					province = 14551
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_maenmaige
+						name_list_gaelic = cn_maenmaige
+						name_list_pictish = cn_maenmaige
+						name_list_welsh = cn_maenmaige
+						name_list_cumbrian = cn_maenmaige
+						name_list_cornish = cn_maenmaige
+						name_list_breton = cn_maenmaige
+					}
+				}
+				b_kilmacduagh = {
+					province = 14552
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_chill_mac_duach
+						name_list_gaelic = cn_chill_mac_duach
+						name_list_pictish = cn_chill_mac_duach
+						name_list_welsh = cn_chill_mac_duach
+						name_list_cumbrian = cn_chill_mac_duach
+						name_list_cornish = cn_chill_mac_duach
+						name_list_breton = cn_chill_mac_duach
+					}
+				}
+			}
+		}
+		d_iar_connacht = {
+			color = { 225 135 140 }
+			capital = c_conmhaicne_mara
+
+			c_conmhaicne_mara = {
+				color = { 15 195 70 }
+				# 867 historical redraw from c_connemara
+				b_connemara = {
+					province = 14553
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_conmhaicne_mara
+						name_list_gaelic = cn_conmhaicne_mara
+						name_list_pictish = cn_conmhaicne_mara
+						name_list_welsh = cn_conmhaicne_mara
+						name_list_cumbrian = cn_conmhaicne_mara
+						name_list_cornish = cn_conmhaicne_mara
+						name_list_breton = cn_conmhaicne_mara
+					}
+				}
+				b_delbhna = {
+					province = 14554
+
+					color = { 45 230 70 }
+				}
+				b_aran_ireland = {
+					province = 14555
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_arann
+						name_list_gaelic = cn_arann
+						name_list_pictish = cn_arann
+						name_list_welsh = cn_arann
+						name_list_cumbrian = cn_arann
+						name_list_cornish = cn_arann
+						name_list_breton = cn_arann
+					}
+				}
+				b_inishbofin = {
+					province = 14556
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_inis_bo_finne
+						name_list_gaelic = cn_inis_bo_finne
+						name_list_pictish = cn_inis_bo_finne
+						name_list_welsh = cn_inis_bo_finne
+						name_list_cumbrian = cn_inis_bo_finne
+						name_list_cornish = cn_inis_bo_finne
+						name_list_breton = cn_inis_bo_finne
+					}
+				}
+			}
+			c_gailenga = {
+				color = { 35 185 70 }
+				b_castlebar = {
+					province = 21
+
+					color = { 15 190 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlebar
+						name_list_gaelic = cn_castlebar
+						name_list_pictish = cn_castlebar
+						name_list_welsh = cn_castlebar
+						name_list_cumbrian = cn_castlebar
+						name_list_cornish = cn_castlebar
+						name_list_breton = cn_castlebar
+					}
+				}
+				b_gailenga = {
+					province = 14557
+
+					color = { 45 230 70 }
+				}
+				b_mayo = {
+					province = 14558
+
+					color = { 15 190 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_maigh_eo
+						name_list_gaelic = cn_maigh_eo
+						name_list_pictish = cn_maigh_eo
+						name_list_welsh = cn_maigh_eo
+						name_list_cumbrian = cn_maigh_eo
+						name_list_cornish = cn_maigh_eo
+						name_list_breton = cn_maigh_eo
+					}
+				}
+			}
+			c_tir_amhalghadha = {
+				color = { 25 195 70 }
+				# 867 historical redraw from c_mayo2
+				b_bangor_erris = {
+					province = 14559
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_iorras
+						name_list_gaelic = cn_iorras
+						name_list_pictish = cn_iorras
+						name_list_welsh = cn_iorras
+						name_list_cumbrian = cn_iorras
+						name_list_cornish = cn_iorras
+						name_list_breton = cn_iorras
+					}
+				}
+				b_killala = {
+					province = 8748
+
+					color = { 15 190 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_ala
+						name_list_gaelic = cn_cill_ala
+						name_list_pictish = cn_cill_ala
+						name_list_welsh = cn_cill_ala
+						name_list_cumbrian = cn_cill_ala
+						name_list_cornish = cn_cill_ala
+						name_list_breton = cn_cill_ala
+					}
+				}
+				b_tirawley = {
+					province = 14560
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_tirawley
+						name_list_gaelic = cn_tirawley
+						name_list_pictish = cn_tirawley
+						name_list_welsh = cn_tirawley
+						name_list_cumbrian = cn_tirawley
+						name_list_cornish = cn_tirawley
+						name_list_breton = cn_tirawley
+					}
+				}
+				b_mhuirthead = {
+					province = 14561
+
+					color = { 15 190 70 }
+				}
+				b_belderrig = {
+					province = 14562
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_beal_deirg
+						name_list_gaelic = cn_beal_deirg
+						name_list_pictish = cn_beal_deirg
+						name_list_welsh = cn_beal_deirg
+						name_list_cumbrian = cn_beal_deirg
+						name_list_cornish = cn_beal_deirg
+						name_list_breton = cn_beal_deirg
+					}
+				}
+			}
+			c_luighne_connacht = {
+				color = { 15 185 70 }
+				b_luighne = {
+					province = 14563
+
+					color = { 45 230 70 }
+				}
+				b_ballymote = {
+					province = 14564
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_ballymote
+						name_list_gaelic = cn_ballymote
+						name_list_pictish = cn_ballymote
+						name_list_welsh = cn_ballymote
+						name_list_cumbrian = cn_ballymote
+						name_list_cornish = cn_ballymote
+						name_list_breton = cn_ballymote
+					}
+				}
+				b_achonry = {
+					province = 14565
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_achadh_conaire
+						name_list_gaelic = cn_achadh_conaire
+						name_list_pictish = cn_achadh_conaire
+						name_list_welsh = cn_achadh_conaire
+						name_list_cumbrian = cn_achadh_conaire
+						name_list_cornish = cn_achadh_conaire
+						name_list_breton = cn_achadh_conaire
+					}
+				}
+			}
+			c_umhaill = {
+				color = { 15 185 70 }
+				b_umhaill = {
+					province = 14566
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_english = cn_owel
+						name_list_norman = cn_owel
+						name_list_scottish = cn_owel
+					}
+				}
+				b_carra = {
+					province = 14567
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_conmaicne_ceara
+						name_list_gaelic = cn_conmaicne_ceara
+						name_list_pictish = cn_conmaicne_ceara
+						name_list_welsh = cn_conmaicne_ceara
+						name_list_cumbrian = cn_conmaicne_ceara
+						name_list_cornish = cn_conmaicne_ceara
+						name_list_breton = cn_conmaicne_ceara
+					}
+				}
+				b_murrisk = {
+					province = 14568
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_muraisc
+						name_list_gaelic = cn_muraisc
+						name_list_pictish = cn_muraisc
+						name_list_welsh = cn_muraisc
+						name_list_cumbrian = cn_muraisc
+						name_list_cornish = cn_muraisc
+						name_list_breton = cn_muraisc
+					}
+				}
+				b_achill = {
+					province = 14569
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_acaill
+						name_list_gaelic = cn_acaill
+						name_list_pictish = cn_acaill
+						name_list_welsh = cn_acaill
+						name_list_cumbrian = cn_acaill
+						name_list_cornish = cn_acaill
+						name_list_breton = cn_acaill
+					}
+				}
+				b_aughagower = {
+					province = 14570
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_achadh_ghobhair
+						name_list_gaelic = cn_achadh_ghobhair
+						name_list_pictish = cn_achadh_ghobhair
+						name_list_welsh = cn_achadh_ghobhair
+						name_list_cumbrian = cn_achadh_ghobhair
+						name_list_cornish = cn_achadh_ghobhair
+						name_list_breton = cn_achadh_ghobhair
+					}
+				}
+			}
+			c_breifne_west_coast = {
+				color = { 15 190 60 }
+				# 867 historical redraw from c_sligo
+				b_sligo = {
+					province = 22
+
+					color = { 15 190 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_sligeach
+						name_list_gaelic = cn_sligeach
+						name_list_pictish = cn_sligeach
+						name_list_welsh = cn_sligeach
+						name_list_cumbrian = cn_sligeach
+						name_list_cornish = cn_sligeach
+						name_list_breton = cn_sligeach
+					}
+				}
+				b_tireragh = {
+					province = 14571
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_tir_fhiachrach
+						name_list_gaelic = cn_tir_fhiachrach
+						name_list_pictish = cn_tir_fhiachrach
+						name_list_welsh = cn_tir_fhiachrach
+						name_list_cumbrian = cn_tir_fhiachrach
+						name_list_cornish = cn_tir_fhiachrach
+						name_list_breton = cn_tir_fhiachrach
+					}
+				}
+				b_cairbre = {
+					province = 14572
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_droim_chliabh
+						name_list_gaelic = cn_droim_chliabh
+						name_list_pictish = cn_droim_chliabh
+						name_list_welsh = cn_droim_chliabh
+						name_list_cumbrian = cn_droim_chliabh
+						name_list_cornish = cn_droim_chliabh
+						name_list_breton = cn_droim_chliabh
+					}
+				}
+				b_skreen = {
+					province = 14573
+
+					color = { 45 230 70 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_scrin
+						name_list_gaelic = cn_an_scrin
+						name_list_pictish = cn_an_scrin
+						name_list_welsh = cn_an_scrin
+						name_list_cumbrian = cn_an_scrin
+						name_list_cornish = cn_an_scrin
+						name_list_breton = cn_an_scrin
+					}
+				}
+			}
+		}
+		d_breifne = {
+			color = { 95 221 121 }
+			capital = c_breifne
+
+			c_breifne = {
+				color = { 95 221 121 }
+				b_dromahair = {
+					province = 24
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_droim_ath_thiar
+						name_list_gaelic = cn_droim_ath_thiar
+						name_list_pictish = cn_droim_ath_thiar
+						name_list_welsh = cn_droim_ath_thiar
+						name_list_cumbrian = cn_droim_ath_thiar
+						name_list_cornish = cn_droim_ath_thiar
+						name_list_breton = cn_droim_ath_thiar
+					}
+				}
+				b_belcoo = {
+					province = 14574
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_belcoo
+						name_list_gaelic = cn_belcoo
+						name_list_pictish = cn_belcoo
+						name_list_welsh = cn_belcoo
+						name_list_cumbrian = cn_belcoo
+						name_list_cornish = cn_belcoo
+						name_list_breton = cn_belcoo
+					}
+				}
+				b_leitrim = {
+					province = 14575
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_liatroim
+						name_list_gaelic = cn_liatroim
+						name_list_pictish = cn_liatroim
+						name_list_welsh = cn_liatroim
+						name_list_cumbrian = cn_liatroim
+						name_list_cornish = cn_liatroim
+						name_list_breton = cn_liatroim
+					}
+				}
+				b_fenagh = {
+					province = 14576
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_fiodhnach
+						name_list_gaelic = cn_fiodhnach
+						name_list_pictish = cn_fiodhnach
+						name_list_welsh = cn_fiodhnach
+						name_list_cumbrian = cn_fiodhnach
+						name_list_cornish = cn_fiodhnach
+						name_list_breton = cn_fiodhnach
+					}
+				}
+				b_rosclogher = {
+					province = 14577
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_ros_clochair
+						name_list_gaelic = cn_ros_clochair
+						name_list_pictish = cn_ros_clochair
+						name_list_welsh = cn_ros_clochair
+						name_list_cumbrian = cn_ros_clochair
+						name_list_cornish = cn_ros_clochair
+						name_list_breton = cn_ros_clochair
+					}
+				}
+			}
+			c_cavan = {
+				color = { 95 221 121 }
+				b_cavan = {
+					province = 27
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_cabhan
+						name_list_gaelic = cn_an_cabhan
+						name_list_pictish = cn_an_cabhan
+						name_list_welsh = cn_an_cabhan
+						name_list_cumbrian = cn_an_cabhan
+						name_list_cornish = cn_an_cabhan
+						name_list_breton = cn_an_cabhan
+					}
+				}
+				b_cloughoughter = {
+					province = 26
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_cloughoughter
+						name_list_gaelic = cn_cloughoughter
+						name_list_pictish = cn_cloughoughter
+						name_list_welsh = cn_cloughoughter
+						name_list_cumbrian = cn_cloughoughter
+						name_list_cornish = cn_cloughoughter
+						name_list_breton = cn_cloughoughter
+					}
+				}
+				b_belturbet = {
+					province = 14578
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_belturbet
+						name_list_gaelic = cn_belturbet
+						name_list_pictish = cn_belturbet
+						name_list_welsh = cn_belturbet
+						name_list_cumbrian = cn_belturbet
+						name_list_cornish = cn_belturbet
+						name_list_breton = cn_belturbet
+					}
+				}
+				b_kilmore = {
+					province = 14579
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_chill_mhor
+						name_list_gaelic = cn_an_chill_mhor
+						name_list_pictish = cn_an_chill_mhor
+						name_list_welsh = cn_an_chill_mhor
+						name_list_cumbrian = cn_an_chill_mhor
+						name_list_cornish = cn_an_chill_mhor
+						name_list_breton = cn_an_chill_mhor
+					}
+				}
+			}
+			c_longford = {
+				color = { 95 211 131 }
+				b_adragh = {
+					province = 8744
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_ardachadh
+						name_list_gaelic = cn_ardachadh
+						name_list_pictish = cn_ardachadh
+						name_list_welsh = cn_ardachadh
+						name_list_cumbrian = cn_ardachadh
+						name_list_cornish = cn_ardachadh
+						name_list_breton = cn_ardachadh
+					}
+				}
+				b_moydow = {
+					province = 14580
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_moydow
+						name_list_gaelic = cn_moydow
+						name_list_pictish = cn_moydow
+						name_list_welsh = cn_moydow
+						name_list_cumbrian = cn_moydow
+						name_list_cornish = cn_moydow
+						name_list_breton = cn_moydow
+					}
+				}
+				b_rathcline = {
+					province = 14581
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_rath_claon
+						name_list_gaelic = cn_rath_claon
+						name_list_pictish = cn_rath_claon
+						name_list_welsh = cn_rath_claon
+						name_list_cumbrian = cn_rath_claon
+						name_list_cornish = cn_rath_claon
+						name_list_breton = cn_rath_claon
+					}
+				}
+				b_shrule = {
+					province = 14582
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_sruthail
+						name_list_gaelic = cn_sruthail
+						name_list_pictish = cn_sruthail
+						name_list_welsh = cn_sruthail
+						name_list_cumbrian = cn_sruthail
+						name_list_cornish = cn_sruthail
+						name_list_breton = cn_sruthail
+					}
+				}
+			}
+			c_annaly = {
+				color = { 85 231 131 }
+				b_granard = {
+					province = 14583
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_granard
+						name_list_gaelic = cn_granard
+						name_list_pictish = cn_granard
+						name_list_welsh = cn_granard
+						name_list_cumbrian = cn_granard
+						name_list_cornish = cn_granard
+						name_list_breton = cn_granard
+					}
+				}
+				b_longford = {
+					province = 14584
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_longphort
+						name_list_gaelic = cn_an_longphort
+						name_list_pictish = cn_an_longphort
+						name_list_welsh = cn_an_longphort
+						name_list_cumbrian = cn_an_longphort
+						name_list_cornish = cn_an_longphort
+						name_list_breton = cn_an_longphort
+					}
+				}
+				b_clonbroney = {
+					province = 14585
+
+					color = { 95 221 121 }
+					
+					cultural_names = {
+						name_list_irish = cn_cluain_bronaigh
+						name_list_gaelic = cn_cluain_bronaigh
+						name_list_pictish = cn_cluain_bronaigh
+						name_list_welsh = cn_cluain_bronaigh
+						name_list_cumbrian = cn_cluain_bronaigh
+						name_list_cornish = cn_cluain_bronaigh
+						name_list_breton = cn_cluain_bronaigh
+					}
+				}
+			}
+		}
+		d_leinster = {
+			color = { 85 211 27 }
+			capital = c_leinster
+
+			c_leinster = {
+				color = { 68 156 28 }
+				b_enniscorthy = {
+					province = 38
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_irish = cn_inis_corthaidh
+						name_list_gaelic = cn_inis_corthaidh
+						name_list_pictish = cn_inis_corthaidh
+						name_list_welsh = cn_inis_corthaidh
+						name_list_cumbrian = cn_inis_corthaidh
+						name_list_cornish = cn_inis_corthaidh
+						name_list_breton = cn_inis_corthaidh
+					}
+				}
+				b_ferns = {
+					province = 14586
+					
+					color = { 68 156 28 }					
+					
+					cultural_names = {
+						name_list_irish = cn_fearna_mor_maedhog
+						name_list_gaelic = cn_fearna_mor_maedhog
+						name_list_pictish = cn_fearna_mor_maedhog
+						name_list_welsh = cn_fearna_mor_maedhog
+						name_list_cumbrian = cn_fearna_mor_maedhog
+						name_list_cornish = cn_fearna_mor_maedhog
+						name_list_breton = cn_fearna_mor_maedhog
+					}
+				}
+				b_ross = {
+					province = 14587
+					
+					color = { 68 156 28 }
+
+					cultural_names = {
+						name_list_irish = cn_ross
+						name_list_gaelic = cn_ross
+						name_list_pictish = cn_ross
+						name_list_welsh = cn_ross
+						name_list_cumbrian = cn_ross
+						name_list_cornish = cn_ross
+						name_list_breton = cn_ross
+					}
+				}
+				b_ballaghkeen = {
+					province = 14588
+					
+					color = { 68 156 28 }
+
+					cultural_names = {
+						name_list_irish = cn_an_bealach
+						name_list_gaelic = cn_an_bealach
+						name_list_pictish = cn_an_bealach
+						name_list_welsh = cn_an_bealach
+						name_list_cumbrian = cn_an_bealach
+						name_list_cornish = cn_an_bealach
+						name_list_breton = cn_an_bealach
+					}
+				}
+				b_duncannon = {
+					province = 14589
+					
+					color = { 68 156 28 }
+
+					cultural_names = {
+						name_list_irish = cn_dun_canann
+						name_list_gaelic = cn_dun_canann
+						name_list_pictish = cn_dun_canann
+						name_list_welsh = cn_dun_canann
+						name_list_cumbrian = cn_dun_canann
+						name_list_cornish = cn_dun_canann
+						name_list_breton = cn_dun_canann
+					}
+				}
+				b_guaire = {
+					province = 14590
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_english = cn_gorey
+						name_list_norman = cn_gorey
+						name_list_scottish = cn_gorey
+					}
+				}
+			}
+			c_wexford = {
+				color = { 68 156 28 }
+				b_wexford = {
+					province = 37
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_veisafjordr
+						name_list_swedish = cn_veisafjord
+						name_list_danish = cn_veisafjord
+						name_list_norse = cn_veisafjordr
+						name_list_irish = cn_loch_garman
+						name_list_gaelic = cn_loch_garman
+						name_list_pictish = cn_loch_garman
+						name_list_welsh = cn_loch_garman
+						name_list_cumbrian = cn_loch_garman
+						name_list_cornish = cn_loch_garman
+						name_list_breton = cn_loch_garman
+					}
+				}
+				b_fotharta = {
+					province = 14591
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_english = cn_forth
+						name_list_norman = cn_forth
+						name_list_scottish = cn_forth
+					}
+				}
+				b_bargy = {
+					province = 14592
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_irish = cn_bargy_irish
+						name_list_gaelic = cn_bargy_irish
+						name_list_pictish = cn_bargy_irish
+						name_list_welsh = cn_bargy_irish
+						name_list_cumbrian = cn_bargy_irish
+						name_list_cornish = cn_bargy_irish
+						name_list_breton = cn_bargy_irish
+					}
+				}
+			}
+			c_wicklow = {
+				color = { 68 156 28 }
+				b_wicklow = {
+					province = 29
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_mhantain
+						name_list_gaelic = cn_cill_mhantain
+						name_list_pictish = cn_cill_mhantain
+						name_list_welsh = cn_cill_mhantain
+						name_list_cumbrian = cn_cill_mhantain
+						name_list_cornish = cn_cill_mhantain
+						name_list_breton = cn_cill_mhantain
+					}
+				}
+				b_arklow = {
+					province = 14593
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_arknell_lag
+						name_list_swedish = cn_arknell_lag
+						name_list_danish = cn_arknell_lag
+						name_list_norse = cn_arknell_lag
+						name_list_irish = cn_inbhear_mor
+						name_list_gaelic = cn_inbhear_mor
+						name_list_pictish = cn_inbhear_mor
+						name_list_welsh = cn_inbhear_mor
+						name_list_cumbrian = cn_inbhear_mor
+						name_list_cornish = cn_inbhear_mor
+						name_list_breton = cn_inbhear_mor
+					}
+				}
+				b_deilgne = {
+					province = 14594
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_english = cn_delgany
+						name_list_norman = cn_delgany
+						name_list_scottish = cn_delgany
+					}
+				}
+				b_glendalough = {
+					province = 14595
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_glendalough
+						name_list_gaelic = cn_glendalough
+						name_list_pictish = cn_glendalough
+						name_list_welsh = cn_glendalough
+						name_list_cumbrian = cn_glendalough
+						name_list_cornish = cn_glendalough
+						name_list_breton = cn_glendalough
+					}
+				}
+				b_aughrim = {
+					province = 14596
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_eachroim
+						name_list_gaelic = cn_eachroim
+						name_list_pictish = cn_eachroim
+						name_list_welsh = cn_eachroim
+						name_list_cumbrian = cn_eachroim
+						name_list_cornish = cn_eachroim
+						name_list_breton = cn_eachroim
+					}
+				}
+			}
+			c_carlow = {
+				color = { 68 156 28 }
+				b_idrone = {
+					province = 14597
+					
+					color = { 68 156 28 }					
+					
+					cultural_names = {
+						name_list_irish = cn_idrone
+						name_list_gaelic = cn_idrone
+						name_list_pictish = cn_idrone
+						name_list_welsh = cn_idrone
+						name_list_cumbrian = cn_idrone
+						name_list_cornish = cn_idrone
+						name_list_breton = cn_idrone
+					}
+				}
+				b_tullow = {
+					province = 39
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_irish = cn_rath_bhile
+						name_list_gaelic = cn_rath_bhile
+						name_list_pictish = cn_rath_bhile
+						name_list_welsh = cn_rath_bhile
+						name_list_cumbrian = cn_rath_bhile
+						name_list_cornish = cn_rath_bhile
+						name_list_breton = cn_rath_bhile
+					}
+				}
+				b_carlow = {
+					province = 40
+					
+					color = { 68 156 28 }
+					
+					cultural_names = {
+						name_list_irish = cn_ceatharlach
+						name_list_gaelic = cn_ceatharlach
+						name_list_pictish = cn_ceatharlach
+						name_list_welsh = cn_ceatharlach
+						name_list_cumbrian = cn_ceatharlach
+						name_list_cornish = cn_ceatharlach
+						name_list_breton = cn_ceatharlach
+					}
+				}
+				b_leighlin = {
+					province = 14598
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_leithghlinn
+						name_list_gaelic = cn_leithghlinn
+						name_list_pictish = cn_leithghlinn
+						name_list_welsh = cn_leithghlinn
+						name_list_cumbrian = cn_leithghlinn
+						name_list_cornish = cn_leithghlinn
+						name_list_breton = cn_leithghlinn
+					}
+				}
+			}
+			c_kildare = {
+				color = { 68 156 28 }
+				b_liamhain = {
+					province = 14599
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_english = cn_lyons
+						name_list_norman = cn_lyons
+						name_list_scottish = cn_lyons
+					}
+				}
+				b_naas = {
+					province = 14600
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_naas
+						name_list_gaelic = cn_naas
+						name_list_pictish = cn_naas
+						name_list_welsh = cn_naas
+						name_list_cumbrian = cn_naas
+						name_list_cornish = cn_naas
+						name_list_breton = cn_naas
+					}
+				}
+				b_dunlavin = {
+					province = 14601
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_dun_luain
+						name_list_gaelic = cn_dun_luain
+						name_list_pictish = cn_dun_luain
+						name_list_welsh = cn_dun_luain
+						name_list_cumbrian = cn_dun_luain
+						name_list_cornish = cn_dun_luain
+						name_list_breton = cn_dun_luain
+					}
+				}
+				b_baltinglass = {
+					province = 14602
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_baltinglass
+						name_list_gaelic = cn_baltinglass
+						name_list_pictish = cn_baltinglass
+						name_list_welsh = cn_baltinglass
+						name_list_cumbrian = cn_baltinglass
+						name_list_cornish = cn_baltinglass
+						name_list_breton = cn_baltinglass
+					}
+				}
+				b_mullaghmast = {
+					province = 14603
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_mullach_maistin
+						name_list_gaelic = cn_mullach_maistin
+						name_list_pictish = cn_mullach_maistin
+						name_list_welsh = cn_mullach_maistin
+						name_list_cumbrian = cn_mullach_maistin
+						name_list_cornish = cn_mullach_maistin
+						name_list_breton = cn_mullach_maistin
+					}
+				}
+			}
+			c_offaly = {
+				color = { 75 210 50 }
+				b_daingean = {
+					province = 14604
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_daingean_ui_failge
+						name_list_gaelic = cn_daingean_ui_failge
+						name_list_pictish = cn_daingean_ui_failge
+						name_list_welsh = cn_daingean_ui_failge
+						name_list_cumbrian = cn_daingean_ui_failge
+						name_list_cornish = cn_daingean_ui_failge
+						name_list_breton = cn_daingean_ui_failge
+					}
+				}
+				b_kildare = { #Historical note: monastery
+					province = 30
+
+					color = { 55 250 85 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_dara
+						name_list_gaelic = cn_cill_dara
+						name_list_pictish = cn_cill_dara
+						name_list_welsh = cn_cill_dara
+						name_list_cumbrian = cn_cill_dara
+						name_list_cornish = cn_cill_dara
+						name_list_breton = cn_cill_dara
+					}
+				}
+				b_rathangan = {
+					province = 14605
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_rathangan
+						name_list_gaelic = cn_rathangan
+						name_list_pictish = cn_rathangan
+						name_list_welsh = cn_rathangan
+						name_list_cumbrian = cn_rathangan
+						name_list_cornish = cn_rathangan
+						name_list_breton = cn_rathangan
+					}
+				}
+				b_portnahinch = {
+					province = 14606
+
+					color = { 55 250 85 }					
+					
+					cultural_names = {
+						name_list_irish = cn_port_na_inse
+						name_list_gaelic = cn_port_na_inse
+						name_list_pictish = cn_port_na_inse
+						name_list_welsh = cn_port_na_inse
+						name_list_cumbrian = cn_port_na_inse
+						name_list_cornish = cn_port_na_inse
+						name_list_breton = cn_port_na_inse
+					}
+				}
+			}
+		}
+		d_ossory = {
+			color = { 75 231 47 }
+			capital = c_ossory
+
+			c_ossory = {
+				color = { 93 166 15 }
+				b_gowran = {
+					province = 43
+					
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_gabhran
+						name_list_gaelic = cn_gabhran
+						name_list_pictish = cn_gabhran
+						name_list_welsh = cn_gabhran
+						name_list_cumbrian = cn_gabhran
+						name_list_cornish = cn_gabhran
+						name_list_breton = cn_gabhran
+					}
+				}
+				b_kilkenny = { #Historical note: major monastic centre
+					province = 41
+					
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_chainnigh
+						name_list_gaelic = cn_cill_chainnigh
+						name_list_pictish = cn_cill_chainnigh
+						name_list_welsh = cn_cill_chainnigh
+						name_list_cumbrian = cn_cill_chainnigh
+						name_list_cornish = cn_cill_chainnigh
+						name_list_breton = cn_cill_chainnigh
+					}
+				}
+				b_knocktopher = {
+					province = 44
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_knocktopher
+						name_list_gaelic = cn_knocktopher
+						name_list_pictish = cn_knocktopher
+						name_list_welsh = cn_knocktopher
+						name_list_cumbrian = cn_knocktopher
+						name_list_cornish = cn_knocktopher
+						name_list_breton = cn_knocktopher
+					}
+				}
+				b_ui_dhea = {
+					province = 14607
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_english = cn_ida
+						name_list_norman = cn_ida
+						name_list_scottish = cn_ida
+					}
+				}
+				b_castlecomer = {
+					province = 14608
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlecomer
+						name_list_gaelic = cn_castlecomer
+						name_list_pictish = cn_castlecomer
+						name_list_welsh = cn_castlecomer
+						name_list_cumbrian = cn_castlecomer
+						name_list_cornish = cn_castlecomer
+						name_list_breton = cn_castlecomer
+					}
+				}
+				b_iverk = {
+					province = 14609
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_iverk
+						name_list_gaelic = cn_iverk
+						name_list_pictish = cn_iverk
+						name_list_welsh = cn_iverk
+						name_list_cumbrian = cn_iverk
+						name_list_cornish = cn_iverk
+						name_list_breton = cn_iverk
+					}
+				}
+				b_crannagh = {
+					province = 14610
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_crannach
+						name_list_gaelic = cn_crannach
+						name_list_pictish = cn_crannach
+						name_list_welsh = cn_crannach
+						name_list_cumbrian = cn_crannach
+						name_list_cornish = cn_crannach
+						name_list_breton = cn_crannach
+					}
+				}
+				b_galmoy = {
+					province = 14611
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_gabhalmhaigh
+						name_list_gaelic = cn_gabhalmhaigh
+						name_list_pictish = cn_gabhalmhaigh
+						name_list_welsh = cn_gabhalmhaigh
+						name_list_cumbrian = cn_gabhalmhaigh
+						name_list_cornish = cn_gabhalmhaigh
+						name_list_breton = cn_gabhalmhaigh
+					}
+				}
+			}
+			c_loigis = {
+				color = { 93 166 15 }
+				b_dunamase = {
+					province = 14612
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_masc
+						name_list_gaelic = cn_dun_masc
+						name_list_pictish = cn_dun_masc
+						name_list_welsh = cn_dun_masc
+						name_list_cumbrian = cn_dun_masc
+						name_list_cornish = cn_dun_masc
+						name_list_breton = cn_dun_masc
+					}
+				}
+				b_abbeyleix = {
+					province = 14613
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_abbeyleix
+						name_list_gaelic = cn_abbeyleix
+						name_list_pictish = cn_abbeyleix
+						name_list_welsh = cn_abbeyleix
+						name_list_cumbrian = cn_abbeyleix
+						name_list_cornish = cn_abbeyleix
+						name_list_breton = cn_abbeyleix
+					}
+				}
+				b_athy = {
+					province = 42
+
+					color = { 93 166 15 }
+					
+					cultural_names = {
+						name_list_irish = cn_baile_atha
+						name_list_gaelic = cn_baile_atha
+						name_list_pictish = cn_baile_atha
+						name_list_welsh = cn_baile_atha
+						name_list_cumbrian = cn_baile_atha
+						name_list_cornish = cn_baile_atha
+						name_list_breton = cn_baile_atha
+					}
+				}
+				b_cullenagh = {
+					province = 14614
+
+					color = { 40 230 65 }
+					
+					cultural_names = {
+						name_list_irish = cn_cullenagh
+						name_list_gaelic = cn_cullenagh
+						name_list_pictish = cn_cullenagh
+						name_list_welsh = cn_cullenagh
+						name_list_cumbrian = cn_cullenagh
+						name_list_cornish = cn_cullenagh
+						name_list_breton = cn_cullenagh
+					}
+				}
+			}
+			c_waterford = {
+				color = { 0 80 20 }
+				b_waterford = {
+					province = 49
+
+					color = { 0 80 20 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_vedrafjord
+						name_list_swedish = cn_vedrafjord
+						name_list_danish = cn_vedrafjord
+						name_list_norse = cn_vedrafjordr
+						name_list_irish = cn_port_lairge
+						name_list_gaelic = cn_port_lairge
+						name_list_pictish = cn_port_lairge
+						name_list_welsh = cn_port_lairge
+						name_list_cumbrian = cn_port_lairge
+						name_list_cornish = cn_port_lairge
+						name_list_breton = cn_port_lairge
+					}
+				}
+				b_tramore = {
+					province = 14615
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_tra_mhor
+						name_list_gaelic = cn_tra_mhor
+						name_list_pictish = cn_tra_mhor
+						name_list_welsh = cn_tra_mhor
+						name_list_cumbrian = cn_tra_mhor
+						name_list_cornish = cn_tra_mhor
+						name_list_breton = cn_tra_mhor
+					}
+				}
+			}
+		}
+		d_munster = {
+			color = { 16 157 12 }
+			capital = c_thomond
+
+			c_thomond = {
+				color = { 3 128 0 }
+				b_nenagh = {
+					province = 47
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_aonach_urmhumhan2
+						name_list_gaelic = cn_aonach_urmhumhan2
+						name_list_pictish = cn_aonach_urmhumhan2
+						name_list_welsh = cn_aonach_urmhumhan2
+						name_list_cumbrian = cn_aonach_urmhumhan2
+						name_list_cornish = cn_aonach_urmhumhan2
+						name_list_breton = cn_aonach_urmhumhan2
+					}
+				}
+				b_roscrea = { #Historical note: important trading town
+					province = 48
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_ros_cre
+						name_list_gaelic = cn_ros_cre
+						name_list_pictish = cn_ros_cre
+						name_list_welsh = cn_ros_cre
+						name_list_cumbrian = cn_ros_cre
+						name_list_cornish = cn_ros_cre
+						name_list_breton = cn_ros_cre
+					}
+				}
+				b_thurles = {
+					province = 14616
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_thurles
+						name_list_gaelic = cn_thurles
+						name_list_pictish = cn_thurles
+						name_list_welsh = cn_thurles
+						name_list_cumbrian = cn_thurles
+						name_list_cornish = cn_thurles
+						name_list_breton = cn_thurles
+					}
+				}
+				b_killaloe = {
+					province = 14617
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_dalua
+						name_list_gaelic = cn_cill_dalua
+						name_list_pictish = cn_cill_dalua
+						name_list_welsh = cn_cill_dalua
+						name_list_cumbrian = cn_cill_dalua
+						name_list_cornish = cn_cill_dalua
+						name_list_breton = cn_cill_dalua
+					}
+				}
+				b_toomevara = {
+					province = 14618
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_tuaim_ui_mheara
+						name_list_gaelic = cn_tuaim_ui_mheara
+						name_list_pictish = cn_tuaim_ui_mheara
+						name_list_welsh = cn_tuaim_ui_mheara
+						name_list_cumbrian = cn_tuaim_ui_mheara
+						name_list_cornish = cn_tuaim_ui_mheara
+						name_list_breton = cn_tuaim_ui_mheara
+					}
+				}
+			}
+			c_fidgenti = {
+				color = { 35 115 37 }
+				b_bruree = {
+					province = 14619
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_brugh_righ
+						name_list_gaelic = cn_brugh_righ
+						name_list_pictish = cn_brugh_righ
+						name_list_welsh = cn_brugh_righ
+						name_list_cumbrian = cn_brugh_righ
+						name_list_cornish = cn_brugh_righ
+						name_list_breton = cn_brugh_righ
+					}
+				}
+				b_kenry = {
+					province = 14620
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_chaonrai
+						name_list_gaelic = cn_chaonrai
+						name_list_pictish = cn_chaonrai
+						name_list_welsh = cn_chaonrai
+						name_list_cumbrian = cn_chaonrai
+						name_list_cornish = cn_chaonrai
+						name_list_breton = cn_chaonrai
+					}
+				}
+				b_listowel = {
+					province = 14621
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_listowel
+						name_list_gaelic = cn_listowel
+						name_list_pictish = cn_listowel
+						name_list_welsh = cn_listowel
+						name_list_cumbrian = cn_listowel
+						name_list_cornish = cn_listowel
+						name_list_breton = cn_listowel
+					}
+				}
+				b_castlenoe = {
+					province = 14622
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_castlenoe
+						name_list_gaelic = cn_castlenoe
+						name_list_pictish = cn_castlenoe
+						name_list_welsh = cn_castlenoe
+						name_list_cumbrian = cn_castlenoe
+						name_list_cornish = cn_castlenoe
+						name_list_breton = cn_castlenoe
+					}
+				}
+				b_ballybunion = {
+					province = 14623
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_ballybunion
+						name_list_gaelic = cn_ballybunion
+						name_list_pictish = cn_ballybunion
+						name_list_welsh = cn_ballybunion
+						name_list_cumbrian = cn_ballybunion
+						name_list_cornish = cn_ballybunion
+						name_list_breton = cn_ballybunion
+					}
+				}
+				b_kilmallock = {
+					province = 14624
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_kilmallock
+						name_list_gaelic = cn_kilmallock
+						name_list_pictish = cn_kilmallock
+						name_list_welsh = cn_kilmallock
+						name_list_cumbrian = cn_kilmallock
+						name_list_cornish = cn_kilmallock
+						name_list_breton = cn_kilmallock
+					}
+				}
+			}
+			c_limerick = {
+				color = { 32 115 30 }
+				b_limerick = {
+					province = 45
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_hlymrek
+						name_list_danish = cn_lymrek
+						name_list_swedish = cn_lymrek
+						name_list_norse = cn_hlymrek
+						name_list_irish = cn_luimneach
+						name_list_gaelic = cn_luimneach
+						name_list_pictish = cn_luimneach
+						name_list_welsh = cn_luimneach
+						name_list_cumbrian = cn_luimneach
+						name_list_cornish = cn_luimneach
+						name_list_breton = cn_luimneach
+					}
+				}
+				b_carrigogunnell = {
+					province = 14625
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_norwegian = cn_chairrge_limerick
+						name_list_danish = cn_chairrge_limerick
+						name_list_swedish = cn_chairrge_limerick
+						name_list_norse = cn_chairrge_limerick
+						name_list_irish = cn_chairrge_limerick
+						name_list_gaelic = cn_chairrge_limerick
+						name_list_pictish = cn_chairrge_limerick
+						name_list_welsh = cn_chairrge_limerick
+						name_list_cumbrian = cn_chairrge_limerick
+						name_list_cornish = cn_chairrge_limerick
+						name_list_breton = cn_chairrge_limerick
+					}
+				}
+			}
+			c_ennis = {
+				color = { 32 115 30 }
+				b_ennis = {
+					province = 46
+					
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_inis
+						name_list_gaelic = cn_inis
+						name_list_pictish = cn_inis
+						name_list_welsh = cn_inis
+						name_list_cumbrian = cn_inis
+						name_list_cornish = cn_inis
+						name_list_breton = cn_inis
+					}
+				}
+				b_tulla = {
+					province = 14626
+					
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_tulach
+						name_list_gaelic = cn_an_tulach
+						name_list_pictish = cn_an_tulach
+						name_list_welsh = cn_an_tulach
+						name_list_cumbrian = cn_an_tulach
+						name_list_cornish = cn_an_tulach
+						name_list_breton = cn_an_tulach
+					}
+				}
+				b_kincora = {
+					province = 8749
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_ceann_coradh
+						name_list_gaelic = cn_ceann_coradh
+						name_list_pictish = cn_ceann_coradh
+						name_list_welsh = cn_ceann_coradh
+						name_list_cumbrian = cn_ceann_coradh
+						name_list_cornish = cn_ceann_coradh
+						name_list_breton = cn_ceann_coradh
+					}
+				}
+				b_bunratty = {
+					province = 14627
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_bun_na_raite
+						name_list_gaelic = cn_bun_na_raite
+						name_list_pictish = cn_bun_na_raite
+						name_list_welsh = cn_bun_na_raite
+						name_list_cumbrian = cn_bun_na_raite
+						name_list_cornish = cn_bun_na_raite
+						name_list_breton = cn_bun_na_raite
+					}
+				}
+			}
+			c_clonderalaw = {
+				color = { 39 105 30 }
+				b_clonderalaw = {
+					province = 14628
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_clonderlaw_gael
+						name_list_gaelic = cn_clonderlaw_gael
+						name_list_pictish = cn_clonderlaw_gael
+						name_list_welsh = cn_clonderlaw_gael
+						name_list_cumbrian = cn_clonderlaw_gael
+						name_list_cornish = cn_clonderlaw_gael
+						name_list_breton = cn_clonderlaw_gael
+					}
+				}
+				b_kilrush = {
+					province = 14629
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_rois
+						name_list_gaelic = cn_cill_rois
+						name_list_pictish = cn_cill_rois
+						name_list_welsh = cn_cill_rois
+						name_list_cumbrian = cn_cill_rois
+						name_list_cornish = cn_cill_rois
+						name_list_breton = cn_cill_rois
+					}
+				}
+				b_carrigaholt = {
+					province = 14630
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_carraig_an_chabhaltaigh
+						name_list_gaelic = cn_carraig_an_chabhaltaigh
+						name_list_pictish = cn_carraig_an_chabhaltaigh
+						name_list_welsh = cn_carraig_an_chabhaltaigh
+						name_list_cumbrian = cn_carraig_an_chabhaltaigh
+						name_list_cornish = cn_carraig_an_chabhaltaigh
+						name_list_breton = cn_carraig_an_chabhaltaigh
+					}
+				}
+			}
+			c_corcomroe = {
+				color = { 39 115 30 }
+				b_burren = {
+					province = 14631
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_boirinn
+						name_list_gaelic = cn_boirinn
+						name_list_pictish = cn_boirinn
+						name_list_welsh = cn_boirinn
+						name_list_cumbrian = cn_boirinn
+						name_list_cornish = cn_boirinn
+						name_list_breton = cn_boirinn
+					}
+				}
+				b_kilfenora = {
+					province = 14632
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_fhionnurach
+						name_list_gaelic = cn_cill_fhionnurach
+						name_list_pictish = cn_cill_fhionnurach
+						name_list_welsh = cn_cill_fhionnurach
+						name_list_cumbrian = cn_cill_fhionnurach
+						name_list_cornish = cn_cill_fhionnurach
+						name_list_breton = cn_cill_fhionnurach
+					}
+				}
+				b_ibrickan = {
+					province = 14633
+
+					color = { 32 115 30 }
+					
+					cultural_names = {
+						name_list_irish = cn_ui_bhreacain
+						name_list_gaelic = cn_ui_bhreacain
+						name_list_pictish = cn_ui_bhreacain
+						name_list_welsh = cn_ui_bhreacain
+						name_list_cumbrian = cn_ui_bhreacain
+						name_list_cornish = cn_ui_bhreacain
+						name_list_breton = cn_ui_bhreacain
+					}
+				}
+			}
+		}
+		d_ormond = {
+			color = { 85 140 100 }
+			capital = c_ormond
+
+			c_ormond = {
+				color = { 0 80 20 }
+				b_cashel = {
+					province = 14634
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cashel
+						name_list_gaelic = cn_cashel
+						name_list_pictish = cn_cashel
+						name_list_welsh = cn_cashel
+						name_list_cumbrian = cn_cashel
+						name_list_cornish = cn_cashel
+						name_list_breton = cn_cashel
+					}
+				}
+				b_clonmel = {
+					province = 51
+					
+					color = { 0 80 20 }
+					
+					cultural_names = {
+						name_list_irish = cn_cluain_meala
+						name_list_gaelic = cn_cluain_meala
+						name_list_pictish = cn_cluain_meala
+						name_list_welsh = cn_cluain_meala
+						name_list_cumbrian = cn_cluain_meala
+						name_list_cornish = cn_cluain_meala
+						name_list_breton = cn_cluain_meala
+					}
+				}
+				b_ardfinnan = {
+					province = 14635
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_ard_fhionain
+						name_list_gaelic = cn_ard_fhionain
+						name_list_pictish = cn_ard_fhionain
+						name_list_welsh = cn_ard_fhionain
+						name_list_cumbrian = cn_ard_fhionain
+						name_list_cornish = cn_ard_fhionain
+						name_list_breton = cn_ard_fhionain
+					}
+				}
+				b_cahir = {
+					province = 14636
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_chathair
+						name_list_gaelic = cn_chathair
+						name_list_pictish = cn_chathair
+						name_list_welsh = cn_chathair
+						name_list_cumbrian = cn_chathair
+						name_list_cornish = cn_chathair
+						name_list_breton = cn_chathair
+					}
+				}
+				b_carrick = {
+					province = 14637
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_carraig_na_siuire
+						name_list_gaelic = cn_carraig_na_siuire
+						name_list_pictish = cn_carraig_na_siuire
+						name_list_welsh = cn_carraig_na_siuire
+						name_list_cumbrian = cn_carraig_na_siuire
+						name_list_cornish = cn_carraig_na_siuire
+						name_list_breton = cn_carraig_na_siuire
+					}
+				}
+				b_fethard = {
+					province = 14638
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_norse = cn_fethard
+						name_list_norwegian = cn_fethard
+						name_list_danish = cn_fethard
+						name_list_swedish = cn_fethard
+						name_list_english = cn_fethard
+						name_list_norman = cn_fethard
+					}
+				}
+			}
+			c_cliu = {
+				color = { 85 140 100 }
+				b_dundrum = {
+					province = 14639
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dun_droma
+						name_list_gaelic = cn_dun_droma
+						name_list_pictish = cn_dun_droma
+						name_list_welsh = cn_dun_droma
+						name_list_cumbrian = cn_dun_droma
+						name_list_cornish = cn_dun_droma
+						name_list_breton = cn_dun_droma
+					}
+				}
+				b_emly = { #Historical note: monastery
+					province = 50
+					
+					color = { 0 80 20 }
+					
+					cultural_names = {
+						name_list_irish = cn_imleach_iubhair
+						name_list_gaelic = cn_imleach_iubhair
+						name_list_pictish = cn_imleach_iubhair
+						name_list_welsh = cn_imleach_iubhair
+						name_list_cumbrian = cn_imleach_iubhair
+						name_list_cornish = cn_imleach_iubhair
+						name_list_breton = cn_imleach_iubhair
+					}
+				}
+				b_clonkeen = {
+					province = 14640
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_clonkeen
+						name_list_gaelic = cn_clonkeen
+						name_list_pictish = cn_clonkeen
+						name_list_welsh = cn_clonkeen
+						name_list_cumbrian = cn_clonkeen
+						name_list_cornish = cn_clonkeen
+						name_list_breton = cn_clonkeen
+					}
+				}
+				b_tipperary = {
+					province = 14641
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_tipperary
+						name_list_gaelic = cn_tipperary
+						name_list_pictish = cn_tipperary
+						name_list_welsh = cn_tipperary
+						name_list_cumbrian = cn_tipperary
+						name_list_cornish = cn_tipperary
+						name_list_breton = cn_tipperary
+					}
+				}
+				b_knockainey = {
+					province = 14642
+					
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_cnoc_aine
+						name_list_gaelic = cn_cnoc_aine
+						name_list_pictish = cn_cnoc_aine
+						name_list_welsh = cn_cnoc_aine
+						name_list_cumbrian = cn_cnoc_aine
+						name_list_cornish = cn_cnoc_aine
+						name_list_breton = cn_cnoc_aine
+					}
+				}
+			}
+			c_waterford2 = {
+				color = { 0 80 20 }
+				b_dungarvan = {
+					province = 14643
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dungarvan
+						name_list_gaelic = cn_dungarvan
+						name_list_pictish = cn_dungarvan
+						name_list_welsh = cn_dungarvan
+						name_list_cumbrian = cn_dungarvan
+						name_list_cornish = cn_dungarvan
+						name_list_breton = cn_dungarvan
+					}
+				}
+				b_mothel = {
+					province = 14644
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_maothail
+						name_list_gaelic = cn_maothail
+						name_list_pictish = cn_maothail
+						name_list_welsh = cn_maothail
+						name_list_cumbrian = cn_maothail
+						name_list_cornish = cn_maothail
+						name_list_breton = cn_maothail
+					}
+				}
+				b_clonea = {
+					province = 14645
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_clonea
+						name_list_gaelic = cn_clonea
+						name_list_pictish = cn_clonea
+						name_list_welsh = cn_clonea
+						name_list_cumbrian = cn_clonea
+						name_list_cornish = cn_clonea
+						name_list_breton = cn_clonea
+					}
+				}
+				b_ardmore = {
+					province = 14646
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_ardmore
+						name_list_gaelic = cn_ardmore
+						name_list_pictish = cn_ardmore
+						name_list_welsh = cn_ardmore
+						name_list_cumbrian = cn_ardmore
+						name_list_cornish = cn_ardmore
+						name_list_breton = cn_ardmore
+					}
+				}
+			}
+			c_liathain = {
+				color = { 32 115 30 }
+				b_castlelyons = {
+					province = 14647
+					
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_caislean_ui_liathain
+						name_list_gaelic = cn_caislean_ui_liathain
+						name_list_pictish = cn_caislean_ui_liathain
+						name_list_welsh = cn_caislean_ui_liathain
+						name_list_cumbrian = cn_caislean_ui_liathain
+						name_list_cornish = cn_caislean_ui_liathain
+						name_list_breton = cn_caislean_ui_liathain
+					}
+				}
+				b_lismore = {
+					province = 14648
+					
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_lismore
+						name_list_gaelic = cn_lismore
+						name_list_pictish = cn_lismore
+						name_list_welsh = cn_lismore
+						name_list_cumbrian = cn_lismore
+						name_list_cornish = cn_lismore
+						name_list_breton = cn_lismore
+					}
+				}
+				b_cloyne = {
+					province = 14649
+					
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cloyne
+						name_list_gaelic = cn_cloyne
+						name_list_pictish = cn_cloyne
+						name_list_welsh = cn_cloyne
+						name_list_cumbrian = cn_cloyne
+						name_list_cornish = cn_cloyne
+						name_list_breton = cn_cloyne
+					}
+				}
+				b_youghal = {
+					province = 14650
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_youghal
+						name_list_gaelic = cn_youghal
+						name_list_pictish = cn_youghal
+						name_list_welsh = cn_youghal
+						name_list_cumbrian = cn_youghal
+						name_list_cornish = cn_youghal
+						name_list_breton = cn_youghal
+					}
+				}
+			}
+		}
+		d_desmond = {
+			color = { 0 80 20 }
+			capital = c_desmond
+
+			c_desmond = {
+				color = { 10 137 35 }
+				b_killarney = {
+					province = 14651
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_airne
+						name_list_gaelic = cn_cill_airne
+						name_list_pictish = cn_cill_airne
+						name_list_welsh = cn_cill_airne
+						name_list_cumbrian = cn_cill_airne
+						name_list_cornish = cn_cill_airne
+						name_list_breton = cn_cill_airne
+					}
+				}
+				b_innisfallen = {
+					province = 14652
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_inis_faithlinn
+						name_list_gaelic = cn_inis_faithlinn
+						name_list_pictish = cn_inis_faithlinn
+						name_list_welsh = cn_inis_faithlinn
+						name_list_cumbrian = cn_inis_faithlinn
+						name_list_cornish = cn_inis_faithlinn
+						name_list_breton = cn_inis_faithlinn
+					}
+				}
+				b_kenmare = {
+					province = 14653
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_neidin
+						name_list_gaelic = cn_neidin
+						name_list_pictish = cn_neidin
+						name_list_welsh = cn_neidin
+						name_list_cumbrian = cn_neidin
+						name_list_cornish = cn_neidin
+						name_list_breton = cn_neidin
+					}
+				}
+				b_iveragh = {
+					province = 14654
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_uibh_rathach
+						name_list_gaelic = cn_uibh_rathach
+						name_list_pictish = cn_uibh_rathach
+						name_list_welsh = cn_uibh_rathach
+						name_list_cumbrian = cn_uibh_rathach
+						name_list_cornish = cn_uibh_rathach
+						name_list_breton = cn_uibh_rathach
+					}
+				}
+				b_cahersiveen = {
+					province = 14655
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cathair_saidhbhin
+						name_list_gaelic = cn_cathair_saidhbhin
+						name_list_pictish = cn_cathair_saidhbhin
+						name_list_welsh = cn_cathair_saidhbhin
+						name_list_cumbrian = cn_cathair_saidhbhin
+						name_list_cornish = cn_cathair_saidhbhin
+						name_list_breton = cn_cathair_saidhbhin
+					}
+				}
+				b_killorglin = {
+					province = 14656
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_orglan
+						name_list_gaelic = cn_cill_orglan
+						name_list_pictish = cn_cill_orglan
+						name_list_welsh = cn_cill_orglan
+						name_list_cumbrian = cn_cill_orglan
+						name_list_cornish = cn_cill_orglan
+						name_list_breton = cn_cill_orglan
+					}
+				}
+			}
+			c_bhearra = {
+				color = { 65 140 80 }
+				b_bantry = {
+					province = 14657
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_beanntrai
+						name_list_gaelic = cn_beanntrai
+						name_list_pictish = cn_beanntrai
+						name_list_welsh = cn_beanntrai
+						name_list_cumbrian = cn_beanntrai
+						name_list_cornish = cn_beanntrai
+						name_list_breton = cn_beanntrai
+					}
+				}
+				b_bearhaven = {
+					province = 14658
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_bhearra
+						name_list_gaelic = cn_bhearra
+						name_list_pictish = cn_bhearra
+						name_list_welsh = cn_bhearra
+						name_list_cumbrian = cn_bhearra
+						name_list_cornish = cn_bhearra
+						name_list_breton = cn_bhearra
+					}
+				}
+				b_ardgroom = {
+					province = 14659
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dha_dhrom
+						name_list_gaelic = cn_dha_dhrom
+						name_list_pictish = cn_dha_dhrom
+						name_list_welsh = cn_dha_dhrom
+						name_list_cumbrian = cn_dha_dhrom
+						name_list_cornish = cn_dha_dhrom
+						name_list_breton = cn_dha_dhrom
+					}
+				}
+				b_kealkill = {
+					province = 14660
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_an_chaolchoill
+						name_list_gaelic = cn_an_chaolchoill
+						name_list_pictish = cn_an_chaolchoill
+						name_list_welsh = cn_an_chaolchoill
+						name_list_cumbrian = cn_an_chaolchoill
+						name_list_cornish = cn_an_chaolchoill
+						name_list_breton = cn_an_chaolchoill
+					}
+				}
+			}
+			c_glendamnach = {
+				color = { 65 140 80 }
+				b_mallow = {
+					province = 14661
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_mala
+						name_list_gaelic = cn_mala
+						name_list_pictish = cn_mala
+						name_list_welsh = cn_mala
+						name_list_cumbrian = cn_mala
+						name_list_cornish = cn_mala
+						name_list_breton = cn_mala
+					}
+				}
+				b_kanturk = {
+					province = 14662
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_ceann_toirc
+						name_list_gaelic = cn_ceann_toirc
+						name_list_pictish = cn_ceann_toirc
+						name_list_welsh = cn_ceann_toirc
+						name_list_cumbrian = cn_ceann_toirc
+						name_list_cornish = cn_ceann_toirc
+						name_list_breton = cn_ceann_toirc
+					}
+				}
+				b_glanworth = {
+					province = 8750
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_gleannuir
+						name_list_gaelic = cn_gleannuir
+						name_list_pictish = cn_gleannuir
+						name_list_welsh = cn_gleannuir
+						name_list_cumbrian = cn_gleannuir
+						name_list_cornish = cn_gleannuir
+						name_list_breton = cn_gleannuir
+					}
+				}
+				b_fermoy = {
+					province = 14663
+					
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_fermoy
+						name_list_gaelic = cn_fermoy
+						name_list_pictish = cn_fermoy
+						name_list_welsh = cn_fermoy
+						name_list_cumbrian = cn_fermoy
+						name_list_cornish = cn_fermoy
+						name_list_breton = cn_fermoy
+					}
+				}
+			}
+			c_muskerry = {
+				color = { 60 140 75 }
+				b_macroom = {
+					province = 14664
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_macroom
+						name_list_gaelic = cn_macroom
+						name_list_pictish = cn_macroom
+						name_list_welsh = cn_macroom
+						name_list_cumbrian = cn_macroom
+						name_list_cornish = cn_macroom
+						name_list_breton = cn_macroom
+					}
+				}
+				b_blarney = {
+					province = 14665
+
+					color = { 3 128 0 }
+					
+					cultural_names = {
+						name_list_irish = cn_caislean_blarnan
+						name_list_gaelic = cn_caislean_blarnan
+						name_list_pictish = cn_caislean_blarnan
+						name_list_welsh = cn_caislean_blarnan
+						name_list_cumbrian = cn_caislean_blarnan
+						name_list_cornish = cn_caislean_blarnan
+						name_list_breton = cn_caislean_blarnan
+					}
+				}
+				b_raithlind = {
+					province = 14666
+
+					color = { 10 137 35 }
+				}
+				b_drishane = {
+					province = 14667
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_driseain
+						name_list_gaelic = cn_driseain
+						name_list_pictish = cn_driseain
+						name_list_welsh = cn_driseain
+						name_list_cumbrian = cn_driseain
+						name_list_cornish = cn_driseain
+						name_list_breton = cn_driseain
+					}
+				}
+				b_cahervagliar = {
+					province = 14668
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cathair_laoighaire
+						name_list_gaelic = cn_cathair_laoighaire
+						name_list_pictish = cn_cathair_laoighaire
+						name_list_welsh = cn_cathair_laoighaire
+						name_list_cumbrian = cn_cathair_laoighaire
+						name_list_cornish = cn_cathair_laoighaire
+						name_list_breton = cn_cathair_laoighaire
+					}
+				}
+				b_kilcrea = {
+					province = 14669
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_chill_chre
+						name_list_gaelic = cn_chill_chre
+						name_list_pictish = cn_chill_chre
+						name_list_welsh = cn_chill_chre
+						name_list_cumbrian = cn_chill_chre
+						name_list_cornish = cn_chill_chre
+						name_list_breton = cn_chill_chre
+					}
+				}
+			}
+			c_carbery = {
+				color = { 19 137 39 }
+				b_killbrittain = {
+					province = 14670
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cill_briotain
+						name_list_gaelic = cn_cill_briotain
+						name_list_pictish = cn_cill_briotain
+						name_list_welsh = cn_cill_briotain
+						name_list_cumbrian = cn_cill_briotain
+						name_list_cornish = cn_cill_briotain
+						name_list_breton = cn_cill_briotain
+					}
+				}
+				b_dunmanus = {
+					province = 14671
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_dhun_manais
+						name_list_gaelic = cn_dhun_manais
+						name_list_pictish = cn_dhun_manais
+						name_list_welsh = cn_dhun_manais
+						name_list_cumbrian = cn_dhun_manais
+						name_list_cornish = cn_dhun_manais
+						name_list_breton = cn_dhun_manais
+					}
+				}
+				b_clonakilty = {
+					province = 14672
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cloich_na_coillte
+						name_list_gaelic = cn_cloich_na_coillte
+						name_list_pictish = cn_cloich_na_coillte
+						name_list_welsh = cn_cloich_na_coillte
+						name_list_cumbrian = cn_cloich_na_coillte
+						name_list_cornish = cn_cloich_na_coillte
+						name_list_breton = cn_cloich_na_coillte
+					}
+				}
+				b_baltimore = {
+					province = 16
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_baltimore
+						name_list_gaelic = cn_baltimore
+						name_list_pictish = cn_baltimore
+						name_list_welsh = cn_baltimore
+						name_list_cumbrian = cn_baltimore
+						name_list_cornish = cn_baltimore
+						name_list_breton = cn_baltimore
+					}
+				}
+				b_rosscarbery = {
+					province = 14673
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_ross_ailithir
+						name_list_gaelic = cn_ross_ailithir
+						name_list_pictish = cn_ross_ailithir
+						name_list_welsh = cn_ross_ailithir
+						name_list_cumbrian = cn_ross_ailithir
+						name_list_cornish = cn_ross_ailithir
+						name_list_breton = cn_ross_ailithir
+					}
+				}
+			}
+			c_kerry = {
+				color = { 19 117 35 }
+				b_tralee = {
+					province = 52
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_tragh_li
+						name_list_gaelic = cn_tragh_li
+						name_list_pictish = cn_tragh_li
+						name_list_welsh = cn_tragh_li
+						name_list_cumbrian = cn_tragh_li
+						name_list_cornish = cn_tragh_li
+						name_list_breton = cn_tragh_li
+					}
+				}
+				b_dingle = {
+					province = 14674
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_daingean_ui_chuis
+						name_list_gaelic = cn_daingean_ui_chuis
+						name_list_pictish = cn_daingean_ui_chuis
+						name_list_welsh = cn_daingean_ui_chuis
+						name_list_cumbrian = cn_daingean_ui_chuis
+						name_list_cornish = cn_daingean_ui_chuis
+						name_list_breton = cn_daingean_ui_chuis
+					}
+				}
+				b_ardfert = {
+					province = 14675
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_ard_fhearta
+						name_list_gaelic = cn_ard_fhearta
+						name_list_pictish = cn_ard_fhearta
+						name_list_welsh = cn_ard_fhearta
+						name_list_cumbrian = cn_ard_fhearta
+						name_list_cornish = cn_ard_fhearta
+						name_list_breton = cn_ard_fhearta
+					}
+				}
+				b_rahinnane = {
+					province = 14676
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_rath_fhionnain
+						name_list_gaelic = cn_rath_fhionnain
+						name_list_pictish = cn_rath_fhionnain
+						name_list_welsh = cn_rath_fhionnain
+						name_list_cumbrian = cn_rath_fhionnain
+						name_list_cornish = cn_rath_fhionnain
+						name_list_breton = cn_rath_fhionnain
+					}
+				}
+				b_coshmaing = {
+					province = 14677
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cois_mainge
+						name_list_gaelic = cn_cois_mainge
+						name_list_pictish = cn_cois_mainge
+						name_list_welsh = cn_cois_mainge
+						name_list_cumbrian = cn_cois_mainge
+						name_list_cornish = cn_cois_mainge
+						name_list_breton = cn_cois_mainge
+					}
+				}
+				b_lixnaw = {
+					province = 14678
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_leic_snamha
+						name_list_gaelic = cn_leic_snamha
+						name_list_pictish = cn_leic_snamha
+						name_list_welsh = cn_leic_snamha
+						name_list_cumbrian = cn_leic_snamha
+						name_list_cornish = cn_leic_snamha
+						name_list_breton = cn_leic_snamha
+					}
+				}
+			}
+			c_cork = {
+				color = { 32 115 30 }
+				b_cork = { #Historical note: important trading town
+					province = 53
+					
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_corcaigh
+						name_list_gaelic = cn_corcaigh
+						name_list_pictish = cn_corcaigh
+						name_list_welsh = cn_corcaigh
+						name_list_cumbrian = cn_corcaigh
+						name_list_cornish = cn_corcaigh
+						name_list_breton = cn_corcaigh
+					}
+				}
+				b_kinsale = {
+					province = 54
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cionn_saile
+						name_list_gaelic = cn_cionn_saile
+						name_list_pictish = cn_cionn_saile
+						name_list_welsh = cn_cionn_saile
+						name_list_cumbrian = cn_cionn_saile
+						name_list_cornish = cn_cionn_saile
+						name_list_breton = cn_cionn_saile
+					}
+				}
+				b_kinalea = {
+					province = 14679
+
+					color = { 10 137 35 }
+					
+					cultural_names = {
+						name_list_irish = cn_cineal_aodha
+						name_list_gaelic = cn_cineal_aodha
+						name_list_pictish = cn_cineal_aodha
+						name_list_welsh = cn_cineal_aodha
+						name_list_cumbrian = cn_cineal_aodha
+						name_list_cornish = cn_cineal_aodha
+						name_list_breton = cn_cineal_aodha
+					}
+				}
+			}
+		}
+	}

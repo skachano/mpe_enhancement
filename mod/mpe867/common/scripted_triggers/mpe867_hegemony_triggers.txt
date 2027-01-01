@@ -1,0 +1,27 @@
+﻿# MPE 867: True Hegemony, Settled Holding, and Shifted Capital Triggers
+
+mpe867_is_true_hegemony_trigger = {
+	OR = {
+		this = title:h_china
+		this = title:h_roman_empire
+		this = title:h_roman_republic
+		this = title:h_carolingian
+		this = title:h_eastern_roman_empire
+		this = title:h_dar_al_islam
+		this = title:h_india
+	}
+}
+
+mpe867_is_settled_county_trigger = {
+	tier = tier_county
+	exists = title_province
+	title_province = {
+		NOT = { has_holding_type = unsettled_holding }
+	}
+}
+
+mpe867_is_duchy_k_capital_trigger = {
+	exists = county
+	exists = county.kingdom
+	county.kingdom.title_capital_county = county
+}

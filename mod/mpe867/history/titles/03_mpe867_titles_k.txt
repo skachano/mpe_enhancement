@@ -1,0 +1,11421 @@
+﻿# MPE 867: Title History (867.1.1) — Kingdoms
+
+k_BAL_amnok_jangryeong = {
+	867.1.1 = {
+		holder = balhae_yang_2
+		liege = e_balhae
+		government = meritocratic_government
+	}
+}
+k_BAL_anwon = {
+	867.1.1 = {
+		holder = mohe_yuexi_1
+		government = tribal_government
+	}
+}
+k_BAL_buyeo = {
+	867.1.1 = {
+		holder = balhae_o_1
+		liege = e_balhae
+		government = meritocratic_government
+	}
+}
+k_BAL_cheolli = {
+	867.1.1 = {
+		holder = jurchen_tieli_1
+		government = tribal_government
+	}
+}
+k_BAL_dongpyeong = {
+	867.1.1 = {
+		holder = mohe_funie_1
+		government = tribal_government
+	}
+}
+k_BAL_hoewon = {
+	867.1.1 = {
+		holder = jurchen_tuowen_01_fic
+		government = tribal_government
+	}
+}
+k_BAL_parhae = {
+	867.1.1 = {
+		holder = balhae_dae_12
+		government = meritocratic_government
+	}
+}
+k_BAL_solbin = {
+	867.1.1 = {
+		holder = mohe_yulou_1
+		government = tribal_government
+	}
+}
+k_BAL_southern_balhae = {
+	867.1.1 = {
+		holder = balhae_yeol_1
+		liege = e_balhae
+		government = meritocratic_government
+	}
+}
+k_BOR_kutai = {
+	375.1.1 = {
+		holder = dayak_segara_01
+	}
+	400.1.1 = {
+		holder = dayak_segara_02
+	}
+	446.1.1 = {
+		holder = dayak_segara_03
+	}
+	495.1.1 = {
+		holder = dayak_segara_04
+	}
+	543.1.1 = {
+		holder = dayak_segara_05
+	}
+	590.1.1 = {
+		holder = dayak_segara_06
+	}
+	637.1.1 = {
+		holder = dayak_segara_07
+	}
+	686.1.1 = {
+		holder = dayak_segara_08
+	}
+	736.1.1 = {
+		holder = dayak_segara_09
+	}
+	783.1.1 = {
+		holder = dayak_segara_10
+	}
+	836.1.1 = {
+		holder = dayak_segara_11
+	}
+	867.1.1 = {
+		holder = dayak_segara_11
+		government = wanua_government
+	}
+}
+k_BOR_tanjungpura = {
+	867.1.1 = {
+		holder = malay_tanjungpura_01_fic
+		government = mandala_government
+	}
+}
+k_EM_onon = {
+	867.1.1 = {
+		holder = saljiut_1
+		government = nomad_government
+	}
+}
+k_EM_wajiezi = {
+	867.1.1 = {
+		holder = jalair_1
+		government = nomad_government
+	}
+}
+k_JAV_mataram = {
+	716.1.1 = {
+		holder = javanese_sanjaya_01
+	}
+	746.1.1 = {
+		holder = javanese_sanjaya_02
+	}
+	784.3.6 = {
+		holder = javanese_sanjaya_03
+	}
+	803.3.3 = {
+		holder = javanese_sanjaya_04
+	}
+	827.7.26 = {
+		holder = javanese_sanjaya_04a
+	}
+	829.2.14 = {
+		holder = javanese_sanjaya_05
+	}
+	847.3.6 = {
+		holder = javanese_sanjaya_06
+	}
+	855.4.27 = {
+		holder = javanese_sanjaya_07
+	}
+	867.1.1 = {
+		holder = javanese_sanjaya_07
+		government = mandala_government
+	}
+}
+k_JAV_taruma = {
+	723.1.1 = {
+		holder = javanese_sanjaya_01
+	}
+	732.1.1 = {
+		holder = javanese_sanjaya_16
+	}
+	739.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = mandala_government
+	}
+}
+k_MAL_langkasuka = {
+	859.1.1 = {
+		holder = malay_langkasuka_01_fic
+	}
+	867.1.1 = {
+		holder = malay_langkasuka_01_fic
+		government = mandala_government
+	}
+}
+k_SUM_palembang = {
+	671.1.1 = {
+		holder = malay_oldsrivijaya_01
+	}
+	702.1.1 = {
+		holder = malay_oldsrivijaya_02
+	}
+	728.1.1 = {
+		holder = malay_oldsrivijaya_03
+	}
+	775.1.1 = {
+		holder = javanese_sailendra_05
+	}
+	782.1.1 = {
+		holder = javanese_sailendra_06
+	}
+	840.1.1 = {
+		holder = javanese_sanjaya_06
+	}
+	842.1.1 = {
+		holder = malay_soma_02
+	}
+	856.1.1 = {
+		holder = javanese_sailendra_07
+	}
+	867.1.1 = {
+		holder = javanese_sailendra_07
+		government = mandala_government
+	}
+}
+k_SW_dashiweiguo = {
+	867.1.1 = {
+		holder = mongol_dashiweiguo_1
+		government = nomad_government
+	}
+}
+k_SW_heicheziguo = {
+	3.1.1 = {
+		holder = serbi_tuoba_17
+	}
+	20.1.1 = {
+		holder = serbi_tuoba_18
+	}
+	55.1.1 = {
+		holder = serbi_tuoba_19
+	}
+	105.1.1 = {
+		holder = serbi_tuoba_3
+	}
+	114.1.1 = {
+		holder = serbi_tuoba_4
+	}
+	159.1.1 = {
+		holder = serbi_tuoba_5
+	}
+	180.1.1 = {
+		holder = serbi_tuoba_6
+	}
+	209.1.1 = {
+		holder = serbi_tuoba_2
+	}
+	210.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = heichezi_1
+		government = nomad_government
+	}
+}
+k_SW_lingxiguo = {
+	867.1.1 = {
+		holder = lingxi_1
+		government = nomad_government
+	}
+}
+k_SW_puyudao = {
+	867.1.1 = {
+		holder = poho_1
+		government = nomad_government
+	}
+}
+k_SW_qingxingan = {
+	867.1.1 = {
+		holder = shiwei_qingxingan_1
+		government = nomad_government
+	}
+}
+k_SW_ruzheguo = {
+	867.1.1 = {
+		holder = ruzhe_1
+		government = nomad_government
+	}
+}
+k_SW_sushenguo = {
+	867.1.1 = {
+		holder = shiwei_sushen_1
+		government = nomad_government
+	}
+}
+k_SuMa_konawe = {
+	428.1.1 = {
+		holder = bugis_konawe_01
+	}
+	867.1.1 = {
+		holder = 0
+		government = wanua_government
+	}
+}
+k_aarjetje = {
+	867.1.1 = {
+		holder = 167728
+		government = tribal_government
+	}
+}
+k_abkhazia = {
+	500.1.1 = {
+		holder = 160021
+	}
+	530.1.1 = {
+		holder = 160022
+	}
+	550.1.1 = {
+		holder = 160023
+	}
+	580.1.1 = {
+		holder = 160024
+	}
+	610.1.1 = {
+		holder = 160025
+	}
+	640.1.1 = {
+		holder = 160026
+	}
+	660.1.1 = {
+		holder = 160027
+	}
+	680.1.1 = {
+		holder = 160028
+	}
+	710.1.1 = {
+		holder = 160029
+	}
+	730.1.1 = {
+		holder = 160030
+	}
+	745.1.1 = {
+		holder = 160031
+	}
+	767.1.1 = {
+		holder = 70472
+	}
+	812.1.1 = {
+		holder = 70473
+	}
+	838.1.1 = {
+		holder = 70471
+	}
+	867.1.1 = {
+		holder = 70471
+	}
+}
+k_achaia = {
+	736.1.1 = {
+		holder = 145807
+	}
+	775.1.1 = {
+		holder = 145808
+	}
+	865.1.1 = {
+		holder = 145182
+	}
+	867.1.1 = {
+		holder = 145182
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_adrar = {
+	835.1.1 = {
+		holder = 273072
+	}
+	867.1.1 = {
+		holder = 273072
+		government = tribal_government
+	}
+}
+k_aegean_islands = {
+	762.1.1 = {
+		holder = 145819
+	}
+	801.1.1 = {
+		holder = 145930
+	}
+	842.1.1 = {
+		holder = 145931
+	}
+	867.1.1 = {
+		holder = 145931
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_ailech = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	450.1.1 = {
+		holder = 7252
+	}
+	544.1.1 = {
+		holder = 166363
+	}
+	563.1.1 = {
+		holder = 7249
+	}
+	569.1.1 = {
+		holder = 166364
+	}
+	586.1.1 = {
+		holder = 7248
+	}
+	598.1.1 = {
+		holder = 166368
+	}
+	604.1.1 = {
+		holder = 166467
+	}
+	615.1.1 = {
+		holder = 7247
+	}
+	642.1.1 = {
+		holder = 166370
+	}
+	654.1.1 = {
+		holder = 166369
+	}
+	658.1.1 = {
+		holder = 7245
+	}
+	703.1.1 = {
+		holder = 5000001
+	}
+	710.1.1 = {
+		holder = 7244
+	}
+	734.1.1 = {
+		holder = 7243
+	}
+	747.1.1 = {
+		holder = 5000002
+	}
+	754.1.1 = {
+		holder = 83595
+	}
+	767.1.1 = {
+		holder = 7199
+	}
+	787.1.1 = {
+		holder = 5001808
+	}
+	788.1.1 = {
+		holder = 7275
+	}
+	819.1.1 = {
+		holder = 5001809
+	}
+	823.1.1 = {
+		holder = 945
+	}
+	846.1.1 = {
+		holder = 5001813
+	}
+	855.1.1 = {
+		holder = 944
+	}
+	867.1.1 = {
+		holder = 944
+		government = tribal_government
+	}
+}
+k_akara_dasarna = {
+	860.1.1 = {
+		holder = 191687
+	}
+	867.1.1 = {
+		holder = 191687
+		liege = e_kanyakubja
+	}
+}
+k_aksai_chin = {
+	740.1.1 = {
+		holder = 304821
+	}
+	800.1.1 = {
+		holder = 304822
+	}
+	820.1.1 = {
+		holder = 304823
+	}
+	840.1.1 = {
+		holder = 304824
+	}
+	860.1.1 = {
+		holder = 304825
+	}
+	867.1.1 = {
+		holder = 304825
+		government = tribal_government
+	}
+}
+k_aksay = {
+	867.1.1 = {
+		holder = tuyuhun0006
+		government = tribal_government
+	}
+}
+k_aksum = {
+	656.1.1 = {
+		holder = 145983
+	}
+	677.1.1 = {
+		holder = 145984
+	}
+	696.1.1 = {
+		holder = 145985
+	}
+	720.1.1 = {
+		holder = 145986
+	}
+	725.1.1 = {
+		holder = 145987
+	}
+	741.1.1 = {
+		holder = 145988
+	}
+	762.1.1 = {
+		holder = 145989
+	}
+	775.1.1 = {
+		holder = 145990
+	}
+	775.1.2 = {
+		holder = 145991
+	}
+	780.1.1 = {
+		holder = 145992
+	}
+	790.1.1 = {
+		holder = 145993
+	}
+	820.1.1 = {
+		holder = 145994
+	}
+	825.1.1 = {
+		holder = 167707
+	}
+	860.1.1 = {
+		holder = 167708
+	}
+	867.1.1 = {
+		holder = 32225
+		liege = e_abyssinia
+	}
+}
+k_al-said = {
+	762.1.1 = {
+		holder = 210022
+	}
+	800.1.1 = {
+		holder = 0
+	}
+	866.1.1 = {
+		holder = extra_tulunids_6
+	}
+	867.1.1 = {
+		holder = extra_tulunids_6
+		liege = e_egypt
+	}
+}
+k_ala_tau = {
+	865.2.13 = {
+		holder = 302871
+	}
+	867.1.1 = {
+		holder = 302871
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_alania = {
+	741.1.1 = {
+		holder = 146205
+	}
+	777.1.1 = {
+		holder = 146206
+	}
+	805.1.1 = {
+		holder = 146209
+	}
+	860.1.1 = {
+		holder = 163118
+	}
+	867.1.1 = {
+		holder = 163118
+		liege = h_caspian-pontic_steppe
+		government = tribal_government
+	}
+}
+k_albania = {
+	826.1.29 = {
+		holder = 159976
+	}
+	867.1.1 = {
+		holder = 159976
+	}
+}
+k_albany = {
+	555.1.1 = {
+		holder = 166542
+	}
+	580.1.1 = {
+		holder = 166553
+	}
+	627.1.1 = {
+		holder = 166554
+	}
+	668.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_aleppo = {
+	782.1.1 = {
+		holder = 146020
+	}
+	860.1.1 = {
+		holder = 159738
+	}
+	867.1.1 = {
+		holder = 159738
+		liege = h_arabia
+	}
+}
+k_alexandria = {
+	762.1.1 = {
+		holder = 210023
+	}
+	780.1.1 = {
+		holder = 0
+	}
+	866.1.1 = {
+		holder = 163138
+	}
+	867.1.1 = {
+		holder = 163138
+		liege = e_egypt
+	}
+}
+k_algarve = {
+	827.1.1 = {
+		holder = khali0003
+	}
+	867.1.1 = {
+		holder = khali0003
+		liege = e_andalusia
+	}
+}
+k_alsace = {
+	670.1.1 = {
+		holder = 161471
+	}
+	682.1.1 = {
+		holder = 161472
+	}
+	722.12.11 = {
+		holder = 161473
+	}
+	739.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_amalfi = {
+	751.1.1 = {
+		holder = 145889
+	}
+	793.1.1 = {
+		holder = 145894
+	}
+	800.1.1 = {
+		holder = 145898
+	}
+	806.1.1 = {
+		holder = 145896
+	}
+	807.1.1 = {
+		holder = 145890
+	}
+	812.1.1 = {
+		holder = 145900
+	}
+	814.1.1 = {
+		holder = 145891
+	}
+	818.1.1 = {
+		holder = 145904
+	}
+	830.1.1 = {
+		holder = 145907
+	}
+	840.1.1 = {
+		holder = 168373
+	}
+	841.1.1 = {
+		holder = 168395
+	}
+	842.1.1 = {
+		holder = greek_luopos_1
+	}
+	843.1.1 = {
+		holder = 6881
+	}
+	844.1.1 = {
+		holder = 168416
+	}
+	845.1.1 = {
+		holder = 168436
+	}
+	846.1.1 = {
+		holder = greek_leon_1
+	}
+	847.1.1 = {
+		holder = greek_luopos_1
+	}
+	848.1.1 = {
+		holder = 168480
+	}
+	849.1.1 = {
+		holder = 168416
+	}
+	850.1.1 = {
+		holder = greek_leon_2
+	}
+	851.1.1 = {
+		holder = 168373
+	}
+	854.1.1 = {
+		holder = 6881
+	}
+	860.1.1 = {
+		holder = 168480
+	}
+	866.1.1 = {
+		holder = 163089
+	}
+	866.1.14 = {
+		holder = 6881
+	}
+	867.1.1 = {
+		holder = 6881
+		government = administrative_government
+	}
+}
+k_amdo = {
+	700.1.1 = {
+		holder = 305639
+	}
+	760.1.1 = {
+		holder = 305640
+	}
+	780.1.1 = {
+		holder = 305641
+	}
+	800.1.1 = {
+		holder = 305642
+	}
+	820.1.1 = {
+		holder = 305643
+	}
+	840.1.1 = {
+		holder = 305644
+	}
+	860.1.1 = {
+		holder = 305645
+	}
+	867.1.1 = {
+		holder = 305645
+	}
+}
+k_anatolia = {
+	750.1.1 = {
+		holder = 145134
+	}
+	790.1.1 = {
+		holder = 145135
+	}
+	840.1.1 = {
+		holder = 145136
+	}
+	860.1.1 = {
+		holder = 145137
+	}
+	867.1.1 = {
+		holder = 145137
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_angkor = {
+	657.1.1 = {
+		holder = khmer_jayavarman_1
+	}
+	681.1.1 = {
+		holder = 0
+	}
+	802.1.1 = {
+		holder = khmer_varman_10
+	}
+	850.1.1 = {
+		holder = khmer_varman_9
+	}
+	867.1.1 = {
+		holder = khmer_varman_9
+		government = mandala_government
+	}
+}
+k_angkor_borey = {
+	867.1.1 = {
+		holder = khmer_aninditapura_01_fic
+		government = mandala_government
+	}
+}
+k_angria = {
+	740.1.1 = {
+		holder = 190455
+	}
+	781.1.1 = {
+		holder = 0
+	}
+	844.1.1 = {
+		holder = 7959
+	}
+	866.1.1 = {
+		holder = 7908
+	}
+	867.1.1 = {
+		holder = 7908
+		liege = e_franconia
+	}
+}
+k_anjou = {
+	853.1.1 = {
+		holder = 6440
+	}
+	866.7.2 = {
+		holder = 168246
+	}
+	867.1.1 = {
+		holder = 168246
+		liege = e_france
+		government = ecclesiastical_government
+	}
+}
+k_antioch = {
+	733.1.1 = {
+		holder = 146051
+	}
+	758.1.1 = {
+		holder = 146049
+	}
+	791.1.1 = {
+		holder = 146050
+	}
+	860.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = administrative_government
+	}
+}
+k_anupa = {
+	760.1.1 = {
+		holder = 191380
+	}
+	860.1.1 = {
+		holder = 74417
+	}
+	867.1.1 = {
+		holder = 74417
+		liege = e_karnata
+	}
+}
+k_apulia = {
+	857.1.1 = {
+		holder = 163094
+	}
+	867.1.1 = {
+		holder = 163094
+	}
+}
+k_aragon = {
+	799.1.1 = {
+		holder = frankish0005
+	}
+	806.1.1 = {
+		holder = 70300
+	}
+	820.1.1 = {
+		holder = 70302
+	}
+	833.1.1 = {
+		holder = 70303
+	}
+	844.1.1 = {
+		holder = 70277
+	}
+	867.1.1 = {
+		holder = 70276
+		liege = e_andalusia
+	}
+}
+k_arakan = {
+	788.1.1 = {
+		holder = arakan001
+	}
+	810.1.1 = {
+		holder = arakan002
+	}
+	830.1.1 = {
+		holder = arakan003
+	}
+	849.1.1 = {
+		holder = arakan004
+	}
+	867.1.1 = {
+		holder = arakan004
+		government = mandala_government
+	}
+}
+k_aral_il = {
+	850.1.1 = {
+		holder = fictional_turkish_6
+	}
+	867.1.1 = {
+		holder = fictional_turkish_6
+		liege = e_oghuz_il
+		government = nomad_government
+	}
+}
+k_arborea = {
+	687.1.1 = {
+		holder = 75006
+	}
+	720.1.1 = {
+		holder = 145908
+	}
+	722.1.1 = {
+		holder = 145909
+	}
+	740.1.1 = {
+		holder = 184009
+	}
+	778.1.1 = {
+		holder = 75004
+	}
+	807.1.1 = {
+		holder = 184008
+	}
+	864.1.1 = {
+		holder = 235092
+	}
+	867.1.1 = {
+		holder = 75002
+	}
+}
+k_archreims = {
+	753.1.1 = {
+		holder = 91506
+	}
+	845.1.1 = {
+		holder = 163049
+	}
+	867.1.1 = {
+		holder = 163049
+		liege = e_france
+		government = ecclesiastical_government
+	}
+}
+k_armagnac = {
+	820.1.1 = {
+		holder = basque0099
+	}
+	836.1.1 = {
+		holder = 168143
+	}
+	848.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_armeniac = {
+	763.1.1 = {
+		holder = 145847
+	}
+	860.1.1 = {
+		holder = 145171
+	}
+	867.1.1 = {
+		holder = 145171
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_aror = {
+	860.1.1 = {
+		holder = 178012
+	}
+	867.1.1 = {
+		holder = 178012
+		liege = e_sindh
+	}
+}
+k_athens = {
+	733.1.1 = {
+		holder = 145802
+	}
+	765.1.1 = {
+		holder = 145804
+	}
+	788.1.1 = {
+		holder = 145805
+	}
+	812.1.1 = {
+		holder = 145148
+	}
+	820.1.1 = {
+		holder = 145149
+	}
+	845.1.1 = {
+		holder = 145150
+	}
+	867.1.1 = {
+		holder = 145150
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_azerbaijan = {
+	765.1.1 = {
+		holder = 188644
+	}
+	866.1.1 = {
+		holder = extra_bedouins_0019
+	}
+	867.1.1 = {
+		holder = extra_bedouins_0019
+		liege = h_arabia
+	}
+}
+k_azov = {
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 0
+	}
+	863.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_bacs = {
+	805.1.1 = {
+		holder = 146172
+	}
+	808.1.1 = {
+		holder = 146173
+	}
+	813.1.1 = {
+		holder = 194000
+	}
+	830.1.1 = {
+		holder = 168071
+	}
+	858.1.1 = {
+		holder = 168072
+	}
+	867.1.1 = {
+		holder = 168072
+		liege = e_bulgaria
+		government = tribal_government
+	}
+}
+k_baghdad = {
+	750.1.1 = {
+		holder = 34001
+	}
+	754.6.10 = {
+		holder = 34002
+	}
+	775.1.1 = {
+		holder = 34003
+	}
+	785.1.1 = {
+		holder = 34004
+	}
+	786.1.1 = {
+		holder = 34005
+	}
+	809.1.1 = {
+		holder = 34006
+	}
+	813.1.1 = {
+		holder = 34007
+	}
+	833.8.9 = {
+		holder = 34008
+	}
+	842.1.5 = {
+		holder = 34009
+	}
+	847.1.1 = {
+		holder = 34010
+	}
+	861.12.1 = {
+		holder = 34012
+	}
+	862.6.7 = {
+		holder = 34013
+	}
+	866.1.1 = {
+		holder = 34014
+	}
+	867.1.1 = {
+		holder = 34014
+	}
+}
+k_bahrain = {
+	764.1.1 = {
+		holder = 188626
+	}
+	770.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = h_arabia
+	}
+}
+k_baigaur = {
+	867.1.1 = {
+		holder = 0
+		government = mandala_government
+	}
+}
+k_balkh = {
+	864.1.1 = {
+		holder = sogdian0024
+	}
+	867.1.1 = {
+		holder = sogdian0024
+		liege = e_transoxiana
+	}
+}
+k_baltiyul = {
+	740.1.1 = {
+		holder = 304662
+	}
+	800.1.1 = {
+		holder = 304663
+	}
+	820.1.1 = {
+		holder = 304664
+	}
+	840.1.1 = {
+		holder = 304665
+	}
+	860.1.1 = {
+		holder = 304666
+	}
+	867.1.1 = {
+		holder = 304666
+	}
+}
+k_baqlin = {
+	863.1.1 = {
+		holder = 1228793
+	}
+	867.1.1 = {
+		holder = 1228793
+		government = tribal_government
+	}
+}
+k_baqu = {
+	867.1.1 = {
+		holder = han_2668
+		liege = e_xingyuan
+		government = celestial_government
+	}
+}
+k_barcelona = {
+	769.1.1 = {
+		holder = 200049
+	}
+	780.1.1 = {
+		holder = 200051
+	}
+	792.1.1 = {
+		holder = 200052
+	}
+	800.1.1 = {
+		holder = 200053
+	}
+	801.4.3 = {
+		holder = 70140
+	}
+	820.2.1 = {
+		holder = 200141
+	}
+	825.1.1 = {
+		holder = 163063
+	}
+	832.3.1 = {
+		holder = 167791
+	}
+	835.6.1 = {
+		holder = 163063
+	}
+	844.5.1 = {
+		holder = 73785
+	}
+	848.1.1 = {
+		holder = 73784
+	}
+	850.1.1 = {
+		holder = 200142
+	}
+	851.1.1 = {
+		holder = 200144
+	}
+	852.1.1 = {
+		holder = 200145
+	}
+	858.1.1 = {
+		holder = 200148
+	}
+	865.1.1 = {
+		holder = 168137
+	}
+	867.1.1 = {
+		holder = 168137
+		liege = e_aquitaine
+	}
+}
+k_basra = {
+	866.1.1 = {
+		holder = 34017
+	}
+	867.1.1 = {
+		holder = 34017
+		liege = h_arabia
+	}
+}
+k_batang = {
+	740.1.1 = {
+		holder = 304324
+	}
+	800.1.1 = {
+		holder = 304325
+	}
+	820.1.1 = {
+		holder = 304326
+	}
+	840.1.1 = {
+		holder = 304327
+	}
+	860.1.1 = {
+		holder = 304328
+	}
+	867.1.1 = {
+		holder = 304328
+	}
+}
+k_bavaria = {
+	864.1.1 = {
+		holder = 42018
+	}
+	867.1.1 = {
+		holder = 42018
+	}
+}
+k_bazin = {
+	857.1.1 = {
+		holder = 1228792
+	}
+	867.1.1 = {
+		holder = 1228792
+		government = tribal_government
+	}
+}
+k_bedford = {
+	758.1.1 = {
+		holder = 205265
+	}
+	825.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_beja = {
+	840.1.1 = {
+		holder = danis0005
+	}
+	867.1.1 = {
+		holder = danis0005
+		liege = e_andalusia
+	}
+}
+k_benevento = {
+	571.1.1 = {
+		holder = 190127
+	}
+	591.1.1 = {
+		holder = 190153
+	}
+	641.1.1 = {
+		holder = 190154
+	}
+	642.1.1 = {
+		holder = 190130
+	}
+	651.1.1 = {
+		holder = 190133
+	}
+	671.1.1 = {
+		holder = 190135
+	}
+	687.1.1 = {
+		holder = 190138
+	}
+	689.1.1 = {
+		holder = 190139
+	}
+	706.1.1 = {
+		holder = 190141
+	}
+	731.1.1 = {
+		holder = 190144
+	}
+	732.1.1 = {
+		holder = lombard0091
+	}
+	732.6.1 = {
+		holder = lombard0098
+	}
+	739.1.1 = {
+		holder = lombard0091
+	}
+	742.1.1 = {
+		holder = 190144
+	}
+	751.1.1 = {
+		holder = 190146
+	}
+	758.1.1 = {
+		holder = 190147
+	}
+	787.8.26 = {
+		holder = 190150
+	}
+	806.1.1 = {
+		holder = 190157
+	}
+	817.1.1 = {
+		holder = 190160
+	}
+	832.9.1 = {
+		holder = 190161
+	}
+	839.8.1 = {
+		holder = 145216
+	}
+	851.6.1 = {
+		holder = 145217
+	}
+	853.12.1 = {
+		holder = 163071
+	}
+	867.1.1 = {
+		holder = 163071
+	}
+}
+k_bersula = {
+	632.1.1 = {
+		holder = 159117
+	}
+	665.1.1 = {
+		holder = 159127
+	}
+	680.1.1 = {
+		holder = 159119
+	}
+	702.1.2 = {
+		holder = 159134
+	}
+	715.1.2 = {
+		holder = 159133
+	}
+	735.1.2 = {
+		holder = 159132
+	}
+	775.1.2 = {
+		holder = 159131
+	}
+	805.1.2 = {
+		holder = 159130
+	}
+	835.1.2 = {
+		holder = 159129
+	}
+	865.1.2 = {
+		holder = 159128
+	}
+	867.1.1 = {
+		holder = 159128
+		liege = h_caspian-pontic_steppe
+		government = tribal_government
+	}
+}
+k_biansong = {
+	867.1.1 = {
+		holder = han_3270
+		liege = e_henan
+		government = celestial_government
+	}
+}
+k_bihar = {
+	804.1.1 = {
+		holder = 146153
+	}
+	860.1.1 = {
+		holder = 70382
+	}
+	867.1.1 = {
+		holder = 70382
+		government = tribal_government
+	}
+}
+k_binning = {
+	758.1.1 = {
+		holder = han_qinghe_fang_52
+	}
+	807.1.1 = {
+		holder = han_1593
+	}
+	864.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	867.1.1 = {
+		holder = han_2815
+		liege = e_guannei
+		government = celestial_government
+	}
+}
+k_blue_khakassia = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_bohemia = {
+	720.1.1 = {
+		holder = 168345
+	}
+	745.1.1 = {
+		holder = 168346
+	}
+	783.1.1 = {
+		holder = 168347
+	}
+	804.1.1 = {
+		holder = 168348
+	}
+	820.1.1 = {
+		holder = 168349
+	}
+	833.1.1 = {
+		holder = 168350
+	}
+	851.1.1 = {
+		holder = 168351
+	}
+	867.1.1 = {
+		holder = 168351
+		government = tribal_government
+	}
+}
+k_borgu = {
+	850.1.1 = {
+		holder = 942069
+	}
+	867.1.1 = {
+		holder = 942069
+		government = tribal_government
+	}
+}
+k_boyul = {
+	630.1.1 = {
+		holder = 247077
+	}
+	640.1.1 = {
+		holder = 12002
+	}
+	642.1.1 = {
+		holder = 12003
+	}
+	676.1.1 = {
+		holder = 12004
+	}
+	704.1.1 = {
+		holder = 12005
+	}
+	755.1.1 = {
+		holder = 12006
+	}
+	797.1.1 = {
+		holder = 12008
+	}
+	799.1.1 = {
+		holder = 12010
+	}
+	815.1.1 = {
+		holder = 12011
+	}
+	841.1.1 = {
+		holder = 12013
+	}
+	867.1.1 = {
+		holder = 12013
+	}
+}
+k_brecknockshire = {
+	420.1.1 = {
+		holder = 159320
+	}
+	450.1.1 = {
+		holder = 159323
+	}
+	490.1.1 = {
+		holder = 159325
+	}
+	510.1.1 = {
+		holder = 159326
+	}
+	540.1.1 = {
+		holder = 159327
+	}
+	580.1.1 = {
+		holder = 159328
+	}
+	620.1.1 = {
+		holder = 159329
+	}
+	640.1.1 = {
+		holder = 159330
+	}
+	650.1.1 = {
+		holder = 159344
+	}
+	670.1.1 = {
+		holder = 159345
+	}
+	690.1.1 = {
+		holder = 159346
+	}
+	710.1.1 = {
+		holder = 159347
+	}
+	715.1.1 = {
+		holder = 159358
+	}
+	730.1.1 = {
+		holder = 159360
+	}
+	734.1.1 = {
+		holder = 252370
+	}
+	735.1.1 = {
+		holder = 252371
+	}
+	736.1.1 = {
+		holder = 159359
+	}
+	737.1.1 = {
+		holder = 159360
+	}
+	750.1.1 = {
+		holder = 159363
+	}
+	770.1.1 = {
+		holder = 159364
+	}
+	800.1.1 = {
+		holder = 159365
+	}
+	840.1.1 = {
+		holder = 159366
+	}
+	867.1.1 = {
+		holder = 159366
+	}
+}
+k_breifne = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	653.1.1 = {
+		holder = 83528
+	}
+	688.1.1 = {
+		holder = 83530
+	}
+	822.1.1 = {
+		holder = 5001600
+	}
+	850.1.1 = {
+		holder = 83533
+	}
+	867.1.1 = {
+		holder = 83533
+		government = tribal_government
+	}
+}
+k_bremen = {
+	761.1.1 = {
+		holder = 190468
+	}
+	864.2.3 = {
+		holder = 163117
+	}
+	867.1.1 = {
+		holder = 163117
+		liege = e_franconia
+		government = ecclesiastical_government
+	}
+}
+k_brittany = {
+	833.1.1 = {
+		holder = 159694
+	}
+	851.1.1 = {
+		holder = 159965
+	}
+	857.11.2 = {
+		holder = 163105
+	}
+	867.1.1 = {
+		holder = 163105
+	}
+}
+k_bucellaria = {
+	753.1.1 = {
+		holder = 145839
+	}
+	855.1.1 = {
+		holder = 145115
+	}
+	867.1.1 = {
+		holder = 145115
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_bukovina = {
+	860.1.1 = {
+		holder = 256043
+	}
+	867.1.1 = {
+		holder = 256043
+		government = tribal_government
+	}
+}
+k_bulgaria = {
+	766.1.1 = {
+		holder = 145799
+	}
+	865.1.1 = {
+		holder = 70383
+	}
+	867.1.1 = {
+		holder = 70383
+		liege = e_bulgaria
+		government = feudal_government
+	}
+}
+k_bumthang = {
+	730.1.1 = {
+		holder = 247004
+	}
+	775.1.1 = {
+		holder = 247007
+	}
+	793.1.1 = {
+		holder = 247008
+	}
+	836.1.1 = {
+		holder = 247009
+	}
+	864.1.1 = {
+		holder = 247010
+	}
+	867.1.1 = {
+		holder = 247010
+	}
+}
+k_calabria = {
+	757.1.1 = {
+		holder = 145863
+	}
+	847.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_cangjing = {
+	867.1.1 = {
+		holder = han_fanyang_lu_73
+		liege = e_hebei
+		government = celestial_government
+	}
+}
+k_cantabria = {
+	683.1.1 = {
+		holder = 70010
+	}
+	702.1.1 = {
+		holder = 70010
+	}
+	730.1.1 = {
+		holder = 70003
+	}
+	739.6.15 = {
+		holder = 70011
+	}
+	741.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_asturias
+	}
+}
+k_canterbury = {
+	440.1.1 = {
+		holder = 205026
+	}
+	500.1.1 = {
+		holder = 205028
+	}
+	516.1.1 = {
+		holder = 205029
+	}
+	540.1.1 = {
+		holder = 205030
+	}
+	590.1.1 = {
+		holder = 205031
+	}
+	616.2.24 = {
+		holder = 205032
+	}
+	640.1.28 = {
+		holder = 205036
+	}
+	664.7.1 = {
+		holder = 205039
+	}
+	725.1.1 = {
+		holder = 205045
+	}
+	762.1.1 = {
+		holder = 205047
+	}
+	763.1.1 = {
+		holder = 205048
+	}
+	765.1.1 = {
+		holder = 205049
+	}
+	796.1.1 = {
+		holder = 205050
+	}
+	798.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_cappadocia = {
+	823.1.2 = {
+		holder = 302341
+	}
+	859.7.16 = {
+		holder = 302342
+	}
+	867.1.1 = {
+		holder = 302342
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_carinthia = {
+	856.1.1 = {
+		holder = 42018
+	}
+	867.1.1 = {
+		holder = 42018
+		liege = e_franconia
+	}
+}
+k_castilla = {
+	854.1.1 = {
+		holder = 73763
+	}
+	867.1.1 = {
+		holder = 73763
+		liege = e_asturias
+	}
+}
+k_cephalonia = {
+	867.1.1 = {
+		holder = 0
+		liege = h_byzantium
+	}
+}
+k_chah = {
+	849.1.2 = {
+		holder = 188639
+	}
+	855.3.2 = {
+		holder = extra_samanids_17
+	}
+	867.1.1 = {
+		holder = extra_samanids_17
+		liege = e_transoxiana
+		government = clan_government
+	}
+}
+k_chakla = {
+	740.1.1 = {
+		holder = bodpa0151
+	}
+	800.1.1 = {
+		holder = bodpa0152
+	}
+	820.1.1 = {
+		holder = bodpa0153
+	}
+	840.1.1 = {
+		holder = bodpa0154
+	}
+	860.1.1 = {
+		holder = bodpa0155
+	}
+	867.1.1 = {
+		holder = bodpa0155
+	}
+}
+k_chaldia = {
+	758.1.1 = {
+		holder = 145852
+	}
+	844.1.1 = {
+		holder = 145123
+	}
+	867.1.1 = {
+		holder = 145123
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_charkliq = {
+	770.1.1 = {
+		holder = bodpa0253
+	}
+	800.1.1 = {
+		holder = bodpa0254
+	}
+	820.1.1 = {
+		holder = bodpa0255
+	}
+	840.1.1 = {
+		holder = bodpa0256
+	}
+	860.1.1 = {
+		holder = bodpa0258
+	}
+	866.1.1 = {
+		holder = uyghur0096
+	}
+	867.1.1 = {
+		holder = uyghur0096
+		liege = e_qocho
+		government = feudal_government
+	}
+}
+k_chengde = {
+	867.1.1 = {
+		holder = han_3843
+		liege = e_hebei
+		government = celestial_government
+	}
+}
+k_chenxu = {
+	838.1.1 = {
+		holder = han_1878
+	}
+	846.1.1 = {
+		holder = han_fanyang_lu_79
+	}
+	850.1.1 = {
+		holder = han_fanyang_lu_82
+	}
+	857.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	860.1.1 = {
+		holder = han_3008
+	}
+	867.1.1 = {
+		holder = han_2544
+		liege = e_henan
+		government = celestial_government
+	}
+}
+k_chera_nadu = {
+	800.1.1 = {
+		holder = 189048
+	}
+	846.1.1 = {
+		holder = 175100
+	}
+	867.1.1 = {
+		holder = 175100
+	}
+}
+k_chola_nadu = {
+	846.1.1 = {
+		holder = 175080
+	}
+	867.1.1 = {
+		holder = 175080
+	}
+}
+k_chungju = {
+	867.1.1 = {
+		holder = korean_bok_myeoncheon_1
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_chuvashia = {
+	840.1.2 = {
+		holder = 302275
+	}
+	863.1.2 = {
+		holder = 302276
+	}
+	867.1.1 = {
+		holder = 302276
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_cibyrrhaeot = {
+	751.1.1 = {
+		holder = 145834
+	}
+	780.1.1 = {
+		holder = 70494
+	}
+	813.7.11 = {
+		holder = 0
+	}
+	860.1.1 = {
+		holder = 145196
+	}
+	867.1.1 = {
+		holder = 145196
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_cilicia = {
+	637.1.1 = {
+		holder = 0
+	}
+	786.1.1 = {
+		holder = 146040
+	}
+	805.1.1 = {
+		holder = 146041
+	}
+	824.1.1 = {
+		holder = 159729
+	}
+	852.1.1 = {
+		holder = 163135
+	}
+	862.1.1 = {
+		holder = armenian_000084
+	}
+	867.1.1 = {
+		holder = armenian_000084
+		liege = h_arabia
+		government = clan_government
+	}
+}
+k_connacht = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	406.1.1 = {
+		holder = 5000604
+	}
+	440.1.1 = {
+		holder = 5000473
+	}
+	445.1.1 = {
+		holder = 5000474
+	}
+	482.1.1 = {
+		holder = 83436
+	}
+	500.1.1 = {
+		holder = 5000482
+	}
+	542.1.1 = {
+		holder = 5000483
+	}
+	549.1.1 = {
+		holder = 5001900
+	}
+	556.1.1 = {
+		holder = 83441
+	}
+	575.1.1 = {
+		holder = 83442
+	}
+	600.1.1 = {
+		holder = 5000491
+	}
+	622.1.1 = {
+		holder = 83397
+	}
+	649.7.1 = {
+		holder = 5000492
+	}
+	655.1.1 = {
+		holder = 5000493
+	}
+	663.1.1 = {
+		holder = 83447
+	}
+	682.7.1 = {
+		holder = 5000450
+	}
+	683.1.1 = {
+		holder = 5000497
+	}
+	696.1.1 = {
+		holder = 83406
+	}
+	702.7.1 = {
+		holder = 83400
+	}
+	705.7.1 = {
+		holder = 5000451
+	}
+	707.1.1 = {
+		holder = 83405
+	}
+	715.7.1 = {
+		holder = 83407
+	}
+	723.7.1 = {
+		holder = 83401
+	}
+	728.7.1 = {
+		holder = 83408
+	}
+	735.7.1 = {
+		holder = 83421
+	}
+	742.7.1 = {
+		holder = 83402
+	}
+	756.7.1 = {
+		holder = 5000453
+	}
+	764.1.1 = {
+		holder = 83409
+	}
+	773.1.1 = {
+		holder = 83403
+	}
+	777.1.1 = {
+		holder = 83412
+	}
+	782.1.1 = {
+		holder = 83425
+	}
+	786.7.1 = {
+		holder = 83413
+	}
+	792.7.1 = {
+		holder = 83404
+	}
+	796.7.1 = {
+		holder = 83393
+	}
+	815.7.1 = {
+		holder = 83392
+	}
+	833.7.1 = {
+		holder = 83395
+	}
+	839.7.1 = {
+		holder = 83416
+	}
+	840.7.1 = {
+		holder = 83420
+	}
+	843.7.1 = {
+		holder = 83394
+	}
+	848.7.1 = {
+		holder = 83417
+	}
+	867.1.1 = {
+		holder = 83417
+		government = tribal_government
+	}
+}
+k_conyi = {
+	755.1.1 = {
+		holder = 242405
+	}
+	800.1.1 = {
+		holder = 305610
+	}
+	820.1.1 = {
+		holder = 305611
+	}
+	840.1.1 = {
+		holder = 305612
+	}
+	860.1.1 = {
+		holder = 305613
+	}
+	867.1.1 = {
+		holder = 305613
+		government = tribal_government
+	}
+}
+k_cornwall = {
+	283.1.1 = {
+		holder = 159424
+	}
+	299.1.1 = {
+		holder = 159425
+	}
+	300.1.1 = {
+		holder = 159426
+	}
+	360.1.1 = {
+		holder = 159431
+	}
+	387.1.1 = {
+		holder = 159432
+	}
+	390.1.1 = {
+		holder = 159435
+	}
+	400.1.1 = {
+		holder = 159436
+	}
+	410.1.1 = {
+		holder = 159437
+	}
+	435.1.1 = {
+		holder = 159438
+	}
+	443.1.1 = {
+		holder = 159439
+	}
+	480.1.1 = {
+		holder = 159440
+	}
+	508.1.1 = {
+		holder = 159441
+	}
+	530.1.1 = {
+		holder = 159442
+	}
+	560.1.1 = {
+		holder = 159443
+	}
+	598.1.1 = {
+		holder = 159444
+	}
+	613.1.1 = {
+		holder = 159445
+	}
+	630.1.1 = {
+		holder = 159446
+	}
+	658.1.1 = {
+		holder = 159447
+	}
+	682.1.1 = {
+		holder = 159448
+	}
+	700.1.1 = {
+		holder = 159748
+	}
+	710.1.1 = {
+		holder = 159449
+	}
+	715.1.1 = {
+		holder = 159450
+	}
+	730.1.1 = {
+		holder = 159451
+	}
+	750.1.1 = {
+		holder = 159452
+	}
+	775.1.1 = {
+		holder = 159453
+	}
+	780.1.1 = {
+		holder = 159454
+	}
+	810.1.1 = {
+		holder = 159455
+	}
+	830.1.1 = {
+		holder = 159456
+	}
+	850.1.1 = {
+		holder = 159457
+	}
+	855.1.1 = {
+		holder = 159747
+	}
+	865.1.1 = {
+		holder = 159458
+	}
+	867.1.1 = {
+		holder = 159458
+	}
+}
+k_corsica = {
+	774.1.1 = {
+		holder = 235002
+	}
+	828.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_france
+	}
+}
+k_courland = {
+	750.1.1 = {
+		holder = 194105
+	}
+	799.1.1 = {
+		holder = 194106
+	}
+	822.1.1 = {
+		holder = 194107
+	}
+	867.1.1 = {
+		holder = 167730
+		government = tribal_government
+	}
+}
+k_croatia = {
+	745.1.1 = {
+		holder = 146005
+	}
+	780.1.1 = {
+		holder = 146004
+	}
+	802.1.1 = {
+		holder = 146003
+	}
+	821.1.1 = {
+		holder = 146001
+	}
+	835.1.1 = {
+		holder = 146000
+	}
+	845.1.1 = {
+		holder = 8600
+	}
+	864.1.1 = {
+		holder = 167855
+	}
+	867.1.1 = {
+		holder = 167855
+	}
+}
+k_cyprus = {
+	688.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = administrative_government
+	}
+}
+k_cyrenaica = {
+	767.1.1 = {
+		holder = 210034
+	}
+	788.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = al-farghani_1
+		liege = e_egypt
+		government = tribal_government
+	}
+}
+k_dadhipadra = {
+	550.1.1 = {
+		holder = 191605
+	}
+	580.1.1 = {
+		holder = 191607
+	}
+	600.1.1 = {
+		holder = 191608
+	}
+	625.1.1 = {
+		holder = 191609
+	}
+	650.1.1 = {
+		holder = 191612
+	}
+	690.1.1 = {
+		holder = 188000
+	}
+	730.1.1 = {
+		holder = 188001
+	}
+	765.1.1 = {
+		holder = 188003
+	}
+	770.1.1 = {
+		holder = 188004
+	}
+	780.1.1 = {
+		holder = 188005
+	}
+	812.1.1 = {
+		holder = 188176
+	}
+	818.1.1 = {
+		holder = 188177
+	}
+	843.1.1 = {
+		holder = 188178
+	}
+	867.1.1 = {
+		holder = 188178
+		liege = e_karnata
+	}
+}
+k_dahala = {
+	675.1.1 = {
+		holder = 191317
+	}
+	700.1.1 = {
+		holder = 191318
+	}
+	730.1.1 = {
+		holder = 191319
+	}
+	750.1.1 = {
+		holder = 191320
+	}
+	780.1.1 = {
+		holder = 191388
+	}
+	825.1.1 = {
+		holder = 191321
+	}
+	845.1.1 = {
+		holder = 190200
+	}
+	867.1.1 = {
+		holder = 190200
+	}
+}
+k_daksina_kosala = {
+	670.1.1 = {
+		holder = 191223
+	}
+	720.1.1 = {
+		holder = 191224
+	}
+	750.1.1 = {
+		holder = 191225
+	}
+	780.1.1 = {
+		holder = 191228
+	}
+	800.1.1 = {
+		holder = 191230
+	}
+	850.1.1 = {
+		holder = 191231
+	}
+	867.1.1 = {
+		holder = 191231
+	}
+}
+k_daleminzia = {
+	857.1.1 = {
+		holder = 184007
+	}
+	867.1.1 = {
+		holder = 184007
+	}
+}
+k_dalir = {
+	760.1.1 = {
+		holder = 194014
+	}
+	867.1.1 = {
+		holder = 6844
+		government = tribal_government
+	}
+}
+k_dalmatia = {
+	750.1.1 = {
+		holder = 145849
+	}
+	856.1.1 = {
+		holder = 145120
+	}
+	867.1.1 = {
+		holder = 145120
+	}
+}
+k_damascus = {
+	661.2.28 = {
+		holder = 163029
+	}
+	680.5.6 = {
+		holder = 163030
+	}
+	683.1.1 = {
+		holder = 163031
+	}
+	684.6.1 = {
+		holder = 163003
+	}
+	685.5.7 = {
+		holder = 163002
+	}
+	705.1.1 = {
+		holder = 163032
+	}
+	715.1.1 = {
+		holder = 163033
+	}
+	717.10.1 = {
+		holder = 163035
+	}
+	720.2.10 = {
+		holder = 163036
+	}
+	724.1.1 = {
+		holder = 163001
+	}
+	743.2.6 = {
+		holder = 163037
+	}
+	744.6.16 = {
+		holder = 163038
+	}
+	744.10.3 = {
+		holder = 163039
+	}
+	744.11.3 = {
+		holder = 163041
+	}
+	750.1.1 = {
+		holder = 146061
+	}
+	754.1.1 = {
+		holder = 146060
+	}
+	754.6.1 = {
+		holder = 146127
+	}
+	766.1.1 = {
+		holder = 146062
+	}
+	775.1.1 = {
+		holder = 146063
+	}
+	783.1.1 = {
+		holder = 34005
+	}
+	786.1.1 = {
+		holder = 146063
+	}
+	793.1.1 = {
+		holder = 188647
+	}
+	794.1.1 = {
+		holder = 146064
+	}
+	797.1.1 = {
+		holder = 188646
+	}
+	803.1.1 = {
+		holder = 188653
+	}
+	809.1.1 = {
+		holder = 146064
+	}
+	850.1.1 = {
+		holder = levantine0001
+	}
+	866.1.1 = {
+		holder = 146080
+	}
+	867.1.1 = {
+		holder = 146080
+		liege = h_arabia
+	}
+}
+k_dauria = {
+	839.12.20 = {
+		holder = 303070
+	}
+	867.1.1 = {
+		holder = 303070
+		government = nomad_government
+	}
+}
+k_dege = {
+	705.1.1 = {
+		holder = 247272
+	}
+	738.1.1 = {
+		holder = 247273
+	}
+	764.1.1 = {
+		holder = 247274
+	}
+	777.1.1 = {
+		holder = 247275
+	}
+	799.1.1 = {
+		holder = 247276
+	}
+	832.1.1 = {
+		holder = 247277
+	}
+	855.1.1 = {
+		holder = 247278
+	}
+	867.1.1 = {
+		holder = 247278
+	}
+}
+k_degelen = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_deheubarth = {
+	283.1.1 = {
+		holder = 159428
+	}
+	300.1.1 = {
+		holder = 159429
+	}
+	360.1.1 = {
+		holder = 159807
+	}
+	380.1.1 = {
+		holder = 159808
+	}
+	428.1.1 = {
+		holder = 159813
+	}
+	431.1.1 = {
+		holder = 159821
+	}
+	450.1.1 = {
+		holder = 159822
+	}
+	500.1.1 = {
+		holder = 159823
+	}
+	530.1.1 = {
+		holder = 159824
+	}
+	550.1.1 = {
+		holder = 159825
+	}
+	560.1.1 = {
+		holder = 159830
+	}
+	590.1.1 = {
+		holder = 159831
+	}
+	600.1.1 = {
+		holder = 159834
+	}
+	605.1.1 = {
+		holder = 159832
+	}
+	645.1.1 = {
+		holder = 159833
+	}
+	665.1.1 = {
+		holder = 159835
+	}
+	680.1.1 = {
+		holder = 159116
+	}
+	710.1.1 = {
+		holder = 159115
+	}
+	740.1.1 = {
+		holder = 159114
+	}
+	780.1.1 = {
+		holder = 159113
+	}
+	790.1.1 = {
+		holder = 159112
+	}
+	810.1.1 = {
+		holder = 159111
+	}
+	830.1.1 = {
+		holder = 159110
+	}
+	840.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_delta = {
+	866.1.1 = {
+		holder = 163139
+	}
+	867.1.1 = {
+		holder = 163139
+		liege = e_egypt
+	}
+}
+k_dembiya = {
+	748.1.1 = {
+		holder = 145979
+	}
+	783.1.1 = {
+		holder = 145980
+	}
+	801.1.1 = {
+		holder = 145995
+	}
+	808.1.1 = {
+		holder = 145981
+	}
+	853.1.1 = {
+		holder = 145982
+	}
+	867.1.1 = {
+		holder = 145982
+		liege = e_abyssinia
+	}
+}
+k_diyarbakr = {
+	742.1.1 = {
+		holder = 146132
+	}
+	773.1.1 = {
+		holder = 146133
+	}
+	803.1.1 = {
+		holder = 146134
+	}
+	807.1.1 = {
+		holder = 146135
+	}
+	840.1.1 = {
+		holder = levantine000002
+	}
+	852.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_diyarmudar = {
+	840.1.1 = {
+		holder = levantine000004
+	}
+	867.1.1 = {
+		holder = levantine000004
+		liege = h_arabia
+	}
+}
+k_diyarrabia = {
+	765.1.1 = {
+		holder = 188643
+	}
+	782.1.1 = {
+		holder = 0
+	}
+	861.1.1 = {
+		holder = levantine000009
+	}
+	867.1.1 = {
+		holder = extra_taghlibs_18
+		liege = h_arabia
+	}
+}
+k_dobrudja = {
+	681.1.1 = {
+		holder = 159120
+	}
+	700.1.1 = {
+		holder = 145936
+	}
+	721.1.1 = {
+		holder = 145937
+	}
+	738.1.1 = {
+		holder = 145938
+	}
+	760.1.1 = {
+		holder = 145939
+	}
+	766.1.1 = {
+		holder = 145956
+	}
+	767.1.1 = {
+		holder = 159123
+	}
+	836.1.1 = {
+		holder = 70384
+	}
+	852.1.1 = {
+		holder = 70382
+	}
+	867.1.1 = {
+		holder = 70382
+	}
+}
+k_don_valley = {
+	654.1.1 = {
+		holder = 74004
+	}
+	662.1.1 = {
+		holder = 74005
+	}
+	704.1.1 = {
+		holder = 146195
+	}
+	743.1.1 = {
+		holder = 146196
+	}
+	774.1.1 = {
+		holder = 146197
+	}
+	797.1.1 = {
+		holder = 146198
+	}
+	800.1.1 = {
+		holder = 146199
+	}
+	805.1.1 = {
+		holder = 74013
+	}
+	810.1.1 = {
+		holder = 74014
+	}
+	825.1.1 = {
+		holder = 74015
+	}
+	830.1.1 = {
+		holder = 74016
+	}
+	861.1.1 = {
+		holder = 74017
+	}
+	867.1.1 = {
+		holder = 74017
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_dongchuan = {
+	846.1.1 = {
+		holder = han_1878
+	}
+	867.1.1 = {
+		holder = han_3079
+		government = celestial_government
+	}
+}
+k_dongji = {
+	867.1.1 = {
+		holder = han_2981
+		government = celestial_government
+	}
+}
+k_dyfed = {
+	360.1.1 = {
+		holder = 159807
+	}
+	380.1.1 = {
+		holder = 159808
+	}
+	428.1.1 = {
+		holder = 159816
+	}
+	431.1.1 = {
+		holder = 159817
+	}
+	451.1.1 = {
+		holder = 159818
+	}
+	471.1.1 = {
+		holder = 159819
+	}
+	475.1.1 = {
+		holder = 159322
+	}
+	495.1.1 = {
+		holder = 159324
+	}
+	540.1.1 = {
+		holder = 159340
+	}
+	570.1.1 = {
+		holder = 159341
+	}
+	595.1.1 = {
+		holder = 159342
+	}
+	620.1.1 = {
+		holder = 159343
+	}
+	650.1.1 = {
+		holder = 159344
+	}
+	670.1.1 = {
+		holder = 159345
+	}
+	690.1.1 = {
+		holder = 159346
+	}
+	710.1.1 = {
+		holder = 159347
+	}
+	730.1.1 = {
+		holder = 159349
+	}
+	797.1.1 = {
+		holder = 159356
+	}
+	808.1.1 = {
+		holder = 159350
+	}
+	855.1.1 = {
+		holder = 159353
+	}
+	867.1.1 = {
+		holder = 159353
+	}
+}
+k_dyrrachion = {
+	759.1.1 = {
+		holder = 145817
+	}
+	865.1.1 = {
+		holder = 145124
+	}
+	867.1.1 = {
+		holder = 145124
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_dzayul = {
+	825.1.1 = {
+		holder = 304157
+	}
+	865.1.1 = {
+		holder = 304158
+	}
+	867.1.1 = {
+		holder = 304158
+		government = tribal_government
+	}
+}
+k_east_franconia = {
+	637.1.1 = {
+		holder = 190388
+	}
+	651.1.1 = {
+		holder = 190389
+	}
+	677.1.1 = {
+		holder = 190390
+	}
+	697.1.1 = {
+		holder = 190391
+	}
+	733.1.1 = {
+		holder = 190392
+	}
+	770.1.1 = {
+		holder = 190393
+	}
+	805.1.1 = {
+		holder = 0
+	}
+	865.1.1 = {
+		holder = 42019
+	}
+	867.1.1 = {
+		holder = 42019
+		liege = e_franconia
+	}
+}
+k_eastern_desert = {
+	860.1.1 = {
+		holder = bedouin0018
+	}
+	867.1.1 = {
+		holder = bedouin0018
+	}
+}
+k_em_tataria = {
+	867.1.1 = {
+		holder = tutukliud_1
+		government = nomad_government
+	}
+}
+k_em_wuguguo = {
+	867.1.1 = {
+		holder = wugu_1
+		government = nomad_government
+	}
+}
+k_esthonia = {
+	766.1.1 = {
+		holder = 170347
+	}
+	867.1.1 = {
+		holder = 167735
+		government = tribal_government
+	}
+}
+k_eweland = {
+	860.1.1 = {
+		holder = guan0011
+	}
+	867.1.1 = {
+		holder = guan0011
+		government = tribal_government
+	}
+}
+k_eyue = {
+	866.1.1 = {
+		holder = han_1908
+	}
+	867.1.1 = {
+		holder = han_1908
+		liege = e_shannan
+		government = celestial_government
+	}
+}
+k_fars = {
+	769.1.1 = {
+		holder = 188607
+	}
+	780.1.1 = {
+		holder = 0
+	}
+	860.1.1 = {
+		holder = 1000230509
+	}
+	867.1.1 = {
+		holder = 1000230509
+		liege = h_arabia
+		government = clan_government
+	}
+}
+k_fengxiang = {
+	833.1.1 = {
+		holder = han_1878
+	}
+	854.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	855.1.1 = {
+		holder = han_lean_jiang_3
+	}
+	859.1.1 = {
+		holder = han_fanyang_lu_74
+	}
+	860.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = han_2775
+		government = celestial_government
+	}
+}
+k_fes = {
+	866.1.1 = {
+		holder = 159506
+	}
+	867.1.1 = {
+		holder = 159506
+		government = clan_government
+	}
+}
+k_finland = {
+	755.1.1 = {
+		holder = 170306
+	}
+	800.1.1 = {
+		holder = 170307
+	}
+	835.1.1 = {
+		holder = 170308
+	}
+	867.1.1 = {
+		holder = 170131
+		government = tribal_government
+	}
+}
+k_flanders = {
+	865.1.1 = {
+		holder = 90109
+	}
+	867.1.1 = {
+		holder = 90109
+		liege = e_france
+	}
+}
+k_friuli = {
+	806.1.1 = {
+		holder = 161742
+	}
+	817.1.1 = {
+		holder = 167844
+	}
+	829.1.1 = {
+		holder = 167790
+	}
+	846.1.1 = {
+		holder = 7909
+	}
+	866.12.16 = {
+		holder = 163057
+	}
+	867.1.1 = {
+		holder = 163057
+		liege = e_italy
+	}
+}
+k_fufang = {
+	827.1.1 = {
+		holder = sogdian_he_lingwu_8
+	}
+	860.1.1 = {
+		holder = han_fuzhou_hou_1
+	}
+	867.1.1 = {
+		holder = serbi_henan_dou_jing
+		liege = e_guannei
+		government = celestial_government
+	}
+}
+k_gaeta = {
+	768.1.1 = {
+		holder = 190332
+	}
+	815.1.1 = {
+		holder = 163075
+	}
+	843.1.1 = {
+		holder = 163076
+	}
+	861.6.1 = {
+		holder = 145206
+	}
+	861.12.1 = {
+		holder = 163077
+	}
+	862.1.1 = {
+		holder = 163078
+	}
+	863.1.1 = {
+		holder = 163079
+	}
+	866.1.1 = {
+		holder = 167472
+	}
+	867.1.1 = {
+		holder = 167472
+	}
+}
+k_gainlho = {
+	740.1.1 = {
+		holder = bodpa0001
+	}
+	800.1.1 = {
+		holder = bodpa0002
+	}
+	820.1.1 = {
+		holder = bodpa0003
+	}
+	840.1.1 = {
+		holder = bodpa0004
+	}
+	860.1.1 = {
+		holder = bodpa0005
+	}
+	867.1.1 = {
+		holder = bodpa0005
+	}
+}
+k_galicia = {
+	741.1.1 = {
+		holder = 70011
+	}
+	757.1.1 = {
+		holder = 0
+	}
+	836.1.1 = {
+		holder = 70015
+	}
+	843.1.1 = {
+		holder = 70017
+	}
+	850.2.1 = {
+		holder = 0
+	}
+	862.1.1 = {
+		holder = 70019
+	}
+	866.5.27 = {
+		holder = galician0359
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_galloway = {
+	355.1.1 = {
+		holder = 166466
+	}
+	384.1.1 = {
+		holder = 166465
+	}
+	412.1.1 = {
+		holder = 166464
+	}
+	436.1.1 = {
+		holder = 166463
+	}
+	488.1.1 = {
+		holder = 166462
+	}
+	501.1.1 = {
+		holder = 166461
+	}
+	525.1.1 = {
+		holder = 166459
+	}
+	535.1.1 = {
+		holder = 166458
+	}
+	562.1.1 = {
+		holder = 166457
+	}
+	612.1.1 = {
+		holder = 166456
+	}
+	618.1.1 = {
+		holder = 166455
+	}
+	620.1.1 = {
+		holder = 166454
+	}
+	627.1.1 = {
+		holder = 166453
+	}
+	652.1.1 = {
+		holder = 166452
+	}
+	658.1.1 = {
+		holder = 166451
+	}
+	686.1.1 = {
+		holder = 166450
+	}
+	694.1.1 = {
+		holder = 166449
+	}
+	722.1.1 = {
+		holder = 166448
+	}
+	752.1.1 = {
+		holder = 159021
+	}
+	754.1.1 = {
+		holder = 166447
+	}
+	760.1.1 = {
+		holder = 166446
+	}
+	804.1.1 = {
+		holder = 166445
+	}
+	835.1.1 = {
+		holder = 166444
+	}
+	851.1.2 = {
+		holder = 163104
+	}
+	867.1.1 = {
+		holder = 163104
+		government = tribal_government
+	}
+}
+k_gallura = {
+	687.1.1 = {
+		holder = 75006
+	}
+	720.1.1 = {
+		holder = 145908
+	}
+	722.1.1 = {
+		holder = 145909
+	}
+	740.1.1 = {
+		holder = 75005
+	}
+	783.1.1 = {
+		holder = 75004
+	}
+	807.1.1 = {
+		holder = 184008
+	}
+	817.1.1 = {
+		holder = 75003
+	}
+	867.1.1 = {
+		holder = 75000
+	}
+}
+k_gangavadi = {
+	350.1.1 = {
+		holder = 74676
+	}
+	370.1.1 = {
+		holder = 74677
+	}
+	390.1.1 = {
+		holder = 74678
+	}
+	410.1.1 = {
+		holder = 74679
+	}
+	430.1.1 = {
+		holder = 74680
+	}
+	469.1.1 = {
+		holder = 74682
+	}
+	529.1.1 = {
+		holder = 74683
+	}
+	579.1.1 = {
+		holder = 74684
+	}
+	604.1.1 = {
+		holder = 74685
+	}
+	629.1.1 = {
+		holder = 74686
+	}
+	654.1.1 = {
+		holder = 74687
+	}
+	679.1.1 = {
+		holder = 74688
+	}
+	726.1.1 = {
+		holder = 74689
+	}
+	788.1.1 = {
+		holder = 74690
+	}
+	816.1.1 = {
+		holder = 74691
+	}
+	843.1.1 = {
+		holder = 74692
+	}
+	867.1.1 = {
+		holder = 74692
+		liege = e_karnata
+	}
+}
+k_gansu = {
+	867.1.1 = {
+		holder = guiyi_character_7
+		liege = e_hexi
+		government = meritocratic_government
+	}
+}
+k_gaoliang = {
+	867.1.1 = {
+		holder = han_2776
+		liege = e_lingnan_circuit
+		government = celestial_government
+	}
+}
+k_gascogne = {
+	670.1.1 = {
+		holder = 168145
+	}
+	768.1.1 = {
+		holder = 168104
+	}
+	778.1.1 = {
+		holder = 168106
+	}
+	812.1.1 = {
+		holder = 168105
+	}
+	816.1.1 = {
+		holder = 168109
+	}
+	818.1.1 = {
+		holder = 168121
+	}
+	820.1.1 = {
+		holder = 168111
+	}
+	846.1.1 = {
+		holder = 73784
+	}
+	848.1.1 = {
+		holder = 168143
+	}
+	855.1.1 = {
+		holder = 168133
+	}
+	864.1.1 = {
+		holder = 163060
+	}
+	867.1.1 = {
+		holder = 163060
+		liege = e_aquitaine
+	}
+}
+k_gauda = {
+	755.1.1 = {
+		holder = 190027
+	}
+	769.1.1 = {
+		holder = 190028
+	}
+	810.1.1 = {
+		holder = 190004
+	}
+	850.1.1 = {
+		holder = 190005
+	}
+	854.1.1 = {
+		holder = 190008
+	}
+	855.1.1 = {
+		holder = 190009
+	}
+	867.1.1 = {
+		holder = 190009
+	}
+}
+k_ghur = {
+	800.1.1 = {
+		holder = extra_ghurids_2
+	}
+	832.11.1 = {
+		holder = extra_ghurids_1
+	}
+	865.11.11 = {
+		holder = 1230316
+	}
+	867.1.1 = {
+		holder = 1230316
+	}
+}
+k_gloucester = {
+	300.1.1 = {
+		holder = 159944
+	}
+	321.1.1 = {
+		holder = 159945
+	}
+	351.1.1 = {
+		holder = 159946
+	}
+	365.1.1 = {
+		holder = 159947
+	}
+	391.1.1 = {
+		holder = 159948
+	}
+	421.1.1 = {
+		holder = 159058
+	}
+	447.1.1 = {
+		holder = 0
+	}
+	759.1.1 = {
+		holder = 205128
+	}
+	777.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_gobi_altai = {
+	850.1.15 = {
+		holder = 303301
+	}
+	867.1.1 = {
+		holder = 303301
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_gobi_dadaels = {
+	867.1.1 = {
+		holder = zubu_1
+		government = nomad_government
+	}
+}
+k_gobi_ongi = {
+	867.1.1 = {
+		holder = kerait_ongi_1
+		government = nomad_government
+	}
+}
+k_golog = {
+	740.1.1 = {
+		holder = bodpa0091
+	}
+	800.1.1 = {
+		holder = bodpa0092
+	}
+	820.1.1 = {
+		holder = bodpa0093
+	}
+	840.1.1 = {
+		holder = bodpa0094
+	}
+	860.1.1 = {
+		holder = bodpa0095
+	}
+	867.1.1 = {
+		holder = bodpa0095
+	}
+}
+k_greater_armenia = {
+	646.1.1 = {
+		holder = 145996
+	}
+	653.1.1 = {
+		holder = 70454
+	}
+	654.1.1 = {
+		holder = 145996
+	}
+	655.1.1 = {
+		holder = 159871
+	}
+	661.1.1 = {
+		holder = 70452
+	}
+	684.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 159571
+	}
+	693.8.29 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	745.1.1 = {
+		holder = 70451
+	}
+	746.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 70451
+	}
+	750.1.1 = {
+		holder = 70450
+	}
+	754.1.1 = {
+		holder = 145998
+	}
+	761.1.1 = {
+		holder = 41501
+	}
+	775.4.15 = {
+		holder = 41502
+	}
+	826.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41504
+	}
+	862.1.1 = {
+		holder = 41505
+	}
+	867.1.1 = {
+		holder = 41505
+		liege = h_arabia
+	}
+}
+k_guasha = {
+	400.1.1 = {
+		holder = han_25
+	}
+	417.1.1 = {
+		holder = han_42
+	}
+	420.1.1 = {
+		holder = han_imperial_li_1
+	}
+	421.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 244004
+		government = meritocratic_government
+	}
+}
+k_guiguan = {
+	788.1.1 = {
+		holder = han_sun_wujun_35
+	}
+	840.1.1 = {
+		holder = han_lean_jiang_3
+	}
+	846.1.1 = {
+		holder = 0
+	}
+	864.1.1 = {
+		holder = han_fengyi_yan_16
+	}
+	866.1.1 = {
+		holder = tang_imperial_li_8
+	}
+	867.1.1 = {
+		holder = tang_imperial_li_8
+		liege = e_lingxi
+		government = celestial_government
+	}
+}
+k_gurbantunggut = {
+	866.10.1 = {
+		holder = 302985
+	}
+	867.1.1 = {
+		holder = 302985
+		liege = e_qocho
+		government = feudal_government
+	}
+}
+k_gurjara_mandala = {
+	502.1.1 = {
+		holder = 191645
+	}
+	525.1.1 = {
+		holder = 191646
+	}
+	545.1.1 = {
+		holder = 191647
+	}
+	556.1.1 = {
+		holder = 191648
+	}
+	571.1.1 = {
+		holder = 191649
+	}
+	595.1.1 = {
+		holder = 191650
+	}
+	616.1.1 = {
+		holder = 191651
+	}
+	623.1.1 = {
+		holder = 191652
+	}
+	629.1.1 = {
+		holder = 191653
+	}
+	640.1.1 = {
+		holder = 191654
+	}
+	651.1.1 = {
+		holder = 191656
+	}
+	653.1.1 = {
+		holder = 191657
+	}
+	662.1.1 = {
+		holder = 191659
+	}
+	691.1.1 = {
+		holder = 191660
+	}
+	722.1.1 = {
+		holder = 191661
+	}
+	745.1.1 = {
+		holder = 188063
+	}
+	780.1.1 = {
+		holder = 188064
+	}
+	820.1.1 = {
+		holder = 188066
+	}
+	825.1.1 = {
+		holder = 188067
+	}
+	835.1.1 = {
+		holder = 188068
+	}
+	860.1.1 = {
+		holder = 188070
+	}
+	867.1.1 = {
+		holder = 188070
+		liege = e_kanyakubja
+	}
+}
+k_gwent = {
+	840.1.1 = {
+		holder = 160258
+	}
+	867.1.1 = {
+		holder = 160258
+	}
+}
+k_gwynedd = {
+	390.1.1 = {
+		holder = 159010
+	}
+	445.1.1 = {
+		holder = 159011
+	}
+	470.1.1 = {
+		holder = 159012
+	}
+	517.1.1 = {
+		holder = 159013
+	}
+	549.1.1 = {
+		holder = 159014
+	}
+	586.1.2 = {
+		holder = 159015
+	}
+	599.1.1 = {
+		holder = 159016
+	}
+	613.1.1 = {
+		holder = 159017
+	}
+	625.1.1 = {
+		holder = 159018
+	}
+	634.1.1 = {
+		holder = 159019
+	}
+	664.1.1 = {
+		holder = 159040
+	}
+	682.1.1 = {
+		holder = 159020
+	}
+	712.1.1 = {
+		holder = 159021
+	}
+	754.1.1 = {
+		holder = 159022
+	}
+	798.1.1 = {
+		holder = 159023
+	}
+	805.1.1 = {
+		holder = 159024
+	}
+	816.1.1 = {
+		holder = 159026
+	}
+	825.1.1 = {
+		holder = 159027
+	}
+	844.1.1 = {
+		holder = 81831
+	}
+	867.1.1 = {
+		holder = 81831
+	}
+}
+k_gyalrong = {
+	740.1.1 = {
+		holder = bodpa0211
+	}
+	800.1.1 = {
+		holder = bodpa0212
+	}
+	820.1.1 = {
+		holder = bodpa0213
+	}
+	840.1.1 = {
+		holder = bodpa0214
+	}
+	860.1.1 = {
+		holder = bodpa0215
+	}
+	867.1.1 = {
+		holder = bodpa0215
+	}
+}
+k_gyeongju = {
+	867.1.1 = {
+		holder = korean_gim_silla_33
+		government = meritocratic_government
+	}
+}
+k_gyor = {
+	805.1.1 = {
+		holder = 146172
+	}
+	808.1.1 = {
+		holder = 146173
+	}
+	813.1.1 = {
+		holder = 194000
+	}
+	830.1.1 = {
+		holder = 168071
+	}
+	858.1.1 = {
+		holder = 168072
+	}
+	867.1.1 = {
+		holder = 187012
+		government = tribal_government
+	}
+}
+k_hamadan = {
+	768.1.1 = {
+		holder = 34002
+	}
+	840.1.1 = {
+		holder = 163098
+	}
+	867.1.1 = {
+		holder = 163098
+	}
+}
+k_hanju = {
+	867.1.1 = {
+		holder = korean_yang_wonju_2
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_haripunjaya = {
+	662.1.1 = {
+		holder = haripunjaya_ruler_1
+	}
+	731.1.1 = {
+		holder = haripunjaya_ruler_2
+	}
+	749.1.1 = {
+		holder = haripunjaya_ruler_3
+	}
+	789.1.1 = {
+		holder = haripunjaya_ruler_4
+	}
+	816.1.1 = {
+		holder = haripunjaya_ruler_5
+	}
+	846.1.1 = {
+		holder = haripunjaya_ruler_6
+	}
+	856.1.1 = {
+		holder = haripunjaya_ruler_7
+	}
+	867.1.1 = {
+		holder = haripunjaya_ruler_7
+		government = mandala_government
+	}
+}
+k_haruppeswara = {
+	350.1.1 = {
+		holder = 190054
+	}
+	374.1.1 = {
+		holder = 190055
+	}
+	398.1.1 = {
+		holder = 190056
+	}
+	422.1.1 = {
+		holder = 190057
+	}
+	446.1.1 = {
+		holder = 190058
+	}
+	470.1.1 = {
+		holder = 190059
+	}
+	494.1.1 = {
+		holder = 190060
+	}
+	518.1.1 = {
+		holder = 190061
+	}
+	542.1.1 = {
+		holder = 190062
+	}
+	566.1.1 = {
+		holder = 190063
+	}
+	590.1.1 = {
+		holder = 190064
+	}
+	595.1.1 = {
+		holder = 190065
+	}
+	600.1.1 = {
+		holder = 190066
+	}
+	650.1.1 = {
+		holder = 190039
+	}
+	670.1.1 = {
+		holder = 190040
+	}
+	680.1.1 = {
+		holder = 191557
+	}
+	690.1.1 = {
+		holder = 191558
+	}
+	700.1.1 = {
+		holder = 191559
+	}
+	710.1.1 = {
+		holder = 190041
+	}
+	750.1.1 = {
+		holder = 190042
+	}
+	770.1.1 = {
+		holder = 190043
+	}
+	790.1.1 = {
+		holder = 191560
+	}
+	820.1.1 = {
+		holder = 190044
+	}
+	832.1.1 = {
+		holder = 190045
+	}
+	855.1.1 = {
+		holder = 190046
+	}
+	860.1.1 = {
+		holder = 190047
+	}
+	867.1.1 = {
+		holder = 190047
+	}
+}
+k_hedong = {
+	751.1.1 = {
+		holder = an_lushan
+	}
+	779.7.18 = {
+		holder = han_fufeng_ma_108
+	}
+	837.1.1 = {
+		holder = han_hedong_pei_102
+	}
+	859.1.1 = {
+		holder = han_hedong_pei_79
+	}
+	860.1.1 = {
+		holder = han_fanyang_lu_74
+	}
+	864.1.1 = {
+		holder = han_3008
+	}
+	866.1.1 = {
+		holder = han_50000
+	}
+	867.1.1 = {
+		holder = han_50000
+		government = celestial_government
+	}
+}
+k_herat = {
+	856.1.1 = {
+		holder = 163156
+	}
+	867.1.1 = {
+		holder = 163156
+		liege = e_khorasan
+	}
+}
+k_hevellia = {
+	867.1.1 = {
+		holder = 168582
+		government = tribal_government
+	}
+}
+k_hexi = {
+	397.1.1 = {
+		holder = serbi_tufa_hexi_14
+	}
+	399.1.1 = {
+		holder = serbi_tufa_hexi_15
+	}
+	867.1.1 = {
+		holder = han_40026
+		liege = e_hexi
+		government = meritocratic_government
+	}
+}
+k_heyang = {
+	867.1.1 = {
+		holder = han_2684
+		liege = e_hebei
+		government = celestial_government
+	}
+}
+k_hezhong = {
+	758.1.1 = {
+		holder = han_qufu_yan_23
+	}
+	760.1.1 = {
+		holder = han_1288
+	}
+	807.1.1 = {
+		holder = han_jingzhao_du_67
+	}
+	819.1.1 = {
+		holder = han_1896
+	}
+	820.1.1 = {
+		holder = han_1672
+	}
+	839.1.1 = {
+		holder = han_xingyang_zheng_2
+	}
+	846.1.1 = {
+		holder = boling_cui_xuan
+	}
+	853.1.1 = {
+		holder = han_90000
+	}
+	859.1.1 = {
+		holder = han_2329
+	}
+	861.1.1 = {
+		holder = han_90003
+	}
+	864.1.1 = {
+		holder = han_2805
+	}
+	865.1.1 = {
+		holder = han_qiaojun_xiahou_21
+	}
+	867.1.1 = {
+		holder = han_qiaojun_xiahou_21
+		liege = e_hedong
+		government = celestial_government
+	}
+}
+k_hitakami = {
+	770.1.1 = {
+		holder = japanese_sakanoue_6
+	}
+	771.1.1 = {
+		holder = japanese_saeki_1
+	}
+	796.11.30 = {
+		holder = japanese_sakanoue_1
+	}
+	846.7.27 = {
+		holder = japanese_minaga_1
+	}
+	856.2.8 = {
+		holder = japanese_ono_3
+	}
+	859.1.13 = {
+		holder = japanese_sakanoue_18
+	}
+	860.3.10 = {
+		holder = japanese_ono_3
+	}
+	865.2.26 = {
+		holder = japanese_funya_27
+	}
+	867.1.1 = {
+		holder = japanese_yoshimine_10
+		liege = h_japan
+		government = japan_administrative_government
+	}
+}
+k_huainan = {
+	625.1.1 = {
+		holder = tang_imperial_li_1
+	}
+	789.1.1 = {
+		holder = han_1436
+	}
+	822.1.1 = {
+		holder = han_taiyuan_wang_33
+	}
+	841.1.1 = {
+		holder = han_1878
+	}
+	860.1.1 = {
+		holder = han_1878
+	}
+	867.1.1 = {
+		holder = han_2329
+		government = celestial_government
+	}
+}
+k_huichuan = {
+	867.1.1 = {
+		holder = dali_duan_0
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_huixun = {
+	867.1.1 = {
+		holder = han_2748
+		liege = e_lingnan_circuit
+		government = celestial_government
+	}
+}
+k_hukawng = {
+	867.1.1 = {
+		holder = bai_li_1
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_hunan = {
+	848.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	867.1.1 = {
+		holder = han_3289
+		government = celestial_government
+	}
+}
+k_ife = {
+	865.1.1 = {
+		holder = yoruba0004
+	}
+	867.1.1 = {
+		holder = yoruba0004
+		government = tribal_government
+	}
+}
+k_indrapura = {
+	867.1.1 = {
+		holder = 0
+		government = mandala_government
+	}
+}
+k_innarya = {
+	763.1.1 = {
+		holder = 145970
+	}
+	798.1.1 = {
+		holder = 145971
+	}
+	823.1.1 = {
+		holder = 145972
+	}
+	862.1.1 = {
+		holder = 183506
+	}
+	867.1.1 = {
+		holder = 183506
+		government = tribal_government
+	}
+}
+k_istria = {
+	799.1.1 = {
+		holder = 161742
+	}
+	808.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_itil = {
+	691.1.1 = {
+		holder = 74007
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	867.1.1 = {
+		holder = 74025
+		government = nomad_government
+	}
+}
+k_jangladesh = {
+	551.1.1 = {
+		holder = 188100
+	}
+	595.1.1 = {
+		holder = 188101
+	}
+	668.1.1 = {
+		holder = 188102
+	}
+	693.1.1 = {
+		holder = 188103
+	}
+	718.1.1 = {
+		holder = 188104
+	}
+	743.1.1 = {
+		holder = 188105
+	}
+	768.1.1 = {
+		holder = 188106
+	}
+	788.1.1 = {
+		holder = 188107
+	}
+	809.1.1 = {
+		holder = 188108
+	}
+	836.1.1 = {
+		holder = 188109
+	}
+	867.1.1 = {
+		holder = 188109
+		liege = e_kanyakubja
+	}
+}
+k_jawf-al-yamani = {
+	847.1.1 = {
+		holder = bedouin0085
+	}
+	866.1.1 = {
+		holder = bedouin0086
+	}
+	867.1.1 = {
+		holder = bedouin0086
+		government = tribal_government
+	}
+}
+k_jejakabhukti = {
+	700.1.1 = {
+		holder = 191018
+	}
+	720.1.1 = {
+		holder = 191019
+	}
+	730.1.1 = {
+		holder = 191020
+	}
+	750.1.1 = {
+		holder = 191021
+	}
+	780.1.1 = {
+		holder = 191022
+	}
+	800.1.1 = {
+		holder = 191022
+	}
+	820.1.1 = {
+		holder = 191023
+	}
+	831.1.1 = {
+		holder = 188025
+	}
+	845.1.1 = {
+		holder = 188026
+	}
+	865.1.1 = {
+		holder = 188027
+	}
+	867.1.1 = {
+		holder = 188027
+		liege = e_kanyakubja
+	}
+}
+k_jeonju = {
+	867.1.1 = {
+		holder = korean_i_jeonju_5
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_jharkand = {
+	858.1.1 = {
+		holder = 190107
+	}
+	867.1.1 = {
+		holder = 190107
+		liege = e_bengal
+	}
+}
+k_jianchuan = {
+	867.1.1 = {
+		holder = bai_du_1
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_jiangxi = {
+	841.1.1 = {
+		holder = han_hedong_pei_79
+	}
+	858.1.1 = {
+		holder = han_jingzhao_wei_1
+	}
+	867.1.1 = {
+		holder = han_fengyi_yan_16
+		government = celestial_government
+	}
+}
+k_jinghiz = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_jingjiang = {
+	867.1.1 = {
+		holder = han_2916
+		liege = e_lingxi
+		government = celestial_government
+	}
+}
+k_jingnan = {
+	803.1.1 = {
+		holder = han_hedong_pei_64
+	}
+	829.1.1 = {
+		holder = han_2014
+	}
+	830.1.1 = {
+		holder = han_wuwei_duan_33
+	}
+	846.1.1 = {
+		holder = han_xingyang_zheng_2
+	}
+	857.1.1 = {
+		holder = han_2520
+	}
+	859.12.1 = {
+		holder = han_lanling_xiao_153
+	}
+	862.1.1 = {
+		holder = han_hedong_pei_79
+	}
+	865.1.1 = {
+		holder = boling_cui_xuan
+	}
+	867.1.1 = {
+		holder = boling_cui_xuan
+		liege = e_shannan
+		government = celestial_government
+	}
+}
+k_jingyuan = {
+	803.1.1 = {
+		holder = han_1846
+	}
+	852.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	855.1.1 = {
+		holder = han_fanyang_lu_74
+	}
+	867.1.1 = {
+		holder = han_dunhuang_li_1
+		liege = e_guannei
+		government = celestial_government
+	}
+}
+k_jinju = {
+	150.1.1 = {
+		holder = korean_gim_gimhae_26
+	}
+	199.3.23 = {
+		holder = korean_gim_gimhae_27
+	}
+	253.9.17 = {
+		holder = korean_gim_gimhae_28
+	}
+	291.1.29 = {
+		holder = korean_gim_gimhae_29
+	}
+	346.7.8 = {
+		holder = korean_gim_gimhae_30
+	}
+	407.7.10 = {
+		holder = korean_gim_gimhae_31
+	}
+	421.5.21 = {
+		holder = korean_gim_gimhae_32
+	}
+	451.2.3 = {
+		holder = korean_gim_gimhae_33
+	}
+	492.10.4 = {
+		holder = korean_gim_gimhae_34
+	}
+	521.4.7 = {
+		holder = korean_gim_gimhae_35
+	}
+	532.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = korean_gim_gimhae_4
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_juyan = {
+	840.1.1 = {
+		holder = 166766
+	}
+	867.1.1 = {
+		holder = 166766
+		government = tribal_government
+	}
+}
+k_jylland = {
+	854.1.1 = {
+		holder = 6866
+	}
+	865.1.1 = {
+		holder = 163113
+	}
+	867.1.1 = {
+		holder = 163113
+		government = tribal_government
+	}
+}
+k_kabul = {
+	687.1.1 = {
+		holder = 188717
+	}
+	740.1.1 = {
+		holder = 188718
+	}
+	745.1.1 = {
+		holder = 188565
+	}
+	866.1.1 = {
+		holder = 175060
+	}
+	867.1.1 = {
+		holder = 175060
+		government = feudal_government
+	}
+}
+k_kakheti = {
+	826.1.29 = {
+		holder = 41541
+	}
+	867.1.1 = {
+		holder = 41541
+	}
+}
+k_kalinga = {
+	496.1.1 = {
+		holder = 191188
+	}
+	534.1.1 = {
+		holder = 191189
+	}
+	560.1.1 = {
+		holder = 191190
+	}
+	575.1.1 = {
+		holder = 191191
+	}
+	583.1.1 = {
+		holder = 191192
+	}
+	587.1.1 = {
+		holder = 191193
+	}
+	624.1.1 = {
+		holder = 191194
+	}
+	633.1.1 = {
+		holder = 191196
+	}
+	650.1.1 = {
+		holder = 191197
+	}
+	679.1.1 = {
+		holder = 191198
+	}
+	700.1.1 = {
+		holder = 191199
+	}
+	717.1.1 = {
+		holder = 191200
+	}
+	747.1.1 = {
+		holder = 191201
+	}
+	752.1.1 = {
+		holder = 191202
+	}
+	780.1.1 = {
+		holder = 191203
+	}
+	804.1.1 = {
+		holder = 191204
+	}
+	809.1.1 = {
+		holder = 189167
+	}
+	847.1.1 = {
+		holder = 191205
+	}
+	854.1.1 = {
+		holder = 189168
+	}
+	867.1.1 = {
+		holder = 189168
+	}
+}
+k_kanem = {
+	860.1.1 = {
+		holder = 248710
+	}
+	867.1.1 = {
+		holder = 248710
+		government = tribal_government
+	}
+}
+k_kano = {
+	865.1.1 = {
+		holder = 251180
+	}
+	867.1.1 = {
+		holder = 251180
+		government = tribal_government
+	}
+}
+k_kanyakubja = {
+	725.1.1 = {
+		holder = 191000
+	}
+	752.1.1 = {
+		holder = 191002
+	}
+	762.1.1 = {
+		holder = 191003
+	}
+	769.1.1 = {
+		holder = 191005
+	}
+	783.1.1 = {
+		holder = 191007
+	}
+	790.1.1 = {
+		holder = 191008
+	}
+	815.1.1 = {
+		holder = 188006
+	}
+	833.1.1 = {
+		holder = 188007
+	}
+	836.1.1 = {
+		holder = 188008
+	}
+	867.1.1 = {
+		holder = 188008
+	}
+}
+k_kara_khoja = {
+	460.1.1 = {
+		holder = gaochang_kan_1
+	}
+	477.1.1 = {
+		holder = gaochang_kan_2
+	}
+	488.1.1 = {
+		holder = gaochang_kan_3
+	}
+	491.1.1 = {
+		holder = gaochang_zhang_1
+	}
+	496.1.1 = {
+		holder = gaochang_ma_001
+	}
+	501.1.1 = {
+		holder = han_qu_jincheng_16
+	}
+	525.1.1 = {
+		holder = han_qu_jincheng_17
+	}
+	530.1.1 = {
+		holder = han_qu_jincheng_18
+	}
+	548.1.1 = {
+		holder = han_qu_jincheng_25
+	}
+	550.1.1 = {
+		holder = han_qu_jincheng_26
+	}
+	554.1.1 = {
+		holder = han_qu_jincheng_27
+	}
+	560.1.1 = {
+		holder = han_qu_jincheng_28
+	}
+	601.1.1 = {
+		holder = han_qu_jincheng_29
+	}
+	614.1.1 = {
+		holder = 0
+	}
+	619.1.1 = {
+		holder = han_qu_jincheng_29
+	}
+	623.1.1 = {
+		holder = han_qu_jincheng_30
+	}
+	640.1.1 = {
+		holder = han_qu_jincheng_32
+	}
+	640.5.1 = {
+		holder = 0
+	}
+	835.1.1 = {
+		holder = bodpa0245
+	}
+	866.1.1 = {
+		holder = sogdian0001
+	}
+	866.6.1 = {
+		holder = 302972
+	}
+	867.1.1 = {
+		holder = 302972
+	}
+}
+k_karashar = {
+	843.1.1 = {
+		holder = 302970
+	}
+	864.10.1 = {
+		holder = 302972
+	}
+	866.1.1 = {
+		holder = sogdian0003
+	}
+	867.1.1 = {
+		holder = sogdian0003
+		liege = e_qocho
+		government = feudal_government
+	}
+}
+k_karelia = {
+	747.1.1 = {
+		holder = 170324
+	}
+	780.1.1 = {
+		holder = 170325
+	}
+	795.1.1 = {
+		holder = 170326
+	}
+	820.1.1 = {
+		holder = 170327
+	}
+	846.1.1 = {
+		holder = 170328
+	}
+	864.1.1 = {
+		holder = 170111
+	}
+	867.1.1 = {
+		holder = 170111
+		government = tribal_government
+	}
+}
+k_kargassia = {
+	864.3.3 = {
+		holder = 303041
+	}
+	867.1.1 = {
+		holder = 303041
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_kartli = {
+	826.1.29 = {
+		holder = 70460
+	}
+	867.1.1 = {
+		holder = 70460
+	}
+}
+k_kashgar = {
+	728.1.1 = {
+		holder = 166690
+	}
+	760.1.1 = {
+		holder = 166691
+	}
+	798.1.1 = {
+		holder = 166693
+	}
+	846.1.1 = {
+		holder = 166694
+	}
+	867.1.1 = {
+		holder = 166694
+		government = feudal_government
+	}
+}
+k_kawkaw = {
+	730.1.1 = {
+		holder = 161040
+	}
+	750.1.1 = {
+		holder = 161041
+	}
+	770.1.1 = {
+		holder = 161042
+	}
+	790.1.1 = {
+		holder = 161043
+	}
+	810.1.1 = {
+		holder = 161044
+	}
+	830.1.1 = {
+		holder = 161045
+	}
+	850.1.1 = {
+		holder = 161046
+	}
+	860.1.1 = {
+		holder = 161047
+	}
+	867.1.1 = {
+		holder = 161047
+		government = tribal_government
+	}
+}
+k_kermanshah = {
+	768.1.1 = {
+		holder = 34002
+	}
+	840.1.1 = {
+		holder = 163098
+	}
+	867.1.1 = {
+		holder = 163098
+	}
+}
+k_khakass_hollow = {
+	840.1.2 = {
+		holder = 303238
+	}
+	867.1.1 = {
+		holder = 303238
+		government = nomad_government
+	}
+}
+k_khazaria = {
+	691.1.1 = {
+		holder = 74007
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 74025
+	}
+	867.1.1 = {
+		holder = 74025
+	}
+}
+k_khorezm = {
+	300.1.1 = {
+		holder = 188580
+	}
+	350.1.1 = {
+		holder = 188581
+	}
+	380.1.1 = {
+		holder = 188582
+	}
+	410.1.1 = {
+		holder = 188583
+	}
+	440.1.1 = {
+		holder = 188584
+	}
+	470.1.1 = {
+		holder = 188585
+	}
+	500.1.1 = {
+		holder = 188586
+	}
+	530.1.1 = {
+		holder = 188587
+	}
+	560.1.1 = {
+		holder = 188588
+	}
+	600.1.1 = {
+		holder = 188589
+	}
+	625.1.1 = {
+		holder = 188590
+	}
+	665.1.1 = {
+		holder = 188591
+	}
+	690.1.1 = {
+		holder = 188592
+	}
+	712.1.1 = {
+		holder = 188593
+	}
+	740.1.1 = {
+		holder = 188594
+	}
+	765.1.1 = {
+		holder = 188595
+	}
+	790.1.1 = {
+		holder = 188596
+	}
+	815.1.1 = {
+		holder = 188597
+	}
+	850.1.1 = {
+		holder = 188598
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_khotan = {
+	100.1.1 = {
+		holder = 166632
+	}
+	130.1.1 = {
+		holder = 166633
+	}
+	132.1.1 = {
+		holder = 166634
+	}
+	151.1.1 = {
+		holder = 166635
+	}
+	182.1.1 = {
+		holder = 166636
+	}
+	188.1.1 = {
+		holder = 166637
+	}
+	208.1.1 = {
+		holder = 166638
+	}
+	243.1.1 = {
+		holder = 166639
+	}
+	251.1.1 = {
+		holder = 166640
+	}
+	279.1.1 = {
+		holder = 166641
+	}
+	306.1.1 = {
+		holder = 166642
+	}
+	336.1.1 = {
+		holder = 166643
+	}
+	373.1.1 = {
+		holder = 166644
+	}
+	397.1.1 = {
+		holder = 166645
+	}
+	436.1.1 = {
+		holder = 166646
+	}
+	451.1.1 = {
+		holder = 166647
+	}
+	496.1.1 = {
+		holder = 166648
+	}
+	512.1.1 = {
+		holder = 166649
+	}
+	531.1.1 = {
+		holder = 166650
+	}
+	578.1.1 = {
+		holder = 166651
+	}
+	596.1.1 = {
+		holder = 166652
+	}
+	612.1.1 = {
+		holder = 166653
+	}
+	628.1.1 = {
+		holder = 166654
+	}
+	649.1.1 = {
+		holder = 166655
+	}
+	662.1.1 = {
+		holder = 166656
+	}
+	673.1.1 = {
+		holder = 166657
+	}
+	680.1.1 = {
+		holder = 166658
+	}
+	692.1.1 = {
+		holder = 166659
+	}
+	719.1.1 = {
+		holder = 166660
+	}
+	725.1.1 = {
+		holder = 166661
+	}
+	736.1.1 = {
+		holder = 166662
+	}
+	740.1.1 = {
+		holder = 166663
+	}
+	747.1.1 = {
+		holder = 166664
+	}
+	756.1.1 = {
+		holder = 166665
+	}
+	789.1.1 = {
+		holder = 166666
+	}
+	798.1.1 = {
+		holder = 166668
+	}
+	809.1.1 = {
+		holder = 166673
+	}
+	825.1.1 = {
+		holder = 166675
+	}
+	841.1.1 = {
+		holder = 166676
+	}
+	856.1.1 = {
+		holder = 166679
+	}
+	859.1.1 = {
+		holder = 166680
+	}
+	863.1.1 = {
+		holder = 166681
+	}
+	867.1.1 = {
+		holder = 166681
+	}
+}
+k_khovsgol = {
+	843.3.22 = {
+		holder = 303009
+	}
+	867.1.1 = {
+		holder = 303009
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_khuttal = {
+	769.1.1 = {
+		holder = 188694
+	}
+	830.1.1 = {
+		holder = sogdian0022
+	}
+	867.1.1 = {
+		holder = sogdian0022
+		liege = e_transoxiana
+	}
+}
+k_khuzestan = {
+	866.1.1 = {
+		holder = sogdian0008
+	}
+	867.1.1 = {
+		holder = sogdian0008
+		liege = h_arabia
+	}
+}
+k_kiev = {
+	579.1.2 = {
+		holder = 302187
+	}
+	860.1.1 = {
+		holder = 6811
+	}
+	867.1.1 = {
+		holder = 6811
+		government = tribal_government
+	}
+}
+k_kinai = {
+	867.1.1 = {
+		holder = 0
+		liege = h_japan
+	}
+}
+k_kirman = {
+	765.1.1 = {
+		holder = 188606
+	}
+	780.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = h_arabia
+	}
+}
+k_kokturgay = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_koln = {
+	759.1.1 = {
+		holder = 190566
+	}
+	865.1.1 = {
+		holder = 163052
+	}
+	867.1.1 = {
+		holder = 163052
+		liege = e_lotharingia
+		government = ecclesiastical_government
+	}
+}
+k_konda = {
+	839.7.15 = {
+		holder = 302483
+	}
+	867.1.1 = {
+		holder = 302483
+		government = tribal_government
+	}
+}
+k_krete = {
+	752.1.1 = {
+		holder = 145812
+	}
+	827.1.1 = {
+		holder = 159524
+	}
+	855.1.1 = {
+		holder = 159525
+	}
+	867.1.1 = {
+		holder = 159525
+		government = clan_government
+	}
+}
+k_kuizhong = {
+	867.1.1 = {
+		holder = han_3206
+		government = celestial_government
+	}
+}
+k_kulyndy_steppe = {
+	865.1.8 = {
+		holder = 302964
+	}
+	867.1.1 = {
+		holder = 302964
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_kurmanchal = {
+	620.1.1 = {
+		holder = 247478
+	}
+	658.1.1 = {
+		holder = 247479
+	}
+	684.1.1 = {
+		holder = 247480
+	}
+	716.1.1 = {
+		holder = 247481
+	}
+	776.1.1 = {
+		holder = 247482
+	}
+	850.1.1 = {
+		holder = 247483
+	}
+	867.1.1 = {
+		holder = 247483
+		government = feudal_government
+	}
+}
+k_kuru = {
+	736.3.1 = {
+		holder = 170151
+	}
+	754.3.1 = {
+		holder = 170152
+	}
+	773.4.18 = {
+		holder = 170153
+	}
+	794.8.16 = {
+		holder = 170154
+	}
+	814.3.5 = {
+		holder = 170155
+	}
+	834.11.3 = {
+		holder = 170156
+	}
+	849.3.12 = {
+		holder = 170157
+	}
+	867.1.1 = {
+		holder = 170157
+		liege = e_kanyakubja
+	}
+}
+k_kush-murun = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_kuyavia = {
+	500.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_ladakh = {
+	640.1.1 = {
+		holder = 304809
+	}
+	700.1.1 = {
+		holder = 304810
+	}
+	720.1.1 = {
+		holder = 304811
+	}
+	740.1.1 = {
+		holder = 304812
+	}
+	760.1.1 = {
+		holder = 304813
+	}
+	780.1.1 = {
+		holder = 304814
+	}
+	800.1.1 = {
+		holder = 304815
+	}
+	820.1.1 = {
+		holder = 304816
+	}
+	840.1.1 = {
+		holder = 304817
+	}
+	860.1.1 = {
+		holder = 304818
+	}
+	867.1.1 = {
+		holder = 304818
+	}
+}
+k_lahore = {
+	740.1.1 = {
+		holder = 191017
+	}
+	860.1.1 = {
+		holder = 191009
+	}
+	867.1.1 = {
+		holder = 191009
+		liege = e_kanyakubja
+	}
+}
+k_lancaster = {
+	450.1.1 = {
+		holder = 159036
+	}
+	490.1.1 = {
+		holder = 159035
+	}
+	535.1.1 = {
+		holder = 159952
+	}
+	560.1.1 = {
+		holder = 159034
+	}
+	565.1.1 = {
+		holder = 159033
+	}
+	570.1.1 = {
+		holder = 159953
+	}
+	590.1.1 = {
+		holder = 159958
+	}
+	597.1.1 = {
+		holder = 159959
+	}
+	616.1.1 = {
+		holder = 159955
+	}
+	638.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_langshan = {
+	740.1.1 = {
+		holder = ongud0001
+	}
+	800.1.1 = {
+		holder = ongud0002
+	}
+	820.1.1 = {
+		holder = ongud0003
+	}
+	840.1.1 = {
+		holder = ongud0004
+	}
+	860.1.1 = {
+		holder = ongud0005
+	}
+	867.1.1 = {
+		holder = ongud0005
+		government = tribal_government
+	}
+}
+k_lanikaz = {
+	823.1.2 = {
+		holder = 302425
+	}
+	844.1.22 = {
+		holder = 302426
+	}
+	867.1.1 = {
+		holder = 302426
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_lausitz = {
+	500.1.1 = {
+		holder = 0
+	}
+	857.1.1 = {
+		holder = 184007
+	}
+	867.1.1 = {
+		holder = 184007
+		government = tribal_government
+	}
+}
+k_lebanon = {
+	706.1.1 = {
+		holder = 146014
+	}
+	735.1.1 = {
+		holder = 146015
+	}
+	754.1.1 = {
+		holder = 146016
+	}
+	783.1.1 = {
+		holder = 146019
+	}
+	794.1.1 = {
+		holder = 146021
+	}
+	860.1.1 = {
+		holder = 159737
+	}
+	867.1.1 = {
+		holder = 159737
+		liege = h_arabia
+	}
+}
+k_leinster = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	400.1.1 = {
+		holder = 5002000
+	}
+	406.1.1 = {
+		holder = 5002001
+	}
+	436.1.1 = {
+		holder = 83160
+	}
+	445.1.1 = {
+		holder = 5002051
+	}
+	446.1.1 = {
+		holder = 83161
+	}
+	483.7.1 = {
+		holder = 5002102
+	}
+	485.1.1 = {
+		holder = 5002103
+	}
+	495.1.1 = {
+		holder = 5001379
+	}
+	527.1.1 = {
+		holder = 5001380
+	}
+	535.1.1 = {
+		holder = 5001381
+	}
+	546.1.1 = {
+		holder = 5001382
+	}
+	576.1.1 = {
+		holder = 5001383
+	}
+	592.1.1 = {
+		holder = 5002152
+	}
+	595.1.1 = {
+		holder = 83176
+	}
+	605.7.1 = {
+		holder = 83166
+	}
+	624.7.1 = {
+		holder = 5002154
+	}
+	633.1.1 = {
+		holder = 5001384
+	}
+	656.1.1 = {
+		holder = 83167
+	}
+	656.7.1 = {
+		holder = 5001384
+	}
+	666.1.1 = {
+		holder = 5002156
+	}
+	680.1.1 = {
+		holder = 5001386
+	}
+	693.1.1 = {
+		holder = 5002159
+	}
+	715.1.1 = {
+		holder = 5001350
+	}
+	727.1.1 = {
+		holder = 5001351
+	}
+	728.1.1 = {
+		holder = 5001352
+	}
+	738.1.1 = {
+		holder = 83171
+	}
+	738.7.1 = {
+		holder = 5001354
+	}
+	760.1.1 = {
+		holder = 5001355
+	}
+	776.1.1 = {
+		holder = 5001356
+	}
+	785.1.1 = {
+		holder = 5001357
+	}
+	795.1.1 = {
+		holder = 5001358
+	}
+	805.1.1 = {
+		holder = 5001359
+	}
+	806.1.1 = {
+		holder = 5001358
+	}
+	808.1.1 = {
+		holder = 5001359
+	}
+	818.1.1 = {
+		holder = 5001360
+	}
+	829.1.1 = {
+		holder = 5001361
+	}
+	834.1.1 = {
+		holder = 5001363
+	}
+	838.1.1 = {
+		holder = 5001364
+	}
+	851.1.1 = {
+		holder = 5001365
+	}
+	854.1.1 = {
+		holder = 5001366
+	}
+	862.1.1 = {
+		holder = 5001368
+	}
+	863.1.1 = {
+		holder = 5001369
+	}
+	867.1.1 = {
+		holder = 5001369
+		government = tribal_government
+	}
+}
+k_levedia = {
+	691.1.1 = {
+		holder = 74007
+	}
+	715.1.1 = {
+		holder = 74008
+	}
+	731.1.1 = {
+		holder = 74009
+	}
+	749.1.1 = {
+		holder = 74012
+	}
+	763.1.1 = {
+		holder = 146203
+	}
+	796.1.1 = {
+		holder = 74018
+	}
+	802.1.1 = {
+		holder = 74019
+	}
+	818.1.1 = {
+		holder = 74020
+	}
+	829.1.1 = {
+		holder = 74021
+	}
+	831.1.1 = {
+		holder = 74022
+	}
+	847.1.1 = {
+		holder = 74023
+	}
+	852.1.1 = {
+		holder = 74024
+	}
+	864.1.1 = {
+		holder = 180226
+	}
+	867.1.1 = {
+		holder = 180226
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_lhasa = {
+	606.1.1 = {
+		holder = 247073
+	}
+	619.1.1 = {
+		holder = 247075
+	}
+	643.1.1 = {
+		holder = 247088
+	}
+	649.1.1 = {
+		holder = 247075
+	}
+	650.1.1 = {
+		holder = 247089
+	}
+	679.1.1 = {
+		holder = 247091
+	}
+	704.6.1 = {
+		holder = 247096
+	}
+	705.1.1 = {
+		holder = 247097
+	}
+	755.1.1 = {
+		holder = 247105
+	}
+	797.1.1 = {
+		holder = 247116
+	}
+	799.1.1 = {
+		holder = 247118
+	}
+	799.6.1 = {
+		holder = 247119
+	}
+	815.1.1 = {
+		holder = 247125
+	}
+	838.11.1 = {
+		holder = 247126
+	}
+	842.1.1 = {
+		holder = 247129
+	}
+	854.1.1 = {
+		holder = 247132
+	}
+	867.1.1 = {
+		holder = 247132
+	}
+}
+k_lhatok = {
+	740.1.1 = {
+		holder = 304294
+	}
+	800.1.1 = {
+		holder = 304295
+	}
+	820.1.1 = {
+		holder = 304296
+	}
+	840.1.1 = {
+		holder = 304297
+	}
+	860.1.1 = {
+		holder = 304298
+	}
+	867.1.1 = {
+		holder = 304298
+	}
+}
+k_lhoyul = {
+	825.1.1 = {
+		holder = 304135
+	}
+	867.1.1 = {
+		holder = 304136
+		government = tribal_government
+	}
+}
+k_liaoxi = {
+	867.1.1 = {
+		holder = nn_yelu_saladi
+		liege = e_khitan
+		government = nomad_government
+	}
+}
+k_lilang = {
+	867.1.1 = {
+		holder = han_2680
+		liege = e_xingyuan
+		government = celestial_government
+	}
+}
+k_limbuwan = {
+	760.1.1 = {
+		holder = 304000
+	}
+	810.1.1 = {
+		holder = 304001
+	}
+	849.1.1 = {
+		holder = 304002
+	}
+	865.1.1 = {
+		holder = 304003
+	}
+	867.1.1 = {
+		holder = 304003
+	}
+}
+k_lingnan = {
+	784.1.1 = {
+		holder = han_1436
+	}
+	810.1.1 = {
+		holder = han_1672
+	}
+	867.1.1 = {
+		holder = han_jingzhao_wei_1
+		government = celestial_government
+	}
+}
+k_lingtsang = {
+	740.1.1 = {
+		holder = 304236
+	}
+	800.1.1 = {
+		holder = 304237
+	}
+	820.1.1 = {
+		holder = 304238
+	}
+	840.1.1 = {
+		holder = 304239
+	}
+	860.1.1 = {
+		holder = 304240
+	}
+	867.1.1 = {
+		holder = 304240
+	}
+}
+k_litang = {
+	740.1.1 = {
+		holder = 304354
+	}
+	800.1.1 = {
+		holder = 304355
+	}
+	820.1.1 = {
+		holder = 304356
+	}
+	840.1.1 = {
+		holder = 304357
+	}
+	860.1.1 = {
+		holder = 304358
+	}
+	867.1.1 = {
+		holder = 304358
+	}
+}
+k_lithuanians = {
+	750.1.1 = {
+		holder = 194113
+	}
+	799.1.1 = {
+		holder = 194114
+	}
+	822.1.1 = {
+		holder = 194115
+	}
+	850.1.1 = {
+		holder = 82140
+	}
+	867.1.1 = {
+		holder = 82140
+		government = tribal_government
+	}
+}
+k_livonia = {
+	765.1.1 = {
+		holder = 170349
+	}
+	867.1.1 = {
+		holder = 167737
+		government = tribal_government
+	}
+}
+k_lobi = {
+	860.1.1 = {
+		holder = bobo0021
+	}
+	867.1.1 = {
+		holder = bobo0021
+		government = tribal_government
+	}
+}
+k_logudoro = {
+	687.1.1 = {
+		holder = 75006
+	}
+	720.1.1 = {
+		holder = 145908
+	}
+	722.1.1 = {
+		holder = 145909
+	}
+	740.1.1 = {
+		holder = 184009
+	}
+	778.1.1 = {
+		holder = 75004
+	}
+	807.1.1 = {
+		holder = 184008
+	}
+	817.1.1 = {
+		holder = 75003
+	}
+	867.1.1 = {
+		holder = 75001
+	}
+}
+k_longyou = {
+	737.1.1 = {
+		holder = han_1168
+	}
+	867.1.1 = {
+		holder = 305080
+		government = feudal_government
+	}
+}
+k_lop_buri = {
+	867.1.1 = {
+		holder = mon_lavo_01_fic
+		government = mandala_government
+	}
+}
+k_lothian = {
+	270.1.1 = {
+		holder = 159007
+	}
+	300.1.1 = {
+		holder = 159008
+	}
+	340.1.1 = {
+		holder = 159009
+	}
+	390.1.2 = {
+		holder = 159038
+	}
+	420.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_lower_gurma = {
+	860.1.1 = {
+		holder = gur0067
+	}
+	867.1.1 = {
+		holder = gur0067
+		government = tribal_government
+	}
+}
+k_lower_silesia = {
+	750.1.1 = {
+		holder = 194084
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	864.1.1 = {
+		holder = 82293
+	}
+	867.1.1 = {
+		holder = 82293
+		government = tribal_government
+	}
+}
+k_luodian = {
+	867.1.1 = {
+		holder = tribal_luodian_puli_1
+		government = tribal_government
+	}
+}
+k_luoshi = {
+	867.1.1 = {
+		holder = tribal_lunan_dou_1
+		government = tribal_government
+	}
+}
+k_madeira = {
+	867.1.1 = {
+		holder = 210042
+		government = tribal_government
+	}
+}
+k_magadha = {
+	490.1.1 = {
+		holder = 191088
+	}
+	500.1.1 = {
+		holder = 191089
+	}
+	530.1.1 = {
+		holder = 191090
+	}
+	546.1.1 = {
+		holder = 191091
+	}
+	580.1.1 = {
+		holder = 191092
+	}
+	605.1.1 = {
+		holder = 191093
+	}
+	630.1.1 = {
+		holder = 191094
+	}
+	650.1.1 = {
+		holder = 191095
+	}
+	672.1.1 = {
+		holder = 191096
+	}
+	685.1.1 = {
+		holder = 191097
+	}
+	690.1.1 = {
+		holder = 191098
+	}
+	710.1.1 = {
+		holder = 191099
+	}
+	727.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_magadha
+	}
+}
+k_maine = {
+	820.1.1 = {
+		holder = 168020
+	}
+	839.6.16 = {
+		holder = 168019
+	}
+	851.1.1 = {
+		holder = 168030
+	}
+	865.1.1 = {
+		holder = 168027
+	}
+	867.1.1 = {
+		holder = 168027
+		liege = e_france
+	}
+}
+k_mainz = {
+	754.1.1 = {
+		holder = 190565
+	}
+	856.2.4 = {
+		holder = 90098
+	}
+	863.6.4 = {
+		holder = 168593
+	}
+	867.1.1 = {
+		holder = 168593
+		liege = e_franconia
+		government = ecclesiastical_government
+	}
+}
+k_makuria = {
+	650.1.1 = {
+		holder = 31710
+	}
+	696.1.1 = {
+		holder = 31711
+	}
+	710.1.1 = {
+		holder = 31712
+	}
+	730.1.1 = {
+		holder = 31713
+	}
+	735.1.1 = {
+		holder = 31714
+	}
+	747.1.1 = {
+		holder = 31715
+	}
+	768.1.1 = {
+		holder = 31716
+	}
+	813.1.1 = {
+		holder = 31717
+	}
+	850.1.1 = {
+		holder = 31718
+	}
+	859.1.1 = {
+		holder = 31719
+	}
+	866.1.1 = {
+		holder = 31720
+	}
+	867.1.1 = {
+		holder = 31720
+	}
+}
+k_malho = {
+	740.1.1 = {
+		holder = bodpa0061
+	}
+	800.1.1 = {
+		holder = bodpa0062
+	}
+	820.1.1 = {
+		holder = bodpa0063
+	}
+	840.1.1 = {
+		holder = bodpa0064
+	}
+	860.1.1 = {
+		holder = bodpa0065
+	}
+	867.1.1 = {
+		holder = bodpa0065
+	}
+}
+k_manding = {
+	860.1.1 = {
+		holder = 251115
+	}
+	867.1.1 = {
+		holder = 251115
+		government = tribal_government
+	}
+}
+k_manyakheta = {
+	750.1.1 = {
+		holder = 74712
+	}
+	785.1.1 = {
+		holder = 74711
+	}
+	810.1.1 = {
+		holder = 74710
+	}
+	835.1.1 = {
+		holder = 74709
+	}
+	864.1.1 = {
+		holder = 74708
+	}
+	867.1.1 = {
+		holder = 74708
+		liege = e_karnata
+	}
+}
+k_marida = {
+	778.1.1 = {
+		holder = 73680
+	}
+	788.9.29 = {
+		holder = 0
+	}
+	820.1.1 = {
+		holder = 73956
+	}
+	827.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 73957
+		liege = e_andalusia
+		government = clan_government
+	}
+}
+k_maru = {
+	550.1.1 = {
+		holder = 191605
+	}
+	580.1.1 = {
+		holder = 191607
+	}
+	600.1.1 = {
+		holder = 191608
+	}
+	625.1.1 = {
+		holder = 191609
+	}
+	650.1.1 = {
+		holder = 191610
+	}
+	690.1.1 = {
+		holder = 191611
+	}
+	720.1.1 = {
+		holder = 188000
+	}
+	730.1.1 = {
+		holder = 191613
+	}
+	750.1.1 = {
+		holder = 191615
+	}
+	775.1.1 = {
+		holder = 191616
+	}
+	790.1.1 = {
+		holder = 191617
+	}
+	830.1.1 = {
+		holder = 191620
+	}
+	850.1.1 = {
+		holder = 191621
+	}
+	867.1.1 = {
+		holder = 191621
+		liege = e_kanyakubja
+	}
+}
+k_mazovia = {
+	500.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_meath = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	743.1.1 = {
+		holder = 7272
+	}
+	763.1.1 = {
+		holder = 5001829
+	}
+	766.1.1 = {
+		holder = 7274
+	}
+	797.1.1 = {
+		holder = 5000038
+	}
+	799.1.1 = {
+		holder = 5000039
+	}
+	802.1.1 = {
+		holder = 5001830
+	}
+	803.1.1 = {
+		holder = 5000004
+	}
+	833.1.1 = {
+		holder = 7276
+	}
+	843.1.1 = {
+		holder = 5001832
+	}
+	845.1.1 = {
+		holder = 131501
+	}
+	862.1.1 = {
+		holder = 5000041
+	}
+	862.11.22 = {
+		holder = 5001834
+	}
+	864.1.1 = {
+		holder = 5000006
+	}
+	867.1.1 = {
+		holder = 5000006
+		government = tribal_government
+	}
+}
+k_medapata = {
+	734.1.1 = {
+		holder = 188470
+	}
+	753.1.1 = {
+		holder = 188471
+	}
+	773.1.1 = {
+		holder = 188472
+	}
+	793.1.1 = {
+		holder = 188473
+	}
+	813.1.1 = {
+		holder = 188474
+	}
+	828.1.1 = {
+		holder = 188475
+	}
+	853.1.1 = {
+		holder = 188206
+	}
+	867.1.1 = {
+		holder = 188206
+		liege = e_kanyakubja
+	}
+}
+k_medina = {
+	767.1.1 = {
+		holder = 163125
+	}
+	830.1.1 = {
+		holder = bedouin00162
+	}
+	867.1.1 = {
+		holder = bedouin00162
+		liege = h_arabia
+	}
+}
+k_mercia_west = {
+	758.1.1 = {
+		holder = 205072
+	}
+	852.1.1 = {
+		holder = 163102
+	}
+	867.1.1 = {
+		holder = 163102
+	}
+}
+k_merv = {
+	867.1.1 = {
+		holder = 1000230508
+		liege = e_khorasan
+	}
+}
+k_minsk = {
+	825.12.3 = {
+		holder = 302209
+	}
+	864.2.23 = {
+		holder = 302212
+	}
+	867.1.1 = {
+		holder = 302212
+		government = tribal_government
+	}
+}
+k_monyul = {
+	856.1.1 = {
+		holder = 304112
+	}
+	867.1.1 = {
+		holder = 304112
+	}
+}
+k_moravia = {
+	741.1.1 = {
+		holder = 187000
+	}
+	782.1.1 = {
+		holder = 146176
+	}
+	801.1.1 = {
+		holder = 146177
+	}
+	809.1.1 = {
+		holder = 187001
+	}
+	846.8.15 = {
+		holder = 187002
+	}
+	863.1.1 = {
+		holder = 187004
+	}
+	867.1.1 = {
+		holder = 187004
+		liege = e_moravia
+	}
+}
+k_moray = {
+	517.1.1 = {
+		holder = 166543
+	}
+	531.1.1 = {
+		holder = 166544
+	}
+	552.1.1 = {
+		holder = 166545
+	}
+	584.1.1 = {
+		holder = 166547
+	}
+	595.1.1 = {
+		holder = 166549
+	}
+	616.1.1 = {
+		holder = 166551
+	}
+	631.1.1 = {
+		holder = 166555
+	}
+	635.1.1 = {
+		holder = 166556
+	}
+	641.1.1 = {
+		holder = 166557
+	}
+	653.1.1 = {
+		holder = 166559
+	}
+	657.1.1 = {
+		holder = 166561
+	}
+	663.1.1 = {
+		holder = 166562
+	}
+	672.1.1 = {
+		holder = 166566
+	}
+	693.1.1 = {
+		holder = 166571
+	}
+	697.1.1 = {
+		holder = 166573
+	}
+	706.1.1 = {
+		holder = 166574
+	}
+	724.1.1 = {
+		holder = 166575
+	}
+	726.1.1 = {
+		holder = 166576
+	}
+	728.1.1 = {
+		holder = 166574
+	}
+	729.1.1 = {
+		holder = 166597
+	}
+	736.1.1 = {
+		holder = 166598
+	}
+	750.1.1 = {
+		holder = 166597
+	}
+	761.1.1 = {
+		holder = 166599
+	}
+	763.1.1 = {
+		holder = 166603
+	}
+	770.1.1 = {
+		holder = 166601
+	}
+	782.1.1 = {
+		holder = 166600
+	}
+	783.1.1 = {
+		holder = 166602
+	}
+	785.1.1 = {
+		holder = 166604
+	}
+	820.1.1 = {
+		holder = 166605
+	}
+	834.1.1 = {
+		holder = 166606
+	}
+	837.1.1 = {
+		holder = 166607
+	}
+	858.1.2 = {
+		holder = 6024
+	}
+	867.1.1 = {
+		holder = 6024
+		liege = e_scotland
+		government = tribal_government
+	}
+}
+k_mordvinia = {
+	750.1.1 = {
+		holder = 194147
+	}
+	799.1.1 = {
+		holder = 194148
+	}
+	822.1.1 = {
+		holder = 194149
+	}
+	860.1.1 = {
+		holder = 302274
+	}
+	867.1.1 = {
+		holder = 302274
+		government = tribal_government
+	}
+}
+k_morgannwg = {
+	360.1.1 = {
+		holder = 159807
+	}
+	380.1.1 = {
+		holder = 159809
+	}
+	428.1.1 = {
+		holder = 159826
+	}
+	448.1.1 = {
+		holder = 159827
+	}
+	470.1.1 = {
+		holder = 159828
+	}
+	498.1.1 = {
+		holder = 159823
+	}
+	530.1.1 = {
+		holder = 159824
+	}
+	550.1.1 = {
+		holder = 159825
+	}
+	560.1.1 = {
+		holder = 159830
+	}
+	590.1.1 = {
+		holder = 159831
+	}
+	600.1.1 = {
+		holder = 159834
+	}
+	605.1.1 = {
+		holder = 159832
+	}
+	625.1.1 = {
+		holder = 159833
+	}
+	665.1.1 = {
+		holder = 159835
+	}
+	680.1.1 = {
+		holder = 159116
+	}
+	710.1.1 = {
+		holder = 159115
+	}
+	740.1.1 = {
+		holder = 159114
+	}
+	780.1.1 = {
+		holder = 159113
+	}
+	790.1.1 = {
+		holder = 159112
+	}
+	810.1.1 = {
+		holder = 159111
+	}
+	830.1.1 = {
+		holder = 159110
+	}
+	840.1.1 = {
+		holder = 159109
+	}
+	867.1.1 = {
+		holder = 159109
+	}
+}
+k_mrima = {
+	863.1.1 = {
+		holder = zanzibar_unguja_01
+	}
+	867.1.1 = {
+		holder = zanzibar_unguja_01
+	}
+}
+k_muju = {
+	867.1.1 = {
+		holder = korean_sin_pyeongsan_1
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_mulaka = {
+	820.1.1 = {
+		holder = 74633
+	}
+	850.1.1 = {
+		holder = 74634
+	}
+	867.1.1 = {
+		holder = 74634
+		liege = e_karnata
+	}
+}
+k_multan = {
+	768.6.1 = {
+		holder = 188551
+	}
+	863.1.1 = {
+		holder = 188532
+	}
+	867.1.1 = {
+		holder = 188532
+		government = clan_government
+	}
+}
+k_munster = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	400.1.1 = {
+		holder = 83607
+	}
+	420.1.1 = {
+		holder = 83608
+	}
+	453.1.1 = {
+		holder = 83609
+	}
+	489.1.1 = {
+		holder = 83611
+	}
+	500.1.1 = {
+		holder = 83610
+	}
+	522.1.1 = {
+		holder = 83616
+	}
+	542.1.1 = {
+		holder = 83765
+	}
+	577.1.1 = {
+		holder = 83757
+	}
+	582.1.1 = {
+		holder = 83699
+	}
+	588.1.1 = {
+		holder = 83767
+	}
+	596.1.1 = {
+		holder = 83739
+	}
+	601.1.1 = {
+		holder = 83619
+	}
+	618.1.1 = {
+		holder = 83784
+	}
+	618.7.1 = {
+		holder = 83768
+	}
+	627.1.1 = {
+		holder = 83620
+	}
+	639.1.1 = {
+		holder = 83740
+	}
+	641.1.1 = {
+		holder = 83621
+	}
+	661.1.1 = {
+		holder = 83769
+	}
+	665.1.1 = {
+		holder = 83628
+	}
+	678.1.1 = {
+		holder = 83770
+	}
+	696.1.1 = {
+		holder = 83771
+	}
+	701.1.1 = {
+		holder = 83624
+	}
+	712.1.1 = {
+		holder = 83747
+	}
+	721.1.1 = {
+		holder = 83772
+	}
+	742.1.1 = {
+		holder = 83748
+	}
+	769.1.1 = {
+		holder = 83789
+	}
+	786.1.1 = {
+		holder = 83746
+	}
+	793.1.1 = {
+		holder = 83773
+	}
+	805.1.1 = {
+		holder = 83774
+	}
+	807.1.1 = {
+		holder = 83655
+	}
+	820.1.1 = {
+		holder = 83633
+	}
+	847.1.1 = {
+		holder = 83793
+	}
+	851.1.1 = {
+		holder = 83657
+	}
+	853.1.1 = {
+		holder = 83658
+	}
+	859.1.1 = {
+		holder = 83763
+	}
+	867.1.1 = {
+		holder = 83763
+		government = tribal_government
+	}
+}
+k_muntenia = {
+	860.1.1 = {
+		holder = vlach_000005
+	}
+	867.1.1 = {
+		holder = vlach_000005
+		liege = e_bulgaria
+		government = tribal_government
+	}
+}
+k_murcia = {
+	695.1.1 = {
+		holder = 73901
+	}
+	743.1.1 = {
+		holder = 200064
+	}
+	777.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_andalusia
+		government = clan_government
+	}
+}
+k_muyunkum = {
+	860.1.1 = {
+		holder = 34872
+	}
+	867.1.1 = {
+		holder = 34872
+		government = nomad_government
+	}
+}
+k_myeongju = {
+	867.1.1 = {
+		holder = korean_gim_gangneung_24
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_mzab = {
+	840.1.1 = {
+		holder = butr0014
+	}
+	845.1.1 = {
+		holder = 1228238
+	}
+	867.1.1 = {
+		holder = 1228238
+		government = tribal_government
+	}
+}
+k_nagchu = {
+	740.1.1 = {
+		holder = 305542
+	}
+	800.1.1 = {
+		holder = 305513
+	}
+	820.1.1 = {
+		holder = 305514
+	}
+	840.1.1 = {
+		holder = 305515
+	}
+	860.1.1 = {
+		holder = 305516
+	}
+	867.1.1 = {
+		holder = 305516
+		liege = e_u
+		government = tribal_government
+	}
+}
+k_nagormo = {
+	740.1.1 = {
+		holder = 305826
+	}
+	800.1.1 = {
+		holder = 305827
+	}
+	820.1.1 = {
+		holder = 305828
+	}
+	840.1.1 = {
+		holder = 305829
+	}
+	860.1.1 = {
+		holder = 305830
+	}
+	867.1.1 = {
+		holder = 305830
+		government = tribal_government
+	}
+}
+k_najd = {
+	760.1.1 = {
+		holder = 188612
+	}
+	864.1.1 = {
+		holder = 160015
+	}
+	866.1.1 = {
+		holder = 74042
+	}
+	867.1.1 = {
+		holder = 74042
+		government = tribal_government
+	}
+}
+k_nangqen = {
+	740.1.1 = {
+		holder = 304264
+	}
+	800.1.1 = {
+		holder = 304265
+	}
+	820.1.1 = {
+		holder = 304266
+	}
+	840.1.1 = {
+		holder = 304267
+	}
+	860.1.1 = {
+		holder = 304268
+	}
+	867.1.1 = {
+		holder = 304268
+	}
+}
+k_nankaido = {
+	867.1.1 = {
+		holder = 0
+		liege = h_japan
+	}
+}
+k_napoli = {
+	661.1.1 = {
+		holder = 145865
+	}
+	666.1.1 = {
+		holder = 145866
+	}
+	670.1.1 = {
+		holder = 145867
+	}
+	673.1.1 = {
+		holder = 145868
+	}
+	677.1.1 = {
+		holder = 145869
+	}
+	684.1.1 = {
+		holder = 145870
+	}
+	687.1.1 = {
+		holder = 145871
+	}
+	696.1.1 = {
+		holder = 145872
+	}
+	706.1.1 = {
+		holder = 145873
+	}
+	711.9.1 = {
+		holder = 145874
+	}
+	719.1.1 = {
+		holder = 145875
+	}
+	729.1.1 = {
+		holder = 145876
+	}
+	739.1.1 = {
+		holder = 145877
+	}
+	755.1.1 = {
+		holder = 145878
+	}
+	767.1.1 = {
+		holder = 145879
+	}
+	794.1.1 = {
+		holder = 145880
+	}
+	801.1.1 = {
+		holder = 145881
+	}
+	818.1.1 = {
+		holder = 145882
+	}
+	821.1.1 = {
+		holder = 145883
+	}
+	821.8.1 = {
+		holder = 145884
+	}
+	832.6.1 = {
+		holder = 145885
+	}
+	834.1.1 = {
+		holder = 145886
+	}
+	834.9.1 = {
+		holder = 145887
+	}
+	839.1.1 = {
+		holder = 6881
+	}
+	840.3.1 = {
+		holder = 163090
+	}
+	864.1.1 = {
+		holder = 145201
+	}
+	867.1.1 = {
+		holder = 145201
+		government = feudal_government
+	}
+}
+k_naqis = {
+	830.1.1 = {
+		holder = 1228760
+	}
+	850.1.1 = {
+		holder = 1228761
+	}
+	867.1.1 = {
+		holder = 1228761
+		government = tribal_government
+	}
+}
+k_narym = {
+	865.2.13 = {
+		holder = 302871
+	}
+	867.1.1 = {
+		holder = 302871
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_nasa = {
+	867.1.1 = {
+		holder = 45106
+		liege = e_khorasan
+		government = clan_government
+	}
+}
+k_nasikya = {
+	670.1.1 = {
+		holder = 191632
+	}
+	690.1.1 = {
+		holder = 191634
+	}
+	738.1.1 = {
+		holder = 191635
+	}
+	747.1.1 = {
+		holder = 74409
+	}
+	750.1.1 = {
+		holder = 191636
+	}
+	800.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_karnata
+	}
+}
+k_nepal = {
+	425.1.1 = {
+		holder = 247408
+	}
+	450.1.1 = {
+		holder = 247409
+	}
+	464.1.1 = {
+		holder = 247410
+	}
+	505.1.1 = {
+		holder = 247411
+	}
+	506.1.1 = {
+		holder = 247412
+	}
+	532.1.1 = {
+		holder = 247413
+	}
+	538.1.1 = {
+		holder = 247414
+	}
+	545.1.1 = {
+		holder = 247415
+	}
+	550.1.1 = {
+		holder = 247416
+	}
+	555.1.1 = {
+		holder = 247417
+	}
+	560.1.1 = {
+		holder = 247418
+	}
+	567.1.1 = {
+		holder = 247419
+	}
+	573.1.1 = {
+		holder = 247420
+	}
+	590.1.1 = {
+		holder = 247421
+	}
+	604.1.1 = {
+		holder = 247422
+	}
+	621.1.1 = {
+		holder = 247423
+	}
+	624.1.1 = {
+		holder = 247424
+	}
+	625.1.1 = {
+		holder = 247425
+	}
+	643.1.1 = {
+		holder = 247426
+	}
+	679.1.1 = {
+		holder = 247427
+	}
+	705.1.1 = {
+		holder = 247428
+	}
+	733.1.1 = {
+		holder = 247429
+	}
+	749.1.1 = {
+		holder = 247430
+	}
+	756.1.1 = {
+		holder = 247431
+	}
+	826.1.1 = {
+		holder = 247432
+	}
+	847.1.1 = {
+		holder = 247433
+	}
+	867.1.1 = {
+		holder = 247433
+	}
+}
+k_neustria = {
+	1.1.1 = {
+		name = NEUSTRIA
+	}
+	853.1.1 = {
+		holder = 90104
+	}
+	865.1.1 = {
+		holder = 168027
+	}
+	867.1.1 = {
+		holder = 168027
+		liege = e_france
+	}
+}
+k_ngamring = {
+	740.1.1 = {
+		holder = 305261
+	}
+	800.1.1 = {
+		holder = 305262
+	}
+	820.1.1 = {
+		holder = 305263
+	}
+	840.1.1 = {
+		holder = 305264
+	}
+	860.1.1 = {
+		holder = 305265
+	}
+	867.1.1 = {
+		holder = 305265
+		liege = e_tsang
+	}
+}
+k_ngari = {
+	700.1.1 = {
+		holder = 305012
+	}
+	740.1.1 = {
+		holder = 305015
+	}
+	780.1.1 = {
+		holder = 305016
+	}
+	800.1.1 = {
+		holder = 305017
+	}
+	820.1.1 = {
+		holder = 305018
+	}
+	840.1.1 = {
+		holder = 305019
+	}
+	860.1.1 = {
+		holder = 305020
+	}
+	867.1.1 = {
+		holder = 305020
+	}
+}
+k_nishapur = {
+	867.1.1 = {
+		holder = 163100
+	}
+}
+k_nordfriesland = {
+	750.1.1 = {
+		holder = 194036
+	}
+	860.1.1 = {
+		holder = fohr867_01
+	}
+	867.1.1 = {
+		holder = fohr867_01
+		government = tribal_government
+	}
+}
+k_nordgau = {
+	548.1.1 = {
+		holder = 190178
+	}
+	591.1.1 = {
+		holder = 190179
+	}
+	610.1.1 = {
+		holder = 190336
+	}
+	630.1.1 = {
+		holder = 190337
+	}
+	680.1.1 = {
+		holder = 190338
+	}
+	680.6.1 = {
+		holder = 190339
+	}
+	716.1.1 = {
+		holder = 190334
+	}
+	719.1.1 = {
+		holder = 190370
+	}
+	719.4.1 = {
+		holder = 190371
+	}
+	719.8.1 = {
+		holder = 190372
+	}
+	725.1.1 = {
+		holder = 190226
+	}
+	736.1.1 = {
+		holder = 190227
+	}
+	748.1.1 = {
+		holder = 144989
+	}
+	748.6.1 = {
+		holder = 190228
+	}
+	788.1.1 = {
+		holder = 6392
+	}
+	814.1.28 = {
+		holder = 30227
+	}
+	817.1.1 = {
+		holder = 90095
+	}
+	829.1.1 = {
+		holder = 90107
+	}
+	830.1.1 = {
+		holder = 167810
+	}
+	865.11.11 = {
+		holder = 167812
+	}
+	867.1.1 = {
+		holder = 167812
+		liege = e_bavaria
+	}
+}
+k_norfolk = {
+	760.1.1 = {
+		holder = 205015
+	}
+	779.1.1 = {
+		holder = 205016
+	}
+	855.1.8 = {
+		holder = 163064
+	}
+	867.1.1 = {
+		holder = 163064
+	}
+}
+k_northumberland = {
+	759.7.24 = {
+		holder = 205243
+	}
+	765.1.1 = {
+		holder = 205237
+	}
+	862.1.1 = {
+		holder = 163103
+	}
+	867.1.1 = {
+		holder = 163103
+		government = tribal_government
+	}
+}
+k_novgorod = {
+	862.1.2 = {
+		holder = 40605
+	}
+	867.1.1 = {
+		holder = 40605
+		government = tribal_government
+	}
+}
+k_nushiro = {
+	785.9.22 = {
+		holder = japanese_kudara_2
+	}
+	812.11.20 = {
+		holder = japanese_kudara_12
+	}
+	864.3.8 = {
+		holder = japanese_minamoto_saga_28
+	}
+	865.1.1 = {
+		holder = japanese_abe_oshu_53
+	}
+	867.1.1 = {
+		holder = japanese_abe_oshu_53
+		liege = h_japan
+		government = japan_administrative_government
+	}
+}
+k_nyima = {
+	740.1.1 = {
+		holder = 305321
+	}
+	800.1.1 = {
+		holder = 305322
+	}
+	820.1.1 = {
+		holder = 305323
+	}
+	840.1.1 = {
+		holder = 305324
+	}
+	860.1.1 = {
+		holder = 305325
+	}
+	867.1.1 = {
+		holder = 305325
+		liege = e_u
+		government = tribal_government
+	}
+}
+k_nyingchi = {
+	740.1.1 = {
+		holder = 304444
+	}
+	800.1.1 = {
+		holder = 304445
+	}
+	820.1.1 = {
+		holder = 304446
+	}
+	840.1.1 = {
+		holder = 304447
+	}
+	842.1.1 = {
+		holder = 247129
+	}
+	860.1.1 = {
+		holder = 304448
+	}
+	867.1.1 = {
+		holder = 304448
+		liege = e_u
+	}
+}
+k_nyitra = {
+	830.1.1 = {
+		holder = 187010
+	}
+	850.1.1 = {
+		holder = 187003
+	}
+	867.1.1 = {
+		holder = 187003
+		liege = e_moravia
+	}
+}
+k_oman = {
+	751.1.1 = {
+		holder = bedouin0144
+	}
+	792.1.1 = {
+		holder = bedouin0145
+	}
+	805.1.1 = {
+		holder = bedouin0146
+	}
+	866.1.1 = {
+		holder = bedouin0147
+	}
+	867.1.1 = {
+		holder = bedouin0147
+	}
+}
+k_opolye = {
+	867.1.1 = {
+		holder = 0
+		government = tribal_government
+	}
+}
+k_opsikion = {
+	758.1.1 = {
+		holder = 145826
+	}
+	855.1.1 = {
+		holder = 145111
+	}
+	867.1.1 = {
+		holder = 145111
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_optimatoi = {
+	752.1.1 = {
+		holder = 145827
+	}
+	855.1.1 = {
+		holder = 145191
+	}
+	867.1.1 = {
+		holder = 145191
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_oriel = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	513.1.1 = {
+		holder = 5000152
+	}
+	514.1.1 = {
+		holder = 5000153
+	}
+	560.1.1 = {
+		holder = 5000305
+	}
+	636.1.1 = {
+		holder = 5000341
+	}
+	675.1.1 = {
+		holder = 5000235
+	}
+	800.1.1 = {
+		holder = 5000240
+	}
+	835.1.1 = {
+		holder = 5000076
+	}
+	852.1.1 = {
+		holder = 5000183
+	}
+	867.1.1 = {
+		holder = 0
+		government = tribal_government
+	}
+}
+k_oskol = {
+	654.1.1 = {
+		holder = 74004
+	}
+	662.1.1 = {
+		holder = 74005
+	}
+	704.1.1 = {
+		holder = 146195
+	}
+	743.1.1 = {
+		holder = 146196
+	}
+	774.1.1 = {
+		holder = 146197
+	}
+	797.1.1 = {
+		holder = 146198
+	}
+	800.1.1 = {
+		holder = 146199
+	}
+	805.1.1 = {
+		holder = 74013
+	}
+	810.1.1 = {
+		holder = 74014
+	}
+	825.1.1 = {
+		holder = 74015
+	}
+	830.1.1 = {
+		holder = 74016
+	}
+	865.1.1 = {
+		holder = fictional_khazars_8
+	}
+	867.1.1 = {
+		holder = fictional_khazars_8
+		liege = h_caspian-pontic_steppe
+		government = tribal_government
+	}
+}
+k_ostergotland = {
+	769.1.1 = {
+		holder = 194005
+	}
+	788.1.1 = {
+		holder = 194051
+	}
+	835.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_ostfalen = {
+	740.1.1 = {
+		holder = 190455
+	}
+	781.1.1 = {
+		holder = 0
+	}
+	844.1.1 = {
+		holder = 7959
+	}
+	866.1.1 = {
+		holder = 7908
+	}
+	867.1.1 = {
+		holder = 7908
+		liege = e_franconia
+	}
+}
+k_ovorkhangai = {
+	848.1.2 = {
+		holder = 303220
+	}
+	867.1.1 = {
+		holder = 303220
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_paegang = {
+	867.1.1 = {
+		holder = korean_geom_nakrang_1
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_pagan = {
+	846.1.1 = {
+		holder = earlyburman001
+	}
+	867.1.1 = {
+		holder = earlyburman001
+		government = mandala_government
+	}
+}
+k_pakanadu = {
+	846.1.1 = {
+		holder = 175070
+	}
+	867.1.1 = {
+		holder = 175070
+	}
+}
+k_palestine = {
+	690.1.1 = {
+		holder = 146022
+	}
+	735.1.1 = {
+		holder = 188574
+	}
+	749.8.29 = {
+		holder = 188575
+	}
+	797.1.1 = {
+		holder = 188576
+	}
+	815.1.1 = {
+		holder = 146073
+	}
+	822.1.1 = {
+		holder = 159731
+	}
+	847.1.1 = {
+		holder = 159732
+	}
+	867.1.1 = {
+		holder = 159732
+		liege = h_arabia
+	}
+}
+k_palmyra = {
+	710.1.1 = {
+		holder = 146067
+	}
+	747.1.1 = {
+		holder = 146070
+	}
+	761.1.1 = {
+		holder = 146071
+	}
+	780.1.1 = {
+		holder = 146072
+	}
+	795.1.1 = {
+		holder = 146073
+	}
+	815.1.1 = {
+		holder = 0
+	}
+	866.1.1 = {
+		holder = levantine0001
+	}
+	867.1.1 = {
+		holder = levantine0001
+		liege = h_arabia
+	}
+}
+k_pandya_nadu = {
+	765.1.1 = {
+		holder = 189065
+	}
+	846.1.1 = {
+		holder = 175090
+	}
+	867.1.1 = {
+		holder = 175090
+	}
+}
+k_paphlagonia = {
+	759.1.1 = {
+		holder = 145838
+	}
+	835.1.1 = {
+		holder = 145164
+	}
+	867.1.1 = {
+		holder = 0
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_para_lauhitya = {
+	350.1.1 = {
+		holder = 190054
+	}
+	374.1.1 = {
+		holder = 190055
+	}
+	398.1.1 = {
+		holder = 190056
+	}
+	422.1.1 = {
+		holder = 190057
+	}
+	446.1.1 = {
+		holder = 190058
+	}
+	470.1.1 = {
+		holder = 190059
+	}
+	494.1.1 = {
+		holder = 190060
+	}
+	518.1.1 = {
+		holder = 190061
+	}
+	542.1.1 = {
+		holder = 190062
+	}
+	566.1.1 = {
+		holder = 190063
+	}
+	590.1.1 = {
+		holder = 190064
+	}
+	595.1.1 = {
+		holder = 190065
+	}
+	600.1.1 = {
+		holder = 190066
+	}
+	650.1.1 = {
+		holder = 190039
+	}
+	670.1.1 = {
+		holder = 190040
+	}
+	680.1.1 = {
+		holder = 191557
+	}
+	690.1.1 = {
+		holder = 191558
+	}
+	700.1.1 = {
+		holder = 191559
+	}
+	710.1.1 = {
+		holder = 190041
+	}
+	750.1.1 = {
+		holder = 190042
+	}
+	770.1.1 = {
+		holder = 190043
+	}
+	790.1.1 = {
+		holder = 191560
+	}
+	820.1.1 = {
+		holder = 190044
+	}
+	832.1.1 = {
+		holder = 190045
+	}
+	835.1.1 = {
+		holder = 191587
+	}
+	867.1.1 = {
+		holder = 191587
+		liege = e_kamarupa
+	}
+}
+k_paro = {
+	730.1.1 = {
+		holder = 247004
+	}
+	775.1.1 = {
+		holder = 247007
+	}
+	793.1.1 = {
+		holder = 247008
+	}
+	836.1.1 = {
+		holder = 247009
+	}
+	842.1.1 = {
+		holder = 247030
+	}
+	867.1.1 = {
+		holder = 247030
+	}
+}
+k_pecheneg = {
+	822.1.1 = {
+		holder = 180233
+	}
+	830.1.1 = {
+		holder = 180236
+	}
+	867.1.1 = {
+		holder = 180236
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_pemba = {
+	860.1.1 = {
+		holder = pemba_tumbe_01
+	}
+	867.1.1 = {
+		holder = pemba_tumbe_01
+	}
+}
+k_pereyaslavl = {
+	867.1.1 = {
+		holder = 0
+		government = tribal_government
+	}
+}
+k_perigord = {
+	866.1.1 = {
+		holder = 40080
+	}
+	867.1.1 = {
+		holder = 40080
+		liege = e_aquitaine
+	}
+}
+k_perm = {
+	768.1.1 = {
+		holder = 188803
+	}
+	795.1.1 = {
+		holder = 188804
+	}
+	815.1.1 = {
+		holder = 188805
+	}
+	830.1.1 = {
+		holder = 188806
+	}
+	860.1.1 = {
+		holder = 159734
+	}
+	867.1.1 = {
+		holder = 159734
+		government = tribal_government
+	}
+}
+k_philippopolis = {
+	681.1.1 = {
+		holder = 159118
+	}
+	700.1.1 = {
+		holder = 159120
+	}
+	721.1.1 = {
+		holder = 145934
+	}
+	722.1.1 = {
+		holder = 145936
+	}
+	738.1.1 = {
+		holder = 145937
+	}
+	753.1.1 = {
+		holder = 145941
+	}
+	756.1.1 = {
+		holder = 145946
+	}
+	762.1.1 = {
+		holder = 145951
+	}
+	765.1.1 = {
+		holder = 145954
+	}
+	766.1.1 = {
+		holder = 145945
+	}
+	766.2.10 = {
+		holder = 145939
+	}
+	767.1.1 = {
+		holder = 145949
+	}
+	768.1.1 = {
+		holder = 159121
+	}
+	777.1.1 = {
+		holder = 159122
+	}
+	802.1.1 = {
+		holder = 159123
+	}
+	814.1.1 = {
+		holder = 159124
+	}
+	831.1.1 = {
+		holder = 159125
+	}
+	836.1.1 = {
+		holder = 70384
+	}
+	852.1.1 = {
+		holder = 70382
+	}
+	867.1.1 = {
+		holder = 70382
+		government = administrative_government
+	}
+}
+k_piedmonte = {
+	575.1.1 = {
+		holder = 190170
+	}
+	590.9.5 = {
+		holder = 190174
+	}
+	626.1.1 = {
+		holder = 0
+	}
+	663.1.1 = {
+		holder = 190136
+	}
+	671.1.1 = {
+		holder = 190183
+	}
+	701.1.1 = {
+		holder = 190184
+	}
+	702.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_italy
+	}
+}
+k_poitou = {
+	852.1.1 = {
+		holder = 90129
+	}
+	866.10.1 = {
+		holder = 90128
+	}
+	867.1.1 = {
+		holder = 90128
+		liege = e_france
+	}
+}
+k_polania = {
+	800.1.1 = {
+		holder = 82233
+	}
+	861.1.1 = {
+		holder = 82235
+	}
+	867.1.1 = {
+		holder = 82235
+		government = tribal_government
+	}
+}
+k_polotsk = {
+	800.1.2 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = tribal_government
+	}
+}
+k_porto = {
+	851.1.1 = {
+		holder = surunbaqi0001
+	}
+	867.1.1 = {
+		holder = surunbaqi0001
+		liege = e_andalusia
+	}
+}
+k_powys = {
+	351.1.1 = {
+		holder = 159056
+	}
+	430.1.1 = {
+		holder = 159057
+	}
+	447.1.1 = {
+		holder = 159058
+	}
+	460.1.1 = {
+		holder = 159060
+	}
+	480.1.1 = {
+		holder = 159077
+	}
+	500.1.1 = {
+		holder = 159089
+	}
+	530.1.1 = {
+		holder = 159090
+	}
+	540.1.1 = {
+		holder = 159078
+	}
+	571.1.1 = {
+		holder = 159079
+	}
+	610.1.1 = {
+		holder = 159080
+	}
+	613.1.1 = {
+		holder = 159081
+	}
+	613.6.1 = {
+		holder = 0
+	}
+	655.1.1 = {
+		holder = 159082
+	}
+	695.1.1 = {
+		holder = 159083
+	}
+	725.1.1 = {
+		holder = 159084
+	}
+	755.1.1 = {
+		holder = 159085
+	}
+	773.1.1 = {
+		holder = 159086
+	}
+	808.1.1 = {
+		holder = 159087
+	}
+	855.1.1 = {
+		holder = 81831
+	}
+	867.1.1 = {
+		holder = 81831
+	}
+}
+k_provence = {
+	763.1.1 = {
+		holder = 194040
+	}
+	855.1.1 = {
+		holder = 90103
+	}
+	863.1.25 = {
+		holder = 30228
+	}
+	867.1.1 = {
+		holder = 30228
+	}
+}
+k_prussia = {
+	750.1.1 = {
+		holder = 194074
+	}
+	799.1.1 = {
+		holder = 194075
+	}
+	822.1.1 = {
+		holder = 167739
+	}
+	867.1.1 = {
+		holder = 167740
+		government = tribal_government
+	}
+}
+k_purang = {
+	625.1.1 = {
+		holder = 247083
+	}
+	633.1.1 = {
+		holder = 247270
+	}
+	645.1.1 = {
+		holder = 252028
+	}
+	652.1.1 = {
+		holder = 247085
+	}
+	659.1.1 = {
+		holder = 252029
+	}
+	661.1.1 = {
+		holder = 247085
+	}
+	667.1.1 = {
+		holder = 252030
+	}
+	667.6.1 = {
+		holder = 247086
+	}
+	685.1.1 = {
+		holder = 247087
+	}
+	699.1.1 = {
+		holder = 252033
+	}
+	705.1.1 = {
+		holder = 252034
+	}
+	721.1.1 = {
+		holder = 252035
+	}
+	725.1.1 = {
+		holder = 252036
+	}
+	727.1.1 = {
+		holder = 252037
+	}
+	728.1.1 = {
+		holder = 252038
+	}
+	747.1.1 = {
+		holder = 252014
+	}
+	755.1.1 = {
+		holder = 252015
+	}
+	768.1.1 = {
+		holder = 252016
+	}
+	780.1.1 = {
+		holder = 252017
+	}
+	782.1.1 = {
+		holder = 252013
+	}
+	783.1.1 = {
+		holder = 252018
+	}
+	796.1.1 = {
+		holder = 252021
+	}
+	800.1.1 = {
+		holder = 252022
+	}
+	810.1.1 = {
+		holder = 252023
+	}
+	836.1.1 = {
+		holder = 252024
+	}
+	842.1.1 = {
+		holder = 247131
+	}
+	867.1.1 = {
+		holder = purang_tashi_tsen
+		liege = e_tsang
+	}
+}
+k_qamdo = {
+	740.1.1 = {
+		holder = 305765
+	}
+	800.1.1 = {
+		holder = 305766
+	}
+	820.1.1 = {
+		holder = 305767
+	}
+	840.1.1 = {
+		holder = 305768
+	}
+	860.1.1 = {
+		holder = 305769
+	}
+	867.1.1 = {
+		holder = 305769
+	}
+}
+k_qianzhong = {
+	863.1.1 = {
+		holder = han_fanyang_lu_84
+	}
+	867.1.1 = {
+		holder = han_2665
+		liege = e_kuizhou
+		government = celestial_government
+	}
+}
+k_qincheng = {
+	385.9.1 = {
+		holder = serbi_qifu_xiqin_9
+	}
+	388.1.1 = {
+		holder = serbi_qifu_xiqin_12
+	}
+	400.1.1 = {
+		holder = 0
+	}
+	409.1.1 = {
+		holder = serbi_qifu_xiqin_12
+	}
+	412.6.1 = {
+		holder = serbi_qifu_xiqin_13
+	}
+	428.1.1 = {
+		holder = serbi_qifu_xiqin_36
+	}
+	867.1.1 = {
+		holder = han_2851
+		liege = e_guannei
+		government = celestial_government
+	}
+}
+k_qiongguan = {
+	867.1.1 = {
+		holder = han_2811
+		liege = e_lingnan_circuit
+		government = celestial_government
+	}
+}
+k_qiongnan = {
+	867.1.1 = {
+		holder = han_2682
+		liege = e_xichuan
+		government = celestial_government
+	}
+}
+k_ramannadesa = {
+	820.1.1 = {
+		holder = mon022
+	}
+	840.1.1 = {
+		holder = mon023
+	}
+	860.1.1 = {
+		holder = mon024
+	}
+	867.1.1 = {
+		holder = mon024
+		government = mandala_government
+	}
+}
+k_rashka = {
+	768.1.1 = {
+		holder = 167858
+	}
+	814.1.1 = {
+		holder = 167859
+	}
+	822.1.1 = {
+		holder = 167860
+	}
+	836.1.1 = {
+		holder = 167861
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	867.1.1 = {
+		holder = 163116
+		government = feudal_government
+	}
+}
+k_ratanakiri = {
+	867.1.1 = {
+		holder = 0
+		government = mandala_government
+	}
+}
+k_rattapadi = {
+	867.1.1 = {
+		holder = 74748
+		liege = e_karnata
+	}
+}
+k_rongguan = {
+	770.1.1 = {
+		holder = han_1436
+	}
+	867.1.1 = {
+		holder = han_2893
+		liege = e_lingxi
+		government = celestial_government
+	}
+}
+k_rutog = {
+	740.1.1 = {
+		holder = 304851
+	}
+	800.1.1 = {
+		holder = 304852
+	}
+	820.1.1 = {
+		holder = 304853
+	}
+	840.1.1 = {
+		holder = 304854
+	}
+	860.1.1 = {
+		holder = 304855
+	}
+	867.1.1 = {
+		holder = 304855
+		government = tribal_government
+	}
+}
+k_sabbinadu = {
+	650.1.1 = {
+		holder = 192020
+	}
+	675.1.1 = {
+		holder = 192021
+	}
+	700.1.1 = {
+		holder = 192022
+	}
+	725.1.1 = {
+		holder = 192023
+	}
+	750.1.1 = {
+		holder = 192024
+	}
+	775.1.1 = {
+		holder = 192025
+	}
+	800.1.1 = {
+		holder = 192026
+	}
+	825.1.1 = {
+		holder = 192027
+	}
+	850.1.1 = {
+		holder = 192028
+	}
+	867.1.1 = {
+		holder = 192028
+		liege = e_karnata
+	}
+}
+k_saintonge = {
+	678.1.1 = {
+		holder = 190478
+	}
+	707.1.1 = {
+		holder = 190479
+	}
+	735.1.1 = {
+		holder = 190480
+	}
+	744.1.1 = {
+		holder = 190481
+	}
+	768.6.2 = {
+		holder = 190480
+	}
+	854.1.1 = {
+		holder = 90129
+	}
+	866.10.1 = {
+		holder = 90128
+	}
+	867.1.1 = {
+		holder = 90128
+		liege = e_france
+	}
+}
+k_sakju = {
+	867.1.1 = {
+		holder = korean_gim_gangneung_31
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_salair = {
+	848.6.11 = {
+		holder = 302887
+	}
+	855.1.3 = {
+		holder = 302887
+	}
+	867.1.1 = {
+		holder = 302887
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_salerno = {
+	839.1.1 = {
+		holder = 190163
+	}
+	851.1.1 = {
+		holder = 190164
+	}
+	853.3.1 = {
+		holder = 145211
+	}
+	853.12.1 = {
+		holder = 145212
+	}
+	861.8.1 = {
+		holder = lombard0039
+	}
+	861.8.19 = {
+		holder = 163091
+	}
+	867.1.1 = {
+		holder = 163091
+	}
+}
+k_salsu = {
+	867.1.1 = {
+		holder = balhae_wi_1
+		liege = e_balhae
+		government = meritocratic_government
+	}
+}
+k_samarra = {
+	867.1.1 = {
+		holder = 34014
+	}
+}
+k_samogitia = {
+	827.1.1 = {
+		holder = 6893
+	}
+	850.1.1 = {
+		holder = 82141
+	}
+	867.1.1 = {
+		holder = 82141
+		government = tribal_government
+	}
+}
+k_sanaa = {
+	768.1.1 = {
+		holder = 188748
+	}
+	780.1.1 = {
+		holder = 0
+	}
+	847.1.1 = {
+		holder = 188735
+	}
+	867.1.1 = {
+		holder = 188735
+	}
+}
+k_sangju = {
+	867.1.1 = {
+		holder = korean_gyeon_gaeunhyeon_1
+		liege = e_silla
+		government = meritocratic_government
+	}
+}
+k_saran = {
+	860.1.1 = {
+		holder = 159709
+	}
+	867.1.1 = {
+		holder = 159709
+		liege = h_caspian-pontic_steppe
+		government = tribal_government
+	}
+}
+k_sardinia = {
+	687.1.1 = {
+		holder = 75006
+	}
+	720.1.1 = {
+		holder = 145908
+	}
+	722.1.1 = {
+		holder = 145909
+	}
+	740.1.1 = {
+		holder = 184009
+	}
+	778.1.1 = {
+		holder = 75004
+	}
+	807.1.1 = {
+		holder = 184008
+	}
+	843.1.1 = {
+		holder = 0
+	}
+	864.1.1 = {
+		holder = 235092
+	}
+	867.1.1 = {
+		holder = 235092
+	}
+}
+k_saryarka = {
+	837.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_saurashtra = {
+	502.1.1 = {
+		holder = 191645
+	}
+	525.1.1 = {
+		holder = 191646
+	}
+	545.1.1 = {
+		holder = 191647
+	}
+	556.1.1 = {
+		holder = 191648
+	}
+	571.1.1 = {
+		holder = 191649
+	}
+	595.1.1 = {
+		holder = 191650
+	}
+	616.1.1 = {
+		holder = 191651
+	}
+	623.1.1 = {
+		holder = 191652
+	}
+	629.1.1 = {
+		holder = 191653
+	}
+	640.1.1 = {
+		holder = 191654
+	}
+	651.1.1 = {
+		holder = 191656
+	}
+	653.1.1 = {
+		holder = 191657
+	}
+	662.1.1 = {
+		holder = 191659
+	}
+	691.1.1 = {
+		holder = 191660
+	}
+	722.1.1 = {
+		holder = 191661
+	}
+	745.1.1 = {
+		holder = 188063
+	}
+	780.1.1 = {
+		holder = 188064
+	}
+	820.1.1 = {
+		holder = 188066
+	}
+	825.1.1 = {
+		holder = 188067
+	}
+	835.1.1 = {
+		holder = 188068
+	}
+	860.1.1 = {
+		holder = 188070
+	}
+	867.1.1 = {
+		holder = 188070
+		liege = e_kanyakubja
+	}
+}
+k_selenga_valley = {
+	831.4.18 = {
+		holder = 303121
+	}
+	853.5.15 = {
+		holder = 303123
+	}
+	867.1.1 = {
+		holder = 303123
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_semey = {
+	847.5.10 = {
+		holder = 302702
+	}
+	867.1.1 = {
+		holder = 302702
+		government = nomad_government
+	}
+}
+k_semigallia = {
+	867.1.1 = {
+		holder = 167731
+		government = tribal_government
+	}
+}
+k_sevilla = {
+	774.1.1 = {
+		holder = levantine0010
+	}
+	777.12.31 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		liege = e_andalusia
+	}
+}
+k_shanguo = {
+	836.1.1 = {
+		holder = han_xingyang_zheng_2
+	}
+	845.1.1 = {
+		holder = boling_cui_xuan
+	}
+	851.1.1 = {
+		holder = han_qiaojun_xiahou_21
+	}
+	857.1.1 = {
+		holder = han_jingzhao_du_77
+	}
+	867.1.1 = {
+		holder = han_2858
+		liege = e_henan
+		government = celestial_government
+	}
+}
+k_shimen = {
+	867.1.1 = {
+		holder = tribal_kunmingyi_lulu
+		government = tribal_government
+	}
+}
+k_shirvan = {
+	816.1.1 = {
+		holder = 146075
+	}
+	823.1.1 = {
+		holder = 146076
+	}
+	844.1.1 = {
+		holder = 159733
+	}
+	867.1.1 = {
+		holder = 159733
+	}
+}
+k_shoria = {
+	860.3.27 = {
+		holder = 303027
+	}
+	867.1.1 = {
+		holder = 303027
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_shuofang = {
+	726.1.1 = {
+		holder = han_802
+	}
+	863.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	864.1.1 = {
+		holder = han_lingwu_hu_1
+	}
+	867.1.1 = {
+		holder = han_lingwu_hu_1
+		liege = h_china
+		government = celestial_government
+	}
+}
+k_sinai = {
+	867.1.1 = {
+		holder = extra_tulunids_1
+		liege = e_egypt
+	}
+}
+k_sinhala = {
+	741.1.1 = {
+		holder = 189005
+	}
+	781.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_sistan = {
+	680.1.1 = {
+		holder = 188701
+	}
+	687.1.1 = {
+		holder = 188702
+	}
+	725.1.1 = {
+		holder = 188703
+	}
+	738.1.1 = {
+		holder = 188628
+	}
+	770.1.1 = {
+		holder = 188705
+	}
+	780.1.1 = {
+		holder = 188707
+	}
+	815.1.1 = {
+		holder = 188708
+	}
+	850.1.1 = {
+		holder = 188711
+	}
+	865.1.1 = {
+		holder = 163101
+	}
+	867.1.1 = {
+		holder = 163101
+	}
+}
+k_sjaelland = {
+	700.1.1 = {
+		holder = 194035
+	}
+	729.1.1 = {
+		holder = 194003
+	}
+	860.1.1 = {
+		holder = 163110
+	}
+	867.1.1 = {
+		holder = 163110
+		government = tribal_government
+	}
+}
+k_slavonia = {
+	760.1.1 = {
+		holder = 168292
+	}
+	790.1.1 = {
+		holder = 168293
+	}
+	796.1.1 = {
+		holder = 168294
+	}
+	810.1.1 = {
+		holder = 168295
+	}
+	823.1.1 = {
+		holder = 168296
+	}
+	829.1.1 = {
+		holder = 168298
+	}
+	838.1.1 = {
+		holder = 168299
+	}
+	867.1.1 = {
+		holder = 168299
+	}
+}
+k_smaland = {
+	860.1.1 = {
+		holder = 41266
+	}
+	867.1.1 = {
+		holder = 41266
+		government = tribal_government
+	}
+}
+k_socotra = {
+	757.1.1 = {
+		holder = 145965
+	}
+	789.1.1 = {
+		holder = 145966
+	}
+	822.1.1 = {
+		holder = 145967
+	}
+	853.4.1 = {
+		holder = 145618
+	}
+	867.1.1 = {
+		holder = 145618
+		government = feudal_government
+	}
+}
+k_soghd = {
+	867.1.1 = {
+		holder = 0
+		liege = e_transoxiana
+	}
+}
+k_somerset = {
+	757.1.1 = {
+		holder = 205180
+	}
+	802.1.1 = {
+		holder = 33354
+	}
+	839.2.5 = {
+		holder = 33355
+	}
+	856.1.1 = {
+		holder = 33356
+	}
+	860.12.21 = {
+		holder = 33357
+	}
+	865.1.1 = {
+		holder = 33358
+	}
+	867.1.1 = {
+		holder = 33358
+	}
+}
+k_somogy = {
+	805.1.1 = {
+		holder = 146172
+	}
+	808.1.1 = {
+		holder = 146173
+	}
+	813.1.1 = {
+		holder = 194000
+	}
+	830.1.1 = {
+		holder = 168071
+	}
+	858.1.1 = {
+		holder = 168072
+	}
+	867.1.1 = {
+		holder = 187012
+		government = tribal_government
+	}
+}
+k_spoleto = {
+	763.1.1 = {
+		holder = 190265
+	}
+	764.1.1 = {
+		holder = 190267
+	}
+	822.1.1 = {
+		holder = 167879
+	}
+	824.3.5 = {
+		holder = 167880
+	}
+	824.9.1 = {
+		holder = 167881
+	}
+	836.12.30 = {
+		holder = 71905
+	}
+	860.1.1 = {
+		holder = 71908
+	}
+	867.1.1 = {
+		holder = 71908
+		liege = e_italy
+	}
+}
+k_srem = {
+	768.1.1 = {
+		holder = 167858
+	}
+	814.1.1 = {
+		holder = 167859
+	}
+	822.1.1 = {
+		holder = 167860
+	}
+	836.1.1 = {
+		holder = 167861
+	}
+	850.1.1 = {
+		holder = 163116
+	}
+	867.1.1 = {
+		holder = 163116
+	}
+}
+k_strathclyde = {
+	355.1.1 = {
+		holder = 166466
+	}
+	384.1.1 = {
+		holder = 166465
+	}
+	412.1.1 = {
+		holder = 166464
+	}
+	436.1.1 = {
+		holder = 166463
+	}
+	488.1.1 = {
+		holder = 166462
+	}
+	501.1.1 = {
+		holder = 166461
+	}
+	525.1.1 = {
+		holder = 166459
+	}
+	535.1.1 = {
+		holder = 166458
+	}
+	562.1.1 = {
+		holder = 166457
+	}
+	612.1.1 = {
+		holder = 166456
+	}
+	618.1.1 = {
+		holder = 166455
+	}
+	620.1.1 = {
+		holder = 166454
+	}
+	627.1.1 = {
+		holder = 166453
+	}
+	652.1.1 = {
+		holder = 166452
+	}
+	658.1.1 = {
+		holder = 166451
+	}
+	686.1.1 = {
+		holder = 166450
+	}
+	694.1.1 = {
+		holder = 166449
+	}
+	722.1.1 = {
+		holder = 166448
+	}
+	752.1.1 = {
+		holder = 159021
+	}
+	754.1.1 = {
+		holder = 166447
+	}
+	760.1.1 = {
+		holder = 166446
+	}
+	804.1.1 = {
+		holder = 166445
+	}
+	835.1.1 = {
+		holder = 166444
+	}
+	851.1.1 = {
+		holder = 163104
+	}
+	867.1.1 = {
+		holder = 163104
+		government = tribal_government
+	}
+}
+k_stravani = {
+	530.1.1 = {
+		holder = 188320
+	}
+	550.1.1 = {
+		holder = 188321
+	}
+	570.1.1 = {
+		holder = 188322
+	}
+	590.1.1 = {
+		holder = 188323
+	}
+	610.1.1 = {
+		holder = 188324
+	}
+	630.1.1 = {
+		holder = 188325
+	}
+	650.1.1 = {
+		holder = 188326
+	}
+	670.1.1 = {
+		holder = 188327
+	}
+	690.1.1 = {
+		holder = 188328
+	}
+	710.1.1 = {
+		holder = 188329
+	}
+	731.1.1 = {
+		holder = 188330
+	}
+	806.1.1 = {
+		holder = 188331
+	}
+	821.1.1 = {
+		holder = 188332
+	}
+	853.1.1 = {
+		holder = 188333
+	}
+	867.1.1 = {
+		holder = 188333
+		liege = e_kanyakubja
+	}
+}
+k_svealand = {
+	600.1.1 = {
+		holder = 194032
+	}
+	650.1.1 = {
+		holder = 194031
+	}
+	680.1.1 = {
+		holder = 194030
+	}
+	700.1.1 = {
+		holder = 194029
+	}
+	729.1.1 = {
+		holder = 194028
+	}
+	761.1.1 = {
+		holder = 194004
+	}
+	860.1.1 = {
+		holder = 163108
+	}
+	867.1.1 = {
+		holder = 163108
+		government = tribal_government
+	}
+}
+k_swabia = {
+	709.1.1 = {
+		holder = 190230
+	}
+	730.1.1 = {
+		holder = 190232
+	}
+	745.1.1 = {
+		holder = 190231
+	}
+	751.1.1 = {
+		holder = 190234
+	}
+	788.1.1 = {
+		holder = 190238
+	}
+	794.1.1 = {
+		holder = 0
+	}
+	865.1.1 = {
+		holder = 90105
+	}
+	867.1.1 = {
+		holder = 90105
+		liege = e_franconia
+	}
+}
+k_syr_darya = {
+	850.1.1 = {
+		holder = 1000230101
+	}
+	867.1.1 = {
+		holder = 1000230101
+		liege = e_oghuz_il
+		government = nomad_government
+	}
+}
+k_syrte = {
+	864.1.1 = {
+		holder = 273135
+	}
+	867.1.1 = {
+		holder = 273135
+		government = clan_government
+	}
+}
+k_tabaristan = {
+	642.1.1 = {
+		holder = 216024
+	}
+	660.1.1 = {
+		holder = 216023
+	}
+	712.1.1 = {
+		holder = 216021
+	}
+	728.1.1 = {
+		holder = 216020
+	}
+	740.1.1 = {
+		holder = 216013
+	}
+	761.1.1 = {
+		holder = 160290
+	}
+	864.1.1 = {
+		holder = 45108
+	}
+	867.1.1 = {
+		holder = 45108
+	}
+}
+k_tagadur = {
+	765.1.1 = {
+		holder = 189421
+	}
+	846.1.1 = {
+		holder = 175090
+	}
+	867.1.1 = {
+		holder = 175090
+		liege = e_tondai_nadu
+	}
+}
+k_taizz = {
+	818.1.1 = {
+		holder = 188736
+	}
+	859.1.1 = {
+		holder = 188737
+	}
+	867.1.1 = {
+		holder = 188737
+	}
+}
+k_takrur = {
+	860.1.1 = {
+		holder = wolof0003
+	}
+	867.1.1 = {
+		holder = wolof0003
+		government = tribal_government
+	}
+}
+k_tamna = {
+	20.1.1 = {
+		holder = korean_go_jeju_33
+	}
+	43.1.1 = {
+		holder = korean_go_jeju_32
+	}
+	93.1.1 = {
+		holder = korean_go_jeju_31
+	}
+	144.1.1 = {
+		holder = korean_go_jeju_30
+	}
+	195.1.1 = {
+		holder = korean_go_jeju_29
+	}
+	243.1.1 = {
+		holder = korean_go_jeju_28
+	}
+	293.1.1 = {
+		holder = korean_go_jeju_27
+	}
+	343.1.1 = {
+		holder = korean_go_jeju_26
+	}
+	393.1.1 = {
+		holder = korean_go_jeju_25
+	}
+	423.1.1 = {
+		holder = korean_go_jeju_24
+	}
+	453.1.1 = {
+		holder = korean_go_jeju_23
+	}
+	483.1.1 = {
+		holder = korean_go_jeju_22
+	}
+	508.1.1 = {
+		holder = korean_go_jeju_21
+	}
+	533.1.1 = {
+		holder = korean_go_jeju_20
+	}
+	558.1.1 = {
+		holder = korean_go_jeju_19
+	}
+	583.1.1 = {
+		holder = korean_go_jeju_18
+	}
+	608.1.1 = {
+		holder = korean_go_jeju_17
+	}
+	633.1.1 = {
+		holder = korean_go_jeju_16
+	}
+	658.1.1 = {
+		holder = korean_go_jeju_15
+	}
+	683.1.1 = {
+		holder = korean_go_jeju_14
+	}
+	708.1.1 = {
+		holder = korean_go_jeju_13
+	}
+	733.1.1 = {
+		holder = korean_go_jeju_12
+	}
+	758.1.1 = {
+		holder = korean_go_jeju_11
+	}
+	783.1.1 = {
+		holder = korean_go_jeju_10
+	}
+	808.1.1 = {
+		holder = korean_go_jeju_9
+	}
+	833.1.1 = {
+		holder = korean_go_jeju_8
+	}
+	858.1.1 = {
+		holder = korean_go_jeju_7
+	}
+	867.1.1 = {
+		holder = korean_go_jeju_7
+		government = feudal_government
+	}
+}
+k_tannu_ola = {
+	864.3.3 = {
+		holder = 303057
+	}
+	866.12.13 = {
+		holder = 303061
+	}
+	867.1.1 = {
+		holder = 303061
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_tao-klarjeti = {
+	646.1.1 = {
+		holder = 159918
+	}
+	673.1.1 = {
+		holder = 70448
+	}
+	690.1.1 = {
+		holder = 70447
+	}
+	726.1.1 = {
+		holder = 41500
+	}
+	749.1.1 = {
+		holder = 41538
+	}
+	765.1.1 = {
+		holder = 41539
+	}
+	809.1.1 = {
+		holder = 41540
+	}
+	826.1.29 = {
+		holder = 41541
+	}
+	827.1.1 = {
+		holder = 41530
+	}
+	851.1.1 = {
+		holder = 41531
+	}
+	867.1.1 = {
+		holder = 41531
+	}
+}
+k_taron = {
+	863.1.1 = {
+		holder = 159722
+	}
+	867.1.1 = {
+		holder = 159722
+		liege = h_arabia
+	}
+}
+k_tayy = {
+	690.1.1 = {
+		holder = 146054
+	}
+	721.1.1 = {
+		holder = 146055
+	}
+	749.1.1 = {
+		holder = 146057
+	}
+	750.1.1 = {
+		holder = 0
+	}
+	855.1.1 = {
+		holder = bedouin00161
+	}
+	867.1.1 = {
+		holder = bedouin00161
+		liege = h_arabia
+	}
+}
+k_temes = {
+	804.1.1 = {
+		holder = 146153
+	}
+	860.1.1 = {
+		holder = 168290
+	}
+	867.1.1 = {
+		holder = 168290
+		liege = e_bulgaria
+		government = tribal_government
+	}
+}
+k_the_isles = {
+	431.1.1 = {
+		holder = 159935
+	}
+	481.1.1 = {
+		holder = 159936
+	}
+	501.1.1 = {
+		holder = 159937
+	}
+	549.1.1 = {
+		holder = 159938
+	}
+	577.1.1 = {
+		holder = 159939
+	}
+	598.1.1 = {
+		holder = 159940
+	}
+	634.1.1 = {
+		holder = 159941
+	}
+	650.1.1 = {
+		holder = 159942
+	}
+	681.1.1 = {
+		holder = 159943
+	}
+	691.1.1 = {
+		holder = 159934
+	}
+	720.1.1 = {
+		holder = 159029
+	}
+	730.1.1 = {
+		holder = 159028
+	}
+	800.1.1 = {
+		holder = 159026
+	}
+	825.1.1 = {
+		holder = 159027
+	}
+	836.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = tribal_government
+	}
+}
+k_thessalonika = {
+	754.1.1 = {
+		holder = 145814
+	}
+	855.1.1 = {
+		holder = 145185
+	}
+	867.1.1 = {
+		holder = 145185
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_thessaly = {
+	855.1.1 = {
+		holder = 145185
+	}
+	867.1.1 = {
+		holder = 145185
+		liege = h_byzantium
+	}
+}
+k_thrace = {
+	330.1.1 = {
+		holder = 70523
+	}
+	337.5.22 = {
+		holder = 70520
+	}
+	340.4.1 = {
+		holder = 70522
+	}
+	350.2.1 = {
+		holder = 70521
+	}
+	361.11.3 = {
+		holder = 145237
+	}
+	363.6.26 = {
+		holder = 145235
+	}
+	364.2.17 = {
+		holder = 145231
+	}
+	364.3.28 = {
+		holder = 145232
+	}
+	378.8.9 = {
+		holder = 145233
+	}
+	379.1.19 = {
+		holder = 70534
+	}
+	395.1.17 = {
+		holder = 70519
+	}
+	408.5.1 = {
+		holder = 145227
+	}
+	421.2.8 = {
+		holder = 145228
+	}
+	421.9.2 = {
+		holder = 70533
+	}
+	450.7.28 = {
+		holder = 70531
+	}
+	450.8.25 = {
+		holder = 70518
+	}
+	457.1.27 = {
+		holder = 70517
+	}
+	474.1.18 = {
+		holder = 70516
+	}
+	474.11.17 = {
+		holder = 70515
+	}
+	475.1.9 = {
+		holder = 145226
+	}
+	476.8.15 = {
+		holder = 70515
+	}
+	491.4.9 = {
+		holder = 70514
+	}
+	518.7.9 = {
+		holder = 70513
+	}
+	527.8.1 = {
+		holder = 70512
+	}
+	565.11.14 = {
+		holder = 70511
+	}
+	578.10.5 = {
+		holder = 145073
+	}
+	582.8.14 = {
+		holder = 70510
+	}
+	602.11.27 = {
+		holder = 145072
+	}
+	610.10.5 = {
+		holder = 145071
+	}
+	641.2.11 = {
+		holder = 70509
+	}
+	641.4.20 = {
+		holder = 145070
+	}
+	641.10.1 = {
+		holder = 70508
+	}
+	668.7.15 = {
+		holder = 70507
+	}
+	685.9.14 = {
+		holder = 70506
+	}
+	695.11.1 = {
+		holder = 70505
+	}
+	698.11.1 = {
+		holder = 145069
+	}
+	705.8.21 = {
+		holder = 70506
+	}
+	711.11.24 = {
+		holder = 145068
+	}
+	713.6.3 = {
+		holder = 70504
+	}
+	715.11.1 = {
+		holder = 70532
+	}
+	717.3.25 = {
+		holder = 70502
+	}
+	741.6.18 = {
+		holder = 70501
+	}
+	742.7.1 = {
+		holder = 145225
+	}
+	743.11.2 = {
+		holder = 70501
+	}
+	775.9.14 = {
+		holder = 70500
+	}
+	780.9.8 = {
+		holder = 70499
+	}
+	797.8.15 = {
+		holder = 70498
+	}
+	802.10.31 = {
+		holder = 70497
+	}
+	811.7.26 = {
+		holder = 70496
+	}
+	811.10.2 = {
+		holder = 70494
+	}
+	813.7.11 = {
+		holder = 70493
+	}
+	820.12.27 = {
+		holder = 70492
+	}
+	829.10.2 = {
+		holder = 70491
+	}
+	842.1.20 = {
+		holder = 70490
+	}
+	866.9.24 = {
+		holder = 1700
+	}
+	867.1.1 = {
+		holder = 1700
+	}
+}
+k_thracesia = {
+	755.1.1 = {
+		holder = 145841
+	}
+	792.7.20 = {
+		holder = 145842
+	}
+	847.1.1 = {
+		holder = 145116
+	}
+	867.1.1 = {
+		holder = 145116
+		liege = h_byzantium
+		government = administrative_government
+	}
+}
+k_thuringia = {
+	460.1.1 = {
+		holder = 190375
+	}
+	477.1.1 = {
+		holder = 190376
+	}
+	500.1.1 = {
+		holder = 190378
+	}
+	531.1.1 = {
+		holder = 190379
+	}
+	534.1.1 = {
+		holder = 190381
+	}
+	539.1.1 = {
+		holder = 190382
+	}
+	588.1.1 = {
+		holder = 190383
+	}
+	633.1.1 = {
+		holder = 190384
+	}
+	666.1.1 = {
+		holder = 190385
+	}
+	702.1.1 = {
+		holder = 190386
+	}
+	741.1.1 = {
+		holder = 168224
+	}
+	775.1.1 = {
+		holder = 168226
+	}
+	815.1.1 = {
+		holder = 168227
+	}
+	849.1.1 = {
+		holder = 168228
+	}
+	867.1.1 = {
+		holder = 168228
+		liege = e_franconia
+	}
+}
+k_tiande = {
+	850.1.1 = {
+		holder = han_2952
+	}
+	859.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = han_wuwei_duan_55
+		liege = e_daibei
+		government = celestial_government
+	}
+}
+k_tivertsi = {
+	860.1.1 = {
+		holder = 256043
+	}
+	867.1.1 = {
+		holder = 256043
+		government = tribal_government
+	}
+}
+k_tlemcen = {
+	741.1.1 = {
+		holder = 210032
+	}
+	790.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+		government = clan_government
+	}
+}
+k_togina = {
+	850.3.21 = {
+		holder = 303080
+	}
+	863.6.17 = {
+		holder = 303080
+	}
+	867.1.1 = {
+		holder = 303080
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_toledo = {
+	767.1.1 = {
+		holder = 200020
+	}
+	789.1.1 = {
+		holder = 0
+	}
+	797.1.1 = {
+		holder = levantine0006
+	}
+	797.7.1 = {
+		holder = 0
+	}
+	799.1.1 = {
+		holder = 73799
+	}
+	814.1.1 = {
+		holder = 0
+	}
+	859.4.1 = {
+		holder = 73813
+	}
+	862.9.26 = {
+		holder = 73931
+	}
+	867.1.1 = {
+		holder = 73931
+		liege = e_andalusia
+		government = clan_government
+	}
+}
+k_tondai_nadu = {
+	732.1.1 = {
+		holder = 189073
+	}
+	796.1.1 = {
+		holder = 0
+	}
+	846.1.1 = {
+		holder = 175070
+	}
+	867.1.1 = {
+		holder = 175070
+	}
+}
+k_tonghai = {
+	867.1.1 = {
+		holder = dali_gao_36
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_tosali = {
+	736.1.1 = {
+		holder = 191169
+	}
+	756.1.1 = {
+		holder = 191170
+	}
+	790.1.1 = {
+		holder = 191171
+	}
+	809.1.1 = {
+		holder = 191172
+	}
+	820.1.1 = {
+		holder = 175120
+	}
+	836.1.1 = {
+		holder = 189184
+	}
+	839.1.1 = {
+		holder = 189185
+	}
+	846.1.1 = {
+		holder = 191173
+	}
+	860.1.1 = {
+		holder = 189186
+	}
+	867.1.1 = {
+		holder = 189186
+	}
+}
+k_toscana = {
+	713.1.1 = {
+		holder = 190278
+	}
+	754.1.1 = {
+		holder = 190279
+	}
+	773.1.1 = {
+		holder = 190280
+	}
+	797.1.1 = {
+		holder = frankish0003
+	}
+	812.1.1 = {
+		holder = 167896
+	}
+	823.10.5 = {
+		holder = 167897
+	}
+	834.1.1 = {
+		holder = lombard0147
+	}
+	838.1.1 = {
+		holder = lombard0148
+	}
+	846.1.1 = {
+		holder = 163070
+	}
+	867.1.1 = {
+		holder = 163070
+		liege = e_italy
+	}
+}
+k_toulouse = {
+	769.1.1 = {
+		holder = 190514
+	}
+	790.1.1 = {
+		holder = 168130
+	}
+	806.1.1 = {
+		holder = 168079
+	}
+	816.10.28 = {
+		holder = 167791
+	}
+	837.1.1 = {
+		holder = 163063
+	}
+	844.5.1 = {
+		holder = 73784
+	}
+	850.1.1 = {
+		holder = 127006
+	}
+	852.1.1 = {
+		holder = 40230
+	}
+	865.4.16 = {
+		holder = 127007
+	}
+	867.1.1 = {
+		holder = 127007
+		liege = e_aquitaine
+	}
+}
+k_transcarpathia = {
+	739.1.1 = {
+		holder = 146184
+	}
+	781.1.1 = {
+		holder = 146182
+	}
+	804.1.1 = {
+		holder = 146183
+	}
+	807.1.1 = {
+		holder = 146181
+	}
+	818.1.1 = {
+		holder = 146180
+	}
+	833.1.1 = {
+		holder = 146179
+	}
+	859.1.1 = {
+		holder = 74045
+	}
+	867.1.1 = {
+		holder = 74045
+		government = tribal_government
+	}
+}
+k_transylvania = {
+	685.1.1 = {
+		holder = 146143
+	}
+	725.1.1 = {
+		holder = 146144
+	}
+	736.1.1 = {
+		holder = 146145
+	}
+	750.1.1 = {
+		holder = 146146
+	}
+	762.1.1 = {
+		holder = 146147
+	}
+	771.1.1 = {
+		holder = 146148
+	}
+	795.1.1 = {
+		holder = 146150
+	}
+	800.1.1 = {
+		holder = 146151
+	}
+	812.1.1 = {
+		holder = 146152
+	}
+	852.1.1 = {
+		holder = 168069
+	}
+	867.1.1 = {
+		holder = 168069
+		liege = e_bulgaria
+		government = tribal_government
+	}
+}
+k_travunia = {
+	865.1.1 = {
+		holder = 167867
+	}
+	867.1.1 = {
+		holder = 167867
+	}
+}
+k_tripolitania = {
+	768.1.1 = {
+		holder = 210031
+	}
+	866.1.1 = {
+		holder = 273136
+	}
+	866.10.10 = {
+		holder = 273137
+	}
+	867.1.1 = {
+		holder = 273137
+		government = clan_government
+	}
+}
+k_tunis = {
+	864.1.1 = {
+		holder = 6887
+	}
+	867.1.1 = {
+		holder = 6887
+		liege = e_africa
+		government = clan_government
+	}
+}
+k_tuodong = {
+	867.1.1 = {
+		holder = bai_yang_3_1
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_turgay = {
+	867.1.1 = {
+		holder = 0
+		government = nomad_government
+	}
+}
+k_turnovo = {
+	681.1.1 = {
+		holder = 159118
+	}
+	700.1.1 = {
+		holder = 159120
+	}
+	721.1.1 = {
+		holder = 145934
+	}
+	722.1.1 = {
+		holder = 145936
+	}
+	738.1.1 = {
+		holder = 145937
+	}
+	753.1.1 = {
+		holder = 145941
+	}
+	756.1.1 = {
+		holder = 145946
+	}
+	762.1.1 = {
+		holder = 145951
+	}
+	765.1.1 = {
+		holder = 145954
+	}
+	766.1.1 = {
+		holder = 145945
+	}
+	766.2.10 = {
+		holder = 145939
+	}
+	767.1.1 = {
+		holder = 145949
+	}
+	768.1.1 = {
+		holder = 159121
+	}
+	777.1.1 = {
+		holder = 159122
+	}
+	802.1.1 = {
+		holder = 159123
+	}
+	814.1.1 = {
+		holder = 159124
+	}
+	831.1.1 = {
+		holder = 159125
+	}
+	836.1.1 = {
+		holder = 70384
+	}
+	852.1.1 = {
+		holder = 70382
+	}
+	867.1.1 = {
+		holder = 70382
+		government = administrative_government
+	}
+}
+k_turov = {
+	867.1.1 = {
+		holder = 256045
+		government = tribal_government
+	}
+}
+k_tuyuhun = {
+	284.1.1 = {
+		holder = 247346
+	}
+	317.1.1 = {
+		holder = 247347
+	}
+	329.1.1 = {
+		holder = 247348
+	}
+	351.1.1 = {
+		holder = 247349
+	}
+	371.1.1 = {
+		holder = 247350
+	}
+	390.1.1 = {
+		holder = 247351
+	}
+	400.1.1 = {
+		holder = 247352
+	}
+	405.1.1 = {
+		holder = 247353
+	}
+	417.1.1 = {
+		holder = 247355
+	}
+	424.1.1 = {
+		holder = 247357
+	}
+	436.1.1 = {
+		holder = 247358
+	}
+	452.1.1 = {
+		holder = 247368
+	}
+	481.1.1 = {
+		holder = 247371
+	}
+	490.1.1 = {
+		holder = 247373
+	}
+	529.1.1 = {
+		holder = 247375
+	}
+	530.1.1 = {
+		holder = 247376
+	}
+	534.1.1 = {
+		holder = 247377
+	}
+	540.1.1 = {
+		holder = 247378
+	}
+	591.1.1 = {
+		holder = 247381
+	}
+	597.1.1 = {
+		holder = 247382
+	}
+	635.1.1 = {
+		holder = 247384
+	}
+	635.11.1 = {
+		holder = 247385
+	}
+	663.1.1 = {
+		holder = 247386
+	}
+	665.1.1 = {
+		holder = 247387
+	}
+	740.1.1 = {
+		holder = 305916
+	}
+	800.1.1 = {
+		holder = 305917
+	}
+	820.1.1 = {
+		holder = 305918
+	}
+	840.1.1 = {
+		holder = 305919
+	}
+	860.1.1 = {
+		holder = 305920
+	}
+	867.1.1 = {
+		holder = 305920
+	}
+}
+k_uda_valley = {
+	861.3.19 = {
+		holder = 303104
+	}
+	867.1.1 = {
+		holder = 303104
+		liege = e_yenisei_kyrgyz
+		government = nomad_government
+	}
+}
+k_udmurtia = {
+	863.1.2 = {
+		holder = 302324
+	}
+	867.1.1 = {
+		holder = 302324
+		government = tribal_government
+	}
+}
+k_ulster = {
+	1.1.1 = {
+		succession_laws = { gaelic_elective_succession_law }
+	}
+	400.1.1 = {
+		holder = 160186
+	}
+	465.1.1 = {
+		holder = 160282
+	}
+	489.1.1 = {
+		holder = 5001550
+	}
+	509.1.1 = {
+		holder = 160187
+	}
+	532.1.1 = {
+		holder = 5000267
+	}
+	553.1.1 = {
+		holder = 5001552
+	}
+	557.1.1 = {
+		holder = 160188
+	}
+	572.1.1 = {
+		holder = 5001553
+	}
+	588.1.1 = {
+		holder = 5000270
+	}
+	626.1.1 = {
+		holder = 160189
+	}
+	627.1.1 = {
+		holder = 5000273
+	}
+	637.1.1 = {
+		holder = 5001554
+	}
+	644.1.1 = {
+		holder = 160190
+	}
+	647.1.1 = {
+		holder = 160191
+	}
+	670.1.1 = {
+		holder = 5001555
+	}
+	674.1.1 = {
+		holder = 5000356
+	}
+	692.1.1 = {
+		holder = 160192
+	}
+	707.1.1 = {
+		holder = 5000282
+	}
+	708.1.1 = {
+		holder = 160193
+	}
+	735.1.1 = {
+		holder = 5000287
+	}
+	749.1.1 = {
+		holder = 5001557
+	}
+	750.1.1 = {
+		holder = 160194
+	}
+	789.1.1 = {
+		holder = 5000289
+	}
+	790.1.1 = {
+		holder = 160195
+	}
+	810.1.1 = {
+		holder = 5001558
+	}
+	819.1.1 = {
+		holder = 5000363
+	}
+	825.1.1 = {
+		holder = 160196
+	}
+	839.1.1 = {
+		holder = 160209
+	}
+	857.1.1 = {
+		holder = 163114
+	}
+	867.1.1 = {
+		holder = 163114
+		government = tribal_government
+	}
+}
+k_ungvar = {
+	739.1.1 = {
+		holder = 146184
+	}
+	781.1.1 = {
+		holder = 146182
+	}
+	804.1.1 = {
+		holder = 146183
+	}
+	807.1.1 = {
+		holder = 146181
+	}
+	818.1.1 = {
+		holder = 146180
+	}
+	833.1.1 = {
+		holder = 146179
+	}
+	859.1.1 = {
+		holder = 74045
+	}
+	867.1.1 = {
+		holder = 74045
+		government = tribal_government
+	}
+}
+k_upper_silesia = {
+	750.1.1 = {
+		holder = 194084
+	}
+	799.1.1 = {
+		holder = 194085
+	}
+	822.1.1 = {
+		holder = 82291
+	}
+	859.1.1 = {
+		holder = 82304
+	}
+	867.1.1 = {
+		holder = 82304
+		liege = e_moravia
+		government = tribal_government
+	}
+}
+k_ural = {
+	860.1.2 = {
+		holder = 302330
+	}
+	867.1.1 = {
+		holder = 302330
+		government = tribal_government
+	}
+}
+k_urdunn = {
+	733.1.1 = {
+		holder = 146027
+	}
+	751.1.1 = {
+		holder = 146042
+	}
+	788.1.1 = {
+		holder = 146043
+	}
+	817.1.1 = {
+		holder = 146044
+	}
+	849.1.1 = {
+		holder = 146045
+	}
+	850.1.1 = {
+		holder = levantine0001
+	}
+	852.3.1 = {
+		holder = 155148
+	}
+	860.1.1 = {
+		holder = 155149
+	}
+	866.1.1 = {
+		holder = 159732
+	}
+	867.1.1 = {
+		holder = 159732
+		liege = h_arabia
+		government = clan_government
+	}
+}
+k_usora = {
+	867.1.1 = {
+		holder = 303447
+	}
+}
+k_val_demone = {
+	756.1.1 = {
+		holder = 145854
+	}
+	831.9.1 = {
+		holder = 0
+	}
+	862.1.1 = {
+		holder = maghrebi0001
+	}
+	867.1.1 = {
+		holder = maghrebi0001
+		liege = e_africa
+	}
+}
+k_val_di_mazara = {
+	756.1.1 = {
+		holder = 145854
+	}
+	831.9.1 = {
+		holder = 0
+	}
+	862.1.1 = {
+		holder = maghrebi0001
+	}
+	867.1.1 = {
+		holder = maghrebi0001
+		liege = e_africa
+	}
+}
+k_valencia = {
+	798.1.1 = {
+		holder = levantine0023
+	}
+	801.1.1 = {
+		holder = 0
+	}
+	803.1.1 = {
+		holder = 200021
+	}
+	823.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 73910
+		liege = e_andalusia
+		government = clan_government
+	}
+}
+k_valois = {
+	834.1.1 = {
+		holder = 6398
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_vanga = {
+	645.1.1 = {
+		holder = 191100
+	}
+	675.1.1 = {
+		holder = 191101
+	}
+	700.1.1 = {
+		holder = 191102
+	}
+	730.1.1 = {
+		holder = 191103
+	}
+	755.1.1 = {
+		holder = 190085
+	}
+	802.1.1 = {
+		holder = 190086
+	}
+	841.1.1 = {
+		holder = 190087
+	}
+	866.1.1 = {
+		holder = 190088
+	}
+	867.1.1 = {
+		holder = 190088
+	}
+}
+k_varendra = {
+	755.1.1 = {
+		holder = 190027
+	}
+	769.1.1 = {
+		holder = 190028
+	}
+	810.1.1 = {
+		holder = 190004
+	}
+	850.1.1 = {
+		holder = 190005
+	}
+	854.1.1 = {
+		holder = 190008
+	}
+	855.1.1 = {
+		holder = 190009
+	}
+	867.1.1 = {
+		holder = 190009
+	}
+}
+k_vaspurakan = {
+	646.1.1 = {
+		holder = 159898
+	}
+	647.1.1 = {
+		holder = 159899
+	}
+	693.1.1 = {
+		holder = 159900
+	}
+	705.1.1 = {
+		holder = 159902
+	}
+	708.1.1 = {
+		holder = 159903
+	}
+	748.1.1 = {
+		holder = 159904
+	}
+	762.1.1 = {
+		holder = 159906
+	}
+	772.1.1 = {
+		holder = 159907
+	}
+	785.1.1 = {
+		holder = 160014
+	}
+	830.1.1 = {
+		holder = 41559
+	}
+	836.1.1 = {
+		holder = 41560
+	}
+	867.1.1 = {
+		holder = 41560
+		liege = h_arabia
+	}
+}
+k_vastergotland = {
+	760.1.1 = {
+		holder = 194010
+	}
+	798.1.1 = {
+		holder = 194050
+	}
+	830.1.1 = {
+		holder = 194049
+	}
+	860.1.1 = {
+		holder = 41258
+	}
+	867.1.1 = {
+		holder = 41258
+		government = tribal_government
+	}
+}
+k_vengi = {
+	624.1.1 = {
+		holder = 189074
+	}
+	641.1.1 = {
+		holder = 189075
+	}
+	673.1.1 = {
+		holder = 189076
+	}
+	673.1.8 = {
+		holder = 189077
+	}
+	682.1.1 = {
+		holder = 189078
+	}
+	706.1.1 = {
+		holder = 189079
+	}
+	718.1.1 = {
+		holder = 189080
+	}
+	719.1.1 = {
+		holder = 189082
+	}
+	755.1.1 = {
+		holder = 189082
+	}
+	772.1.1 = {
+		holder = 189083
+	}
+	808.1.1 = {
+		holder = 189084
+	}
+	847.1.1 = {
+		holder = 189085
+	}
+	849.1.1 = {
+		holder = 189086
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_venice = {
+	726.1.1 = {
+		holder = 145910
+	}
+	737.1.1 = {
+		holder = 145911
+	}
+	755.1.1 = {
+		holder = 145915
+	}
+	756.1.1 = {
+		holder = 145916
+	}
+	764.1.1 = {
+		holder = 145919
+	}
+	787.1.1 = {
+		holder = 145920
+	}
+	804.1.1 = {
+		holder = 145923
+	}
+	811.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_vepsia = {
+	860.1.2 = {
+		holder = 159715
+	}
+	862.1.2 = {
+		holder = 40605
+	}
+	867.1.1 = {
+		holder = 40605
+		government = tribal_government
+	}
+}
+k_vidharba = {
+	720.1.1 = {
+		holder = 74410
+	}
+	735.1.1 = {
+		holder = 74409
+	}
+	756.1.1 = {
+		holder = 74413
+	}
+	774.1.1 = {
+		holder = 74414
+	}
+	780.1.1 = {
+		holder = 74415
+	}
+	793.1.1 = {
+		holder = 74416
+	}
+	814.1.1 = {
+		holder = 175030
+	}
+	867.1.1 = {
+		holder = 175030
+	}
+}
+k_vidin = {
+	681.1.1 = {
+		holder = 159118
+	}
+	700.1.1 = {
+		holder = 145944
+	}
+	740.1.1 = {
+		holder = 145945
+	}
+	766.1.1 = {
+		holder = 145947
+	}
+	786.1.1 = {
+		holder = 145952
+	}
+	860.1.1 = {
+		holder = 168067
+	}
+	867.1.1 = {
+		holder = 168067
+		liege = e_bulgaria
+		government = feudal_government
+	}
+}
+k_vijaya = {
+	867.1.1 = {
+		holder = 0
+		government = mandala_government
+	}
+}
+k_visegrad = {
+	805.1.1 = {
+		holder = 146172
+	}
+	808.1.1 = {
+		holder = 146173
+	}
+	813.1.1 = {
+		holder = 194000
+	}
+	830.1.1 = {
+		holder = 168071
+	}
+	858.1.1 = {
+		holder = 168072
+	}
+	867.1.1 = {
+		holder = 168072
+		liege = e_bulgaria
+		government = tribal_government
+	}
+}
+k_vistulania = {
+	700.1.1 = {
+		holder = 82273
+	}
+	725.1.1 = {
+		holder = 82274
+	}
+	738.1.1 = {
+		holder = 302066
+	}
+	778.1.1 = {
+		holder = 302067
+	}
+	813.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_volga_bulgaria = {
+	632.1.1 = {
+		holder = 159117
+	}
+	665.1.1 = {
+		holder = 159127
+	}
+	680.1.1 = {
+		holder = 159119
+	}
+	702.1.2 = {
+		holder = 159134
+	}
+	715.1.2 = {
+		holder = 159133
+	}
+	735.1.2 = {
+		holder = 159132
+	}
+	775.1.2 = {
+		holder = 159131
+	}
+	805.1.2 = {
+		holder = 159130
+	}
+	835.1.2 = {
+		holder = 159129
+	}
+	865.1.2 = {
+		holder = 159128
+	}
+	867.1.1 = {
+		holder = 159128
+		liege = h_caspian-pontic_steppe
+		government = tribal_government
+	}
+}
+k_vyadhapura = {
+	867.1.1 = {
+		holder = khmer_vyadhapura_01_fic
+		government = mandala_government
+	}
+}
+k_wagadu = {
+	695.1.1 = {
+		holder = 184010
+	}
+	745.1.1 = {
+		holder = 184011
+	}
+	770.1.1 = {
+		holder = 184012
+	}
+	780.1.1 = {
+		holder = 184013
+	}
+	840.1.1 = {
+		holder = 184014
+	}
+	860.1.1 = {
+		holder = 184015
+	}
+	867.1.1 = {
+		holder = 184015
+		government = tribal_government
+	}
+}
+k_wasit = {
+	769.1.1 = {
+		holder = 188649
+	}
+	866.1.1 = {
+		holder = 34015
+	}
+	867.1.1 = {
+		holder = 34015
+		liege = h_arabia
+	}
+}
+k_weibo = {
+	763.1.1 = {
+		holder = han_yanmen_tian_5
+	}
+	779.1.1 = {
+		holder = han_yanmen_tian_23
+	}
+	784.1.1 = {
+		holder = han_yanmen_tian_14
+	}
+	796.1.1 = {
+		holder = han_yanmen_tian_26
+	}
+	812.1.1 = {
+		holder = han_yanmen_tian_46
+	}
+	812.3.1 = {
+		holder = han_yanmen_tian_21
+	}
+	867.1.1 = {
+		holder = he_4F55_30_1
+		government = celestial_government
+	}
+}
+k_west_franconia = {
+	637.1.1 = {
+		holder = 190388
+	}
+	651.1.1 = {
+		holder = 190389
+	}
+	677.1.1 = {
+		holder = 190390
+	}
+	697.1.1 = {
+		holder = 190391
+	}
+	733.1.1 = {
+		holder = 190392
+	}
+	770.1.1 = {
+		holder = 190393
+	}
+	805.1.1 = {
+		holder = 0
+	}
+	865.1.1 = {
+		holder = 42019
+	}
+	867.1.1 = {
+		holder = 42019
+		liege = e_franconia
+	}
+}
+k_western_isles = {
+	490.1.1 = {
+		holder = 166468
+	}
+	497.1.1 = {
+		holder = 83574
+	}
+	501.1.1 = {
+		holder = 83575
+	}
+	507.1.1 = {
+		holder = 166469
+	}
+	540.1.1 = {
+		holder = 83576
+	}
+	560.1.1 = {
+		holder = 166470
+	}
+	574.1.1 = {
+		holder = 83577
+	}
+	606.1.1 = {
+		holder = 166471
+	}
+	622.1.1 = {
+		holder = 83578
+	}
+	629.7.1 = {
+		holder = 83579
+	}
+	642.1.1 = {
+		holder = 166472
+	}
+	649.1.1 = {
+		holder = 166474
+	}
+	654.1.1 = {
+		holder = 166475
+	}
+	660.1.1 = {
+		holder = 83580
+	}
+	672.1.1 = {
+		holder = 166476
+	}
+	689.1.1 = {
+		holder = 166477
+	}
+	696.1.1 = {
+		holder = 166484
+	}
+	697.1.1 = {
+		holder = 83581
+	}
+	697.7.1 = {
+		holder = 166485
+	}
+	698.1.1 = {
+		holder = 166489
+	}
+	700.1.1 = {
+		holder = 166490
+	}
+	707.1.1 = {
+		holder = 166491
+	}
+	721.1.1 = {
+		holder = 166486
+	}
+	723.1.1 = {
+		holder = 166492
+	}
+	726.1.1 = {
+		holder = 83582
+	}
+	733.1.1 = {
+		holder = 166493
+	}
+	736.1.1 = {
+		holder = 166494
+	}
+	738.1.1 = {
+		holder = 166495
+	}
+	740.1.1 = {
+		holder = 166496
+	}
+	741.1.1 = {
+		holder = 166498
+	}
+	749.1.1 = {
+		holder = 166499
+	}
+	762.1.1 = {
+		holder = 83583
+	}
+	778.1.1 = {
+		holder = 166508
+	}
+	781.1.1 = {
+		holder = 83584
+	}
+	791.1.1 = {
+		holder = 166500
+	}
+	792.1.1 = {
+		holder = 166509
+	}
+	794.1.1 = {
+		holder = 166501
+	}
+	805.1.1 = {
+		holder = 166504
+	}
+	807.1.1 = {
+		holder = 166507
+	}
+	811.1.1 = {
+		holder = 166510
+	}
+	833.1.1 = {
+		holder = 166511
+	}
+	834.1.1 = {
+		holder = 166512
+	}
+	835.1.1 = {
+		holder = 166503
+	}
+	836.1.1 = {
+		holder = 6020
+	}
+	836.7.1 = {
+		holder = 6018
+	}
+	843.1.1 = {
+		holder = 166506
+	}
+	855.1.1 = {
+		holder = 163111
+	}
+	867.1.1 = {
+		holder = 163111
+		government = tribal_government
+	}
+}
+k_westfalen = {
+	740.1.1 = {
+		holder = 190455
+	}
+	781.1.1 = {
+		holder = 33250
+	}
+	807.12.25 = {
+		holder = 0
+	}
+	844.1.1 = {
+		holder = 7959
+	}
+	866.1.1 = {
+		holder = 7908
+	}
+	867.1.1 = {
+		holder = 7908
+		liege = e_franconia
+	}
+}
+k_wuxi = {
+	867.1.1 = {
+		holder = han_2665
+		liege = e_kuizhou
+		government = celestial_government
+	}
+}
+k_wuxin = {
+	867.1.1 = {
+		holder = han_2654
+		liege = e_dongchuan
+		government = celestial_government
+	}
+}
+k_xar_moron = {
+	867.1.1 = {
+		holder = nn_yaonian_1
+		government = nomad_government
+	}
+}
+k_xiangdeng = {
+	781.1.1 = {
+		holder = han_liaoxi_li_2
+	}
+	808.1.1 = {
+		holder = han_hedong_pei_64
+	}
+	844.1.1 = {
+		holder = han_xingyang_zheng_2
+	}
+	847.1.1 = {
+		holder = han_fanyang_lu_79
+	}
+	848.1.1 = {
+		holder = han_gao_bohai_179
+	}
+	852.1.1 = {
+		holder = han_2397
+	}
+	856.1.1 = {
+		holder = han_90000
+	}
+	860.1.1 = {
+		holder = han_lean_jiang_3
+	}
+	863.1.1 = {
+		holder = boling_cui_xuan
+	}
+	865.1.1 = {
+		holder = han_fanyang_lu_83
+	}
+	867.1.1 = {
+		holder = han_fanyang_lu_83
+		government = celestial_government
+	}
+}
+k_xiasui = {
+	865.1.1 = {
+		holder = uyghur_ediz_li_17
+	}
+	867.1.1 = {
+		holder = uyghur_ediz_li_17
+		liege = h_china
+		government = celestial_government
+	}
+}
+k_xichuan = {
+	806.1.1 = {
+		holder = han_1593
+	}
+	807.1.1 = {
+		holder = han_wu_taiyuan_25
+	}
+	813.1.1 = {
+		holder = han_taiyuan_wang_33
+	}
+	821.1.1 = {
+		holder = han_wuwei_duan_33
+	}
+	832.1.1 = {
+		holder = han_wuwei_duan_33
+	}
+	848.1.1 = {
+		holder = han_1878
+	}
+	852.1.1 = {
+		holder = han_2520
+	}
+	857.4.1 = {
+		holder = han_2397
+	}
+	867.1.1 = {
+		holder = han_2485
+		government = celestial_government
+	}
+}
+k_xigaze = {
+	740.1.1 = {
+		holder = 305231
+	}
+	800.1.1 = {
+		holder = 305232
+	}
+	820.1.1 = {
+		holder = 305233
+	}
+	840.1.1 = {
+		holder = 305234
+	}
+	860.1.1 = {
+		holder = 305235
+	}
+	867.1.1 = {
+		holder = 305235
+		liege = e_tsang
+	}
+}
+k_xinan = {
+	211.1.1 = {
+		holder = serbi_tuoba_2
+	}
+	213.1.1 = {
+		holder = serbi_tuoba_1
+	}
+	220.1.1 = {
+		holder = 206600
+	}
+	277.1.1 = {
+		holder = serbi_tuoba_16
+	}
+	286.1.1 = {
+		holder = serbi_tuoba_7
+	}
+	293.1.1 = {
+		holder = 206602
+	}
+	294.1.1 = {
+		holder = serbi_tuoba_8
+	}
+	307.1.1 = {
+		holder = serbi_tuoba_10
+	}
+	867.1.1 = {
+		holder = li_674E_zhuye_1
+		government = celestial_government
+	}
+}
+k_xingyuan = {
+	823.1.1 = {
+		holder = han_hedong_pei_102
+	}
+	828.1.1 = {
+		holder = han_1896
+	}
+	835.1.1 = {
+		holder = han_1931
+	}
+	844.1.1 = {
+		holder = han_taiyuan_wang_32
+	}
+	846.1.1 = {
+		holder = han_lean_jiang_3
+	}
+	855.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = han_3015
+		government = celestial_government
+	}
+}
+k_xiutu = {
+	740.1.1 = {
+		holder = tuoba0001
+	}
+	800.1.1 = {
+		holder = tuoba0002
+	}
+	820.1.1 = {
+		holder = tuoba0003
+	}
+	840.1.1 = {
+		holder = tuoba0004
+	}
+	860.1.1 = {
+		holder = wamo_1
+	}
+	867.1.1 = {
+		holder = wamo_1
+	}
+}
+k_xiyuan = {
+	867.1.1 = {
+		holder = tribal_siyuanguicheng_nong_1
+		government = tribal_government
+	}
+}
+k_xuanshe = {
+	827.1.1 = {
+		holder = han_90069
+	}
+	845.1.1 = {
+		holder = han_gao_bohai_179
+	}
+	848.1.1 = {
+		holder = han_hedong_pei_79
+	}
+	866.1.1 = {
+		holder = han_3190
+	}
+	867.1.1 = {
+		holder = han_3190
+		government = celestial_government
+	}
+}
+k_xusi = {
+	800.1.1 = {
+		holder = han_1436
+	}
+	849.1.1 = {
+		holder = han_fanyang_lu_82
+	}
+	867.1.1 = {
+		holder = han_qinghe_cui_3
+		liege = e_qingxu
+		government = celestial_government
+	}
+}
+k_yamama = {
+	800.1.1 = {
+		holder = bedouin0044
+	}
+	820.1.1 = {
+		holder = bedouin0045
+	}
+	848.1.1 = {
+		holder = bedouin0046
+	}
+	864.1.1 = {
+		holder = bedouin0047
+	}
+	867.1.1 = {
+		holder = bedouin0047
+		government = tribal_government
+	}
+}
+k_yanhai = {
+	867.1.1 = {
+		holder = han_xinan_cao_3
+		liege = e_qingxu
+		government = celestial_government
+	}
+}
+k_yanmen = {
+	867.1.1 = {
+		holder = han_50000
+		government = celestial_government
+	}
+}
+k_yarlung = {
+	42.1.1 = {
+		holder = 247051
+	}
+	51.1.1 = {
+		holder = 247052
+	}
+	63.1.1 = {
+		holder = 247053
+	}
+	97.1.1 = {
+		holder = 247054
+	}
+	122.1.1 = {
+		holder = 247055
+	}
+	148.1.1 = {
+		holder = 247056
+	}
+	171.1.1 = {
+		holder = 247057
+	}
+	206.1.1 = {
+		holder = 247058
+	}
+	217.1.1 = {
+		holder = 247059
+	}
+	239.1.1 = {
+		holder = 247060
+	}
+	266.1.1 = {
+		holder = 247061
+	}
+	291.1.1 = {
+		holder = 247062
+	}
+	313.1.1 = {
+		holder = 247063
+	}
+	342.1.1 = {
+		holder = 247064
+	}
+	369.1.1 = {
+		holder = 247065
+	}
+	402.1.1 = {
+		holder = 247066
+	}
+	431.1.1 = {
+		holder = 247067
+	}
+	449.1.1 = {
+		holder = 247068
+	}
+	474.1.1 = {
+		holder = 247069
+	}
+	498.1.1 = {
+		holder = 247070
+	}
+	534.1.1 = {
+		holder = 247071
+	}
+	579.1.1 = {
+		holder = 247072
+	}
+	606.1.1 = {
+		holder = 247073
+	}
+	619.1.1 = {
+		holder = 247075
+	}
+	643.1.1 = {
+		holder = 247088
+	}
+	649.1.1 = {
+		holder = 247075
+	}
+	650.1.1 = {
+		holder = 247089
+	}
+	679.1.1 = {
+		holder = 247091
+	}
+	704.6.1 = {
+		holder = 247096
+	}
+	705.1.1 = {
+		holder = 247097
+	}
+	755.1.1 = {
+		holder = 247105
+	}
+	797.1.1 = {
+		holder = 247116
+	}
+	799.1.1 = {
+		holder = 247118
+	}
+	799.6.1 = {
+		holder = 247119
+	}
+	815.1.1 = {
+		holder = 247125
+	}
+	838.11.1 = {
+		holder = 247126
+	}
+	842.1.1 = {
+		holder = 247129
+	}
+	854.1.1 = {
+		holder = 247131
+	}
+	867.1.1 = {
+		holder = 247131
+	}
+}
+k_yedisan = {
+	764.1.1 = {
+		holder = 146214
+	}
+	803.1.1 = {
+		holder = 146229
+	}
+	826.1.1 = {
+		holder = 146230
+	}
+	845.1.1 = {
+		holder = 159137
+	}
+	867.1.1 = {
+		holder = 159137
+		liege = h_caspian-pontic_steppe
+		government = nomad_government
+	}
+}
+k_yideng = {
+	857.1.1 = {
+		holder = han_fanyang_lu_74
+	}
+	859.1.1 = {
+		holder = han_2952
+	}
+	863.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = han_fuzhou_hou_1
+		liege = e_hebei
+		government = celestial_government
+	}
+}
+k_yinsheng = {
+	867.1.1 = {
+		holder = bai_dong_4
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_yodong = {
+	867.1.1 = {
+		holder = balhae_go_1
+		liege = e_balhae
+		government = meritocratic_government
+	}
+}
+k_yongchang = {
+	867.1.1 = {
+		holder = bai_yang_3_2
+		liege = e_nanzhao
+		government = meritocratic_government
+	}
+}
+k_yongguan = {
+	818.1.1 = {
+		holder = imperial_li_127
+	}
+	867.1.1 = {
+		holder = imperial_li_128
+		government = celestial_government
+	}
+}
+k_yongxing = {
+	867.1.1 = {
+		holder = han_3641
+		government = celestial_government
+	}
+}
+k_york = {
+	383.1.1 = {
+		holder = 159038
+	}
+	420.1.1 = {
+		holder = 159037
+	}
+	500.1.1 = {
+		holder = 0
+	}
+	866.11.1 = {
+		holder = 163112
+	}
+	867.1.1 = {
+		holder = 163112
+	}
+}
+k_youzhou = {
+	742.1.1 = {
+		holder = an_lushan
+	}
+	785.1.1 = {
+		holder = han_1318
+	}
+	785.6.1 = {
+		holder = han_1749
+	}
+	810.1.1 = {
+		holder = han_zhuojun_liu_45
+	}
+	867.1.1 = {
+		holder = han_2309
+		government = celestial_government
+	}
+}
+k_yuncao = {
+	846.1.1 = {
+		holder = han_2397
+	}
+	859.1.1 = {
+		holder = han_jingzhao_du_68
+	}
+	860.1.1 = {
+		holder = han_hedong_pei_103
+	}
+	867.1.1 = {
+		holder = han_yanmen_tian_50
+		liege = e_qingxu
+		government = celestial_government
+	}
+}
+k_yunshuo = {
+	867.1.1 = {
+		holder = li_674E_zhuye_1
+		government = celestial_government
+	}
+}
+k_zab = {
+	867.1.1 = {
+		holder = 6882
+		government = clan_government
+	}
+}
+k_zabulistan = {
+	680.1.1 = {
+		holder = 188701
+	}
+	687.1.1 = {
+		holder = 188702
+	}
+	725.1.1 = {
+		holder = 188703
+	}
+	738.1.1 = {
+		holder = 188628
+	}
+	770.1.1 = {
+		holder = 188705
+	}
+	780.1.1 = {
+		holder = 188707
+	}
+	815.1.1 = {
+		holder = 188708
+	}
+	850.1.1 = {
+		holder = 188711
+	}
+	865.1.1 = {
+		holder = 0
+	}
+	867.1.1 = {
+		holder = 0
+	}
+}
+k_zadoi = {
+	740.1.1 = {
+		holder = 305701
+	}
+	780.1.1 = {
+		holder = 305702
+	}
+	800.1.1 = {
+		holder = 305703
+	}
+	820.1.1 = {
+		holder = 305704
+	}
+	840.1.1 = {
+		holder = 305705
+	}
+	860.1.1 = {
+		holder = 305706
+	}
+	867.1.1 = {
+		holder = 305706
+		government = tribal_government
+	}
+}
+k_zangke = {
+	867.1.1 = {
+		holder = tribal_zangying_xie_1
+		government = tribal_government
+	}
+}
+k_zanskar = {
+	660.1.1 = {
+		holder = 304770
+	}
+	700.1.1 = {
+		holder = 304771
+	}
+	720.1.1 = {
+		holder = 304772
+	}
+	740.1.1 = {
+		holder = 304773
+	}
+	760.1.1 = {
+		holder = 304774
+	}
+	780.1.1 = {
+		holder = 304775
+	}
+	800.1.1 = {
+		holder = 304776
+	}
+	820.1.1 = {
+		holder = 304777
+	}
+	840.1.1 = {
+		holder = 304778
+	}
+	860.1.1 = {
+		holder = 304779
+	}
+	867.1.1 = {
+		holder = 304779
+	}
+}
+k_zanzibar = {
+	863.1.1 = {
+		holder = zanzibar_unguja_01
+	}
+	867.1.1 = {
+		holder = zanzibar_unguja_01
+	}
+}
+k_zaragoza = {
+	767.1.1 = {
+		holder = 200046
+	}
+	788.6.10 = {
+		holder = 73810
+	}
+	789.1.1 = {
+		holder = 200051
+	}
+	792.1.1 = {
+		holder = levantine0005
+	}
+	798.1.1 = {
+		holder = basque0127
+	}
+	802.12.1 = {
+		holder = 73799
+	}
+	848.1.1 = {
+		holder = 73683
+	}
+	852.10.14 = {
+		holder = 73812
+	}
+	860.1.1 = {
+		holder = levantine0008
+	}
+	867.1.1 = {
+		holder = levantine0008
+		liege = e_andalusia
+		government = clan_government
+	}
+}
+k_zelu = {
+	867.1.1 = {
+		holder = imperial_li_97
+		liege = e_hebei
+		government = celestial_government
+	}
+}
+k_zhedong = {
+	867.1.1 = {
+		holder = han_3074
+		liege = e_liangzhe
+		government = celestial_government
+	}
+}
+k_zhenghua = {
+	867.1.1 = {
+		holder = han_2611
+		liege = e_henan
+		government = celestial_government
+	}
+}
+k_zhetysu = {
+	850.1.1 = {
+		holder = 34872
+	}
+	867.1.1 = {
+		holder = 34872
+		government = nomad_government
+	}
+}
+k_zhexi = {
+	841.1.1 = {
+		holder = han_fanyang_lu_79
+	}
+	846.1.1 = {
+		holder = han_2397
+	}
+	861.1.1 = {
+		holder = han_fanyang_lu_83
+	}
+	867.1.1 = {
+		holder = han_2766
+		liege = e_jiangdong
+		government = celestial_government
+	}
+}
+k_ziqing = {
+	867.1.1 = {
+		holder = imperial_li_114
+		government = celestial_government
+	}
+}

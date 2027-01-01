@@ -1,0 +1,408 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Slavic_titles.txt)
+
+#############RUSSIA
+boyar_barony = { # Boyar
+	type = title
+	tier = county
+	priority = 7
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic }
+}
+boyar_baron= { # Zupnik
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 7
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic }
+}
+boyar_baron_female = { # Zupnica
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 7
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic}
+}
+russia_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia e_dacia }
+	heritages = { heritage_west_slavic heritage_south_slavic 
+	heritage_vlach heritage_east_slavic}
+	priority = 17
+}
+russia_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia e_dacia }
+	heritages = { heritage_west_slavic heritage_south_slavic 
+	heritage_vlach heritage_east_slavic}
+	priority = 17
+}
+russia_county = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia e_dacia }
+	heritages = { heritage_west_slavic heritage_south_slavic 
+	heritage_vlach heritage_east_slavic}
+	priority = 17
+}
+russia_county_votchina = {
+	type = title
+	tier = duchy
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia e_dacia }
+	heritages = { heritage_west_slavic heritage_south_slavic 
+	heritage_east_slavic}
+	priority = 19
+}
+
+russia_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia }
+	priority = 27
+}
+russia_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia }
+	priority = 27
+}
+russia_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	de_jure_liege = { h_russia }
+	priority = 27
+}
+
+russia_king = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_opolye e_novgorod e_bjarmaland e_dacia e_ruthenia e_finland }
+	priority = 55
+}
+russia_king_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_opolye e_novgorod e_bjarmaland e_dacia e_ruthenia }
+	priority = 55
+}
+russia_kingdom = {
+	type = title
+	tier = empire
+	flavourization_rules = { top_liege = no }
+	titles = { e_opolye e_novgorod e_bjarmaland e_dacia e_ruthenia }
+	priority = 55
+}
+knyaz_duke = {
+	type = character
+	gender = male
+	special = holder
+	flavourization_rules = { top_liege = no }
+	titles = { k_rashka d_macva k_duklja k_travunia k_syrmia k_bulgaria k_vidin k_turnovo k_philippopolis k_dobrudja k_bugeac k_bukovina k_usora d_pagania }
+	priority = 132
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic
+	heritage_west_slavic }
+}
+knyaz_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	flavourization_rules = { top_liege = no }
+	titles = { k_rashka d_macva k_duklja k_travunia k_syrmia k_bulgaria k_vidin k_turnovo k_philippopolis k_dobrudja k_bugeac k_bukovina k_usora d_pagania }
+	priority = 132
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic
+	heritage_west_slavic }
+}
+knyaz_duchy = {
+	type = title
+	flavourization_rules = { top_liege = no }
+	titles = { k_rashka d_macva k_duklja k_travunia k_syrmia k_bulgaria k_vidin k_turnovo k_philippopolis k_dobrudja k_bugeac k_bukovina k_usora d_pagania }
+	priority = 132
+	heritages = { heritage_south_slavic heritage_vlach heritage_east_slavic
+	heritage_west_slavic }
+}
+###HUNGARY
+ispan_county = { # Zupania
+	type = title
+	tier = duchy
+	priority = 18
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	heritages = { heritage_magyar }
+}
+ispan_count = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	heritages = { heritage_magyar }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	priority = 18
+}
+ispan_count_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	heritages = { heritage_magyar }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	priority = 18
+}
+nadorispan_duchy = { # Nadorispanate
+	type = title
+	tier = kingdom
+	priority = 30
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	heritages = { heritage_magyar }
+}
+nadorispan_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	heritages = { heritage_magyar }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	priority = 30
+}
+nadorispan_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	heritages = { heritage_magyar }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government }
+	priority = 30
+}
+voivoda_duchy = { # Voivoda
+	type = title
+	tier = kingdom
+	priority = 32
+	flavourization_rules = { top_liege = no }
+	titles = { k_transylvania k_transylvanian_alps k_oltenia k_muntenia }
+}
+voivoda_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	titles = { k_transylvania k_transylvanian_alps k_oltenia k_muntenia }
+	flavourization_rules = { top_liege = no }
+	priority = 32
+}
+voivoda_duke_female = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	titles = { k_transylvania k_transylvanian_alps k_oltenia k_muntenia }
+	flavourization_rules = { top_liege = no }
+	priority = 32
+}
+starost_barony = { # Starost
+	type = title
+	tier = county
+	priority = 7
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+starost_baron= { # Zupnik
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 7
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+starost_baron_female = { # Zupnica
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 7
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+kniez_duchy = { # Kniežatstvo
+	type = title
+	tier = kingdom
+	priority = 30
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+kniez_duke= { # Kniež
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 30
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+kniez_duke_female = { # Kniěžna
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	flavourization_rules = { top_liege = no }
+	heritages = { heritage_west_slavic }
+}
+slavic_margrave_duke = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_moravia d_meissen k_lausitz d_nordmark k_wagria }
+	heritages = { heritage_central_germanic }
+	priority = 31
+}
+slavic_margrave_duke_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_moravia d_meissen k_lausitz d_nordmark k_wagria }
+	heritages = { heritage_central_germanic }
+	priority = 31
+}
+slavic_margrave_duchy = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { top_liege = no }
+	titles = { k_moravia d_meissen k_lausitz d_nordmark k_wagria }
+	heritages = { heritage_central_germanic }
+	priority = 31
+}
+#####CROATIA
+barony_croatian = { # Zupa
+	type = title
+	tier = county
+	priority = 9
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+}
+baron_croatian = { # Zupnik
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 9
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+}
+baron_croatian_female = { # Zupnica
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 9
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+}
+# County
+county_croatian = { # Zupania
+	type = title
+	tier = duchy
+	priority = 244
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+}
+count_croatian = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 244
+}
+count_croatian_female = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+	flavourization_rules = { top_liege = no }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 244
+}
+count_croatian_independent = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+	flavourization_rules = { top_liege = no 
+	only_independent = yes  }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 26
+}
+count_croatian_female_independent = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	heritages = { heritage_south_slavic	heritage_west_slavic }
+	flavourization_rules = { top_liege = no 
+	only_independent = yes  }
+	governments = { feudal_government tribal_government republic_government administrative_government }
+	priority = 26
+}
+
+title_prince = {
+	type = character
+	gender = male
+	special = holder
+	priority = 60
+	titles = { e_switzerland e_saxony e_catalonia e_serbia e_dacia e_wales k_antioch e_volhynia k_smolensk k_chernigov k_pereyaslavl k_ryazan }
+	flavourization_rules = { top_liege = no }
+}
+title_princess = {
+	type = character
+	gender = female
+	special = holder
+	priority = 60
+	titles = { e_switzerland e_saxony e_catalonia e_serbia e_dacia e_wales k_antioch e_volhynia k_smolensk k_chernigov k_pereyaslavl k_ryazan }
+	flavourization_rules = { top_liege = no }
+}
+title_principality = {
+	type = title
+	titles = { e_saxony e_catalonia e_serbia e_dacia e_wales k_antioch e_volhynia k_smolensk k_chernigov k_pereyaslavl k_ryazan }
+	priority = 60
+	flavourization_rules = { top_liege = no }
+}

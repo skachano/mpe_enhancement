@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "files_checked": 43,
+  "titles_checked": 31815,
+  "provinces_mapped": 24709,
+  "landable_provinces_total": 24709,
+  "error_count": 0,
+  "warning_count": 0,
+  "error_counts_by_code": {},
+  "issues": []
+}

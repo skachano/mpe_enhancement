@@ -1,0 +1,280 @@
+{
+  "target_kingdom": "k_sorbia",
+  "description": "867 Sorbia v1: resolved d_lausitz.c_naumberg collision with d_meissen.c_naumburg by renaming to c_sorau_lausitz; preserves 2d, 18c, 88b with Saxony trans-Elbe/trans-Saale staging noted.",
+  "naming_fixes": {
+    "d_lausitz.c_naumberg": "c_sorau_lausitz"
+  },
+  "saxony_staging_note": "Keep trans-Elbe/trans-Saale baronies staged out of k_saxony v2 to avoid overlap with k_sorbia v1.",
+  "duchies": {
+    "d_meissen": {
+      "capital": "c_meissen",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_meissen": {
+          "color": [
+            215,
+            175,
+            120
+          ],
+          "baronies": [
+            "b_meissen",
+            "b_grossenhain",
+            "b_cirin",
+            "b_radeburg",
+            "b_boruz",
+            "b_leisning",
+            "b_moglin",
+            "b_suseliz"
+          ]
+        },
+        "c_dresden": {
+          "color": [
+            210,
+            165,
+            130
+          ],
+          "baronies": [
+            "b_dresden",
+            "b_bischofswerda",
+            "b_pirna",
+            "b_sebnitz",
+            "b_koswik",
+            "b_radebeul",
+            "b_stolpin"
+          ]
+        },
+        "c_dohna": {
+          "color": [
+            177,
+            177,
+            177
+          ],
+          "baronies": [
+            "b_donin",
+            "b_frauenstein",
+            "b_freiberg"
+          ]
+        },
+        "c_wolkenstein": {
+          "color": [
+            205,
+            170,
+            135
+          ],
+          "baronies": [
+            "b_wolkenstein",
+            "b_hartenstein",
+            "b_schwarzenberg"
+          ]
+        },
+        "c_osterland": {
+          "color": [
+            230,
+            170,
+            130
+          ],
+          "baronies": [
+            "b_eilenburg",
+            "b_dewin",
+            "b_grimma",
+            "b_wurzen",
+            "b_oschatz",
+            "b_colditz"
+          ]
+        },
+        "c_naumburg": {
+          "color": [
+            225,
+            180,
+            105
+          ],
+          "baronies": [
+            "b_naumburg",
+            "b_weissenfels",
+            "b_zeitz",
+            "b_kamburg"
+          ]
+        },
+        "c_plisnia": {
+          "color": [
+            215,
+            185,
+            125
+          ],
+          "baronies": [
+            "b_altenburg",
+            "b_glauchau",
+            "b_gera",
+            "b_weida",
+            "b_greiz"
+          ]
+        },
+        "c_waldenburg": {
+          "color": [
+            215,
+            185,
+            125
+          ],
+          "baronies": [
+            "b_waldenburg",
+            "b_zwickau",
+            "b_chemnitz"
+          ]
+        },
+        "c_vogtland": {
+          "color": [
+            215,
+            185,
+            125
+          ],
+          "baronies": [
+            "b_reichenbach_vogtland",
+            "b_plauen",
+            "b_mylau",
+            "b_oelsnitz"
+          ]
+        },
+        "c_gorlitz": {
+          "color": [
+            215,
+            160,
+            130
+          ],
+          "baronies": [
+            "b_gorlitz",
+            "b_groditz",
+            "b_niska",
+            "b_zitava",
+            "b_ostritz",
+            "b_lubaw"
+          ]
+        },
+        "c_budissin": {
+          "color": [
+            225,
+            180,
+            105
+          ],
+          "baronies": [
+            "b_bautzen",
+            "b_muskau",
+            "b_kamenz",
+            "b_hoyerswerda",
+            "b_neschwitz",
+            "b_korzym"
+          ]
+        }
+      }
+    },
+    "d_lausitz": {
+      "capital": "c_lausitz",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_juterbog": {
+          "color": [
+            215,
+            150,
+            145
+          ],
+          "baronies": [
+            "b_juterbog",
+            "b_zinna",
+            "b_dahme",
+            "b_zossen",
+            "b_golssen"
+          ]
+        },
+        "c_wittenberg": {
+          "color": [
+            200,
+            140,
+            130
+          ],
+          "baronies": [
+            "b_wittenberg",
+            "b_belizi",
+            "b_jessen",
+            "b_zahna"
+          ]
+        },
+        "c_brene": {
+          "color": [
+            235,
+            170,
+            165
+          ],
+          "baronies": [
+            "b_torgau",
+            "b_strela",
+            "b_brene",
+            "b_duben",
+            "b_belgora"
+          ]
+        },
+        "c_lausitz": {
+          "color": [
+            230,
+            150,
+            160
+          ],
+          "baronies": [
+            "b_lebusa",
+            "b_dobrilugk",
+            "b_sonnewalde",
+            "b_prettin",
+            "b_treskovo"
+          ]
+        },
+        "c_spreewald": {
+          "color": [
+            230,
+            150,
+            160
+          ],
+          "baronies": [
+            "b_spreewald",
+            "b_neuzelle",
+            "b_storkow",
+            "b_beeskow",
+            "b_lubben"
+          ]
+        },
+        "c_sorau_lausitz": {
+          "color": [
+            255,
+            175,
+            180
+          ],
+          "baronies": [
+            "b_naumberg",
+            "b_peitz",
+            "b_forst",
+            "b_zarov"
+          ]
+        },
+        "c_cottbus": {
+          "color": [
+            240,
+            205,
+            130
+          ],
+          "baronies": [
+            "b_cottbus",
+            "b_finsterwalde",
+            "b_lubbenau",
+            "b_luckau",
+            "b_spremberg"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,187 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Polish_titles.txt)
+
+#####POLISH
+barony_polish = { # Grod
+	type = title
+	tier = county
+	priority = 2
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+}
+baron_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 2
+}
+baron_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 2
+}
+county_polish = { # Opole
+	type = title
+	tier = duchy
+	priority = 22
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+}
+count_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 22
+}
+count_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 22
+}
+duchy_polish = { # Plemię
+	type = title
+	tier = kingdom
+	priority = 5
+	flavourization_rules = { top_liege = no }
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+}
+duke_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 5
+}
+duke_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	priority = 5
+}
+####POLISH Christian#####
+christian_barony_polish = { # Castellany
+	type = title
+	tier = county
+	priority = 10
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+}
+christian_baron_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 10
+}
+christian_baron_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 10
+}
+christian_county_polish = { # Land
+	type = title
+	tier = duchy
+	priority = 24
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+}
+christian_count_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 24
+}
+christian_count_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	name_lists = { name_list_pommeranian name_list_czech
+	name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 24
+}
+christian_duchy_polish = { # Duchy
+	type = title
+	tier = kingdom
+	priority = 33
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+}
+christian_duke_polish = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 33
+}
+christian_duke_polish_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+	religions = { christianity_religion dualism_religion }
+	priority = 33
+}
+prince_male_polish = {
+	type = character
+	gender = male
+	special = ruler_child
+	tier = empire
+	priority = 45
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+}
+prince_female_polish = {
+	type = character
+	gender = female
+	special = ruler_child
+	tier = empire
+	priority = 45
+	name_lists = { name_list_pommeranian name_list_polish name_list_polabian }
+	flavourization_rules = { top_liege = no }
+}

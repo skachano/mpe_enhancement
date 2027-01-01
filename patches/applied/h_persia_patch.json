@@ -1,0 +1,865 @@
+{
+  "target_file": "mediterranean_mena/h_persia.json",
+  "summary": "Bottom-up 1 January 867 CE structural, spatial contiguity, capital, and toponym audit for h_persia: resolved all 8 mainland d_ discontiguities (d_merv/d_kushmaihan, d_samarra/d_ukbara, d_raqqa/d_khabur/d_halabiyah, d_astarabad/d_gurgan, d_madain/d_baghdad) and the k_wasit discontiguity (moving d_tib to k_khuzestan); aligned anachronistic 867 capitals (Sariya over Farahabad, al-Madhar over Amarah, al-Kufa over Najaf, Basra over Bajlan, Sirjan over Khabis, Shamakhi over Baku, Gulpaygan over Khomein, Simnan over Shahmirzad, Sawa over Gharqabad, Gardiz over Paktya, Ukbara over Balad, Kirman over Khabis); replaced 50+ post-867/modern/early-modern/post-Seljuk toponyms across Mesopotamia, Jazira, Diyar Bakr, Arran, Shirvan, Daylam, Persia, Hormuz, Khorasan, Sistan, Kabulistan, and Zabulistan; and flagged Armenian Mokk (d_moks) for cross-file review with h_byzantium.",
+  "create_titles": {},
+  "reparent": {
+    "c_kushmaihan": "d_merv",
+    "c_faz": "d_kushmaihan",
+    "c_mahdiabad": "d_kushmaihan",
+    "c_aiwana": "d_ukbara",
+    "c_balad": "d_samarra",
+    "c_bira_khabur": "d_khabur",
+    "c_al-khanuqa": "d_raqqa",
+    "c_bakrabad": "d_gurgan",
+    "c_kilwadha": "d_baghdad",
+    "d_tib": "k_khuzestan"
+  },
+  "set_capital": {
+    "d_ukbara": "c_ukbara",
+    "d_sariya": "c_sariya",
+    "d_madhar": "c_al-madhar",
+    "d_kufa": "c_al-kufa",
+    "k_kufa": "c_al-kufa",
+    "d_basra": "c_basra",
+    "k_basra": "c_basra",
+    "d_kirman": "c_kirman",
+    "k_kirman": "c_sirjan",
+    "k_shirvan": "c_shemakha",
+    "d_gulpaygan": "c_gulpaygan",
+    "d_semnan": "c_simnan",
+    "d_sawa": "c_sawa",
+    "d_paktya": "c_gardiz"
+  },
+  "update_titles": {
+    "k_diyarrabia": {
+      "english_name": "Diyar Rabi'a",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid Province of Diyar Rabi'a (867)",
+        "historical_type": "realm",
+        "notes": "Standardized spacing and transliteration from key-derived 'Diyarrabia' to 'Diyar Rabi'a'."
+      }
+    },
+    "k_diyarmudar": {
+      "english_name": "Diyar Mudar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid Province of Diyar Mudar (867)",
+        "historical_type": "realm",
+        "notes": "Standardized spacing from key-derived 'Diyarmudar' to 'Diyar Mudar'."
+      }
+    },
+    "k_diyarbakr": {
+      "english_name": "Diyar Bakr",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid Province of Diyar Bakr (867)",
+        "historical_type": "realm",
+        "notes": "Standardized spacing to match e_diyarbakr ('Diyar Bakr')."
+      }
+    },
+    "d_kushmaihan": {
+      "english_name": "Jarujird",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rustaq of Jarujird & Sinj (Outer Merv Oasis)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Aligned name with capital c_jarujird after moving c_kushmaihan to d_merv and c_faz/c_mahdiabad into d_kushmaihan for spatial contiguity."
+      }
+    },
+    "d_ukbara": {
+      "english_name": "Ukbara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid Kura of Ukbara & Lower Dujayl (867)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Updated name and capital (c_ukbara) after swapping c_balad to d_samarra and c_aiwana to d_ukbara for contiguity."
+      }
+    },
+    "d_halabiyah": {
+      "english_name": "Halabiya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Euphrates Gorge Kura of Halabiya & Ratla (867)",
+        "historical_type": "continuity_subdivision",
+        "notes": "Removed 'Al-Khanuqa' from display name after moving discontiguous c_al-khanuqa to d_raqqa."
+      }
+    },
+    "d_hillah": {
+      "english_name": "Al-Jami'ayn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid District of al-Jami'ayn (867)",
+        "historical_type": "kura",
+        "notes": "Replaced anachronistic 'Hillah' (al-Hilla was founded in 1101 CE by the Mazyadids) with its 867 predecessor town al-Jami'ayn."
+      }
+    },
+    "d_kurdistan": {
+      "english_name": "Dasen",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Highland District of Dasen / Beth Dasen (867)",
+        "historical_type": "dirah",
+        "notes": "Replaced anachronistic 'Kurdistan' (coined as an administrative province under Seljuk Sultan Sanjar c. 1150) with the 9th-century Syriac/Arabic highland district name Dasen."
+      }
+    },
+    "d_arak": {
+      "english_name": "Farahan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Abbasid Kura / Rustaq of Farahan (867)",
+        "historical_type": "kura",
+        "notes": "Replaced anachronistic 'Arak' (founded as Sultanabad in 1808, renamed Arak in 1938) with the 9th-century Jibal district of Farahan (Ibn Khordadbeh, Ya'qubi)."
+      }
+    },
+    "d_wardak": {
+      "english_name": "Maydan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Highland District of Maydan (867)",
+        "historical_type": "kura",
+        "notes": "Replaced post-16th-century Pashtun tribal province name 'Wardak' with the historical valley name Maydan."
+      }
+    },
+    "d_paktya": {
+      "english_name": "Gardiz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Principality / District of Gardiz (867)",
+        "historical_type": "kura",
+        "notes": "Replaced modern Afghan province name 'Paktya' with Gardiz, the major 9th-century fortress town ruled by Abu Mansur Aflah / the Lawiks in 867."
+      }
+    },
+    "d_paktika": {
+      "english_name": "Farmul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Zabulistan District of Farmul (867)",
+        "historical_type": "kura",
+        "notes": "Replaced 1970s Afghan administrative split 'Paktika' with the historical medieval district name Farmul."
+      }
+    },
+    "c_al-hila": {
+      "english_name": "Al-Jami'ayn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Jami'ayn",
+        "historical_type": "city",
+        "notes": "Al-Hilla was founded in 1101 CE by Sadaqa ibn Mansur; in 867 the settlement on this Euphrates site was al-Jami'ayn."
+      }
+    },
+    "c_nasiriyah": {
+      "english_name": "Ur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ur (Tall al-Muqayyar)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1872 Ottoman foundation 'Nasiriyah' with the adjacent ancient site of Ur (Tall al-Muqayyar)."
+      }
+    },
+    "c_ramadi": {
+      "english_name": "Al-Sufiyah",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Al-Sufiyah",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1870 Ottoman town 'Ramadi' with the historical Euphrates ford/settlement of al-Sufiyah."
+      }
+    },
+    "c_musayib": {
+      "english_name": "Jisr al-Furat",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jisr al-Furat (Euphrates Crossing)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 town 'Musayib' with the medieval Euphrates bridge crossing south of Baghdad."
+      }
+    },
+    "c_amarah": {
+      "english_name": "Abazqubadh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Abazqubadh (Maysan)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1860 Ottoman town 'Amarah' with the early Islamic Maysan settlement of Abazqubadh (Baladhuri) and moved d_madhar capital to c_al-madhar."
+      }
+    },
+    "c_al-madhar": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Al-Madhar",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to fortress_seat as the authentic 867 administrative capital of Maysan (d_madhar)."
+      }
+    },
+    "c_al-kufa": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Al-Kufa",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to fortress_seat as the 867 Abbasid provincial capital of d_kufa and k_kufa."
+      }
+    },
+    "c_an-najaf": {
+      "holding_867": "church_holding",
+      "based_on": {
+        "historical_entity": "An-Najaf (Shrine of Ali)",
+        "historical_type": "monastery",
+        "notes": "In 867 Najaf was a shrine settlement outside Kufa rather than the secular provincial capital."
+      }
+    },
+    "c_wiranshehir": {
+      "english_name": "Bajarma",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bajarma (Beth Garmai)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Turkish/Ottoman name 'Wiranshehir' with the 9th-century Arabic/Syriac toponym Bajarma in Beth Garmai."
+      }
+    },
+    "c_al_yarubiyah": {
+      "english_name": "Ba'aynatha",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ba'aynatha",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 20th-century Syrian border town 'Al-Ya'rubiyah' with the attested Abbasid Diyar Rabi'a settlement Ba'aynatha."
+      }
+    },
+    "c_al-hasakah": {
+      "english_name": "Magharisa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Magharisa (Khabur Confluence)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern 20th-century town 'Al-Hasakah' with the pre-867 Khabur confluence settlement Magharisa."
+      }
+    },
+    "c_tell_sheikh_hamad": {
+      "english_name": "Magdal",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Magdal (Lower Khabur)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern archaeological mound name 'Tell Sheikh Hamad' with its attested medieval Arabic/Syriac name Magdal."
+      }
+    },
+    "c_necmettin": {
+      "english_name": "Jisr Manbij",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jisr Manbij",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 12th-century Zengid/Ayyubid fortress name 'Qal'at Najm' with its 9th-century Abbasid name Jisr Manbij."
+      }
+    },
+    "c_qalat_jabar": {
+      "english_name": "Qasr Dawsar",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Qasr Dawsar",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 11th-century Qushayrid name 'Qal'at Jab'ar' with Qasr Dawsar (distinct from sibling c_dausar)."
+      }
+    },
+    "c_qaim": {
+      "english_name": "Al-Anqa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Al-Anqa",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern town 'Qa'im' with al-Anqa, the Abbasid Euphrates station between Ana and al-Rahba (Ibn Khordadbeh)."
+      }
+    },
+    "c_darband-qarabuli": {
+      "english_name": "Darband-i Shahrazur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Darband-i Shahrazur",
+        "historical_type": "topographic",
+        "notes": "Replaced post-Seljuk Turkic compound 'Darband-Qarabuli' with the Persian topographic pass name Darband-i Shahrazur."
+      }
+    },
+    "c_amedi": {
+      "english_name": "Amedi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Amedi (Amida of Dasen)",
+        "historical_type": "fortress_seat",
+        "notes": "Restored pre-867 Syriac/Kurdish settlement name Amedi (prior to Zengi's 1142 Imadiya rebuild) as capital of d_kurdistan (Dasen)."
+      }
+    },
+    "c_tall_basma": {
+      "english_name": "Tall Basma",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tall Basma",
+        "historical_type": "fortress_seat",
+        "notes": "Fixed duplicate 'Dunaysir' (already used by c_dunaysir in d_mardin) to match the attested Abbasid Diyar Bakr town Tall Basma."
+      }
+    },
+    "c_kalkan": {
+      "english_name": "Coissa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Coissa",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Turkish toponym 'Kalkan' with the pre-867 Byzantine/Syriac settlement name Coissa."
+      }
+    },
+    "c_nasriye": {
+      "english_name": "Kulp",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kulp (Khulp)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Ottoman/modern 'Nasriye' with the historical Armenian/Syriac highland district Kulp north of Mayyafariqin."
+      }
+    },
+    "c_mingachevir": {
+      "english_name": "Samukh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Samukh (Middle Kura Valley)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1948 Soviet hydroelectric city 'Mingachevir' with the historical Kura valley district Samukh."
+      }
+    },
+    "c_qobustan": {
+      "english_name": "Pirsaat",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pirsaat Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Azerbaijani name 'Qobustan' with the historical Pirsaat river valley of Shirvan."
+      }
+    },
+    "c_soltaniyeh": {
+      "english_name": "Sajjas",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sajjas",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1302 Ilkhanid foundation 'Soltaniyeh' with the attested 9th-century Zanjan-Abhar plain town Sajjas."
+      }
+    },
+    "c_resht": {
+      "english_name": "Tulim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tulim (Biya-Pas)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 14th-century town name 'Resht' with Tulim, attested in Hudud al-Alam and Istakhri as the chief town of western Gilan."
+      }
+    },
+    "c_hashtpar": {
+      "english_name": "Karganrud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Karganrud",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Talesh town 'Hashtpar' with the historical coastal river/district Karganrud."
+      }
+    },
+    "c_farahabad": {
+      "english_name": "Tajan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tajan Estuary",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1611 Safavid royal town 'Farahabad' (founded by Shah Abbas I) with the Tajan river estuary and shifted d_sariya capital to c_sariya."
+      }
+    },
+    "c_sariya": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Sariya (Sari)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to fortress_seat as the authentic 867 capital of d_sariya in Tabaristan."
+      }
+    },
+    "c_voshmgir": {
+      "english_name": "Gurgan Rud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gurgan Rud",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Ziyarid ruler name 'Voshmgir' (r. 935-967) with the Gurgan River hydronym."
+      }
+    },
+    "c_minudasht": {
+      "english_name": "Kabud-Jama",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kabud-Jama",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern Iranian town 'Minudasht' with the historical eastern Gurgan district Kabud-Jama."
+      }
+    },
+    "c_kalaleh": {
+      "english_name": "Upper Gurgan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Gurgan Valley",
+        "historical_type": "topographic",
+        "notes": "Replaced modern town 'Kalaleh' with a topographic designation for the upper Gurgan valley."
+      }
+    },
+    "c_maraveh": {
+      "english_name": "Upper Atrek",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Atrek Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town 'Maraveh' (Maraveh Tappeh) with the Upper Atrek river valley."
+      }
+    },
+    "c_khodzhakala": {
+      "english_name": "Akhor",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Akhor (Dihistan Frontier)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced later Turkmen name 'Khodzhakala' with the pre-867 Dihistan-Kopet Dag frontier settlement Akhor."
+      }
+    },
+    "c_ajabshir": {
+      "english_name": "Dehkharqan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Dehkharqan",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Safavid/modern 'Ajabshir' with Dehkharqan, attested in 9th-10th century geographers (Istakhri, Ibn Hawqal) between Maragha and Tabriz."
+      }
+    },
+    "c_qarah_aghaj": {
+      "english_name": "Hashtrud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Hashtrud",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Seljuk Turkic name 'Qarah Aghaj' with the Persian river/district name Hashtrud."
+      }
+    },
+    "c_bozgush": {
+      "english_name": "Garmrud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Garmrud",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Seljuk Turkic mountain name 'Bozgush' with the historical Persian district Garmrud."
+      }
+    },
+    "c_takhtesoleyman": {
+      "english_name": "Adur Gushnasp",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Adur Gushnasp (Shiz Sanctuary)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Safavid/modern 'Takht-e Soleyman' with the pre-867 sanctuary name Adur Gushnasp (distinct from sibling c_shiz)."
+      }
+    },
+    "c_afshar": {
+      "english_name": "Sijas",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sijas",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced post-Seljuk Oghuz Turkic tribal name 'Afshar' with the medieval highland district Sijas."
+      }
+    },
+    "c_aydughmush": {
+      "english_name": "Zarrineh Rud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zarrineh Rud",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Seljuk Turkic name 'Aydughmush' with the Persian hydronym Zarrineh Rud."
+      }
+    },
+    "c_malekan": {
+      "english_name": "Morduq",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Morduq Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town 'Malekan' with the local Morduq river valley."
+      }
+    },
+    "c_piranshahr": {
+      "english_name": "Lajan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lajan (Lahijan-e Mokri)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 20th-century Pahlavi rename 'Piranshahr' with the historical highland district Lajan."
+      }
+    },
+    "c_julfa": {
+      "english_name": "Zayandeh Rud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zayandeh Rud",
+        "historical_type": "hydronym",
+        "notes": "Replaced anachronistic 'Julfa' (New Julfa in Isfahan was founded in 1606 by Shah Abbas I) with the Zayandeh Rud river."
+      }
+    },
+    "c_khomein": {
+      "english_name": "Kamareh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kamareh",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced later town name 'Khomein' with its historical district name Kamareh and moved d_gulpaygan capital to c_gulpaygan."
+      }
+    },
+    "c_gulpaygan": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Gulpaygan (Jurbadaqan)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to fortress_seat as the authentic 867 kura seat of d_gulpaygan."
+      }
+    },
+    "c_dorud": {
+      "english_name": "Marbareh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Marbareh Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 20th-century Pahlavi town name 'Dorud' with the local Marbareh river valley."
+      }
+    },
+    "c_arak_iran": {
+      "english_name": "Farahan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Farahan",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1808/1938 town name 'Arak' with the 9th-century Jibal center Farahan."
+      }
+    },
+    "c_nazarabad": {
+      "english_name": "Kordan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kordan Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern town 'Nazarabad' with the historical Kordan valley west of Karaj."
+      }
+    },
+    "c_hashtgerd": {
+      "english_name": "Baraghan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Baraghan",
+        "historical_type": "city",
+        "notes": "Replaced later town name 'Hashtgerd' with the historical Alborz foothill settlement Baraghan."
+      }
+    },
+    "c_mamuniyeh": {
+      "english_name": "Zarand-e Rayy",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zarand-e Rayy",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern town 'Mamuniyeh' with the historical Zarand district between Rayy and Sawa."
+      }
+    },
+    "c_divandarreh": {
+      "english_name": "Saral",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Saral",
+        "historical_type": "city",
+        "notes": "Replaced modern town 'Divandarreh' with the historical Ardalan highland district Saral."
+      }
+    },
+    "c_khorramabad": {
+      "english_name": "Kashkan",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kashkan Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 14th-century name 'Khorramabad' (its 867 predecessor Saburkhawasht is already sibling c_saburkhawasht) with the Kashkan river valley."
+      }
+    },
+    "c_susangerd": {
+      "english_name": "Karkheh Plain",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Karkheh Plain",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1935 Pahlavi rename 'Susangerd' with the Lower Karkheh Plain."
+      }
+    },
+    "c_qale_khvajeh": {
+      "english_name": "Andika",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Andika",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern town 'Qaleh-ye Khvajeh' with the historical Zagros highland district Andika."
+      }
+    },
+    "c_sepidan": {
+      "english_name": "Ardakan-e Fars",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ardakan-e Fars",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 20th-century Pahlavi rename 'Sepidan' with its historical medieval name Ardakan-e Fars."
+      }
+    },
+    "c_bandarkhamir": {
+      "english_name": "Khamir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Khamir",
+        "historical_type": "fortress_seat",
+        "notes": "Dropped modern 'Bandar' prefix to match medieval Persian port name Khamir."
+      }
+    },
+    "c_gamrun": {
+      "english_name": "Suru",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Suru",
+        "historical_type": "monastery",
+        "notes": "Replaced 16th-century Safavid/Portuguese port name 'Gamrun' with the medieval coastal settlement Suru at the same site."
+      }
+    },
+    "c_keshmar": {
+      "english_name": "Turshiz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Turshiz",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1934 Pahlavi rename 'Keshmar' with the authentic 9th-century kura capital name Turshiz."
+      }
+    },
+    "c_torshiz": {
+      "english_name": "Rivash",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Rivash (Kuh-i Sorkh)",
+        "historical_type": "unsettled_slot",
+        "notes": "Renamed unsettled slot to Rivash to avoid duplicating Turshiz (c_keshmar) inside d_torshiz."
+      }
+    },
+    "c_quchan": {
+      "english_name": "Ustuwa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ustuwa",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced Qajar/modern rename 'Quchan' (sibling c_khabushan already holds Khabushan) with Ustuwa, the 9th-century Abbasid district name (Ibn Khordadbeh, Istakhri)."
+      }
+    },
+    "c_jalalaldin": {
+      "english_name": "Jajarm Plain",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jajarm Plain",
+        "historical_type": "topographic",
+        "notes": "Replaced 13th-century Khwarazmshah name 'Jalal'aldin' with the local topographic Jajarm Plain."
+      }
+    },
+    "c_mahdiabad": {
+      "english_name": "Upper Murghab",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Murghab Oasis",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern village name 'Mahdiabad' with the Upper Murghab hydronym."
+      }
+    },
+    "c_mofd_afdzalkhan": {
+      "english_name": "Helmand Bend",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Helmand Bend (Rudbar)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Pashtun personal name 'Mofd Afdzalkhan' with the Helmand Bend hydronym."
+      }
+    },
+    "c_qalat_khalji": {
+      "english_name": "Qalat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Qalat (Zabulistan)",
+        "historical_type": "fortress_seat",
+        "notes": "Dropped later Khalji/Ghilzai ethnonym from 'Qalat Khalji' for 867 CE."
+      }
+    },
+    "c_qalat_wardak": {
+      "english_name": "Maydan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Maydan",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-16th-century Pashtun tribal name 'Qalat Wardak' with the historical valley name Maydan."
+      }
+    },
+    "c_wardak": {
+      "english_name": "Jalriz",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jalriz Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced post-16th-century Pashtun tribal name 'Wardak' with the historical Jalriz valley west of Kabul."
+      }
+    },
+    "c_paktya": {
+      "english_name": "Altimur",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Altimur Pass",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Afghan province name 'Paktya' with the historic Altimur pass and moved d_paktya capital to c_gardiz."
+      }
+    },
+    "c_gardiz": {
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Gardiz",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted to fortress_seat as the authentic 867 capital of d_paktya (Gardiz)."
+      }
+    },
+    "c_paktika": {
+      "english_name": "Farmul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Farmul",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1970s Afghan province name 'Paktika' with the historical eastern Zabulistan district center Farmul."
+      }
+    },
+    "c_wazir": {
+      "english_name": "Gomal Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Gomal Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-15th-century Wazir tribal name with the ancient Gomal river valley."
+      }
+    },
+    "c_khattak": {
+      "english_name": "Kurram",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kurram (Krumu)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-15th-century Khattak tribal name with the early Islamic/Indic valley name Kurram."
+      }
+    },
+    "c_musakhel": {
+      "english_name": "Sulaiman Pass",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sulaiman Pass",
+        "historical_type": "topographic",
+        "notes": "Replaced later Pashtun tribal name 'Musakhel' with a Sulaiman Range topographic pass name."
+      }
+    },
+    "c_chagcharan": {
+      "english_name": "Upper Hari Rud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Hari Rud",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-Mongol Turkic/Mongolic name 'Chagcharan' with the Upper Hari Rud hydronym."
+      }
+    },
+    "c_aybak": {
+      "english_name": "Khulm Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Khulm Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-11th-century Turkic name 'Aybak' with the Khulm Valley hydronym."
+      }
+    },
+    "c_shulgara": {
+      "english_name": "Balkh Rud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Balkh Rud",
+        "historical_type": "hydronym",
+        "notes": "Replaced later Turkic/Uzbek name 'Shulgara' with the Balkh Rud hydronym."
+      }
+    },
+    "c_kohistanat": {
+      "english_name": "Sar-i Pul",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sar-i Pul",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced modern Afghan administrative district name 'Kohistanat' with the historical local toponym Sar-i Pul."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": [
+    {
+      "title_key": "d_moks",
+      "target_file": "mediterranean_mena/h_byzantium.json",
+      "target_parent": "k_vaspurakan",
+      "rationale": "Mokk (Moks, Xizan) was an Armenian highland canton directly south of Lake Van bordering Rshtunik and Kangvar in h_byzantium.json, ruled in 867 CE within the Armenian Artsruni/Bagratid Vaspurakan sphere rather than the Abbasid Jazira; removing d_moks leaves k_korduk (d_korduk + d_hakkari) contiguous."
+    }
+  ]
+}

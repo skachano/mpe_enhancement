@@ -1,0 +1,1657 @@
+{
+  "target_file": "east_se_asia/h_srivijaya.json",
+  "summary": "Bottom-up 867 CE audit of h_srivijaya: fixed Bali (d_IDO_bali, d_gelgel_bali) and Madura (d_JAV_madura -> k_kanjuruhan) spatial contiguity; stripped all 189 raw MPE regional key prefixes (Jav/Sum/Mal/Ido/Thai); replaced fictional placeholder c_SUM_FIC_Rawatimur and post-867/early-modern toponyms across Java, Sumatra, and the Malay Peninsula with pre-867 settlements, hydronyms, and landforms; converted all 11 anachronistic church_holding slots to temple_citadel_holding or unsettled_holding; and aligned d_chaiya and d_SUM_indragiri capitals with their 867 namesake centers.",
+  "create_titles": {},
+  "reparent": {
+    "c_gianyar_bali": "d_IDO_bali",
+    "c_badung_bali": "d_IDO_bali",
+    "c_IDO_Buleleng": "d_gelgel_bali",
+    "d_JAV_madura": "k_kanjuruhan"
+  },
+  "set_capital": {
+    "d_chaiya": "c_THAI_Chaiya",
+    "d_SUM_indragiri": "c_SUM_Indragiri"
+  },
+  "update_titles": {
+    "c_JAV_Mataram": {
+      "english_name": "Mataram",
+      "based_on": {
+        "historical_entity": "Mataram",
+        "notes": "Stripped raw MPE prefix from 'Jav Mataram' to 'Mataram' for 867 localization."
+      }
+    },
+    "c_JAV_Borobodur": {
+      "english_name": "Borobodur",
+      "based_on": {
+        "historical_entity": "Borobodur",
+        "notes": "Stripped raw MPE prefix from 'Jav Borobodur' to 'Borobodur' for 867 localization."
+      }
+    },
+    "c_JAV_Mamrati": {
+      "english_name": "Mamrati",
+      "based_on": {
+        "historical_entity": "Mamrati",
+        "notes": "Stripped raw MPE prefix from 'Jav Mamrati' to 'Mamrati' for 867 localization."
+      }
+    },
+    "d_JAV_mataram": {
+      "english_name": "Mataram",
+      "based_on": {
+        "historical_entity": "Mataram",
+        "notes": "Stripped raw MPE prefix from 'Jav Mataram' to 'Mataram' for 867 localization."
+      }
+    },
+    "c_JAV_Kampak": {
+      "english_name": "Kampak",
+      "based_on": {
+        "historical_entity": "Kampak",
+        "notes": "Stripped raw MPE prefix from 'Jav Kampak' to 'Kampak' for 867 localization."
+      }
+    },
+    "c_JAV_Bagaluhan": {
+      "english_name": "Bagaluhan",
+      "based_on": {
+        "historical_entity": "Bagaluhan",
+        "notes": "Stripped raw MPE prefix from 'Jav Bagaluhan' to 'Bagaluhan' for 867 localization."
+      }
+    },
+    "c_JAV_Dieng": {
+      "english_name": "Dieng",
+      "based_on": {
+        "historical_entity": "Dieng",
+        "notes": "Stripped raw MPE prefix from 'Jav Dieng' to 'Dieng' for 867 localization."
+      }
+    },
+    "d_JAV_kalingga": {
+      "english_name": "Kalingga",
+      "based_on": {
+        "historical_entity": "Kalingga",
+        "notes": "Stripped raw MPE prefix from 'Jav Kalingga' to 'Kalingga' for 867 localization."
+      }
+    },
+    "c_JAV_Lwaram": {
+      "english_name": "Lwaram",
+      "based_on": {
+        "historical_entity": "Lwaram",
+        "notes": "Stripped raw MPE prefix from 'Jav Lwaram' to 'Lwaram' for 867 localization."
+      }
+    },
+    "c_JAV_Kuwu": {
+      "english_name": "Kuwu",
+      "based_on": {
+        "historical_entity": "Kuwu",
+        "notes": "Stripped 'Jav ' prefix and removed anachronistic church_holding on minor unattested 867 slot.",
+        "historical_type": "unsettled_slot"
+      },
+      "holding_867": "unsettled_holding"
+    },
+    "c_JAV_Poh_Pitu": {
+      "english_name": "Poh Pitu",
+      "based_on": {
+        "historical_entity": "Poh Pitu",
+        "notes": "Stripped raw MPE prefix from 'Jav Poh Pitu' to 'Poh Pitu' for 867 localization."
+      }
+    },
+    "c_JAV_Keling": {
+      "english_name": "Keling",
+      "based_on": {
+        "historical_entity": "Keling",
+        "notes": "Stripped raw MPE prefix from 'Jav Keling' to 'Keling' for 867 localization."
+      }
+    },
+    "c_JAV_Tumapel": {
+      "english_name": "Tumapel",
+      "based_on": {
+        "historical_entity": "Tumapel",
+        "notes": "Stripped raw MPE prefix from 'Jav Tumapel' to 'Tumapel' for 867 localization."
+      }
+    },
+    "c_JAV_Hujung_Galuh": {
+      "english_name": "Hujung Galuh",
+      "based_on": {
+        "historical_entity": "Hujung Galuh",
+        "notes": "Stripped raw MPE prefix from 'Jav Hujung Galuh' to 'Hujung Galuh' for 867 localization."
+      }
+    },
+    "c_JAV_Kahuripan": {
+      "english_name": "Kahuripan",
+      "based_on": {
+        "historical_entity": "Kahuripan",
+        "notes": "Stripped raw MPE prefix from 'Jav Kahuripan' to 'Kahuripan' for 867 localization."
+      }
+    },
+    "c_JAV_Kambang_Putih": {
+      "english_name": "Kambang Putih",
+      "based_on": {
+        "historical_entity": "Kambang Putih",
+        "notes": "Stripped raw MPE prefix from 'Jav Kambang Putih' to 'Kambang Putih' for 867 localization."
+      }
+    },
+    "c_JAV_Tamwlang": {
+      "english_name": "Tamwlang",
+      "based_on": {
+        "historical_entity": "Tamwlang",
+        "notes": "Stripped raw MPE prefix from 'Jav Tamwlang' to 'Tamwlang' for 867 localization."
+      }
+    },
+    "c_JAV_Daha": {
+      "english_name": "Daha",
+      "based_on": {
+        "historical_entity": "Daha",
+        "notes": "Stripped raw MPE prefix from 'Jav Daha' to 'Daha' for 867 localization."
+      }
+    },
+    "c_JAV_Anjukladang": {
+      "english_name": "Anjukladang",
+      "based_on": {
+        "historical_entity": "Anjukladang",
+        "notes": "Stripped raw MPE prefix from 'Jav Anjukladang' to 'Anjukladang' for 867 localization."
+      }
+    },
+    "c_JAV_Wwatan": {
+      "english_name": "Wwatan",
+      "based_on": {
+        "historical_entity": "Wwatan",
+        "notes": "Stripped raw MPE prefix from 'Jav Wwatan' to 'Wwatan' for 867 localization."
+      }
+    },
+    "c_JAV_Blambangan": {
+      "english_name": "Blambangan",
+      "based_on": {
+        "historical_entity": "Blambangan",
+        "notes": "Stripped raw MPE prefix from 'Jav Blambangan' to 'Blambangan' for 867 localization."
+      }
+    },
+    "c_JAV_Situbondo": {
+      "english_name": "Situbondo",
+      "based_on": {
+        "historical_entity": "Situbondo",
+        "notes": "Stripped raw MPE prefix from 'Jav Situbondo' to 'Situbondo' for 867 localization."
+      }
+    },
+    "d_JAV_lumajang": {
+      "english_name": "Lumajang",
+      "based_on": {
+        "historical_entity": "Lumajang",
+        "notes": "Stripped raw MPE prefix from 'Jav Lumajang' to 'Lumajang' for 867 localization."
+      }
+    },
+    "c_JAV_Pasuruhan": {
+      "english_name": "Pasuruhan",
+      "based_on": {
+        "historical_entity": "Pasuruhan",
+        "notes": "Stripped raw MPE prefix from 'Jav Pasuruhan' to 'Pasuruhan' for 867 localization."
+      }
+    },
+    "c_JAV_Pakuan_Pajajaran": {
+      "english_name": "Pakuan",
+      "based_on": {
+        "historical_entity": "Pakuan (Sunda royal center)",
+        "notes": "Stripped raw prefix and late-medieval Pajajaran element to pre-867 Pakuan.",
+        "historical_type": "fortress_seat"
+      }
+    },
+    "c_JAV_Ujung_Kulon": {
+      "english_name": "Ujung Kulon",
+      "based_on": {
+        "historical_entity": "Ujung Kulon",
+        "notes": "Stripped raw MPE prefix from 'Jav Ujung Kulon' to 'Ujung Kulon' for 867 localization."
+      }
+    },
+    "d_JAV_sunda": {
+      "english_name": "Sunda",
+      "based_on": {
+        "historical_entity": "Sunda",
+        "notes": "Stripped raw MPE prefix from 'Jav Sunda' to 'Sunda' for 867 localization."
+      }
+    },
+    "c_JAV_Cicatih": {
+      "english_name": "Cicatih",
+      "based_on": {
+        "historical_entity": "Cicatih",
+        "notes": "Stripped raw MPE prefix from 'Jav Cicatih' to 'Cicatih' for 867 localization."
+      }
+    },
+    "c_JAV_Tangaram": {
+      "english_name": "Tangaram",
+      "based_on": {
+        "historical_entity": "Tangaram",
+        "notes": "Stripped raw MPE prefix from 'Jav Tangaram' to 'Tangaram' for 867 localization."
+      }
+    },
+    "c_JAV_Tugu": {
+      "english_name": "Tugu",
+      "based_on": {
+        "historical_entity": "Tugu",
+        "notes": "Stripped raw MPE prefix from 'Jav Tugu' to 'Tugu' for 867 localization."
+      }
+    },
+    "c_JAV_Batujaya": {
+      "english_name": "Batujaya",
+      "based_on": {
+        "historical_entity": "Batujaya",
+        "notes": "Stripped raw MPE prefix from 'Jav Batujaya' to 'Batujaya' for 867 localization."
+      }
+    },
+    "c_JAV_Banten": {
+      "english_name": "Banten",
+      "based_on": {
+        "historical_entity": "Banten",
+        "notes": "Stripped raw MPE prefix from 'Jav Banten' to 'Banten' for 867 localization."
+      }
+    },
+    "c_JAV_Kawali": {
+      "english_name": "Kawali",
+      "based_on": {
+        "historical_entity": "Kawali",
+        "notes": "Stripped raw MPE prefix from 'Jav Kawali' to 'Kawali' for 867 localization."
+      }
+    },
+    "c_JAV_Cirebon": {
+      "english_name": "Muara Jati",
+      "based_on": {
+        "historical_entity": "Muara Jati (ancient Galuh/Sunda port)",
+        "notes": "Replaced 15th-c. Cirebon with pre-Islamic Sundanese port name Muara Jati.",
+        "historical_type": "settlement"
+      }
+    },
+    "d_JAV_galuh": {
+      "english_name": "Galuh",
+      "based_on": {
+        "historical_entity": "Galuh",
+        "notes": "Stripped raw MPE prefix from 'Jav Galuh' to 'Galuh' for 867 localization."
+      }
+    },
+    "c_JAV_Purwokerto": {
+      "english_name": "Purwokerto",
+      "based_on": {
+        "historical_entity": "Purwokerto",
+        "notes": "Stripped raw MPE prefix from 'Jav Purwokerto' to 'Purwokerto' for 867 localization."
+      }
+    },
+    "c_JAV_Limbangan": {
+      "english_name": "Limbangan",
+      "based_on": {
+        "historical_entity": "Limbangan",
+        "notes": "Stripped raw MPE prefix from 'Jav Limbangan' to 'Limbangan' for 867 localization."
+      }
+    },
+    "c_JAV_Pangandaran": {
+      "english_name": "Pangandaran",
+      "based_on": {
+        "historical_entity": "Pangandaran",
+        "notes": "Stripped raw MPE prefix from 'Jav Pangandaran' to 'Pangandaran' for 867 localization."
+      }
+    },
+    "c_JAV_Cimanuk": {
+      "english_name": "Cimanuk",
+      "based_on": {
+        "historical_entity": "Cimanuk",
+        "notes": "Stripped raw MPE prefix from 'Jav Cimanuk' to 'Cimanuk' for 867 localization."
+      }
+    },
+    "d_JAV_cimanuk": {
+      "english_name": "Cimanuk",
+      "based_on": {
+        "historical_entity": "Cimanuk",
+        "notes": "Stripped raw MPE prefix from 'Jav Cimanuk' to 'Cimanuk' for 867 localization."
+      }
+    },
+    "c_JAV_Bojang_Menje": {
+      "english_name": "Bojongmenje",
+      "based_on": {
+        "historical_entity": "Candi Bojongmenje (7th-8th c. Hindu temple)",
+        "notes": "Corrected MPE spelling to Bojongmenje and converted church_holding to temple_citadel_holding.",
+        "historical_type": "monastery"
+      },
+      "holding_867": "temple_citadel_holding"
+    },
+    "c_IDO_Bedulu": {
+      "english_name": "Bedulu",
+      "based_on": {
+        "historical_entity": "Bedulu",
+        "notes": "Stripped raw MPE prefix from 'Ido Bedulu' to 'Bedulu' for 867 localization."
+      }
+    },
+    "c_IDO_Jembrana": {
+      "english_name": "Jembrana",
+      "based_on": {
+        "historical_entity": "Jembrana",
+        "notes": "Stripped raw MPE prefix from 'Ido Jembrana' to 'Jembrana' for 867 localization."
+      }
+    },
+    "c_IDO_Buleleng": {
+      "english_name": "Buleleng",
+      "based_on": {
+        "historical_entity": "Buleleng",
+        "notes": "Stripped raw MPE prefix from 'Ido Buleleng' to 'Buleleng' for 867 localization."
+      }
+    },
+    "d_IDO_bali": {
+      "english_name": "Bali",
+      "based_on": {
+        "historical_entity": "Bali",
+        "notes": "Stripped raw MPE prefix from 'Ido Bali' to 'Bali' for 867 localization."
+      }
+    },
+    "c_JAV_Sampang": {
+      "english_name": "Sampang",
+      "based_on": {
+        "historical_entity": "Sampang",
+        "notes": "Stripped raw MPE prefix from 'Jav Sampang' to 'Sampang' for 867 localization."
+      }
+    },
+    "c_JAV_Sumenep": {
+      "english_name": "Sumenep",
+      "based_on": {
+        "historical_entity": "Sumenep",
+        "notes": "Stripped raw MPE prefix from 'Jav Sumenep' to 'Sumenep' for 867 localization."
+      }
+    },
+    "c_JAV_Kangean": {
+      "english_name": "Kangean",
+      "based_on": {
+        "historical_entity": "Kangean",
+        "notes": "Stripped raw MPE prefix from 'Jav Kangean' to 'Kangean' for 867 localization."
+      }
+    },
+    "d_JAV_madura": {
+      "english_name": "Madura",
+      "based_on": {
+        "historical_entity": "Madura",
+        "notes": "Stripped raw MPE prefix from 'Jav Madura' to 'Madura' for 867 localization."
+      }
+    },
+    "c_IDO_Bima": {
+      "english_name": "Bima",
+      "based_on": {
+        "historical_entity": "Bima",
+        "notes": "Stripped raw MPE prefix from 'Ido Bima' to 'Bima' for 867 localization."
+      }
+    },
+    "c_IDO_Taliwang": {
+      "english_name": "Taliwang",
+      "based_on": {
+        "historical_entity": "Taliwang",
+        "notes": "Stripped raw MPE prefix from 'Ido Taliwang' to 'Taliwang' for 867 localization."
+      }
+    },
+    "c_IDO_Lombok": {
+      "english_name": "Lombok",
+      "based_on": {
+        "historical_entity": "Lombok",
+        "notes": "Stripped raw MPE prefix from 'Ido Lombok' to 'Lombok' for 867 localization."
+      }
+    },
+    "c_SUM_Palembang": {
+      "english_name": "Palembang",
+      "based_on": {
+        "historical_entity": "Palembang",
+        "notes": "Stripped raw MPE prefix from 'Sum Palembang' to 'Palembang' for 867 localization."
+      }
+    },
+    "c_SUM_Salekar": {
+      "english_name": "Salekar",
+      "based_on": {
+        "historical_entity": "Salekar",
+        "notes": "Stripped raw MPE prefix from 'Sum Salekar' to 'Salekar' for 867 localization."
+      }
+    },
+    "d_SUM_palembang": {
+      "english_name": "Palembang",
+      "based_on": {
+        "historical_entity": "Palembang",
+        "notes": "Stripped raw MPE prefix from 'Sum Palembang' to 'Palembang' for 867 localization."
+      }
+    },
+    "c_SUM_Musi": {
+      "english_name": "Musi",
+      "based_on": {
+        "historical_entity": "Musi",
+        "notes": "Stripped raw MPE prefix from 'Sum Musi' to 'Musi' for 867 localization."
+      }
+    },
+    "c_SUM_Tanah_Abang": {
+      "english_name": "Tanah Abang",
+      "based_on": {
+        "historical_entity": "Tanah Abang",
+        "notes": "Stripped raw MPE prefix from 'Sum Tanah Abang' to 'Tanah Abang' for 867 localization."
+      }
+    },
+    "c_SUM_Kota_Kapur": {
+      "english_name": "Kota Kapur",
+      "based_on": {
+        "historical_entity": "Kota Kapur",
+        "notes": "Stripped raw MPE prefix from 'Sum Kota Kapur' to 'Kota Kapur' for 867 localization."
+      }
+    },
+    "c_SUM_Bangka": {
+      "english_name": "Bangka",
+      "based_on": {
+        "historical_entity": "Bangka",
+        "notes": "Stripped raw MPE prefix from 'Sum Bangka' to 'Bangka' for 867 localization."
+      }
+    },
+    "c_SUM_Belitung": {
+      "english_name": "Belitung",
+      "based_on": {
+        "historical_entity": "Belitung",
+        "notes": "Stripped raw MPE prefix from 'Sum Belitung' to 'Belitung' for 867 localization."
+      }
+    },
+    "d_SUM_bangka-belitung": {
+      "english_name": "Bangka-Belitung",
+      "based_on": {
+        "historical_entity": "Bangka-Belitung",
+        "notes": "Stripped raw MPE prefix from 'Sum Bangka-Belitung' to 'Bangka-Belitung' for 867 localization."
+      }
+    },
+    "c_SUM_Batu_Brak": {
+      "english_name": "Batu Brak",
+      "based_on": {
+        "historical_entity": "Batu Brak",
+        "notes": "Stripped raw MPE prefix from 'Sum Batu Brak' to 'Batu Brak' for 867 localization."
+      }
+    },
+    "c_SUM_Lahat": {
+      "english_name": "Lahat",
+      "based_on": {
+        "historical_entity": "Lahat",
+        "notes": "Stripped raw MPE prefix from 'Sum Lahat' to 'Lahat' for 867 localization."
+      }
+    },
+    "d_SUM_pasemah": {
+      "english_name": "Pasemah",
+      "based_on": {
+        "historical_entity": "Pasemah",
+        "notes": "Stripped raw MPE prefix from 'Sum Pasemah' to 'Pasemah' for 867 localization."
+      }
+    },
+    "c_SUM_Mesuji": {
+      "english_name": "Sodong",
+      "based_on": {
+        "historical_entity": "Sodong River marshes (Mesuji lowlands)",
+        "notes": "Replaced 1948-flagged Mesuji duplicate with local Sodong River hydronym.",
+        "historical_type": "hydronym"
+      }
+    },
+    "c_SUM_Minanga_Tamwan": {
+      "english_name": "Minanga Tamwan",
+      "based_on": {
+        "historical_entity": "Minanga Tamwan",
+        "notes": "Stripped raw MPE prefix from 'Sum Minanga Tamwan' to 'Minanga Tamwan' for 867 localization."
+      }
+    },
+    "d_SUM_east_sumatra": {
+      "english_name": "Komering",
+      "based_on": {
+        "historical_entity": "Komering-Mesuji river plains",
+        "notes": "Replaced anachronistic cardinal-direction name 'Sum East Sumatra' with Komering.",
+        "historical_type": "county"
+      }
+    },
+    "c_SUM_Pedamaran": {
+      "english_name": "Pedamaran",
+      "based_on": {
+        "historical_entity": "Pedamaran",
+        "notes": "Stripped raw MPE prefix from 'Sum Pedamaran' to 'Pedamaran' for 867 localization."
+      }
+    },
+    "c_SUM_FIC_Rawatimur": {
+      "english_name": "Sungai Lumpur",
+      "based_on": {
+        "historical_entity": "Sungai Lumpur (Bangka Strait marsh coast)",
+        "notes": "Replaced fictional MPE placeholder 'Sum Fic Rawatimur' with local Sungai Lumpur hydronym.",
+        "historical_type": "hydronym"
+      }
+    },
+    "c_SUM_Baros": {
+      "english_name": "Baros",
+      "based_on": {
+        "historical_entity": "Baros",
+        "notes": "Stripped raw MPE prefix from 'Sum Baros' to 'Baros' for 867 localization."
+      }
+    },
+    "c_SUM_Tulangbawang": {
+      "english_name": "Tulangbawang",
+      "based_on": {
+        "historical_entity": "Tulangbawang",
+        "notes": "Stripped raw MPE prefix from 'Sum Tulangbawang' to 'Tulangbawang' for 867 localization."
+      }
+    },
+    "c_SUM_Menggala": {
+      "english_name": "Menggala",
+      "based_on": {
+        "historical_entity": "Menggala",
+        "notes": "Stripped 'Sum ' prefix and removed anachronistic church_holding on unattested 867 slot.",
+        "historical_type": "unsettled_slot"
+      },
+      "holding_867": "unsettled_holding"
+    },
+    "c_SUM_Batu_Betil": {
+      "english_name": "Batu Betil",
+      "based_on": {
+        "historical_entity": "Batu Betil",
+        "notes": "Stripped raw MPE prefix from 'Sum Batu Betil' to 'Batu Betil' for 867 localization."
+      }
+    },
+    "d_SUM_lampung": {
+      "english_name": "Lampung",
+      "based_on": {
+        "historical_entity": "Lampung",
+        "notes": "Stripped raw MPE prefix from 'Sum Lampung' to 'Lampung' for 867 localization."
+      }
+    },
+    "c_SUM_Palas_Pasemah": {
+      "english_name": "Palas Pasemah",
+      "based_on": {
+        "historical_entity": "Palas Pasemah",
+        "notes": "Stripped raw MPE prefix from 'Sum Palas Pasemah' to 'Palas Pasemah' for 867 localization."
+      }
+    },
+    "c_SUM_Pugong": {
+      "english_name": "Pugong",
+      "based_on": {
+        "historical_entity": "Pugong",
+        "notes": "Stripped raw MPE prefix from 'Sum Pugong' to 'Pugong' for 867 localization."
+      }
+    },
+    "c_SUM_Jambi": {
+      "english_name": "Jambi",
+      "based_on": {
+        "historical_entity": "Jambi",
+        "notes": "Stripped raw MPE prefix from 'Sum Jambi' to 'Jambi' for 867 localization."
+      }
+    },
+    "c_SUM_Votabura": {
+      "english_name": "Votabura",
+      "based_on": {
+        "historical_entity": "Votabura",
+        "notes": "Stripped raw MPE prefix from 'Sum Votabura' to 'Votabura' for 867 localization."
+      }
+    },
+    "c_SUM_Jamongas": {
+      "english_name": "Jamongas",
+      "based_on": {
+        "historical_entity": "Jamongas",
+        "notes": "Stripped raw MPE prefix from 'Sum Jamongas' to 'Jamongas' for 867 localization."
+      }
+    },
+    "d_SUM_jambi": {
+      "english_name": "Jambi",
+      "based_on": {
+        "historical_entity": "Jambi",
+        "notes": "Stripped raw MPE prefix from 'Sum Jambi' to 'Jambi' for 867 localization."
+      }
+    },
+    "c_SUM_Tumbesi": {
+      "english_name": "Tumbesi",
+      "based_on": {
+        "historical_entity": "Tumbesi",
+        "notes": "Stripped raw MPE prefix from 'Sum Tumbesi' to 'Tumbesi' for 867 localization."
+      }
+    },
+    "c_SUM_Gudahiri": {
+      "english_name": "Gudahiri",
+      "based_on": {
+        "historical_entity": "Gudahiri",
+        "notes": "Stripped raw MPE prefix from 'Sum Gudahiri' to 'Gudahiri' for 867 localization."
+      }
+    },
+    "c_SUM_Dharmasraya": {
+      "english_name": "Siguntur",
+      "based_on": {
+        "historical_entity": "Siguntur (Upper Batanghari river settlement)",
+        "notes": "Replaced 11th-13th c. Dharmasraya barony name with Upper Batanghari settlement Siguntur.",
+        "historical_type": "settlement"
+      }
+    },
+    "d_SUM_dharmasraya": {
+      "english_name": "Dharmasraya",
+      "based_on": {
+        "historical_entity": "Dharmasraya (Upper Batanghari continuity subdivision of Melayu/Jambi)",
+        "notes": "Stripped 'Sum ' prefix and marked as post-867 continuity_subdivision of k_SUM_jambi per SPEC.md §5.3.",
+        "historical_type": "continuity_subdivision",
+        "continuity_parent": "k_SUM_jambi"
+      }
+    },
+    "c_SUM_Tungkal": {
+      "english_name": "Tungkal",
+      "based_on": {
+        "historical_entity": "Tungkal",
+        "notes": "Stripped raw MPE prefix from 'Sum Tungkal' to 'Tungkal' for 867 localization."
+      }
+    },
+    "c_SUM_Karitang": {
+      "english_name": "Karitang",
+      "based_on": {
+        "historical_entity": "Karitang",
+        "notes": "Stripped raw MPE prefix from 'Sum Karitang' to 'Karitang' for 867 localization."
+      }
+    },
+    "c_SUM_Rengat": {
+      "english_name": "Rengat",
+      "based_on": {
+        "historical_entity": "Rengat",
+        "notes": "Stripped raw MPE prefix from 'Sum Rengat' to 'Rengat' for 867 localization."
+      }
+    },
+    "c_SUM_Indragiri": {
+      "english_name": "Indragiri",
+      "based_on": {
+        "historical_entity": "Indragiri",
+        "notes": "Stripped raw MPE prefix from 'Sum Indragiri' to 'Indragiri' for 867 localization."
+      }
+    },
+    "d_SUM_indragiri": {
+      "english_name": "Indragiri",
+      "based_on": {
+        "historical_entity": "Indragiri",
+        "notes": "Stripped raw MPE prefix from 'Sum Indragiri' to 'Indragiri' for 867 localization."
+      }
+    },
+    "c_SUM_Lingga": {
+      "english_name": "Lingga",
+      "based_on": {
+        "historical_entity": "Lingga",
+        "notes": "Stripped raw MPE prefix from 'Sum Lingga' to 'Lingga' for 867 localization."
+      }
+    },
+    "c_SUM_Kampe": {
+      "english_name": "Kampe",
+      "based_on": {
+        "historical_entity": "Kampe",
+        "notes": "Stripped raw MPE prefix from 'Sum Kampe' to 'Kampe' for 867 localization."
+      }
+    },
+    "c_SUM_Tanjungpinang": {
+      "english_name": "Bintan",
+      "based_on": {
+        "historical_entity": "Bintan Island",
+        "notes": "Replaced 18th-c. Tanjungpinang with pre-modern island name Bintan.",
+        "historical_type": "topographic"
+      }
+    },
+    "d_SUM_lingga": {
+      "english_name": "Lingga",
+      "based_on": {
+        "historical_entity": "Lingga",
+        "notes": "Stripped raw MPE prefix from 'Sum Lingga' to 'Lingga' for 867 localization."
+      }
+    },
+    "c_SUM_Karang_Brahi": {
+      "english_name": "Karang Brahi"
+    },
+    "c_SUM_Teba": {
+      "english_name": "Teba",
+      "based_on": {
+        "historical_entity": "Teba",
+        "notes": "Stripped raw MPE prefix from 'Sum Teba' to 'Teba' for 867 localization."
+      }
+    },
+    "d_SUM_karang_brahi": {
+      "english_name": "Karang Brahi",
+      "based_on": {
+        "historical_entity": "Karang Brahi",
+        "notes": "Stripped raw MPE prefix from 'Sum Karang Brahi' to 'Karang Brahi' for 867 localization."
+      }
+    },
+    "c_SUM_Muara_Takus": {
+      "english_name": "Muara Takus",
+      "based_on": {
+        "historical_entity": "Muara Takus",
+        "notes": "Stripped raw MPE prefix from 'Sum Muara Takus' to 'Muara Takus' for 867 localization."
+      }
+    },
+    "c_SUM_Kahwas": {
+      "english_name": "Kahwas",
+      "based_on": {
+        "historical_entity": "Kahwas",
+        "notes": "Stripped raw MPE prefix from 'Sum Kahwas' to 'Kahwas' for 867 localization."
+      }
+    },
+    "d_SUM_muara_takus": {
+      "english_name": "Muara Takus",
+      "based_on": {
+        "historical_entity": "Muara Takus",
+        "notes": "Stripped raw MPE prefix from 'Sum Muara Takus' to 'Muara Takus' for 867 localization."
+      }
+    },
+    "c_SUM_Kuala_Kuantan": {
+      "english_name": "Kuala Kuantan",
+      "based_on": {
+        "historical_entity": "Kuala Kuantan",
+        "notes": "Stripped raw MPE prefix from 'Sum Kuala Kuantan' to 'Kuala Kuantan' for 867 localization."
+      }
+    },
+    "c_SUM_Kuntu": {
+      "english_name": "Kuntu",
+      "based_on": {
+        "historical_entity": "Kuntu",
+        "notes": "Stripped raw MPE prefix from 'Sum Kuntu' to 'Kuntu' for 867 localization."
+      }
+    },
+    "c_SUM_Pagaruyung": {
+      "english_name": "Ombilin",
+      "based_on": {
+        "historical_entity": "Ombilin River valley",
+        "notes": "Replaced 14th-c. Adityawarman capital Pagaruyung with local Ombilin River hydronym.",
+        "historical_type": "hydronym"
+      }
+    },
+    "c_SUM_Kampar": {
+      "english_name": "Kampar",
+      "based_on": {
+        "historical_entity": "Kampar",
+        "notes": "Stripped raw MPE prefix from 'Sum Kampar' to 'Kampar' for 867 localization."
+      }
+    },
+    "c_SUM_Boron": {
+      "english_name": "Boron",
+      "based_on": {
+        "historical_entity": "Boron",
+        "notes": "Stripped raw MPE prefix from 'Sum Boron' to 'Boron' for 867 localization."
+      }
+    },
+    "d_SUM_kampar": {
+      "english_name": "Kampar",
+      "based_on": {
+        "historical_entity": "Kampar",
+        "notes": "Stripped raw MPE prefix from 'Sum Kampar' to 'Kampar' for 867 localization."
+      }
+    },
+    "c_SUM_Siak": {
+      "english_name": "Siak",
+      "based_on": {
+        "historical_entity": "Siak",
+        "notes": "Stripped raw MPE prefix from 'Sum Siak' to 'Siak' for 867 localization."
+      }
+    },
+    "c_SUM_Rokan": {
+      "english_name": "Rokan",
+      "based_on": {
+        "historical_entity": "Rokan",
+        "notes": "Stripped raw MPE prefix from 'Sum Rokan' to 'Rokan' for 867 localization."
+      }
+    },
+    "d_SUM_rokan": {
+      "english_name": "Rokan",
+      "based_on": {
+        "historical_entity": "Rokan",
+        "notes": "Stripped raw MPE prefix from 'Sum Rokan' to 'Rokan' for 867 localization."
+      }
+    },
+    "c_SUM_Kalowang": {
+      "english_name": "Kalowang",
+      "based_on": {
+        "historical_entity": "Kalowang",
+        "notes": "Stripped raw MPE prefix from 'Sum Kalowang' to 'Kalowang' for 867 localization."
+      }
+    },
+    "c_SUM_Pekanbaru": {
+      "english_name": "Senapelan",
+      "based_on": {
+        "historical_entity": "Senapelan (pre-1784 Siak river settlement)",
+        "notes": "Replaced 1784 Pekanbaru with predecessor river village Senapelan.",
+        "historical_type": "settlement"
+      }
+    },
+    "d_SUM_pekanbaru": {
+      "english_name": "Siak-Rokan",
+      "based_on": {
+        "historical_entity": "Siak-Rokan river corridor",
+        "notes": "Replaced 1784 Pekanbaru with Siak-Rokan matching its 867 capital c_petapahan_sumatra.",
+        "historical_type": "county"
+      }
+    },
+    "c_SUM_Rokan_Hilir": {
+      "english_name": "Rokan Hilir",
+      "based_on": {
+        "historical_entity": "Rokan Hilir",
+        "notes": "Stripped raw MPE prefix from 'Sum Rokan Hilir' to 'Rokan Hilir' for 867 localization."
+      }
+    },
+    "c_SUM_Selat_Panjang": {
+      "english_name": "Tebing Tinggi",
+      "based_on": {
+        "historical_entity": "Pulau Tebing Tinggi",
+        "notes": "Replaced 19th-c. port Selat Panjang with island name Tebing Tinggi.",
+        "historical_type": "topographic"
+      }
+    },
+    "c_SUM_Bengkalis": {
+      "english_name": "Bengkalis",
+      "based_on": {
+        "historical_entity": "Bengkalis",
+        "notes": "Stripped raw MPE prefix from 'Sum Bengkalis' to 'Bengkalis' for 867 localization."
+      }
+    },
+    "c_SUM_Suir": {
+      "english_name": "Suir",
+      "based_on": {
+        "historical_entity": "Suir",
+        "notes": "Stripped raw MPE prefix from 'Sum Suir' to 'Suir' for 867 localization."
+      }
+    },
+    "d_SUM_meranti": {
+      "english_name": "Meranti",
+      "based_on": {
+        "historical_entity": "Meranti",
+        "notes": "Stripped raw MPE prefix from 'Sum Meranti' to 'Meranti' for 867 localization."
+      }
+    },
+    "c_SUM_Lamuri": {
+      "english_name": "Lamuri"
+    },
+    "d_SUM_lambri": {
+      "english_name": "Lambri",
+      "based_on": {
+        "historical_entity": "Lambri",
+        "notes": "Stripped raw MPE prefix from 'Sum Lambri' to 'Lambri' for 867 localization."
+      }
+    },
+    "c_SUM_Pasai": {
+      "english_name": "Pasai",
+      "based_on": {
+        "historical_entity": "Pasai",
+        "notes": "Stripped raw MPE prefix from 'Sum Pasai' to 'Pasai' for 867 localization."
+      }
+    },
+    "c_SUM_Calang": {
+      "english_name": "Calang",
+      "based_on": {
+        "historical_entity": "Calang",
+        "notes": "Stripped raw MPE prefix from 'Sum Calang' to 'Calang' for 867 localization."
+      }
+    },
+    "c_SUM_Barat": {
+      "english_name": "Barat",
+      "based_on": {
+        "historical_entity": "Barat",
+        "notes": "Stripped raw MPE prefix from 'Sum Barat' to 'Barat' for 867 localization."
+      }
+    },
+    "c_SUM_Samudra": {
+      "english_name": "Krueng Pase",
+      "based_on": {
+        "historical_entity": "Pase River estuary",
+        "notes": "Replaced late 13th-c. Islamic sultanate name Samudra with Krueng Pase hydronym and set to unsettled_holding (d_samudra retained as continuity_subdivision).",
+        "historical_type": "hydronym"
+      },
+      "holding_867": "unsettled_holding"
+    },
+    "c_SUM_Barus": {
+      "english_name": "Barus"
+    },
+    "d_SUM_barus": {
+      "english_name": "Barus",
+      "based_on": {
+        "historical_entity": "Barus",
+        "notes": "Stripped raw MPE prefix from 'Sum Barus' to 'Barus' for 867 localization."
+      }
+    },
+    "c_SUM_Singkil": {
+      "english_name": "Singkil",
+      "based_on": {
+        "historical_entity": "Singkil",
+        "notes": "Stripped raw MPE prefix from 'Sum Singkil' to 'Singkil' for 867 localization."
+      }
+    },
+    "c_SUM_Tripa": {
+      "english_name": "Tripa",
+      "based_on": {
+        "historical_entity": "Tripa",
+        "notes": "Stripped raw MPE prefix from 'Sum Tripa' to 'Tripa' for 867 localization."
+      }
+    },
+    "c_SUM_Panai": {
+      "english_name": "Panai",
+      "based_on": {
+        "historical_entity": "Panai",
+        "notes": "Stripped raw MPE prefix from 'Sum Panai' to 'Panai' for 867 localization."
+      }
+    },
+    "c_SUM_Bahal": {
+      "english_name": "Bahal",
+      "based_on": {
+        "historical_entity": "Bahal",
+        "notes": "Stripped raw MPE prefix from 'Sum Bahal' to 'Bahal' for 867 localization."
+      }
+    },
+    "d_SUM_panai": {
+      "english_name": "Panai",
+      "based_on": {
+        "historical_entity": "Panai",
+        "notes": "Stripped raw MPE prefix from 'Sum Panai' to 'Panai' for 867 localization."
+      }
+    },
+    "c_SUM_Tanjung": {
+      "english_name": "Tanjung",
+      "based_on": {
+        "historical_entity": "Tanjung",
+        "notes": "Stripped raw MPE prefix from 'Sum Tanjung' to 'Tanjung' for 867 localization."
+      }
+    },
+    "c_SUM_Kemang": {
+      "english_name": "Kemang",
+      "based_on": {
+        "historical_entity": "Kemang",
+        "notes": "Stripped raw MPE prefix from 'Sum Kemang' to 'Kemang' for 867 localization."
+      }
+    },
+    "c_SUM_Perlak": {
+      "english_name": "Perlak",
+      "based_on": {
+        "historical_entity": "Perlak",
+        "notes": "Stripped raw MPE prefix from 'Sum Perlak' to 'Perlak' for 867 localization."
+      }
+    },
+    "c_SUM_Tamiang": {
+      "english_name": "Tamiang",
+      "based_on": {
+        "historical_entity": "Tamiang",
+        "notes": "Stripped raw MPE prefix from 'Sum Tamiang' to 'Tamiang' for 867 localization."
+      }
+    },
+    "d_SUM_perlak": {
+      "english_name": "Perlak",
+      "based_on": {
+        "historical_entity": "Perlak",
+        "notes": "Stripped raw MPE prefix from 'Sum Perlak' to 'Perlak' for 867 localization."
+      }
+    },
+    "c_SUM_Aru": {
+      "english_name": "Aru",
+      "based_on": {
+        "historical_entity": "Aru",
+        "notes": "Stripped raw MPE prefix from 'Sum Aru' to 'Aru' for 867 localization."
+      }
+    },
+    "c_SUM_Medan": {
+      "english_name": "Sungai Deli",
+      "based_on": {
+        "historical_entity": "Deli River estuary",
+        "notes": "Replaced 1590 Medan with Sungai Deli hydronym for 867.",
+        "historical_type": "hydronym"
+      }
+    },
+    "c_SUM_Tiku": {
+      "english_name": "Tiku",
+      "based_on": {
+        "historical_entity": "Tiku",
+        "notes": "Stripped raw MPE prefix from 'Sum Tiku' to 'Tiku' for 867 localization."
+      }
+    },
+    "c_SUM_Padang": {
+      "english_name": "Batang Arau",
+      "based_on": {
+        "historical_entity": "Batang Arau estuary",
+        "notes": "Replaced 16th-17th c. port Padang with local Batang Arau river hydronym.",
+        "historical_type": "hydronym"
+      }
+    },
+    "d_SUM_minangkabau": {
+      "english_name": "Minangkabau",
+      "based_on": {
+        "historical_entity": "Minangkabau",
+        "notes": "Stripped raw MPE prefix from 'Sum Minangkabau' to 'Minangkabau' for 867 localization."
+      }
+    },
+    "c_SUM_Batan": {
+      "english_name": "Batan",
+      "based_on": {
+        "historical_entity": "Batan",
+        "notes": "Stripped raw MPE prefix from 'Sum Batan' to 'Batan' for 867 localization."
+      }
+    },
+    "c_SUM_Bengkulu": {
+      "english_name": "Bengkulu",
+      "based_on": {
+        "historical_entity": "Bengkulu",
+        "notes": "Stripped raw MPE prefix from 'Sum Bengkulu' to 'Bengkulu' for 867 localization."
+      }
+    },
+    "c_SUM_Andalas": {
+      "english_name": "Enggano",
+      "based_on": {
+        "historical_entity": "Enggano Island",
+        "notes": "Replaced poetic Sumatra exonym 'Sum Andalas' with actual island name Enggano.",
+        "historical_type": "topographic"
+      }
+    },
+    "d_SUM_bengkulu": {
+      "english_name": "Bengkulu",
+      "based_on": {
+        "historical_entity": "Bengkulu",
+        "notes": "Stripped raw MPE prefix from 'Sum Bengkulu' to 'Bengkulu' for 867 localization."
+      }
+    },
+    "c_SUM_Inderajati": {
+      "english_name": "Inderajati",
+      "based_on": {
+        "historical_entity": "Inderajati",
+        "notes": "Stripped raw MPE prefix from 'Sum Inderajati' to 'Inderajati' for 867 localization."
+      }
+    },
+    "c_SUM_Muko_Muko": {
+      "english_name": "Muko Muko",
+      "based_on": {
+        "historical_entity": "Muko Muko",
+        "notes": "Stripped raw MPE prefix from 'Sum Muko Muko' to 'Muko Muko' for 867 localization."
+      }
+    },
+    "d_SUM_riak_nan_berbedur": {
+      "english_name": "Riak Nan Berbedur",
+      "based_on": {
+        "historical_entity": "Riak Nan Berbedur",
+        "notes": "Stripped raw MPE prefix from 'Sum Riak Nan Berbedur' to 'Riak Nan Berbedur' for 867 localization."
+      }
+    },
+    "c_MAL_Patani": {
+      "english_name": "Patani",
+      "based_on": {
+        "historical_entity": "Patani",
+        "notes": "Stripped raw MPE prefix from 'Mal Patani' to 'Patani' for 867 localization."
+      }
+    },
+    "c_MAL_Saiburi": {
+      "english_name": "Saiburi",
+      "based_on": {
+        "historical_entity": "Saiburi",
+        "notes": "Stripped raw MPE prefix from 'Mal Saiburi' to 'Saiburi' for 867 localization."
+      }
+    },
+    "c_MAL_Menara": {
+      "english_name": "Menara",
+      "based_on": {
+        "historical_entity": "Menara",
+        "notes": "Stripped raw MPE prefix from 'Mal Menara' to 'Menara' for 867 localization."
+      }
+    },
+    "d_MAL_patani": {
+      "english_name": "Patani",
+      "based_on": {
+        "historical_entity": "Patani",
+        "notes": "Stripped raw MPE prefix from 'Mal Patani' to 'Patani' for 867 localization."
+      }
+    },
+    "c_MAL_Kelantan": {
+      "english_name": "Kelantan",
+      "based_on": {
+        "historical_entity": "Kelantan",
+        "notes": "Stripped raw MPE prefix from 'Mal Kelantan' to 'Kelantan' for 867 localization."
+      }
+    },
+    "c_MAL_Tinggano": {
+      "english_name": "Tinggano",
+      "based_on": {
+        "historical_entity": "Tinggano",
+        "notes": "Stripped raw MPE prefix from 'Mal Tinggano' to 'Tinggano' for 867 localization."
+      }
+    },
+    "d_MAL_kelantan": {
+      "english_name": "Kelantan",
+      "based_on": {
+        "historical_entity": "Kelantan",
+        "notes": "Stripped raw MPE prefix from 'Mal Kelantan' to 'Kelantan' for 867 localization."
+      }
+    },
+    "c_MAL_Dungun": {
+      "english_name": "Dungun",
+      "based_on": {
+        "historical_entity": "Dungun",
+        "notes": "Stripped raw MPE prefix from 'Mal Dungun' to 'Dungun' for 867 localization."
+      }
+    },
+    "c_MAL_Kedah": {
+      "english_name": "Kedah",
+      "based_on": {
+        "historical_entity": "Kedah",
+        "notes": "Stripped raw MPE prefix from 'Mal Kedah' to 'Kedah' for 867 localization."
+      }
+    },
+    "c_MAL_Bujang": {
+      "english_name": "Bujang",
+      "based_on": {
+        "historical_entity": "Bujang Valley / Kataha (5th-11th c. Hindu-Buddhist temple complex)",
+        "notes": "Stripped 'Mal ' prefix and converted church_holding to temple_citadel_holding.",
+        "historical_type": "monastery"
+      },
+      "holding_867": "temple_citadel_holding"
+    },
+    "d_MAL_kedah": {
+      "english_name": "Kedah",
+      "based_on": {
+        "historical_entity": "Kedah",
+        "notes": "Stripped raw MPE prefix from 'Mal Kedah' to 'Kedah' for 867 localization."
+      }
+    },
+    "c_MAL_Terang": {
+      "english_name": "Terang",
+      "based_on": {
+        "historical_entity": "Terang",
+        "notes": "Stripped raw MPE prefix from 'Mal Terang' to 'Terang' for 867 localization."
+      }
+    },
+    "c_THAI_Ligor": {
+      "english_name": "Ligor",
+      "based_on": {
+        "historical_entity": "Ligor",
+        "notes": "Stripped raw MPE prefix from 'Thai Ligor' to 'Ligor' for 867 localization."
+      }
+    },
+    "c_THAI_Mardelang": {
+      "english_name": "Mardelang",
+      "based_on": {
+        "historical_entity": "Mardelang",
+        "notes": "Stripped raw MPE prefix from 'Thai Mardelang' to 'Mardelang' for 867 localization."
+      }
+    },
+    "c_THAI_Trang": {
+      "english_name": "Trang",
+      "based_on": {
+        "historical_entity": "Trang",
+        "notes": "Stripped raw MPE prefix from 'Thai Trang' to 'Trang' for 867 localization."
+      }
+    },
+    "c_THAI_Kanchanadit": {
+      "english_name": "Thathong",
+      "based_on": {
+        "historical_entity": "Thathong (pre-1830s settlement east of Bandon Bay)",
+        "notes": "Replaced 1830s Thai administrative name Kanchanadit with historical pre-modern name Thathong.",
+        "historical_type": "settlement"
+      }
+    },
+    "d_THAI_tambralinga": {
+      "english_name": "Tambralinga",
+      "based_on": {
+        "historical_entity": "Tambralinga",
+        "notes": "Stripped raw MPE prefix from 'Thai Tambralinga' to 'Tambralinga' for 867 localization."
+      }
+    },
+    "c_THAI_Chaiya": {
+      "english_name": "Chaiya",
+      "based_on": {
+        "historical_entity": "Chaiya / Grahi (Srivijayan maritime and monastic center, 775 CE inscription)",
+        "notes": "Stripped 'Thai ' prefix and upgraded to temple_citadel_holding as capital of d_chaiya.",
+        "historical_type": "monastery"
+      },
+      "holding_867": "temple_citadel_holding"
+    },
+    "c_THAI_Takua_Pa": {
+      "english_name": "Takua Pa",
+      "based_on": {
+        "historical_entity": "Takua Pa",
+        "notes": "Stripped raw MPE prefix from 'Thai Takua Pa' to 'Takua Pa' for 867 localization."
+      }
+    },
+    "c_THAI_Ranang": {
+      "english_name": "Ranong",
+      "based_on": {
+        "historical_entity": "Ranong (Kra Isthmus Andaman coast)",
+        "notes": "Stripped raw 'Thai ' prefix and corrected MPE spelling 'Ranang' to Ranong.",
+        "historical_type": "settlement"
+      }
+    },
+    "d_THAI_takua_pa": {
+      "english_name": "Takua Pa",
+      "based_on": {
+        "historical_entity": "Takua Pa",
+        "notes": "Stripped raw MPE prefix from 'Thai Takua Pa' to 'Takua Pa' for 867 localization."
+      }
+    },
+    "c_THAI_Gerbi": {
+      "english_name": "Gerbi",
+      "based_on": {
+        "historical_entity": "Gerbi",
+        "notes": "Stripped raw MPE prefix from 'Thai Gerbi' to 'Gerbi' for 867 localization."
+      }
+    },
+    "c_MAL_Inderapura": {
+      "english_name": "Inderapura",
+      "based_on": {
+        "historical_entity": "Inderapura",
+        "notes": "Stripped raw MPE prefix from 'Mal Inderapura' to 'Inderapura' for 867 localization."
+      }
+    },
+    "c_MAL_Pekan": {
+      "english_name": "Pekan",
+      "based_on": {
+        "historical_entity": "Pekan",
+        "notes": "Stripped raw MPE prefix from 'Mal Pekan' to 'Pekan' for 867 localization."
+      }
+    },
+    "c_MAL_Saimwang": {
+      "english_name": "Saimwang",
+      "based_on": {
+        "historical_entity": "Saimwang",
+        "notes": "Stripped raw MPE prefix from 'Mal Saimwang' to 'Saimwang' for 867 localization."
+      }
+    },
+    "d_MAL_pahang": {
+      "english_name": "Pahang",
+      "based_on": {
+        "historical_entity": "Pahang",
+        "notes": "Stripped raw MPE prefix from 'Mal Pahang' to 'Pahang' for 867 localization."
+      }
+    },
+    "c_MAL_Gelanggi": {
+      "english_name": "Gelanggi",
+      "based_on": {
+        "historical_entity": "Gelanggi",
+        "notes": "Stripped raw MPE prefix from 'Mal Gelanggi' to 'Gelanggi' for 867 localization."
+      }
+    },
+    "c_MAL_Endau": {
+      "english_name": "Endau",
+      "based_on": {
+        "historical_entity": "Endau",
+        "notes": "Stripped raw MPE prefix from 'Mal Endau' to 'Endau' for 867 localization."
+      }
+    },
+    "c_MAL_Segamat": {
+      "english_name": "Segamat",
+      "based_on": {
+        "historical_entity": "Segamat",
+        "notes": "Stripped raw MPE prefix from 'Mal Segamat' to 'Segamat' for 867 localization."
+      }
+    },
+    "c_MAL_Muar": {
+      "english_name": "Muar",
+      "based_on": {
+        "historical_entity": "Muar",
+        "notes": "Stripped raw MPE prefix from 'Mal Muar' to 'Muar' for 867 localization."
+      }
+    },
+    "c_MAL_Kundur": {
+      "english_name": "Kundur",
+      "based_on": {
+        "historical_entity": "Kundur",
+        "notes": "Stripped raw MPE prefix from 'Mal Kundur' to 'Kundur' for 867 localization."
+      }
+    },
+    "c_MAL_Kiuli": {
+      "english_name": "Kiuli",
+      "based_on": {
+        "historical_entity": "Kiuli",
+        "notes": "Stripped raw MPE prefix from 'Mal Kiuli' to 'Kiuli' for 867 localization."
+      }
+    },
+    "d_MAL_gelanggi": {
+      "english_name": "Gelanggi",
+      "based_on": {
+        "historical_entity": "Gelanggi",
+        "notes": "Stripped raw MPE prefix from 'Mal Gelanggi' to 'Gelanggi' for 867 localization."
+      }
+    },
+    "c_MAL_Sungei_Ujong": {
+      "english_name": "Sungei Ujong",
+      "based_on": {
+        "historical_entity": "Sungei Ujong",
+        "notes": "Stripped raw MPE prefix from 'Mal Sungei Ujong' to 'Sungei Ujong' for 867 localization."
+      }
+    },
+    "c_MAL_Johor": {
+      "english_name": "Ujung Tanah",
+      "based_on": {
+        "historical_entity": "Ujung Tanah (southern tip of the Malay Peninsula)",
+        "notes": "Replaced 1528 Johor with pre-modern Malay toponym Ujung Tanah.",
+        "historical_type": "topographic"
+      }
+    },
+    "c_MAL_Penawar": {
+      "english_name": "Penawar",
+      "based_on": {
+        "historical_entity": "Penawar",
+        "notes": "Stripped raw MPE prefix from 'Mal Penawar' to 'Penawar' for 867 localization."
+      }
+    },
+    "d_MAL_johor": {
+      "english_name": "Temasek",
+      "based_on": {
+        "historical_entity": "Temasek (Singapore Strait littoral)",
+        "notes": "Replaced 1528 Johor Sultanate name with Temasek matching its 867 capital c_MAL_Tumasik.",
+        "historical_type": "tribal_territory"
+      }
+    },
+    "c_MAL_Beruas": {
+      "english_name": "Beruas",
+      "based_on": {
+        "historical_entity": "Beruas / Gangga Negara (ancient Hindu-Buddhist center)",
+        "notes": "Stripped 'Mal ' prefix and converted church_holding to temple_citadel_holding.",
+        "historical_type": "monastery"
+      },
+      "holding_867": "temple_citadel_holding"
+    },
+    "d_MAL_gangganegara": {
+      "english_name": "Gangganegara",
+      "based_on": {
+        "historical_entity": "Gangganegara",
+        "notes": "Stripped raw MPE prefix from 'Mal Gangganegara' to 'Gangganegara' for 867 localization."
+      }
+    },
+    "c_MAL_Kelang": {
+      "english_name": "Kelang",
+      "based_on": {
+        "historical_entity": "Kelang",
+        "notes": "Stripped raw MPE prefix from 'Mal Kelang' to 'Kelang' for 867 localization."
+      }
+    },
+    "c_MAL_Bukit_Batu_Pahat": {
+      "english_name": "Bukit Batu Pahat",
+      "based_on": {
+        "historical_entity": "Bukit Batu Pahat",
+        "notes": "Stripped raw MPE prefix from 'Mal Bukit Batu Pahat' to 'Bukit Batu Pahat' for 867 localization."
+      }
+    },
+    "c_MAL_Semantan": {
+      "english_name": "Semantan",
+      "based_on": {
+        "historical_entity": "Semantan",
+        "notes": "Stripped raw MPE prefix from 'Mal Semantan' to 'Semantan' for 867 localization."
+      }
+    },
+    "d_MAL_semantan": {
+      "english_name": "Semantan",
+      "based_on": {
+        "historical_entity": "Semantan",
+        "notes": "Stripped raw MPE prefix from 'Mal Semantan' to 'Semantan' for 867 localization."
+      }
+    },
+    "c_karang_anyar_java": {
+      "english_name": "Samin",
+      "based_on": {
+        "historical_entity": "Samin River valley (Upper Bengawan Solo)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern/18th-c. Karang Anyar with local Samin River hydronym for 867."
+      }
+    },
+    "c_kebumen_java": {
+      "english_name": "Luk Ulo",
+      "based_on": {
+        "historical_entity": "Luk Ulo River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-c. Kebumen with local Luk Ulo River hydronym for 867."
+      }
+    },
+    "c_pekalongan_java": {
+      "english_name": "Sengkarang",
+      "based_on": {
+        "historical_entity": "Sengkarang River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Pekalongan with local Sengkarang River hydronym for 867."
+      }
+    },
+    "c_tegal_java": {
+      "english_name": "Pemali",
+      "based_on": {
+        "historical_entity": "Pemali River coast",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Tegal with local Pemali River hydronym for 867."
+      }
+    },
+    "c_kudus_java": {
+      "english_name": "Tajug",
+      "based_on": {
+        "historical_entity": "Tajug (pre-Islamic settlement on the Muria strait)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1549 Islamic-era Kudus (Arabic Al-Quds) with pre-Islamic Javanese name Tajug."
+      }
+    },
+    "d_JAV_demak": {
+      "english_name": "Bintara",
+      "based_on": {
+        "historical_entity": "Bintara (Glagahwangi / Muria Strait coast)",
+        "historical_type": "county",
+        "notes": "Replaced late 15th-c. Demak Sultanate name with pre-Islamic Javanese toponym Bintara."
+      }
+    },
+    "c_demak_java": {
+      "english_name": "Bintara",
+      "based_on": {
+        "historical_entity": "Bintara (pre-Islamic Demak)",
+        "historical_type": "settlement",
+        "notes": "Replaced late 15th-c. Demak with pre-Islamic Javanese name Bintara."
+      }
+    },
+    "c_banyuwangi_java": {
+      "english_name": "Tambong",
+      "based_on": {
+        "historical_entity": "Tambong River (Blambangan coast)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1771 Banyuwangi with local Tambong River hydronym for 867."
+      }
+    },
+    "d_JAV_tangaram": {
+      "english_name": "Sunda Kalapa",
+      "based_on": {
+        "historical_entity": "Sunda Kalapa (Kalapa port district)",
+        "historical_type": "county",
+        "notes": "Aligned shifted county name with its 867 capital Sunda Kalapa."
+      }
+    },
+    "c_bangkalan_java": {
+      "english_name": "Blega",
+      "based_on": {
+        "historical_entity": "Blega River (West Madura)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Bangkalan with local West Madura Blega hydronym for 867."
+      }
+    },
+    "c_cakranegara_lombok": {
+      "english_name": "Jangkuk",
+      "based_on": {
+        "historical_entity": "Jangkuk River (West Lombok)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-c. Balinese palace name Cakranegara with local Jangkuk River hydronym."
+      }
+    },
+    "c_singasari_java": {
+      "english_name": "Arjuno",
+      "based_on": {
+        "historical_entity": "Mount Arjuno massif",
+        "historical_type": "topographic",
+        "notes": "Replaced 1222 Singasari barony name with Mount Arjuno landform (d_JAV_singhasari retained as continuity_subdivision)."
+      }
+    },
+    "c_trowulan_java": {
+      "english_name": "Tarik",
+      "based_on": {
+        "historical_entity": "Alas Tarik (pre-Majapahit Brantas settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1293 Majapahit capital name Trowulan with pre-Majapahit Alas Tarik (d_JAV_majapahit retained as continuity_subdivision)."
+      }
+    },
+    "c_talung_agung_java": {
+      "english_name": "Ngrowo",
+      "based_on": {
+        "historical_entity": "Ngrowo (pre-1901 name of Tulungagung)",
+        "historical_type": "settlement",
+        "notes": "Replaced misspelled 19th-c. Talung Agung with historical pre-modern name Ngrowo."
+      }
+    },
+    "c_penataran_java": {
+      "english_name": "Kelud",
+      "based_on": {
+        "historical_entity": "Mount Kelud",
+        "historical_type": "topographic",
+        "notes": "Replaced 1197 Candi Palah/Penataran with Mount Kelud topographic name for 867."
+      }
+    },
+    "c_gayatri_java": {
+      "english_name": "Wajak",
+      "based_on": {
+        "historical_entity": "Wajak (southern Brantas limestone hills)",
+        "historical_type": "topographic",
+        "notes": "Replaced 14th-c. Majapahit queen eponym Gayatri with local Wajak toponym."
+      }
+    },
+    "c_pagar_alam_sumatra": {
+      "english_name": "Dempo",
+      "based_on": {
+        "historical_entity": "Mount Dempo (Pasemah megalithic highlands)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern town name Pagar Alam with Mount Dempo highland toponym."
+      }
+    },
+    "c_baturaja_sumatra": {
+      "english_name": "Ogan Hulu",
+      "based_on": {
+        "historical_entity": "Upper Ogan River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern Baturaja with Upper Ogan River hydronym."
+      }
+    },
+    "c_martapura_sumatra": {
+      "english_name": "Komering Hulu",
+      "based_on": {
+        "historical_entity": "Upper Komering River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern Martapura with Upper Komering River hydronym."
+      }
+    },
+    "c_tembilahan_sumatra": {
+      "english_name": "Indragiri Hilir",
+      "based_on": {
+        "historical_entity": "Lower Indragiri River delta",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. Tembilahan with Lower Indragiri delta hydronym."
+      }
+    },
+    "c_dumai_sumatra": {
+      "english_name": "Selat Rupat",
+      "based_on": {
+        "historical_entity": "Rupat Strait coast",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern port Dumai with Rupat Strait hydronym."
+      }
+    },
+    "c_perawang_sumatra": {
+      "english_name": "Siak Tengah",
+      "based_on": {
+        "historical_entity": "Middle Siak River reach",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern industrial town Perawang with Middle Siak hydronym."
+      }
+    },
+    "c_diglipur": {
+      "english_name": "North Andaman",
+      "based_on": {
+        "historical_entity": "North Andaman Island",
+        "historical_type": "topographic",
+        "notes": "Replaced 1950s settlement name Diglipur with geographic name North Andaman."
+      }
+    },
+    "c_kutaraja_aceh": {
+      "english_name": "Krueng Aceh",
+      "based_on": {
+        "historical_entity": "Aceh River valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Aceh Sultanate capital Kutaraja with Krueng Aceh hydronym."
+      }
+    },
+    "c_padang_sidempuan_sumatra": {
+      "english_name": "Batang Angkola",
+      "based_on": {
+        "historical_entity": "Batang Angkola valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. colonial town Padang Sidempuan with Batang Angkola hydronym."
+      }
+    },
+    "c_penang_malay": {
+      "english_name": "Pulau Pinang",
+      "based_on": {
+        "historical_entity": "Pulau Pinang (Betel Nut Island)",
+        "historical_type": "topographic",
+        "notes": "Replaced British-era spelling Penang with indigenous Malay island name Pulau Pinang."
+      }
+    },
+    "c_sungai_petani": {
+      "english_name": "Merbok",
+      "based_on": {
+        "historical_entity": "Merbok River (Kataha / Bujang Valley estuary)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early 20th-c. Sungai Petani with local Merbok River hydronym."
+      }
+    },
+    "c_malaka_malay": {
+      "english_name": "Bertam",
+      "based_on": {
+        "historical_entity": "Bertam River (pre-Melaka river estuary)",
+        "historical_type": "hydronym",
+        "notes": "Replaced c. 1400 Malaka with pre-Melaka Bertam River hydronym."
+      }
+    },
+    "c_kota_tinggi_malay": {
+      "english_name": "Sedili",
+      "based_on": {
+        "historical_entity": "Sedili River basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c. Johor royal capital Kota Tinggi with local Sedili River hydronym."
+      }
+    },
+    "d_riau": {
+      "english_name": "Natuna",
+      "based_on": {
+        "historical_entity": "Natuna and Anambas Archipelago",
+        "historical_type": "tribal_territory",
+        "notes": "Renamed from 17th-c. 'Riau' (which collided with k_SUM_riau) to Natuna matching the actual South China Sea island coordinates."
+      }
+    },
+    "c_riau": {
+      "english_name": "Bunguran",
+      "based_on": {
+        "historical_entity": "Bunguran (Great Natuna Island)",
+        "historical_type": "topographic",
+        "notes": "Renamed from 'Riau' to authentic indigenous Malay name Bunguran for Great Natuna Island."
+      }
+    },
+    "c_phuket": {
+      "english_name": "Thalang",
+      "based_on": {
+        "historical_entity": "Thalang (historical Junk Ceylon / Phuket Island)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern name Phuket with historical pre-modern name Thalang."
+      }
+    },
+    "c_paguhan_java": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding on minor unattested 867 slot."
+      }
+    },
+    "c_sundapura_java": {
+      "holding_867": "temple_citadel_holding",
+      "based_on": {
+        "historical_entity": "Sundapura (Tarumanagara/Sunda sacred center)",
+        "historical_type": "monastery",
+        "notes": "Converted church_holding to Hindu-Buddhist temple_citadel_holding for 867."
+      }
+    },
+    "c_purnajaya_sumatra": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding on minor unattested 867 slot."
+      }
+    },
+    "c_jaring_malay": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding on post-867/minor slot."
+      }
+    },
+    "c_wiang_sa": {
+      "holding_867": "temple_citadel_holding",
+      "based_on": {
+        "historical_entity": "Wiang Sa (Srivijayan/Tambralinga temple city)",
+        "historical_type": "monastery",
+        "notes": "Converted church_holding to Hindu-Buddhist temple_citadel_holding for 867."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

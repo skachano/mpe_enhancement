@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "mode": "baseline_mpe",
+  "mod_dir": "/home/siarzhuk/code/personal/ck3/mpe_enhancement/existing_mods/3726274827",
+  "landed_titles_files_parsed": 9,
+  "tier_counts": {
+    "h": 7,
+    "e": 107,
+    "k": 366,
+    "d": 1578,
+    "c": 5612,
+    "b": 24709
+  },
+  "landable_provinces_total": 24709,
+  "provinces_mapped_to_baronies": 24709,
+  "orphan_landable_provinces": 0,
+  "english_loc_keys_loaded": 132386,
+  "tarraconian_867_check": {
+    "status": "OK",
+    "tarraconian_entries_loaded": 242,
+    "mpe_baronies_matched": 239,
+    "matched_flagged_post_867": 236,
+    "mpe_unmatched_baronies": 24470
+  },
+  "vanilla_ck3_check": {
+    "status": "SKIPPED (not mounted)"
+  },
+  "error_count": 0,
+  "warning_count": 12,
+  "issues": [
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_landed_titles.txt",
+      "key": "d_amalfi",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:1869)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_landed_titles.txt",
+      "key": "d_loulan",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:97109)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_landed_titles.txt",
+      "key": "d_zaragoza",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:1857)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_landed_titles.txt",
+      "key": "k_catalonia",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:128610)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_gutes",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:61944)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_maldives",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:172859)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_makuria",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:153260)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_alodia",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:153266)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_nubia",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:153272)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/00_mpe_extra_titles.txt",
+      "key": "k_blemmyia",
+      "message": "Duplicate title block (first seen in common/landed_titles/00_landed_titles.txt:154110)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/07_pam_ecclesiastical_titles.txt",
+      "key": "d_cd_san_vitale",
+      "message": "Duplicate title block (first seen in common/landed_titles/07_pam_ecclesiastical_titles.txt:298)"
+    },
+    {
+      "gate": "V-TREE",
+      "severity": "warning",
+      "file": "common/landed_titles/07_pam_ecclesiastical_titles.txt",
+      "key": "d_cd_san_stefano",
+      "message": "Duplicate title block (first seen in common/landed_titles/07_pam_ecclesiastical_titles.txt:197)"
+    }
+  ]
+}

@@ -1,0 +1,2458 @@
+	k_italy = {
+		color = { 244 227 160 }
+
+		capital = c_lombardia
+
+		d_friuli = {
+			color = { 135 205 145 }
+			capital = c_friuli
+
+			c_friuli = {
+				color = { 135 205 145 }
+				b_cividale = {
+					province = 17413
+
+					color = { 170 255 170 }
+				}				
+				b_udine = {
+					province = 2510
+
+					color = { 170 255 170 }
+				}
+				b_valvasone = {
+					province = 17414
+
+					color = { 170 255 170 }
+				}
+				b_pordenone = {
+					province = 2513
+
+					color = { 155 255 175 }
+				}
+				b_osopo = {
+					province = 17415
+
+					color = { 155 255 175 }
+				}
+				b_gemona = {
+					province = 17416
+
+					color = { 155 255 175 }
+				}
+				b_spilimbergo = {
+					province = 17417
+
+					color = { 155 255 175 }
+					
+					cultural_names = {
+						name_list_franconian = cn_spengenberg
+						name_list_saxon = cn_spengenberg
+						name_list_swabian = cn_spengenberg
+						name_list_bavarian = cn_spengenberg
+					}
+				}
+			}
+			c_aquileia = {
+				color = { 125 195 135 }
+				b_aquileia = {
+					province = 2508
+
+					color = { 170 255 170 }
+				}
+				b_grado = {
+					province = 2507
+
+					color = { 170 255 170 }
+				}
+				b_farra = {
+					province = 17418
+
+					color = { 170 255 170 }
+				}
+				b_marano = {
+					province = 17419
+
+					color = { 170 255 170 }
+				}
+				b_mortegliano = {
+					province = 17420
+
+					color = { 170 255 170 }
+				}
+				b_caorle = {
+					province = 2512
+
+					color = { 155 255 175 }
+				}
+				b_eraclea = {
+					province = 17427
+
+					color = { 155 255 175 }
+				}
+				b_bibione = {
+					province = 17428
+
+					color = { 155 255 175 }
+				}
+			}
+			c_trieste = {
+				color = { 145 210 155 }
+				b_duino = {
+					province = 17421
+
+					color = { 170 255 170 }
+				}
+				b_monfalcone = {
+					province = 2514
+
+					color = { 170 255 170 }
+				}
+				b_trieste = {
+					province = 17422
+
+					color = { 170 255 170 }
+				}
+				b_kopar = {
+					province = 17423
+
+					color = { 170 255 170 }
+				}
+			}
+			c_carnia = {
+				color = { 120 185 130 }
+				b_tolmezzo = {
+					province = 17424
+
+					color = { 155 255 175 }
+				}
+				b_celina = {
+					province = 17425
+
+					color = { 155 255 175 }
+				}
+				b_toppo = {
+					province = 17426
+
+					color = { 155 255 175 }
+				}
+			}
+			c_oderzo = {
+				color = { 140 200 150 }
+				b_oderzo = {
+					province = 17429
+
+					color = { 155 255 175 }
+				}
+				b_cittanova = {
+					province = 17430
+
+					color = { 155 255 175 }
+				}
+				b_portogruaro = {
+					province = 8766
+
+					color = { 155 255 175 }
+				}
+				b_prata = {
+					province = 17431
+
+					color = { 155 255 175 }
+				}
+				b_ramuscello = {
+					province = 17432
+
+					color = { 155 255 175 }
+				}
+			}
+			c_gorz = {
+				color = { 130 190 140 }
+				b_gorizia = {
+					province = 2516
+
+					color = { 180 255 200 }
+				}
+				b_triglavski = { #Tricorno
+					province = 2515
+
+					color = { 180 255 200 }
+				}
+				b_postojna = { 
+					province = 17433
+
+					color = { 180 255 200 }
+				}
+				b_vipava = { 
+					province = 17434
+
+					color = { 180 255 200 }
+				}
+				b_idria = { 
+					province = 17435
+
+					color = { 180 255 200 }
+				}
+			}
+		}
+		d_verona = {
+			color = { 235 195 115 }
+			capital = c_verona
+
+			c_verona = {
+				color = { 235 195 115 }
+				b_verona = {
+					province = 2501
+
+					color = { 150 245 210 }
+				}
+				b_isola = {
+					province = 17436
+
+					color = { 150 245 210 }
+				}
+				b_lessinia = {
+					province = 2502
+
+					color = { 150 245 210 }
+				}
+				b_garda = {
+					province = 2496
+
+					color = { 150 245 210 }
+				}
+				b_nogara = {
+					province = 17437
+
+					color = { 150 245 210 }
+				}
+				b_soave = {
+					province = 17438
+
+					color = { 150 245 210 }
+				}
+				b_avio = {
+					province = 17439
+
+					color = { 150 245 210 }
+				}
+				b_grezzana = {
+					province = 17440
+
+					color = { 150 245 210 }
+				}
+				b_bardolino = {
+					province = 17441
+
+					color = { 150 245 210 }
+				}
+				b_cerea = {
+					province = 17442
+
+					color = { 150 245 210 }
+				}
+			}
+			c_bassano = {
+				color = { 225 185 105 }
+				b_ceneta = {
+					province = 2511
+
+					color = { 160 225 210 }
+				}
+				b_conegliano = {
+					province = 17458
+
+					color = { 160 225 210 }
+				}
+				b_cordignano = {
+					province = 17459
+
+					color = { 155 255 175 }
+				}
+				b_romano = {
+					province = 17443
+
+					color = { 160 225 210 }
+				}
+				b_cittadella = {
+					province = 17444
+
+					color = { 160 225 210 }
+				}
+				b_asolo = {
+					province = 17445
+
+					color = { 160 225 210 }
+				}
+				b_bassano = {
+					province = 17446
+
+					color = { 130 215 190 }
+				}
+			}
+			c_treviso = {
+				color = { 240 200 125 }
+				b_treviso = {
+					province = 2505
+
+					color = { 160 225 210 }
+				}
+				b_resana = {
+					province = 17447
+
+					color = { 160 225 210 }
+				}
+				b_collalto = {
+					province = 17448
+
+					color = { 160 225 210 }
+				}
+				b_altino = {
+					province = 17449
+
+					color = { 160 225 210 }
+				}
+			}
+			c_vicenza = {
+				color = { 230 190 110 }
+				b_vicenza = {
+					province = 2500
+
+					color = { 160 225 210 }
+				}
+				b_thiene = {
+					province = 17450
+
+					color = { 160 225 210 }
+				}
+				b_arzignano = {
+					province = 17451
+
+					color = { 130 215 190 }
+				}
+				b_schio = {
+					province = 17452
+
+					color = { 130 215 190 }
+				}
+				b_lonigo = {
+					province = 2509
+
+					color = { 130 215 190 }
+				}
+			}
+			c_feltre = {
+				color = { 220 180 100 }
+				b_feltre = {
+					province = 17453
+
+					color = { 160 225 210 }
+				}
+				b_asiago = {
+					province = 17454
+
+					color = { 160 225 210 }
+				}
+				b_tesino = {
+					province = 17455
+
+					color = { 160 225 210 }
+				}
+			}
+			c_belluno = {
+				color = { 215 175 95 }
+				b_belluno = {
+					province = 17456
+
+					color = { 160 225 210 }
+				}
+				b_cadore = {
+					province = 17457
+
+					color = { 160 225 210 }
+				}
+			}
+			c_padua = {
+				color = { 245 205 130 }
+				b_padua = {
+					province = 2503
+
+					color = { 130 215 190 }
+				}
+				b_montegalda = {
+					province = 17460
+
+					color = { 130 215 190 }
+				}
+				b_celsano = {
+					province = 17461
+
+					color = { 130 215 190 }
+				}
+				b_carrara_padua = {
+					province = 17462
+
+					color = { 130 215 190 }
+				}
+				b_piove = {
+					province = 17463
+
+					color = { 130 215 190 }
+				}
+			}
+			c_este = {
+				color = { 235 190 110 }
+				b_montagnana = {
+					province = 2666
+
+					color = { 130 215 190 }
+				}
+				b_este = {
+					province = 8765
+
+					color = { 130 215 190 }
+				}
+				b_monselice = {
+					province = 17464
+
+					color = { 130 215 190 }
+				}
+				b_legnago = {
+					province = 17465
+
+					color = { 130 215 190 }
+				}
+			}
+			c_polesine = {
+				color = { 225 180 100 }
+				b_lendinara = {
+					province = 2525
+
+					color = { 145 230 225 }
+				}
+				b_castelmassa = {
+					province = 17466
+
+					color = { 145 230 225 }
+				}
+				b_vangadizza = {
+					province = 17467
+
+					color = { 145 230 225 }
+				}
+				b_ficarolo = {
+					province = 17468
+
+					color = { 145 230 225 }
+				}
+			}
+		}
+		d_trent = {
+			color = { 225 145 115 }
+			capital = c_trent
+
+			c_trent = {
+				color = { 250 150 220 }
+				b_trento = {
+					province = 2499
+
+					color = { 250 150 220 }
+					
+					cultural_names = {
+						name_list_frankish = cn_trient
+						name_list_franconian = cn_trient
+						name_list_saxon = cn_trient
+						name_list_swabian = cn_trient
+						name_list_bavarian = cn_trient
+					}
+				}
+				b_bolzano = {
+					province = 17581
+
+					color = { 250 150 220 }
+					
+					cultural_names = {
+						name_list_frankish = cn_bozen
+						name_list_franconian = cn_bozen
+						name_list_saxon = cn_bozen
+						name_list_swabian = cn_bozen
+						name_list_bavarian = cn_bozen
+					}
+				}
+				b_salurno = {
+					province = 17582
+
+					color = { 250 150 220 }
+					
+					cultural_names = {
+						name_list_frankish = cn_salurn
+						name_list_franconian = cn_salurn
+						name_list_saxon = cn_salurn
+						name_list_swabian = cn_salurn
+						name_list_bavarian = cn_salurn
+					}
+				}
+				b_rovereto = {
+					province = 17583
+
+					color = { 250 150 220 }
+				}
+				b_telvana = {
+					province = 17584
+
+					color = { 250 150 220 }
+				}
+			}
+			c_eppan = {
+				color = { 250 150 220 }
+				b_cles = {
+					province = 17585
+
+					color = { 250 150 220 }
+				}
+				b_eppan = {
+					province = 2498
+
+					color = { 250 150 220 }
+					
+					cultural_names = {
+						name_list_frankish = cn_eppan
+						name_list_franconian = cn_eppan
+						name_list_saxon = cn_eppan
+						name_list_swabian = cn_eppan
+						name_list_bavarian = cn_eppan
+					}
+				}
+				b_caldaro = {
+					province = 17586
+
+					color = { 250 150 220 }
+					
+					cultural_names = {
+						name_list_frankish = cn_kaltern
+						name_list_franconian = cn_kaltern
+						name_list_saxon = cn_kaltern
+						name_list_swabian = cn_kaltern
+						name_list_bavarian = cn_kaltern
+					}
+				}
+			}
+			c_arco = {
+				color = { 250 150 220 }
+				b_arco = {
+					province = 17587
+
+					color = { 250 150 220 }
+				}
+				b_riva = {	#Riva AKA Riva del Garda
+					province = 2495
+
+					color = { 250 150 220 }
+				}
+				b_stenico = {
+					province = 17588
+
+					color = { 250 150 220 }
+				}
+				b_toblino = {
+					province = 17589
+
+					color = { 250 150 220 }
+				}
+				b_lodrone = {
+					province = 17590
+
+					color = { 250 150 220 }
+				}
+			}
+		}
+		d_piedmonte = {
+			color = { 205 135 195 }
+			capital = c_turin
+
+			c_turin = {
+				color = { 195 115 135 }
+				b_turin = {
+					province = 2041
+
+					color = { 195 115 135 }
+				}
+				b_avigliana = {
+					province = 2042
+
+					color = { 115 25 45 }
+				}
+				b_canavese = {
+					province = 2456
+
+					color = { 115 25 45 }
+				}
+				b_cirie = {
+					province = 17490
+
+					color = { 115 25 45 }
+				}
+				b_pinerolo = {
+					province = 17491
+
+					color = { 115 25 45 }
+				}
+				b_fruttuaria = {
+					province = 17492
+
+					color = { 115 25 45 }
+				}
+				b_novalesa = {
+					province = 17493
+
+					color = { 115 25 45 }
+				}
+				b_perosa = {
+					province = 17494
+
+					color = { 115 25 45 }
+				}
+				b_piossasco = {
+					province = 17495
+
+					color = { 115 25 45 }
+				}
+			}
+			c_chieri = {
+				color = { 90 5 15 }
+				b_chieri = {
+					province = 2045
+
+					color = { 195 115 135 }
+				}
+				b_carmagnola = {
+					province = 17496
+
+					color = { 195 115 135 }
+				}
+				b_gassino = {
+					province = 17497
+
+					color = { 195 115 135 }
+				}
+			}
+			c_canavese = {
+				color = { 115 25 45 }
+				b_ivrea = {
+					province = 16458
+
+					color = { 115 25 45 }
+				}
+				b_rivarolo_canavese = {
+					province = 16459
+
+					color = { 195 115 135 }
+				}
+				b_canave = {
+					province = 16460
+
+					color = { 115 25 45 }
+				}
+				b_bard = {
+					province = 16461
+
+					color = { 115 25 45 }
+				}
+			}
+			c_novara = {
+				color = { 195 140 130 }
+				b_novara = {
+					province = 2471
+
+					color = { 195 140 130 }
+				}
+				b_biandrate = {
+					province = 17501
+
+					color = { 195 140 130 }
+				}
+				b_pombia = {
+					province = 2472
+
+					color = { 240 175 255 }
+				}
+				b_vespolate = {
+					province = 17502
+
+					color = { 240 175 255 }
+				}
+			}
+			c_vercelli = {
+				color = { 195 110 130 }
+				b_vercelli = {
+					province = 2470
+
+					color = { 195 110 130 }
+				}
+				b_masserano = {
+					province = 2473
+
+					color = { 195 110 130 }
+				}
+				b_santhia = {
+					province = 8764
+
+					color = { 195 110 130 }
+				}
+				b_sesia = {
+					province = 17503
+
+					color = { 195 110 130 }
+				}
+				b_biella = {
+					province = 17504
+
+					color = { 195 110 130 }
+				}
+				b_palestro = {
+					province = 17505
+
+					color = { 195 110 130 }
+				}
+				b_masino = {
+					province = 17506
+
+					color = { 195 110 130 }
+				}
+			}
+			c_pombia = {
+				color = { 240 175 255 }
+				b_arona = {
+					province = 17507
+
+					color = { 240 175 255 }
+				}
+				b_domodossola = {
+					province = 17508
+
+					color = { 240 175 255 }
+				}
+				b_orta = {
+					province = 17509
+
+					color = { 240 175 255 }
+				}
+				b_verbania = {
+					province = 17510
+
+					color = { 240 175 255 }
+				}
+			}
+			c_cuneo = {
+				color = { 195 130 145 }
+				b_saluzzo = {
+					province = 2044
+
+					color = { 195 130 145 }
+				}
+				b_cavour = {
+					province = 17511
+
+					color = { 195 130 145 }
+				}
+				b_auriate = {
+					province = 17512
+
+					color = { 195 130 145 }
+				}
+				b_racconigi = {
+					province = 17513
+
+					color = { 195 130 145 }
+				}
+			}
+			c_piedmonte = {
+				color = { 195 130 145 }
+				b_cuneo = {
+					province = 2043
+
+					color = { 195 130 145 }
+				}
+				b_pedona = {
+					province = 17514
+
+					color = { 195 130 145 }
+				}
+				b_savigliano = {
+					province = 17515
+
+					color = { 195 130 145 }
+				}
+				b_fossano = {
+					province = 17516
+
+					color = { 195 130 145 }
+				}
+				b_pollentia = {
+					province = 17517
+
+					color = { 195 130 145 }
+				}
+				b_clavesana = {
+					province = 17518
+
+					color = { 195 130 145 }
+				}
+				b_bagienna = {
+					province = 17519
+
+					color = { 195 130 145 }
+				}
+				b_demonte = {
+					province = 17520
+
+					color = { 195 130 145 }
+				}
+			}
+		}
+		d_monferrato = {
+			color = { 135 175 215 }
+			capital = c_monferrato
+
+			c_monferrato = {
+				color = { 135 175 215 }
+				b_monferrato = {
+					province = 2469
+
+					color = { 195 160 160 }
+				}
+				b_gabiano = {
+					province = 17469
+
+					color = { 195 160 160 }
+				}
+				b_casale = {
+					province = 17470
+
+					color = { 195 160 160 }
+				}
+				b_chivasso = {
+					province = 17471
+
+					color = { 195 115 135 }
+				}
+				b_annone = {
+					province = 17472
+
+					color = { 195 115 135 }
+				}
+				b_masio = {
+					province = 17473
+
+					color = { 195 115 135 }
+				}
+				b_trino = {
+					province = 17474
+
+					color = { 195 115 135 }
+				}
+				b_caluso = {
+					province = 17475
+
+					color = { 195 110 130 }
+				}
+				b_valenza = {
+					province = 17476
+
+					color = { 195 160 160 }
+				}
+				b_bassignana = {
+					province = 17477
+
+					color = { 195 160 160 }
+				}
+				b_marengo = {
+					province = 17478
+
+					color = { 195 160 160 }
+				}
+			}
+			c_asti = {
+				color = { 125 165 205 }
+				b_asti = {
+					province = 17479
+
+					color = { 195 115 135 }
+				}
+				b_cortanze = {
+					province = 17480
+
+					color = { 195 115 135 }
+				}
+				b_monta = {
+					province = 17481
+
+					color = { 195 130 145 }
+				}
+				b_alba_di_monferrato = {
+					province = 2467
+
+					color = { 195 160 160 }
+				}
+			}
+			c_bosco = {
+				color = { 145 185 225 }
+				b_bosco = {
+					province = 17482
+
+					color = { 195 115 135 }
+				}
+				b_acqui = {
+					province = 2468
+
+					color = { 195 160 160 }
+				}
+				b_vasto = {
+					province = 17483
+
+					color = { 195 130 145 }
+				}
+				b_incisa = {
+					province = 17484
+
+					color = { 195 160 160 }
+				}
+			}
+			c_carretto = {
+				color = { 130 170 210 }
+				b_carretto = {
+					province = 17485
+
+					color = { 195 115 135 }
+				}
+				b_serralunga = {
+					province = 17486
+
+					color = { 195 115 135 }
+				}
+				b_giusvalla = {
+					province = 17487
+
+					color = { 244 141 120 }
+				}
+			}
+			c_mondovi = {
+				color = { 140 180 220 }
+				b_mondovi = {
+					province = 8763
+
+					color = { 195 130 145 }
+				}
+				b_ceva = {
+					province = 17488
+
+					color = { 195 130 145 }
+				}
+				b_casotto = {
+					province = 17489
+
+					color = { 195 130 145 }
+				}
+			}
+		}
+		d_genoa = {
+			color = { 195 155 105 }
+			capital = c_genoa
+
+			c_genoa = {
+				color = { 195 155 105 }
+				b_genoa = {
+					province = 2466
+
+					color = { 244 141 120 }
+				}
+				b_aveto = {
+					province = 17592
+
+					color = { 244 141 120 }
+				}
+				b_cremeno = {
+					province = 17595
+
+					color = { 244 141 120 }
+				}
+				b_torriglia = {
+					province = 17596
+
+					color = { 244 141 120 }
+				}
+				b_nervi = {
+					province = 17597
+
+					color = { 244 141 120 }
+				}
+				b_voltri = {
+					province = 27027
+
+					color = { 244 141 120 }
+				}
+			}
+			c_tigullia = {
+				color = { 185 145 95 }
+				b_chiavari = {
+					province = 17594
+
+					color = { 244 141 120 }
+				}
+				b_rapallo = {
+					province = 17591
+
+					color = { 244 141 120 }
+				}
+				b_borzone = {
+					province = 27026
+
+					color = { 244 141 120 }
+				}
+			}
+			c_savona = {
+				color = { 205 165 115 }
+				b_ponzone = {
+					province = 17598
+
+					color = { 195 115 135 }
+				}
+				b_campo = {
+					province = 17599
+
+					color = { 244 141 120 }
+				}
+				b_savona = {
+					province = 2465
+
+					color = { 244 141 120 }
+				}
+				b_arenzano = {
+					province = 17593
+
+					color = { 244 141 120 }
+				}
+				b_noli = {
+					province = 17600
+
+					color = { 244 141 120 }
+				}
+				b_loano = {
+					province = 17601
+
+					color = { 244 141 120 }
+				}
+			}
+			c_ventimiglia = {
+				color = { 190 150 100 }
+				b_ventimiglia = {
+					province = 2022
+
+					color = { 244 141 120 }
+				}
+				b_san_remo = {
+					province = 17602
+
+					color = { 244 141 120 }
+				}
+				b_badalucco = {
+					province = 17605
+
+					color = { 244 141 120 }
+				}
+				b_menton = {
+					province = 17607
+					
+					color = { 195 75 90 }
+				}
+				b_monaco = {
+					province = 17608
+					
+					color = { 195 75 90 }
+				}
+			}
+			c_albenga = {
+				color = { 200 160 110 }
+				b_albenga = {
+					province = 17603
+
+					color = { 244 141 120 }
+				}
+				b_oneglia = {
+					province = 17604
+
+					color = { 244 141 120 }
+				}
+				b_toirano = {
+					province = 17606
+
+					color = { 244 141 120 }
+				}
+			}
+			c_luni = {
+				color = { 180 140 90 }
+				b_carrara = {
+					province = 17609
+
+					color = { 215 120 130 }
+				}
+				b_luni = {
+					province = 2531
+
+					color = { 215 120 130 }
+				}
+				b_pontremoli = {
+					province = 17610
+
+					color = { 215 120 130 }
+				}
+				b_fivizzano = {
+					province = 17611
+
+					color = { 215 120 130 }
+				}
+				b_aulla = {
+					province = 17612
+
+					color = { 215 120 130 }
+				}
+				b_arcola = {
+					province = 27028
+
+					color = { 215 120 130 }
+				}
+				b_massa_carrara = {
+					province = 27029
+
+					color = { 215 120 130 }
+				}
+			}
+			c_lavagna = {
+				color = { 195 155 105 }
+				b_lavagna = {
+					province = 2485
+
+					color = { 215 120 130 }
+				}
+				b_portovenere = {
+					province = 17613
+
+					color = { 215 120 130 }
+				}
+				b_varese_ligure = {
+					province = 17614
+
+					color = { 215 120 130 }
+				}
+				b_brugnato = {
+					province = 17615
+
+					color = { 215 120 130 }
+				}
+			}
+		}
+		d_lombardia = {
+			color = { 215 115 130 }
+			capital = c_lombardia
+
+			c_lombardia = {
+				color = { 185 120 205 }
+				b_milano = {
+					province = 2482
+
+					color = { 185 120 205 }
+				}
+				b_monza = {
+					province = 2481
+
+					color = { 185 120 205 }
+				}
+				b_rho = {
+					province = 17521
+
+					color = { 185 120 205 }
+				}
+				b_landriano = {
+					province = 17522
+
+					color = { 185 120 205 }
+				}
+				b_merate = {
+					province = 17523
+
+					color = { 185 120 205 }
+				}
+				b_gorgonzola = {
+					province = 17524
+
+					color = { 185 120 205 }
+				}
+			}
+			c_seprio = {
+				color = { 170 150 190 }
+				b_castelseprio = {
+					province = 26917
+
+					color = { 240 175 255 }
+				}
+				b_gallarate = {
+					province = 2480
+
+					color = { 185 120 205 }
+				}
+				b_varese = {
+					province = 2479
+
+					color = { 240 175 255 }
+				}
+				b_germignaga = {
+					province = 17527
+
+					color = { 240 175 255 }
+				}
+				b_angera = {
+					province = 26918
+
+					color = { 240 175 255 }
+				}
+				b_besozzo = {
+					province = 26919
+
+					color = { 240 175 255 }
+				}
+			}
+			c_burgaria = {
+				color = { 170 150 190 }
+				b_parabiago = {
+					province = 26916
+
+					color = { 240 175 255 }
+				}
+				b_legnano = {
+					province = 26915
+
+					color = { 240 175 255 }
+				}
+				b_saronno = {
+					province = 17525
+
+					color = { 185 120 205 }
+				}
+				b_castano = {
+					province = 17526
+
+					color = { 185 120 205 }
+				}
+			}
+			c_brescia = {
+				color = { 170 150 190 }
+				b_brescia = {
+					province = 2494
+
+					color = { 170 150 190 }
+				}
+				b_leno = {
+					province = 17528
+
+					color = { 170 150 190 }
+				}
+				b_iseo = {
+					province = 17529
+
+					color = { 170 150 190 }
+				}
+				b_chiari = {
+					province = 8762
+
+					color = { 170 150 190 }
+				}
+				b_bedizzole = {
+					province = 17530
+
+					color = { 170 150 190 }
+				}
+				b_sirmione = {
+					province = 17531
+
+					color = { 170 150 190 }
+				}
+				b_montichiari = {
+					province = 17532
+
+					color = { 170 150 190 }
+				}
+				b_salo = {
+					province = 17533
+
+					color = { 170 150 190 }
+				}
+				b_bovegno = {
+					province = 8761
+
+					color = { 250 150 220 }
+				}
+				b_val_camonica = {
+					province = 17534
+
+					color = { 250 150 220 }
+				}
+				b_san_salvatore_brescia = {
+					province = 17535
+
+					color = { 170 150 190 }
+				}
+			}
+			c_bergamo = {
+				color = { 170 150 190 }
+				b_bergamo = {
+					province = 2493
+
+					color = { 170 150 190 }
+				}
+				b_lecco = {
+					province = 17536
+
+					color = { 170 150 190 }
+				}
+				b_clusone = {
+					province = 17537
+
+					color = { 170 150 190 }
+				}
+				b_trezzo = {
+					province = 17538
+
+					color = { 170 150 190 }
+				}
+				b_telgate = {
+					province = 17539
+
+					color = { 170 150 190 }
+				}
+				b_cortenuova = {
+					province = 17540
+
+					color = { 170 150 190 }
+				}
+				b_brembana = {
+					province = 27025
+
+					color = { 170 150 190 }
+				}
+			}
+			c_valtelina = {
+				color = { 170 150 190 }
+				b_sondrio = {
+					province = 17541
+
+					color = { 240 175 255 }
+				}
+				b_tirano = {
+					province = 17542
+
+					color = { 240 175 255 }
+				}
+				b_bormio = {
+					province = 17543
+
+					color = { 240 175 255 }
+				}
+				b_teglio = {
+					province = 26996
+
+					color = { 240 175 255 }
+				}
+				b_grosio = {
+					province = 26997
+
+					color = { 240 175 255 }
+				}
+			}
+			c_como = {
+				color = { 240 175 255 }
+				b_como = {
+					province = 17544
+
+					color = { 240 175 255 }
+				}
+				b_erba = {
+					province = 17545
+
+					color = { 240 175 255 }
+				}
+				b_nesso = {
+					province = 17546
+
+					color = { 240 175 255 }
+				}
+				b_menasio = {
+					province = 27030
+
+					color = { 240 175 255 }
+				}
+			}
+			c_ticino = {
+				color = { 240 175 255 }
+				b_lugano = {
+					province = 2477
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_lugan
+						name_list_swabian = cn_lugan
+						name_list_franconian = cn_lugan
+						name_list_bavarian = cn_lugan
+						name_list_saxon = cn_lugan
+					}
+				}
+				b_bellinzona = {
+					province = 2478
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_bellenz
+						name_list_swabian = cn_bellenz
+						name_list_franconian = cn_bellenz
+						name_list_bavarian = cn_bellenz
+						name_list_saxon = cn_bellenz
+					}
+				}
+				b_locarno = {
+					province = 17547
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_luggarus
+						name_list_swabian = cn_luggarus
+						name_list_franconian = cn_luggarus
+						name_list_bavarian = cn_luggarus
+						name_list_saxon = cn_luggarus
+					}
+				}
+				b_misox = {
+					province = 17548
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_misox
+						name_list_swabian = cn_misox
+						name_list_franconian = cn_misox
+						name_list_bavarian = cn_misox
+						name_list_saxon = cn_misox
+					}
+				}
+				b_biasca = {
+					province = 27091
+
+					color = { 240 175 255 }
+				}
+			}
+			c_chiavenna = {
+				color = { 240 175 255 }
+				b_chiavenna = {
+					province = 17549
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_claven
+						name_list_swabian = cn_claven
+						name_list_franconian = cn_claven
+						name_list_bavarian = cn_claven
+						name_list_saxon = cn_claven
+					}
+				}
+				b_morbegno = {
+					province = 17550
+
+					color = { 240 175 255 }
+
+					cultural_names = {
+						name_list_frankish = cn_morbend
+						name_list_swabian = cn_morbend
+						name_list_franconian = cn_morbend
+						name_list_bavarian = cn_morbend
+						name_list_saxon = cn_morbend
+					}
+				}
+				b_san_giacum = {
+					province = 26994
+
+					color = { 240 175 255 }
+				}
+				b_traona = {
+					province = 26995
+
+					color = { 240 175 255 }
+				}
+			}
+			c_pavia = {
+				color = { 200 155 255 }
+				b_pavia = {
+					province = 2475
+
+					color = { 200 155 255 }
+				}
+				b_magenta = {
+					province = 17551
+
+					color = { 200 155 255 }
+				}
+				b_corteolona = {
+					province = 17552
+
+					color = { 200 155 255 }
+				}
+				b_binasco = {
+					province = 17553
+
+					color = { 200 155 255 }
+				}
+			}
+			c_lodi = {
+				color = { 220 135 255 }
+				b_brembio = {
+					province = 17554
+
+					color = { 200 155 255 }
+				}
+				b_lodi = {
+					province = 2476
+
+					color = { 200 155 255 }
+				}
+				b_codogno = {
+					province = 17555
+
+					color = { 200 155 255 }
+				}
+			}
+			c_lomello = {
+				color = { 220 135 255 }
+				b_lomello = {
+					province = 17556
+
+					color = { 200 155 255 }
+				}
+				b_vigevano = {
+					province = 2474
+
+					color = { 200 155 255 }
+				}
+				b_garlasco = {
+					province = 17557
+
+					color = { 200 155 255 }
+				}
+				b_mortara = {
+					province = 17558
+
+					color = { 200 155 255 }
+				}
+			}
+			c_crema = {
+				color = { 220 160 210 }
+				b_crema = {
+					province = 2492
+
+					color = { 220 160 210 }
+				}
+				b_treviglio = {
+					province = 17559
+
+					color = { 220 160 210 }
+				}
+				b_spino = {
+					province = 17560
+
+					color = { 220 160 210 }
+				}
+				b_caravaggio = {
+					province = 17561
+
+					color = { 220 160 210 }
+				}
+			}
+			c_cremona = {
+				color = { 220 160 210 }
+				b_cremona = {
+					province = 2491
+
+					color = { 220 160 210 }
+				}
+				b_casalmaggiore = {
+					province = 17562
+
+					color = { 220 160 210 }
+				}
+				b_soncino = {
+					province = 17563
+
+					color = { 220 160 210 }
+				}
+				b_bressanoro = {
+					province = 17564
+
+					color = { 220 160 210 }
+				}
+				b_piadena = {
+					province = 17565
+
+					color = { 220 160 210 }
+				}
+				b_pontevico = {
+					province = 17566
+
+					color = { 220 160 210 }
+				}
+				b_sospiro = {
+					province = 27024
+
+					color = { 220 160 210 }
+				}
+			}
+		}
+		d_cispadana = {
+			color = { 190 120 175 }
+			capital = c_piacenza
+
+			c_piacenza = {
+				color = { 255 160 195 }
+				b_piacenza = {
+					province = 2488
+
+					color = { 255 160 195 }
+				}
+				b_roncaglia = {
+					province = 2489
+
+					color = { 220 160 210 }
+				}
+				b_busseto = {
+					province = 17571
+
+					color = { 220 160 210 }
+				}
+				b_san_sisto = {
+					province = 17572
+
+					color = { 255 160 195 }
+				}
+				b_gropparello = {
+					province = 17573
+
+					color = { 255 160 195 }
+				}
+				b_florentiola = {
+					province = 17574
+
+					color = { 255 160 195 }
+				}
+			}
+			c_fidentia = {
+				color = { 255 160 195 }
+				b_borgosandonnino = {
+					province = 17567
+
+					color = { 255 160 195 }
+				}
+				b_fornovo = {
+					province = 17568
+
+					color = { 255 160 195 }
+				}
+				b_castellarquato = {
+					province = 2490
+
+					color = { 255 160 195 }
+				}
+				b_borgo_taro = {
+					province = 17569
+
+					color = { 215 175 205 }
+				}
+				b_bardi = {
+					province = 17570
+
+					color = { 215 175 205 }
+				}
+			}
+			c_bobbio = {
+				color = { 255 160 195 }
+				b_bobbio = {
+					province = 17575
+
+					color = { 255 160 195 }
+				}
+				b_varzi = {
+					province = 17576
+
+					color = { 255 160 195 }
+				}
+				b_zavattarello = {
+					province = 17577
+
+					color = { 255 160 195 }
+				}
+			}
+			c_tortona = {
+				color = { 170 105 195 }
+				b_tortona = {
+					province = 2483
+
+					color = { 170 105 195 }
+				}
+				b_voghera = {
+					province = 2487
+
+					color = { 170 105 195 }
+				}
+				b_stradella = {
+					province = 17578
+
+					color = { 170 105 195 }
+				}
+				b_fortunago = {
+					province = 17579
+
+					color = { 170 105 195 }
+				}
+				b_olubra = {
+					province = 17580
+
+					color = { 170 105 195 }
+				}
+				b_casteggio = {
+					province = 26914
+
+					color = { 170 105 195 }
+					
+					cultural_names = {
+						name_list_roman = cn_clastidium
+					}
+				}
+			}
+		}
+		d_emilia = {
+			color = { 130 195 175 }
+			capital = c_modena
+
+			c_modena = {
+				color = { 130 195 175 }
+				b_modena = {
+					province = 2541
+
+					color = { 230 185 185 }
+				}
+				b_nonantola = {
+					province = 17617
+
+					color = { 230 185 185 }
+				}
+				b_vignola = {
+					province = 17618
+
+					color = { 230 185 185 }
+				}
+				b_fossalta = {
+					province = 26937
+
+					color = { 230 185 185 }
+				}
+				b_mirandola = {
+					province = 17638
+
+					color = { 225 175 205 }
+				}
+				b_finale_emilia = {
+					province = 17639
+
+					color = { 225 175 205 }
+				}
+			}
+			c_frignano = {
+				color = { 120 185 165 }
+				b_sestola = {
+					province = 26938
+
+					color = { 230 185 185 }
+				}
+				b_pavullo = {
+					province = 2540
+
+					color = { 230 185 185 }
+				}
+				b_sassuolo = {
+					province = 17616
+
+					color = { 230 185 185 }
+				}
+				b_frignano = {
+					province = 17619
+
+					color = { 230 185 185 }
+				}
+			}
+			c_reggio = {
+				color = { 140 205 185 }
+				b_reggio_emilia = {
+					province = 2534
+
+					color = { 230 185 185 }
+				}
+				b_arceto = {
+					province = 17622
+
+					color = { 230 185 185 }
+				}
+				b_carpi = {
+					province = 17621
+
+					color = { 230 185 185 }
+				}
+				b_bagnolo = {
+					province = 26939
+
+					color = { 230 185 185 }
+				}
+				b_guastalla = {
+					province = 17636
+
+					color = { 215 175 205 }
+				}
+				b_novellara = {
+					province = 17637
+
+					color = { 215 175 205 }
+				}
+			}
+			c_canossa = {
+				color = { 125 190 170 }
+				b_canossa = {
+					province = 2535
+
+					color = { 230 185 185 }
+				}
+				b_felina = {
+					province = 17620
+
+					color = { 230 185 185 }
+				}
+				b_sarzano = {
+					province = 17623
+
+					color = { 230 185 185 }
+				}
+				b_carpineti = {
+					province = 26993
+
+					color = { 230 185 185 }
+				}
+			}
+			c_parma = {
+				color = { 135 200 180 }
+				b_parma = {
+					province = 2532
+
+					color = { 255 160 195 }
+				}
+				b_berceto = {
+					province = 17624
+
+					color = { 255 160 195 }
+				}
+				b_brescello = {
+					province = 2533
+
+					color = { 215 175 205 }
+				}
+				b_torrechiara = {
+					province = 17625
+
+					color = { 215 175 205 }
+				}
+				b_montechiarugolo = {
+					province = 17626
+
+					color = { 215 175 205 }
+				}
+				b_palasone = {
+					province = 26992
+
+					color = { 215 175 205 }
+				}
+			}
+			c_mantua = {
+				color = { 145 210 190 }
+				b_mantua = {
+					province = 2497
+
+					color = { 215 175 205 }
+				}
+				b_goito = {
+					province = 17627
+
+					color = { 215 175 205 }
+				}
+				b_rodigo = {
+					province = 17628
+
+					color = { 215 175 205 }
+				}
+				b_sabbioneta = {
+					province = 17629
+
+					color = { 215 175 205 }
+				}
+				b_ostiglia = {
+					province = 17630
+
+					color = { 215 175 205 }
+				}
+				b_asola = {
+					province = 17631
+
+					color = { 170 150 190 }
+				}
+				b_marmirolo = {
+					province = 17632
+
+					color = { 170 150 190 }
+				}
+			}
+			c_gonzaga = {
+				color = { 130 195 175 }
+				b_gonzaga = {
+					province = 17633
+
+					color = { 215 175 205 }
+				}
+				b_luzzara = {
+					province = 2530
+
+					color = { 215 175 205 }
+				}
+				b_felonica = {
+					province = 17634
+
+					color = { 215 175 205 }
+				}
+				b_poggio_rusco = {
+					province = 17635
+
+					color = { 215 175 205 }
+				}
+			}
+		}
+		d_pisa = {
+			color = { 155 205 130 }
+			capital = c_pisa
+
+			c_pisa = {
+				color = { 180 186 30 }
+				b_pisa = {
+					province = 2536
+
+					color = { 180 186 30 }
+				}
+				b_porto_pisano = {
+					province = 2557
+
+					color = { 180 186 30 }
+				}
+				b_rosignano = {
+					province = 17640
+
+					color = { 180 186 30 }
+				}
+				b_cascina = {
+					province = 17641
+
+					color = { 180 186 30 }
+				}
+				b_lari = {
+					province = 17642
+
+					color = { 180 186 30 }
+				}
+				b_livorno = {
+					province = 17643
+
+					color = { 180 186 30 }
+				}
+			}
+			c_piombino = {
+				color = { 180 186 30 }
+				b_cecina = {
+					province = 17644
+
+					color = { 180 186 30 }
+				}
+				b_piombino = {
+					province = 2561
+
+					color = { 180 186 30 }
+				}
+				b_massamaritima = {
+					province = 17645
+
+					color = { 180 186 30 }
+				}
+				b_scarlino = {
+					province = 17646
+
+					color = { 180 186 30 }
+				}
+				b_donoratico = {
+					province = 17647
+
+					color = { 180 186 30 }
+				}
+				b_monteverdi = {
+					province = 17648
+
+					color = { 180 186 30 }
+				}
+			}
+			c_elba = {
+				color = { 180 186 30 }
+				b_elba = {
+					province = 17649
+
+					color = { 180 186 30 }
+				}
+				b_marciana = {
+					province = 17650
+
+					color = { 180 186 30 }
+				}
+			}
+		}
+		d_toscana = {
+			color = { 235 185 110 }
+			capital = c_firenze
+
+			c_firenze = {
+				color = { 235 185 110 }
+				b_firenze = {
+					province = 2543
+
+					color = { 232 190 25 }
+				}
+				b_impruneta = {
+					province = 2559
+
+					color = { 232 190 25 }
+				}
+				b_certaldo = {
+					province = 17651
+
+					color = { 232 190 25 }
+				}
+				b_signa = {
+					province = 17652
+
+					color = { 232 190 25 }
+				}
+				b_sanminiato = {
+					province = 17658
+
+					color = { 232 190 25 }
+				}
+				b_empoli = {
+					province = 2563
+
+					color = { 232 190 25 }
+				}
+				b_pontedera = {
+					province = 17659
+
+					color = { 232 190 25 }
+				}
+			}
+			c_fiesole = {
+				color = { 225 175 100 }
+				b_fiesole = {
+					province = 17653
+
+					color = { 230 155 15 }
+				}
+				b_reggello = {
+					province = 17654
+
+					color = { 230 155 15 }
+				}
+				b_montevarchi = {
+					province = 17655
+
+					color = { 232 190 25 }
+				}
+				b_nipozzano = {
+					province = 17656
+
+					color = { 232 190 25 }
+				}
+			}
+			c_casentino = {
+				color = { 240 190 115 }
+				b_casentino = {
+					province = 2553
+
+					color = { 209 125 105 }
+				}
+				b_camaldoli = {
+					province = 2551
+
+					color = { 209 125 105 }
+				}
+				b_modigliana = {
+					province = 17657
+
+					color = { 209 125 105 }
+				}
+			}
+			c_volterra = {
+				color = { 230 180 105 }
+				b_montaione = {
+					province = 17663
+
+					color = { 232 190 25 }
+				}
+				b_volterra = {
+					province = 2558
+
+					color = { 232 190 25 }
+				}
+				b_pisano = {
+					province = 17664
+
+					color = { 232 190 25 }
+				}
+				b_peccioli = {
+					province = 27047
+
+					color = { 232 190 25 }
+				}
+			}
+			c_lucca = {
+				color = { 220 170 95 }
+				b_lucca = {
+					province = 2537
+
+					color = { 235 210 65 }
+				}
+				b_versilia = {
+					province = 17665
+
+					color = { 180 186 30 }
+				}
+				b_camaiore = {
+					province = 17666
+
+					color = { 235 210 65 }
+				}
+				b_marlia = {
+					province = 17667
+
+					color = { 235 210 65 }
+				}
+				b_garfagnana = {
+					province = 17668
+
+					color = { 235 210 65 }
+				}
+				b_bargiglio = {
+					province = 17669
+
+					color = { 235 210 65 }
+				}
+			}
+			c_guidi = {
+				color = { 245 195 120 }
+				b_pistorja = {
+					province = 2545
+
+					color = { 235 210 65 }
+				}
+				b_mogne = {
+					province = 17670
+
+					color = { 235 210 65 }
+				}
+				b_cerbaia = {
+					province = 17671
+
+					color = { 235 210 65 }
+				}
+				b_prato = {
+					province = 17660
+
+					color = { 232 190 25 }
+				}
+				b_mugello = {
+					province = 17661
+
+					color = { 209 125 105 }
+				}
+				b_barberino = {
+					province = 17662
+
+					color = { 209 125 105 }
+				}
+			}
+			c_nievole = {
+				color = { 235 185 110 }
+				b_altopascio = { #Pistoia
+					province = 2538
+
+					color = { 235 210 65 }
+				}
+				b_vinci = {
+					province = 17672
+
+					color = { 235 210 65 }
+				}
+				b_nievole = {
+					province = 17673
+
+					color = { 235 210 65 }
+				}
+				b_fucecchio = {
+					province = 17674
+
+					color = { 235 210 65 }
+				}
+			}
+			c_arezzo = {
+				color = { 225 175 100 }
+				b_arezzo = {
+					province = 2554
+
+					color = { 230 155 15 }
+				}
+				b_vallombrosa = {
+					province = 2544
+
+					color = { 230 155 15 }
+				}
+				b_bibbiena = {
+					province = 17675
+
+					color = { 230 155 15 }
+				}
+				b_subbiano = {
+					province = 17676
+
+					color = { 230 155 15 }
+				}
+			}
+			c_cortona = {
+				color = { 240 190 115 }
+				b_sinalunga = {
+					province = 8760
+
+					color = { 205 175 25 }
+				}
+				b_cortona = {
+					province = 2564
+
+					color = { 230 155 15 }
+				}
+				b_castiglion = {
+					province = 17677
+
+					color = { 230 155 15 }
+				}
+			}
+			c_siena = {
+				color = { 230 180 105 }
+				b_siena = {
+					province = 2560
+
+					color = { 205 175 25 }
+				}
+				b_san_gimignano = {
+					province = 17678
+
+					color = { 205 175 25 }
+				}
+				b_chianti = {
+					province = 17679
+
+					color = { 205 175 25 }
+				}
+				b_casole_delsa = {
+					province = 27046
+
+					color = { 205 175 25 }
+				}
+				b_berardenga = {
+					province = 17680
+
+					color = { 205 175 25 }
+				}
+				b_asciano = {
+					province = 17681
+
+					color = { 205 175 25 }
+				}
+				b_valdambra = {
+					province = 17682
+
+					color = { 205 175 25 }
+				}
+			}
+			c_chiusi = {
+				color = { 220 170 95 }
+				b_chiusi = {
+					province = 2565
+
+					color = { 205 175 25 }
+				
+					cultural_names = {
+						name_list_roman = cn_clusium
+					}
+				}
+				b_montepulciano = {
+					province = 17683
+
+					color = { 205 175 25 }
+				}
+				b_radicofani = {
+					province = 17684
+
+					color = { 205 175 25 }
+				}
+				b_san_salvatore = {
+					province = 17685
+
+					color = { 205 175 25 }
+				}
+				b_castiglione_chiusino = {
+					province = 27045
+
+					color = { 205 175 25 }
+				}
+			}
+			c_montalcino = {
+				color = { 245 195 120 }
+				b_montieri = {
+					province = 17686
+
+					color = { 205 175 25 }
+				}
+				b_montalcino = {
+					province = 2567
+
+					color = { 205 175 25 }
+				}
+				b_santa_fiora = {
+					province = 17687
+
+					color = { 205 175 25 }
+				}
+				b_paganico = {
+					province = 17688
+
+					color = { 205 175 25 }
+				}
+				b_montemassi = {
+					province = 17694
+
+					color = { 250 210 5 }
+				}
+			}
+			c_orbetello = {
+				color = { 235 185 110 }
+				b_orbetello = {
+					province = 2569
+
+					color = { 250 210 5 }
+				
+					cultural_names = {
+						name_list_roman = cn_orbetellum
+					}
+				}
+				b_talamone = {
+					province = 17689
+
+					color = { 250 210 5 }
+				}
+				b_capalbio = {
+					province = 17690
+
+					color = { 250 210 5 }
+				}
+			}
+			c_grosseto = {
+				color = { 225 175 100 }
+				b_castigliano = {
+					province = 17691
+
+					color = { 250 210 5 }
+				}
+				b_grosseto = {
+					province = 2562
+
+					color = { 250 210 5 }
+				}
+				b_vetulonia = {
+					province = 17692
+
+					color = { 250 210 5 }
+				}
+				b_roselle = {
+					province = 17693
+
+					color = { 250 210 5 }
+				}
+			}
+			c_soana = {
+				color = { 240 190 115 }
+				b_saturnia = {
+					province = 17695
+
+					color = { 250 210 5 }
+				}
+				b_soana = {
+					province = 2570
+
+					color = { 250 210 5 }
+				}
+				b_silvana = {
+					province = 17696
+
+					color = { 250 210 5 }
+				}
+			}
+			c_castro = {
+				color = { 230 180 105 }
+				b_farnese = {
+					province = 17698
+
+					color = { 250 210 5 }
+				
+					cultural_names = {
+						name_list_roman = cn_castrum
+					}
+				}
+				b_vulci = {
+					province = 17697
+
+					color = { 250 210 5 }
+				}
+				b_montalto = {
+					province = 17699
+
+					color = { 250 210 5 }
+				}
+				b_bisenzio = {
+					province = 17700
+
+					color = { 250 210 5 }
+				}
+			}
+		}
+	}

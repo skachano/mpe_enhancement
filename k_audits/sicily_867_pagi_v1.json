@@ -1,0 +1,972 @@
+{
+  "target_kingdom": "k_sicily",
+  "description": "867 Sicily v1 (balanced): split d_sicily into d_val_di_mazara (8c) and d_val_demone (9c); folded d_sorrento into d_napoli; retained d_amalfi (1c) as maritime staging.",
+  "duchies": {
+    "d_val_di_mazara": {
+      "capital": "c_palermo",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_palermo": {
+          "color": [
+            155,
+            254,
+            86
+          ],
+          "baronies": [
+            "b_palermo",
+            "b_carini",
+            "b_solanto",
+            "b_monreale",
+            "b_misilmeri"
+          ]
+        },
+        "c_mazara": {
+          "color": [
+            155,
+            254,
+            86
+          ],
+          "baronies": [
+            "b_salemi",
+            "b_mazara",
+            "b_sciacca",
+            "b_bivona",
+            "b_corleone",
+            "b_entella",
+            "b_castelvetrano"
+          ]
+        },
+        "c_marsala": {
+          "color": [
+            155,
+            254,
+            86
+          ],
+          "baronies": [
+            "b_trapani",
+            "b_marsala",
+            "b_calatafimi",
+            "b_erice",
+            "b_pantelleria",
+            "b_faugnana",
+            "b_motya",
+            "b_alcamo"
+          ]
+        },
+        "c_geraci": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_geraci",
+            "b_cefalu",
+            "b_collesano",
+            "b_termini"
+          ]
+        },
+        "c_agrigento": {
+          "color": [
+            125,
+            230,
+            110
+          ],
+          "baronies": [
+            "b_agricento",
+            "b_cammarata",
+            "b_naro",
+            "b_siculiana",
+            "b_mussomeli"
+          ]
+        },
+        "c_butera": {
+          "color": [
+            115,
+            195,
+            85
+          ],
+          "baronies": [
+            "b_butera",
+            "b_licata",
+            "b_caltagirone",
+            "b_gela"
+          ]
+        },
+        "c_modica": {
+          "color": [
+            115,
+            195,
+            85
+          ],
+          "baronies": [
+            "b_modica",
+            "b_gulfi",
+            "b_camerina",
+            "b_ragusa_sicily",
+            "b_mineo"
+          ]
+        },
+        "c_malta": {
+          "color": [
+            120,
+            255,
+            60
+          ],
+          "baronies": [
+            "b_malta",
+            "b_gozo2",
+            "b_valetta",
+            "b_lampedusa"
+          ]
+        }
+      }
+    },
+    "d_val_demone": {
+      "capital": "c_messina",
+      "color": [
+        110,
+        185,
+        165
+      ],
+      "counties": {
+        "c_messina": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_messina",
+            "b_milazzo",
+            "b_scaletta",
+            "b_lipari"
+          ]
+        },
+        "c_catania": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_catania",
+            "b_judica",
+            "b_aidone",
+            "b_xirumi"
+          ]
+        },
+        "c_demona": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_demenna",
+            "b_mistretta",
+            "b_naso",
+            "b_fragala"
+          ]
+        },
+        "c_paterno": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_paterno2",
+            "b_centuripe",
+            "b_troina"
+          ]
+        },
+        "c_taormina": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_taormina",
+            "b_mascali",
+            "b_aci"
+          ]
+        },
+        "c_aderno": {
+          "color": [
+            160,
+            210,
+            100
+          ],
+          "baronies": [
+            "b_aderno",
+            "b_randazzo",
+            "b_mankarru",
+            "b_patti"
+          ]
+        },
+        "c_siracusa": {
+          "color": [
+            115,
+            195,
+            85
+          ],
+          "baronies": [
+            "b_syracusa",
+            "b_lentini",
+            "b_agosta"
+          ]
+        },
+        "c_noto_sicily": {
+          "color": [
+            115,
+            195,
+            85
+          ],
+          "baronies": [
+            "b_noto",
+            "b_pantalica",
+            "b_pachina"
+          ]
+        },
+        "c_henna": {
+          "color": [
+            125,
+            230,
+            110
+          ],
+          "baronies": [
+            "b_castrogiovanni",
+            "b_caltavuturo",
+            "b_cerami",
+            "b_petralia",
+            "b_mazzarino",
+            "b_caltanisetta"
+          ]
+        }
+      }
+    },
+    "d_benevento": {
+      "capital": "c_benevento",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_benevento": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_benevento",
+            "b_tocco"
+          ]
+        },
+        "c_irpinia": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_avellino",
+            "b_conza",
+            "b_ariano",
+            "b_nusco",
+            "b_aquilonia",
+            "b_foiano",
+            "b_montefusco"
+          ]
+        },
+        "c_samnium": {
+          "color": [
+            189,
+            140,
+            55
+          ],
+          "baronies": [
+            "b_campobasso",
+            "b_trivento",
+            "b_montecorvino",
+            "b_sepino",
+            "b_faifoli"
+          ]
+        },
+        "c_loritello": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_loritello",
+            "b_termoli",
+            "b_larino",
+            "b_civitate"
+          ]
+        },
+        "c_alife": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_alife",
+            "b_telese",
+            "b_caiatia"
+          ]
+        },
+        "c_molise": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_bojano",
+            "b_isernia",
+            "b_miranda"
+          ]
+        },
+        "c_foggia": {
+          "color": [
+            169,
+            150,
+            45
+          ],
+          "baronies": [
+            "b_monte_santangelo",
+            "b_lesina",
+            "b_vieste",
+            "b_gargano"
+          ]
+        },
+        "c_lucera": {
+          "color": [
+            189,
+            150,
+            55
+          ],
+          "baronies": [
+            "b_lucera",
+            "b_fiorentino",
+            "b_rignano",
+            "b_draconaria"
+          ]
+        },
+        "c_capitanata": {
+          "color": [
+            162,
+            157,
+            48
+          ],
+          "baronies": [
+            "b_siponto",
+            "b_cerignola",
+            "b_foggia",
+            "b_salapia",
+            "b_ordona",
+            "b_cannae"
+          ]
+        },
+        "c_bovino": {
+          "color": [
+            152,
+            147,
+            48
+          ],
+          "baronies": [
+            "b_troia",
+            "b_ascoli",
+            "b_bovino"
+          ]
+        }
+      }
+    },
+    "d_capua": {
+      "capital": "c_capua",
+      "color": [
+        235,
+        205,
+        130
+      ],
+      "counties": {
+        "c_capua": {
+          "color": [
+            240,
+            209,
+            100
+          ],
+          "baronies": [
+            "b_capua",
+            "b_caserta",
+            "b_sessa",
+            "b_cales",
+            "b_sinuessa"
+          ]
+        },
+        "c_teano": {
+          "color": [
+            240,
+            209,
+            100
+          ],
+          "baronies": [
+            "b_teano",
+            "b_cassino",
+            "b_san_vincenzo",
+            "b_venafro"
+          ]
+        },
+        "c_aquino": {
+          "color": [
+            240,
+            209,
+            100
+          ],
+          "baronies": [
+            "b_aquino",
+            "b_atina",
+            "b_sora",
+            "b_arce"
+          ]
+        }
+      }
+    },
+    "d_gaeta": {
+      "capital": "c_gaeta",
+      "color": [
+        150,
+        185,
+        225
+      ],
+      "counties": {
+        "c_gaeta": {
+          "color": [
+            240,
+            209,
+            100
+          ],
+          "baronies": [
+            "b_gaeta",
+            "b_minturno",
+            "b_formia"
+          ]
+        },
+        "c_pontecorvo": {
+          "color": [
+            230,
+            219,
+            100
+          ],
+          "baronies": [
+            "b_pontecorvo",
+            "b_fratte"
+          ]
+        },
+        "c_fondi": {
+          "color": [
+            240,
+            219,
+            100
+          ],
+          "baronies": [
+            "b_fondi",
+            "b_itri",
+            "b_sperlonga"
+          ]
+        }
+      }
+    },
+    "d_napoli": {
+      "capital": "c_napoli",
+      "color": [
+        220,
+        155,
+        195
+      ],
+      "counties": {
+        "c_napoli": {
+          "color": [
+            230,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_napoli",
+            "b_ischia",
+            "b_puteoli",
+            "b_cumae"
+          ]
+        },
+        "c_nola": {
+          "color": [
+            230,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_nola",
+            "b_nocera"
+          ]
+        },
+        "c_sarno": {
+          "color": [
+            220,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_sarno",
+            "b_vietri",
+            "b_rota"
+          ]
+        },
+        "c_acerra": {
+          "color": [
+            230,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_acerra",
+            "b_montesarchio",
+            "b_santagata"
+          ]
+        },
+        "c_aversa": {
+          "color": [
+            240,
+            209,
+            100
+          ],
+          "baronies": [
+            "b_aversa",
+            "b_castelvolturno",
+            "b_pantano"
+          ]
+        },
+        "c_sorrento": {
+          "color": [
+            210,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_sorrento",
+            "b_stabia",
+            "b_ieranto"
+          ]
+        }
+      }
+    },
+    "d_amalfi": {
+      "capital": "c_amalfi",
+      "color": [
+        225,
+        135,
+        140
+      ],
+      "counties": {
+        "c_amalfi": {
+          "color": [
+            230,
+            225,
+            90
+          ],
+          "baronies": [
+            "b_praiano",
+            "b_amalfi",
+            "b_capri"
+          ]
+        }
+      }
+    },
+    "d_apulia": {
+      "capital": "c_apulia",
+      "color": [
+        235,
+        165,
+        135
+      ],
+      "counties": {
+        "c_apulia": {
+          "color": [
+            152,
+            157,
+            48
+          ],
+          "baronies": [
+            "b_trani",
+            "b_corato",
+            "b_molfetta",
+            "b_spinazzola"
+          ]
+        },
+        "c_andria": {
+          "color": [
+            152,
+            157,
+            48
+          ],
+          "baronies": [
+            "b_andria",
+            "b_barletta",
+            "b_canosa"
+          ]
+        },
+        "c_acerenza": {
+          "color": [
+            152,
+            157,
+            48
+          ],
+          "baronies": [
+            "b_acerenza",
+            "b_genzano",
+            "b_montepeloso"
+          ]
+        },
+        "c_gravina": {
+          "color": [
+            152,
+            157,
+            48
+          ],
+          "baronies": [
+            "b_gravina",
+            "b_altamura",
+            "b_matera"
+          ]
+        },
+        "c_bari": {
+          "color": [
+            167,
+            182,
+            83
+          ],
+          "baronies": [
+            "b_bari",
+            "b_gioia",
+            "b_bitonto"
+          ]
+        },
+        "c_conversano": {
+          "color": [
+            167,
+            182,
+            83
+          ],
+          "baronies": [
+            "b_conversano",
+            "b_mola",
+            "b_monopoli"
+          ]
+        },
+        "c_taranto": {
+          "color": [
+            167,
+            182,
+            83
+          ],
+          "baronies": [
+            "b_taranto",
+            "b_oria",
+            "b_ginosa",
+            "b_pulsano",
+            "b_castellaneta",
+            "b_manduria",
+            "b_ceglie"
+          ]
+        },
+        "c_lecce": {
+          "color": [
+            187,
+            172,
+            83
+          ],
+          "baronies": [
+            "b_lecce",
+            "b_nardo",
+            "b_avetrano",
+            "b_soleto",
+            "b_copertino"
+          ]
+        },
+        "c_otranto": {
+          "color": [
+            167,
+            172,
+            83
+          ],
+          "baronies": [
+            "b_castro",
+            "b_orlanto",
+            "b_gallipoli",
+            "b_alessano",
+            "b_ugento"
+          ]
+        },
+        "c_brindisi": {
+          "color": [
+            187,
+            172,
+            83
+          ],
+          "baronies": [
+            "b_brindisi",
+            "b_ostuni",
+            "b_valesio",
+            "b_mesagne"
+          ]
+        },
+        "c_vulture": {
+          "color": [
+            197,
+            172,
+            83
+          ],
+          "baronies": [
+            "b_melfi",
+            "b_venosa",
+            "b_lavello",
+            "b_atella"
+          ]
+        }
+      }
+    },
+    "d_salerno": {
+      "capital": "c_salerno",
+      "color": [
+        220,
+        190,
+        125
+      ],
+      "counties": {
+        "c_salerno": {
+          "color": [
+            245,
+            194,
+            199
+          ],
+          "baronies": [
+            "b_salerno",
+            "b_agropoli",
+            "b_cilento",
+            "b_eboli",
+            "b_capaccio",
+            "b_buccino",
+            "b_pesto"
+          ]
+        },
+        "c_marsico": {
+          "color": [
+            250,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_marsico",
+            "b_diano",
+            "b_grumento",
+            "b_santarcangelo"
+          ]
+        },
+        "c_policastro": {
+          "color": [
+            250,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_policastro",
+            "b_maratea",
+            "b_molpa",
+            "b_laino"
+          ]
+        },
+        "c_camarda": {
+          "color": [
+            250,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_camarda",
+            "b_amendolara",
+            "b_policoro",
+            "b_tursi",
+            "b_pisticci",
+            "b_anglona_tursi"
+          ]
+        },
+        "c_potenza": {
+          "color": [
+            250,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_potenza",
+            "b_muro_lucano",
+            "b_lagopesole"
+          ]
+        },
+        "c_tricarico": {
+          "color": [
+            250,
+            215,
+            205
+          ],
+          "baronies": [
+            "b_tricarico",
+            "b_stigliano",
+            "b_anxia"
+          ]
+        }
+      }
+    },
+    "d_calabria": {
+      "capital": "c_reggio_calabria",
+      "color": [
+        165,
+        205,
+        225
+      ],
+      "counties": {
+        "c_reggio_calabria": {
+          "color": [
+            165,
+            150,
+            95
+          ],
+          "baronies": [
+            "b_reggio_calabria",
+            "b_gerace",
+            "b_bova",
+            "b_bagnara",
+            "b_santo_niceto"
+          ]
+        },
+        "c_squillace": {
+          "color": [
+            170,
+            132,
+            80
+          ],
+          "baronies": [
+            "b_stilo",
+            "b_squilluce",
+            "b_nicastro",
+            "b_roccella"
+          ]
+        },
+        "c_mileto": {
+          "color": [
+            170,
+            132,
+            80
+          ],
+          "baronies": [
+            "b_mileto",
+            "b_tropea",
+            "b_oppido",
+            "b_nicotera",
+            "b_tauriana",
+            "b_vibo"
+          ]
+        },
+        "c_cosenza": {
+          "color": [
+            170,
+            132,
+            80
+          ],
+          "baronies": [
+            "b_cosenza",
+            "b_amantea",
+            "b_aiello",
+            "b_acri"
+          ]
+        },
+        "c_bisignano": {
+          "color": [
+            150,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_bisignano",
+            "b_scalea",
+            "b_paola",
+            "b_belvedere",
+            "b_tarsia",
+            "b_san_marco_argentano"
+          ]
+        },
+        "c_cassano": {
+          "color": [
+            150,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_cassano",
+            "b_stridula",
+            "b_castrovillari",
+            "b_thuria"
+          ]
+        },
+        "c_rossano": {
+          "color": [
+            150,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_rossano",
+            "b_cariati",
+            "b_cerenzia",
+            "b_corigliano"
+          ]
+        },
+        "c_crotone": {
+          "color": [
+            150,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_strongoli",
+            "b_santa_severina",
+            "b_cotrone",
+            "b_ciro",
+            "b_cutro"
+          ]
+        },
+        "c_catanzaro": {
+          "color": [
+            150,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_polykastro",
+            "b_tiriolo",
+            "b_catanzaro",
+            "b_mesoraca"
+          ]
+        }
+      }
+    }
+  }
+}

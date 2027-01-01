@@ -1,0 +1,677 @@
+{
+  "target_kingdom": "k_romagna",
+  "description": "867 Romagna v1 (pagi-faithful): preserves c_carpegna and c_valva as distinct districts; only folds coastal c_nettuno into c_roma.",
+  "ergonomic_merges": {
+    "c_nettuno": "c_roma"
+  },
+  "duchies": {
+    "d_romagna": {
+      "capital": "c_ravenna",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_ravenna": {
+          "color": [
+            229,
+            165,
+            115
+          ],
+          "baronies": [
+            "b_ravenna",
+            "b_cervia",
+            "b_cunio",
+            "b_russi"
+          ]
+        },
+        "c_imola": {
+          "color": [
+            219,
+            125,
+            85
+          ],
+          "baronies": [
+            "b_imola",
+            "b_faenza",
+            "b_valsenio"
+          ]
+        },
+        "c_forli": {
+          "color": [
+            200,
+            135,
+            85
+          ],
+          "baronies": [
+            "b_forlimpopoli",
+            "b_forli",
+            "b_dovadola"
+          ]
+        },
+        "c_rimini": {
+          "color": [
+            219,
+            125,
+            85
+          ],
+          "baronies": [
+            "b_rimini",
+            "b_cesena",
+            "b_torriana"
+          ]
+        },
+        "c_bologna": {
+          "color": [
+            209,
+            145,
+            95
+          ],
+          "baronies": [
+            "b_bologna",
+            "b_cento",
+            "b_budrio",
+            "b_medicina",
+            "b_pianoro"
+          ]
+        },
+        "c_tossignano": {
+          "color": [
+            219,
+            125,
+            85
+          ],
+          "baronies": [
+            "b_tossignano",
+            "b_monte_sole",
+            "b_massa_sant_ambrogio"
+          ]
+        },
+        "c_ferrara": {
+          "color": [
+            219,
+            125,
+            85
+          ],
+          "baronies": [
+            "b_ferrara",
+            "b_fiscaglia",
+            "b_cona",
+            "b_bondeno",
+            "b_poggio"
+          ]
+        },
+        "c_comacchio": {
+          "color": [
+            209,
+            125,
+            105
+          ],
+          "baronies": [
+            "b_comacchio",
+            "b_portomaggiore",
+            "b_argenta"
+          ]
+        },
+        "c_adria": {
+          "color": [
+            209,
+            145,
+            95
+          ],
+          "baronies": [
+            "b_adria",
+            "b_rovigo",
+            "b_pomposa",
+            "b_arian"
+          ]
+        },
+        "c_montefeltro": {
+          "color": [
+            209,
+            125,
+            105
+          ],
+          "baronies": [
+            "b_montefeltro",
+            "b_sarsina",
+            "b_bagno"
+          ]
+        }
+      }
+    },
+    "d_ancona": {
+      "capital": "c_ancona",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_ancona": {
+          "color": [
+            245,
+            245,
+            195
+          ],
+          "baronies": [
+            "b_ancona",
+            "b_osimo",
+            "b_loreto"
+          ]
+        },
+        "c_senigallia": {
+          "color": [
+            245,
+            245,
+            195
+          ],
+          "baronies": [
+            "b_senigallia",
+            "b_ostra",
+            "b_falconara"
+          ]
+        },
+        "c_aesina": {
+          "color": [
+            235,
+            235,
+            195
+          ],
+          "baronies": [
+            "b_iesi",
+            "b_rocca_contrada",
+            "b_cingoli"
+          ]
+        },
+        "c_camerino": {
+          "color": [
+            245,
+            245,
+            195
+          ],
+          "baronies": [
+            "b_camerino",
+            "b_tadino",
+            "b_nocera_umbra",
+            "b_sarnano",
+            "b_fabriano"
+          ]
+        },
+        "c_carpegna": {
+          "color": [
+            240,
+            225,
+            150
+          ],
+          "baronies": [
+            "b_carpegna",
+            "b_sestino"
+          ]
+        },
+        "c_urbino": {
+          "color": [
+            240,
+            225,
+            150
+          ],
+          "baronies": [
+            "b_urbino",
+            "b_sassoferrato",
+            "b_cagli",
+            "b_sant_angelo_vado"
+          ]
+        },
+        "c_pesaro": {
+          "color": [
+            240,
+            225,
+            150
+          ],
+          "baronies": [
+            "b_pesaro",
+            "b_gradara",
+            "b_montelabbate"
+          ]
+        },
+        "c_fano": {
+          "color": [
+            240,
+            225,
+            150
+          ],
+          "baronies": [
+            "b_fano",
+            "b_fossombrone",
+            "b_san_lorenzo"
+          ]
+        },
+        "c_fermo": {
+          "color": [
+            210,
+            210,
+            175
+          ],
+          "baronies": [
+            "b_fermo",
+            "b_macerata",
+            "b_falerone",
+            "b_tolentino",
+            "b_offida",
+            "b_cupra"
+          ]
+        },
+        "c_piceno": {
+          "color": [
+            210,
+            210,
+            175
+          ],
+          "baronies": [
+            "b_ascoli_piceno",
+            "b_san_benedetto",
+            "b_montemonaco",
+            "b_arquata"
+          ]
+        }
+      }
+    },
+    "d_spoleto": {
+      "capital": "c_spoleto",
+      "color": [
+        235,
+        205,
+        130
+      ],
+      "counties": {
+        "c_spoleto": {
+          "color": [
+            197,
+            162,
+            133
+          ],
+          "baronies": [
+            "b_spoleto",
+            "b_assissi",
+            "b_terni",
+            "b_foligno",
+            "b_bevagna",
+            "b_trevi",
+            "b_martana"
+          ]
+        },
+        "c_nursia": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_nursia",
+            "b_preci",
+            "b_cascia"
+          ]
+        },
+        "c_todi": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_todi",
+            "b_ameria",
+            "b_narni"
+          ]
+        },
+        "c_teramo": {
+          "color": [
+            227,
+            152,
+            133
+          ],
+          "baronies": [
+            "b_teramo",
+            "b_tortoreto",
+            "b_civitella"
+          ]
+        },
+        "c_penne": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_penne_teramo",
+            "b_atri",
+            "b_sant_angelo"
+          ]
+        },
+        "c_lanciano": {
+          "color": [
+            167,
+            102,
+            103
+          ],
+          "baronies": [
+            "b_lanciano",
+            "b_agnone",
+            "b_guasto",
+            "b_santo_stefano"
+          ]
+        },
+        "c_manoppello": {
+          "color": [
+            167,
+            102,
+            103
+          ],
+          "baronies": [
+            "b_manoppello",
+            "b_castel_di_sangro",
+            "b_casoli"
+          ]
+        },
+        "c_chieti": {
+          "color": [
+            167,
+            102,
+            103
+          ],
+          "baronies": [
+            "b_cluieli",
+            "b_pescara",
+            "b_ortona"
+          ]
+        },
+        "c_rieti": {
+          "color": [
+            157,
+            132,
+            123
+          ],
+          "baronies": [
+            "b_labro",
+            "b_rieti",
+            "b_cotilia"
+          ]
+        },
+        "c_marsi": {
+          "color": [
+            157,
+            132,
+            123
+          ],
+          "baronies": [
+            "b_avezzano",
+            "b_carsoli",
+            "b_albe",
+            "b_marsi"
+          ]
+        },
+        "c_abruzzi": {
+          "color": [
+            157,
+            132,
+            123
+          ],
+          "baronies": [
+            "b_aquila",
+            "b_calascio",
+            "b_san_vittorino"
+          ]
+        },
+        "c_valva": {
+          "color": [
+            157,
+            132,
+            123
+          ],
+          "baronies": [
+            "b_sulmona",
+            "b_popoli"
+          ]
+        }
+      }
+    },
+    "d_perugia": {
+      "capital": "c_perugia",
+      "color": [
+        150,
+        185,
+        225
+      ],
+      "counties": {
+        "c_perugia": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_magione",
+            "b_perugia",
+            "b_marsciano",
+            "b_arna"
+          ]
+        },
+        "c_aquapendente": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_aquapendente",
+            "b_panicale",
+            "b_ficulle"
+          ]
+        },
+        "c_orvieto": {
+          "color": [
+            197,
+            172,
+            163
+          ],
+          "baronies": [
+            "b_orvieto",
+            "b_montefiascone",
+            "b_bolsena"
+          ]
+        },
+        "c_gubbio": {
+          "color": [
+            245,
+            245,
+            195
+          ],
+          "baronies": [
+            "b_gubbio",
+            "b_fratta",
+            "b_sorbello",
+            "b_pratalonga"
+          ]
+        },
+        "c_tiferno": {
+          "color": [
+            240,
+            225,
+            150
+          ],
+          "baronies": [
+            "b_sansepolcro",
+            "b_civitas_castelli",
+            "b_monte_santa_maria"
+          ]
+        }
+      }
+    },
+    "d_latium": {
+      "capital": "c_roma",
+      "color": [
+        220,
+        155,
+        195
+      ],
+      "counties": {
+        "c_roma": {
+          "color": [
+            242,
+            233,
+            156
+          ],
+          "baronies": [
+            "b_roma",
+            "b_ostia",
+            "b_ardea",
+            "b_nettuno",
+            "b_astura"
+          ]
+        },
+        "c_patrimonium": {
+          "color": [
+            242,
+            233,
+            156
+          ],
+          "baronies": [
+            "b_vaticano",
+            "b_portus",
+            "b_maccarese",
+            "b_capena",
+            "b_anguillara"
+          ]
+        },
+        "c_falisca": {
+          "color": [
+            242,
+            233,
+            156
+          ],
+          "baronies": [
+            "b_paterno",
+            "b_gallese",
+            "b_orte",
+            "b_nepe_latium"
+          ]
+        },
+        "c_viterbo": {
+          "color": [
+            212,
+            203,
+            116
+          ],
+          "baronies": [
+            "b_viterbo",
+            "b_tarquinia",
+            "b_blera",
+            "b_tuscania"
+          ]
+        },
+        "c_sutri": {
+          "color": [
+            212,
+            203,
+            116
+          ],
+          "baronies": [
+            "b_palo",
+            "b_civitavecchia",
+            "b_sutri",
+            "b_bracciano"
+          ]
+        },
+        "c_tivoli": {
+          "color": [
+            242,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_tivoli",
+            "b_nerola",
+            "b_nomentum",
+            "b_arsoli"
+          ]
+        },
+        "c_sabina": {
+          "color": [
+            222,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_otricoli",
+            "b_farfa",
+            "b_casperia"
+          ]
+        },
+        "c_tusculum": {
+          "color": [
+            242,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_tusculum",
+            "b_velletri",
+            "b_palestrina",
+            "b_ariccia"
+          ]
+        },
+        "c_sermoneta": {
+          "color": [
+            242,
+            253,
+            146
+          ],
+          "baronies": [
+            "b_sermoneta",
+            "b_bassiano",
+            "b_priverno"
+          ]
+        },
+        "c_terracina": {
+          "color": [
+            242,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_terracina",
+            "b_circei",
+            "b_pontia"
+          ]
+        },
+        "c_ceccano": {
+          "color": [
+            252,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_ceccano",
+            "b_ceprano",
+            "b_frosinone",
+            "b_veroli_latium"
+          ]
+        },
+        "c_anagni": {
+          "color": [
+            242,
+            253,
+            136
+          ],
+          "baronies": [
+            "b_alatri",
+            "b_anagni",
+            "b_segni",
+            "b_ferentino"
+          ]
+        }
+      }
+    }
+  }
+}

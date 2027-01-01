@@ -1,0 +1,594 @@
+{
+  "k_france_to_k_aquitaine": {
+    "d_auvergne_or_limousin": {
+      "c_boussac": [
+        "b_boussac",
+        "b_boussac_bourg",
+        "b_chateaumeillant"
+      ]
+    }
+  },
+  "k_burgundy_to_k_aquitaine": {
+    "d_auvergne": {
+      "c_velay": [
+        "b_montlaur_velay"
+      ]
+    }
+  },
+  "k_lotharingia_to_k_frisia": {
+    "d_holland": {
+      "c_zeeland": [
+        "b_zevenbergen",
+        "b_steenbergen",
+        "b_oosterhout"
+      ]
+    }
+  },
+  "k_frisia_to_k_lotharingia": {
+    "d_lower_lorraine": {
+      "c_wassenberg": [
+        "b_roermond",
+        "b_wassenberg"
+      ],
+      "c_kessel": [
+        "b_kessel",
+        "b_horst"
+      ]
+    },
+    "d_cleves": {
+      "c_guelders": [
+        "b_geldern",
+        "b_venlo",
+        "b_kempen"
+      ]
+    }
+  },
+  "v6_duchy_and_cross_kingdom_reshuffles": {
+    "k_france_to_k_burgundy": {
+      "d_lyon": {
+        "c_beaujeu": [
+          "b_beaujeu",
+          "b_limas",
+          "b_charlieu",
+          "b_pizay",
+          "b_thizy_beaujeu",
+          "b_lay_beaujeu"
+        ],
+        "c_forez": [
+          "b_feurs",
+          "b_montbrison",
+          "b_saint_etienne",
+          "b_saint_bonnet",
+          "b_jourcey",
+          "b_donzy_forez"
+        ],
+        "c_roanne": [
+          "b_roanne",
+          "b_changy",
+          "b_pommiers",
+          "b_urfe",
+          "b_solore"
+        ]
+      }
+    },
+    "k_france_internal": {
+      "d_champagne_to_d_archreims": [
+        "c_chalons",
+        "c_porcien",
+        "c_rethel",
+        "c_mouzon",
+        "c_grandpre",
+        "c_atenois",
+        "c_perthois"
+      ],
+      "d_orleans_to_d_berry": [
+        "c_vierzon",
+        "c_sancerre"
+      ],
+      "d_maine_to_d_blois": [
+        "c_vendome"
+      ]
+    },
+    "k_burgundy_internal": {
+      "d_savoie_to_d_geneva": [
+        "c_saint_maurice",
+        "c_valais"
+      ],
+      "d_transjurania_to_d_upper_burgundy": [
+        "c_elsgau"
+      ]
+    },
+    "k_lotharingia": "unchanged at v5"
+  },
+  "v7_frisia_dissolution_weser": {
+    "dissolved_kingdom": "k_frisia",
+    "frontier": "Weser (river_weser, Verdun 843 / Prüm 855 Jan 1, 867 baseline)",
+    "moved_to_k_lotharingia": {
+      "d_holland": {
+        "c_holland": [
+          "b_den_haag",
+          "b_rotterdam",
+          "b_delft"
+        ],
+        "c_rijnland": [
+          "b_leiden",
+          "b_alphen",
+          "b_warmond"
+        ],
+        "c_amstelland": [
+          "b_amsterdam",
+          "b_mijdrecht",
+          "b_muiden"
+        ],
+        "c_teisterbant": [
+          "b_arkel",
+          "b_waardenburg",
+          "b_dort"
+        ],
+        "c_westfriesland": [
+          "b_medemblik",
+          "b_edam",
+          "b_hoorn",
+          "b_den_helder",
+          "b_enkhuizen"
+        ],
+        "c_kennemerland": [
+          "b_haarlem",
+          "b_zaandam",
+          "b_aalkmar",
+          "b_egmond"
+        ],
+        "c_zeeland": [
+          "b_middelburg",
+          "b_tholen",
+          "b_brielle",
+          "b_zierikzee",
+          "b_goes",
+          "b_strijen",
+          "b_overflakkee",
+          "b_vlissingen",
+          "b_beveland",
+          "b_zevenbergen",
+          "b_steenbergen",
+          "b_oosterhout"
+        ]
+      },
+      "d_gelre": {
+        "c_batavia": [
+          "b_tiel",
+          "b_dorestad",
+          "b_cuik",
+          "b_ravenstein",
+          "b_nijmegen",
+          "b_batenburg",
+          "b_elst"
+        ],
+        "c_arnhem": [
+          "b_arnhem",
+          "b_amersfoort",
+          "b_harderwijk",
+          "b_emmerik",
+          "b_apeldoorn",
+          "b_voorthuizen"
+        ],
+        "c_zutphen": [
+          "b_zutphen",
+          "b_bredevoort",
+          "b_borculo"
+        ]
+      },
+      "d_utrecht": {
+        "c_nedersticht": [
+          "b_utrecth",
+          "b_naarden",
+          "b_gouda",
+          "b_woerden",
+          "b_ten_goye"
+        ],
+        "c_oversticht": [
+          "b_zwolle",
+          "b_deventer",
+          "b_kampen",
+          "b_ommen",
+          "b_fulnaho"
+        ],
+        "c_twente": [
+          "b_enschede",
+          "b_almelo",
+          "b_hardenberg",
+          "b_emlichheim",
+          "b_coevorden",
+          "b_heckesberg"
+        ],
+        "c_groningen": [
+          "b_groningen",
+          "b_assen",
+          "b_emmen",
+          "b_meppel",
+          "b_midwolda",
+          "b_pithelo",
+          "b_vredewold"
+        ]
+      },
+      "d_frisia": {
+        "c_dokkum": [
+          "b_leeuwarden",
+          "b_ameland",
+          "b_dokkum",
+          "b_kollum"
+        ],
+        "c_ostfriesland": [
+          "b_emden",
+          "b_aurich",
+          "b_norden",
+          "b_bant",
+          "b_esens"
+        ],
+        "c_emsgau": [
+          "b_leer",
+          "b_papenburg",
+          "b_weener",
+          "b_lengenerland"
+        ],
+        "c_ostringen": [
+          "b_wilhelmshaven",
+          "b_zetel",
+          "b_wangerland"
+        ],
+        "c_rustringen": [
+          "b_varel",
+          "b_butjadingen",
+          "b_brake"
+        ],
+        "c_frisia": [
+          "b_delfzijl",
+          "b_appingedam",
+          "b_leens",
+          "b_borkum",
+          "b_hunsigo"
+        ],
+        "c_westergo": [
+          "b_fronakre",
+          "b_harlingen",
+          "b_wadeilannen",
+          "b_den_burg"
+        ],
+        "c_zuidergo": [
+          "b_staveren",
+          "b_sneek",
+          "b_kuinre"
+        ],
+        "c_bornego": [
+          "b_steenwijk",
+          "b_bornego",
+          "b_drachten"
+        ]
+      }
+    },
+    "note_d_alsace": "Pending k_east_francia audit; c_breisgau, c_ortenau, c_frickgau lie east of river_rhine"
+  },
+  "v8_east_francia_split_and_alsace": {
+    "k_east_francia_to_k_lotharingia": {
+      "d_alsace": [
+        "c_strassburg",
+        "c_colmar",
+        "c_sundgau",
+        "c_basel"
+      ],
+      "note": "Augstgau (b_augst) kept inside c_basel per Carolingian Augstgau assignment to Lotharingia; right-bank c_breisgau/c_ortenau/c_frickgau moved to k_alemania"
+    },
+    "k_east_francia_to_k_old_franconia": {
+      "d_mainz": [
+        "c_stahleck",
+        "c_mainz",
+        "c_sponheim",
+        "c_raugrave",
+        "c_wildgrave",
+        "c_worms",
+        "c_kaiserslautern",
+        "c_speyer",
+        "c_weissenburg"
+      ],
+      "d_west_franconia": [
+        "c_diez",
+        "c_katzenelnbogen",
+        "c_rheingau",
+        "c_konigssondergau",
+        "c_niddagau",
+        "c_frankfurt",
+        "c_kinzig",
+        "c_rieneck",
+        "c_klingenberg",
+        "c_maingau",
+        "c_oberrheingau"
+      ],
+      "d_neckarfranken": [
+        "c_erbach",
+        "c_lobdengau",
+        "c_durne",
+        "c_wertheim",
+        "c_elsenzgau",
+        "c_pfinzgau",
+        "c_laufen",
+        "c_vaihingen",
+        "c_murrgau"
+      ],
+      "d_east_franconia": [
+        "c_saalgau",
+        "c_wiltberg",
+        "c_coburg",
+        "c_lichtenfels",
+        "c_wurzburg",
+        "c_volkfeldgau",
+        "c_bamberg",
+        "c_iphgau"
+      ],
+      "d_rangau": [
+        "c_hohenlohe",
+        "c_kochergau",
+        "c_maulachgau",
+        "c_gollachgau",
+        "c_rangau",
+        "c_ansbach",
+        "c_abenberg",
+        "c_truhendingen",
+        "c_drachgau"
+      ],
+      "d_hesse": [
+        "c_lahngau",
+        "c_solms",
+        "c_nassau",
+        "c_gleiberg",
+        "c_marburg",
+        "c_wetter",
+        "c_ziegenhain",
+        "c_kassel",
+        "c_wartenberg",
+        "c_hersfeld",
+        "c_fulda"
+      ],
+      "d_thuringia": [
+        "c_hanstein",
+        "c_gleichenstein",
+        "c_hohenstein",
+        "c_klettenberg",
+        "c_sondershausen",
+        "c_beichlingen",
+        "c_querfurt",
+        "c_gleichen",
+        "c_schmalkalden",
+        "c_kefernburg",
+        "c_orlamunde",
+        "c_lobdaburg",
+        "c_schwarzburg",
+        "c_henneberg"
+      ]
+    },
+    "k_east_francia_to_k_alemania": {
+      "d_breisgau": [
+        "c_baden",
+        "c_eberstein",
+        "c_ortenau",
+        "c_breisgau",
+        "c_frickgau"
+      ],
+      "d_swabia": [
+        "c_wurmgau",
+        "c_wurttemberg",
+        "c_neckargau",
+        "c_tubingen",
+        "c_nagoldgau",
+        "c_urach",
+        "c_teck",
+        "c_zollern",
+        "c_hohenberg",
+        "c_furstenberg"
+      ],
+      "d_ulm": [
+        "c_helfenstein",
+        "c_hellenstein",
+        "c_ulm",
+        "c_dillingen",
+        "c_nordlingen",
+        "c_schelklingen",
+        "c_berge",
+        "c_kirchberg",
+        "c_grunningen",
+        "c_sigmaringen"
+      ],
+      "d_thurgau": [
+        "c_hegau",
+        "c_linzgau",
+        "c_ravensburg",
+        "c_thurgau",
+        "c_sankt_gallen",
+        "c_toggenburg",
+        "c_kyburg",
+        "c_clettgau",
+        "c_zurich",
+        "c_rapperswil",
+        "c_schwyz",
+        "c_glarus",
+        "c_uri"
+      ],
+      "d_currezia": [
+        "c_arlberg",
+        "c_feldkirch",
+        "c_drusentalgau",
+        "c_werdenberg",
+        "c_sargans",
+        "c_prattigau",
+        "c_impetinis",
+        "c_grisons",
+        "c_engadin",
+        "c_disentis"
+      ]
+    },
+    "k_east_francia_queued_for_k_saxony": {
+      "target_kingdom": "k_saxony",
+      "source": "raw k_east_francia (00_landed_titles_0.txt)",
+      "d_anhalt": {
+        "c_dessau": [
+          "b_dessau",
+          "b_bernburg",
+          "b_kothen",
+          "b_nienburg2"
+        ],
+        "c_zerbst": [
+          "b_zerbst",
+          "b_coswig",
+          "b_lindow_anhalt",
+          "b_leitzkau"
+        ],
+        "c_ballenstedt": [
+          "b_ballenstedt",
+          "b_harzgerode",
+          "b_aschersleben"
+        ],
+        "c_halberstadt": [
+          "b_werningerode",
+          "b_halberstadt",
+          "b_quedlinburg",
+          "b_oschersleben"
+        ],
+        "c_arnstein": [
+          "b_arnstein",
+          "b_barby",
+          "b_gerbstedt"
+        ],
+        "c_magdeburg": [
+          "b_magdeburg",
+          "b_sankt_moritz",
+          "b_unseburg"
+        ],
+        "c_morizani": [
+          "b_gommern",
+          "b_mockern",
+          "b_burg_bei_magdeburg",
+          "b_ziesar",
+          "b_gerwisch"
+        ],
+        "c_blankenburg": [
+          "b_blankenburg",
+          "b_heimburg",
+          "b_regenstein"
+        ],
+        "c_mansfeld": [
+          "b_mansfeld",
+          "b_sangerhausen",
+          "b_seeburg_mansfeld",
+          "b_eisleben"
+        ],
+        "c_mersenburg": [
+          "b_mersenburg",
+          "b_leipzig",
+          "b_halle",
+          "b_wettin",
+          "b_groitzsch"
+        ]
+      },
+      "saxon_gaue_from_d_thuringia": {
+        "c_densigau": [
+          "b_goslar",
+          "b_harzburg"
+        ],
+        "c_gottingen": [
+          "b_northeim",
+          "b_gottingen",
+          "b_plesse",
+          "b_scharzfeld",
+          "b_adelebsen"
+        ]
+      }
+    }
+  },
+  "v9_ijssel_seam_patch": {
+    "k_lotharingia_internal": {
+      "b_emmerik": "d_gelre.c_arnhem -> d_gelre.c_zutphen (province 16420)"
+    },
+    "k_saxony_to_k_lotharingia": {
+      "b_laar": "d_westfalen.c_bentheim -> d_utrecht.c_twente (province 16706)"
+    },
+    "k_saxony_county_relabel": {
+      "c_hamaland": "Westmünsterland / Borken–Vreden–Steinfurt"
+    },
+    "k_saxony_updated_pending_total": {
+      "counties": 70,
+      "baronies": 260,
+      "note": "Raw 58c/216b + staged 12c/45b - b_laar (1b) = 70c/260b; pending user decisions on d_angria split and c_morizani/c_zerbst"
+    }
+  },
+  "v10_trans_elbe_staging_to_sorbia": {
+    "staged_out_to_k_sorbia": {
+      "c_morizani": [
+        "b_gommern",
+        "b_mockern",
+        "b_burg_bei_magdeburg",
+        "b_ziesar",
+        "b_gerwisch"
+      ],
+      "c_zerbst": [
+        "b_zerbst",
+        "b_coswig",
+        "b_lindow_anhalt",
+        "b_leitzkau"
+      ]
+    },
+    "k_saxony_prelim_total": {
+      "duchies": 7,
+      "counties": 68,
+      "baronies": 251,
+      "note": "Preliminary layout with unified d_angria (22c / 75b); awaiting user decision on splitting off d_paderborn (8c / 26b) vs Middle Weser-Leine d_angria (14c / 49b)."
+    }
+  },
+  "v11_saxony_v1_and_trans_saale": {
+    "d_angria": "kept unified (22c / 75b)",
+    "internal_barony_fixes": {
+      "b_itzehoe": "d_holstein.c_stormarn -> d_holstein.c_holstein",
+      "b_steinburg": "d_holstein.c_stormarn -> d_holstein.c_holstein",
+      "b_heslinge": "d_bremen.c_verden -> d_bremen.c_bremen",
+      "b_cuxhaven": "d_bremen.c_stade -> d_bremen.c_hadeln",
+      "b_soltau": "d_bremen.c_verden -> d_luneburg.c_lohingau",
+      "b_wiedenbruck": "d_angria.c_paderborn -> d_angria.c_ravensberg",
+      "b_werlaburg": "d_angria.c_hildesheim -> d_angria.c_densigau",
+      "b_arendsee": "d_luneburg.c_luchow -> d_ostfalen.c_osterwalde",
+      "b_vorsfelde": "d_ostfalen.c_osterwalde -> d_ostfalen.c_gretinge",
+      "b_osterwieck": "d_ostfalen.c_supplingburg -> d_anhalt.c_halberstadt"
+    },
+    "staged_out_to_k_sorbia": {
+      "full_counties": {
+        "c_morizani": [
+          "b_gommern",
+          "b_mockern",
+          "b_burg_bei_magdeburg",
+          "b_ziesar",
+          "b_gerwisch"
+        ],
+        "c_zerbst": [
+          "b_zerbst",
+          "b_coswig",
+          "b_lindow_anhalt",
+          "b_leitzkau"
+        ],
+        "c_dessau": [
+          "b_dessau",
+          "b_bernburg",
+          "b_kothen",
+          "b_nienburg2"
+        ]
+      },
+      "trans_saale_from_c_mersenburg": [
+        "b_halle",
+        "b_wettin",
+        "b_leipzig",
+        "b_groitzsch"
+      ],
+      "total_staged_baronies": 17
+    },
+    "k_saxony_v1_totals": {
+      "duchies": 7,
+      "counties": 67,
+      "baronies": 243
+    }
+  }
+}

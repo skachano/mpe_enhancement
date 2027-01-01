@@ -1,0 +1,1160 @@
+# k_sorbia compiled for 867 CE baseline (extracted from 00_landed_titles_1.txt)
+	k_sorbia = {
+		color = { 75 15 15 }
+
+		cultural_names = {
+			name_list_polabian = cn_polabia
+			#Kingdom of Polabia
+		}
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = culture:polabian
+				}
+				add = @correct_culture_primary_score
+			}
+		}
+
+		capital = c_meissen #Meissen
+
+		# Temporarily reduced in size due to stability issues in the HRE.
+
+		d_meissen = {
+			color = { 215 175 120 }
+			
+			cultural_names = {
+				name_list_polabian = cn_milcenia
+				name_list_polish = cn_milcenia
+				name_list_pommeranian = cn_milcenia
+				#Based on polabian tribe
+			}
+			
+			capital = c_meissen #Meissen
+			
+			c_meissen = {
+				color = { 215 175 120 }
+				
+				cultural_names = {
+					name_list_polabian = cn_milcenia
+					name_list_polish = cn_milcenia
+					name_list_pommeranian = cn_milcenia
+					#Based on polabian tribe
+				}
+				
+				b_meissen = {
+					province = 3027
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_polabian = cn_misni
+						name_list_polish = cn_misni
+						name_list_pommeranian = cn_misni
+					}
+				}
+				b_grossenhain = {
+					province = 3034
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_polabian = cn_hayn
+						name_list_polish = cn_hayn
+						name_list_pommeranian = cn_hayn
+					}
+				}
+				b_cirin = {
+					province = 19842
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_swabian = cn_zehren
+						name_list_franconian = cn_zehren
+						name_list_saxon = cn_zehren
+						name_list_bavarian = cn_zehren
+					}
+				}
+				b_radeburg = {
+					province = 19843
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_polabian = cn_redora
+						name_list_polish = cn_redora
+						name_list_pommeranian = cn_redora
+					}
+				}
+				b_boruz = {
+					province = 19844
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_swabian = cn_boritz
+						name_list_franconian = cn_boritz
+						name_list_saxon = cn_boritz
+						name_list_bavarian = cn_boritz
+					}
+				}
+				b_leisning = {
+					province = 3016
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_liznik
+						name_list_polish = cn_liznik
+						name_list_pommeranian = cn_liznik
+						name_list_czech = cn_liznik
+					}
+				}
+				b_moglin = {
+					province = 19845
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_saxon = cn_mugeln
+						name_list_bavarian = cn_mugeln
+						name_list_swabian = cn_mugeln
+						name_list_franconian = cn_mugeln
+					}
+				}
+				b_suseliz = {
+					province = 19846
+
+					color = { 230 170 130 }
+				}
+			}
+			c_dresden = {
+				color = { 210 165 130 }
+				
+				cultural_names = {
+					name_list_polabian = cn_drjezdzany
+					name_list_polish = cn_drjezdzany
+					name_list_pommeranian = cn_drjezdzany
+				}
+				
+				b_dresden = {
+					province = 3030
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_drjezdzany
+						name_list_polish = cn_drjezdzany
+						name_list_pommeranian = cn_drjezdzany
+					}
+				}
+				b_bischofswerda = {
+					province = 3033
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_werda
+						name_list_polish = cn_werda
+						name_list_pommeranian = cn_werda
+					}
+				}
+				b_pirna = {
+					province = 19847
+					
+					color = { 210 165 130 }
+				}
+				b_sebnitz = {
+					province = 19848
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_sebenica
+						name_list_polish = cn_sebenica
+						name_list_pommeranian = cn_sebenica
+					}
+				}
+				b_koswik = {
+					province = 19849
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_polabian = cn_kochvich
+						name_list_polish = cn_kochvich
+						name_list_pommeranian = cn_kochvich
+					}
+				}
+				b_radebeul = {
+					province = 3035
+					
+					color = { 215 175 120 }
+					
+					cultural_names = {
+						name_list_polabian = cn_radobyl
+						name_list_polish = cn_radobyl
+						name_list_pommeranian = cn_radobyl
+					}
+				}
+				b_stolpin = {
+					province = 19850
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_saxon = cn_stolpen
+						name_list_bavarian = cn_stolpen
+						name_list_swabian = cn_stolpen
+						name_list_franconian = cn_stolpen
+					}
+				}
+			}
+			c_dohna = {
+				color = { 177 177 177 }
+				
+				cultural_names = {
+					name_list_polabian = cn_nizhanichi
+					name_list_polish = cn_nizhanichi
+					name_list_pommeranian = cn_nizhanichi
+				}
+			
+				b_donin = {
+					province = 19851
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_swabian = cn_dohna
+						name_list_franconian = cn_dohna
+						name_list_saxon = cn_dohna
+						name_list_bavarian = cn_dohna
+					}
+				}
+				b_frauenstein = {
+					province = 19852
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_mulda
+						name_list_polish = cn_mulda
+						name_list_pommeranian = cn_mulda
+					}
+				}
+				b_freiberg = {
+					province = 3028
+					
+					color = { 210 165 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_nosyn
+						name_list_polish = cn_nosyn
+						name_list_pommeranian = cn_nosyn
+					}
+				}
+			}
+			c_wolkenstein = {
+				color = { 205 170 135 }
+				
+				cultural_names = {
+					name_list_polabian = cn_skudichi
+					name_list_polish = cn_skudichi
+					name_list_pommeranian = cn_skudichi
+				}
+				
+				b_wolkenstein = {
+					province = 3012
+					
+					color = { 205 170 135 }
+					
+					cultural_names = {
+						name_list_polabian = cn_skudici
+						name_list_polish = cn_skudici
+						name_list_pommeranian = cn_skudici
+					}
+				}
+				b_hartenstein = {
+					province = 19853
+					
+					color = { 205 170 135 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lesnica_ore
+						name_list_polish = cn_lesnica_ore
+						name_list_pommeranian = cn_lesnica_ore
+					}
+				}
+				b_schwarzenberg = {
+					province = 19854
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_zorlo
+						name_list_polish = cn_zorlo
+						name_list_pommeranian = cn_zorlo
+					}
+				}
+			}
+			#c_freiberg = {
+			#	color = { 177 177 177 }
+			#	
+			#	b_freiberg = {
+			#		province = 3028
+			#		
+			#		color = { 177 177 177 }
+			#	}
+			#}
+			c_osterland = {
+				color = { 230 170 130 }
+				
+				cultural_names = {
+					name_list_polabian = cn_jilobor
+					name_list_polish = cn_jilobor
+					name_list_pommeranian = cn_jilobor
+				}
+
+				b_eilenburg = {
+					province = 3021
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_jilobor
+						name_list_polish = cn_jilobor
+						name_list_pommeranian = cn_jilobor
+					}
+				}
+				b_dewin = {
+					province = 3017
+
+					color = { 230 170 130 }
+				}
+				b_grimma = {
+					province = 19855
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_borna
+						name_list_polish = cn_borna
+						name_list_pommeranian = cn_borna
+					}
+				}
+				b_wurzen = {
+					province = 19856
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_vurcin
+						name_list_polish = cn_vurcin
+						name_list_pommeranian = cn_vurcin
+					}
+				}
+				b_oschatz = {
+					province = 19857
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_oscec
+						name_list_polish = cn_oscec
+						name_list_pommeranian = cn_oscec
+					}
+				}
+				b_colditz = {
+					province = 3015
+
+					color = { 230 170 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_koledichi
+						name_list_polish = cn_koledichi
+						name_list_pommeranian = cn_koledichi
+						name_list_czech = cn_koledichi
+					}
+				}
+			}
+			c_naumburg = {
+				color = { 225 180 105 }
+				
+				cultural_names = {
+					name_list_polabian = cn_zeiz
+					name_list_polish = cn_zeiz
+					name_list_pommeranian = cn_zeiz
+					#based on nearby bishopric which Naumburg functionnally "replaced"
+				}
+
+				b_naumburg = {
+					province = 3020
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_weta
+						name_list_polish = cn_weta
+						name_list_pommeranian = cn_weta
+					}
+				}
+				b_weissenfels = {
+					province = 19858
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_tucerin
+						name_list_polish = cn_tucerin
+						name_list_pommeranian = cn_tucerin
+					}
+				}
+				b_zeitz = {
+					province = 19859
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_zeiz
+						name_list_polish = cn_zeiz
+						name_list_pommeranian = cn_zeiz
+					}
+				}
+				b_kamburg = {
+					province = 19860
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lausnic
+						name_list_polish = cn_lausnic
+						name_list_pommeranian = cn_lausnic
+					}
+				}
+			}
+			c_plisnia = {
+				color = { 215 185 125 }
+				
+				cultural_names = {
+					name_list_swabian = cn_pleissnerland
+					name_list_bavarian = cn_pleissnerland
+					name_list_saxon = cn_pleissnerland
+					name_list_franconian = cn_pleissnerland
+					name_list_polabian = cn_plisnichi
+					name_list_polish = cn_plisnichi
+					name_list_pommeranian = cn_plisnichi
+				}
+				
+				b_altenburg = {
+					province = 3014
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_plisnia
+						name_list_polish = cn_plisnia
+						name_list_pommeranian = cn_plisnia
+						#based on polabian tribe
+					}
+				}
+				b_glauchau = {
+					province = 19861
+
+					color = { 225 180 105 }
+					
+					cultural_names = {
+						name_list_polabian = cn_glucov
+						name_list_polish = cn_glucov
+						name_list_pommeranian = cn_glucov
+						name_list_czech = cn_glucov
+					}
+				}
+				b_gera = {
+					province = 3038
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_gora
+						name_list_polish = cn_gora
+						name_list_pommeranian = cn_gora
+					}
+				}
+				b_weida = {
+					province = 19862
+
+					color = { 215 185 125 }
+				}
+				b_greiz = {
+					province = 19863
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_groic
+						name_list_polish = cn_groic
+						name_list_pommeranian = cn_groic
+					}
+				}
+			}
+			c_waldenburg = {
+				color = { 215 185 125 }
+				
+				cultural_names = {
+					name_list_polabian = cn_daleminci
+					name_list_polish = cn_daleminci
+					name_list_pommeranian = cn_daleminci
+				}
+				
+				b_waldenburg = {
+					province = 19864
+					
+					color = { 205 170 135 }
+					
+					cultural_names = {
+						name_list_polabian = cn_korin
+						name_list_polish = cn_korin
+						name_list_pommeranian = cn_korin
+						name_list_czech = cn_korin
+					}
+				}
+				b_zwickau = {
+					province = 3013
+					
+					color = { 205 170 135 }
+					
+					cultural_names = {
+						name_list_polabian = cn_zvikova
+						name_list_polish = cn_cwikow
+						name_list_pommeranian = cn_cwikow
+						name_list_czech = cn_cvikov
+					}
+				}
+				b_chemnitz = {
+					province = 19865
+					
+					color = { 205 170 135 }
+					
+					cultural_names = {
+						name_list_polabian = cn_kameniz
+						name_list_polish = cn_kameniz
+						name_list_pommeranian = cn_kameniz
+					}
+				}
+			}
+			c_vogtland = {
+				color = { 215 185 125 }
+				
+				cultural_names = {
+					name_list_polabian = cn_dobna
+					name_list_polish = cn_dobna
+					name_list_pommeranian = cn_dobna
+				}
+
+				b_reichenbach_vogtland = {
+					province = 3039
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_dobna
+						name_list_polish = cn_dobna
+						name_list_pommeranian = cn_dobna
+					}
+				}
+				b_plauen = {
+					province = 19866
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_plawe
+						name_list_polish = cn_plawe
+						name_list_pommeranian = cn_plawe
+					}
+				}
+				b_mylau = {
+					province = 19867
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_milin
+						name_list_polish = cn_milin
+						name_list_pommeranian = cn_milin
+					}
+				}
+				b_oelsnitz = {
+					province = 19868
+
+					color = { 215 185 125 }
+					
+					cultural_names = {
+						name_list_polabian = cn_wolesnica
+						name_list_polish = cn_wolesnica
+						name_list_pommeranian = cn_wolesnica
+					}
+				}
+			}
+			c_gorlitz = {
+				color = { 215 160 130 }
+				
+				cultural_names = {
+					name_list_polabian = cn_gorelic
+					name_list_polish = cn_gorelic
+					name_list_pommeranian = cn_gorelic
+				}
+				
+				b_gorlitz = {
+					province = 2980
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_gorelic
+						name_list_polish = cn_gorelic
+						name_list_pommeranian = cn_gorelic
+					}
+				}
+				b_groditz = {
+					province = 3136
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_grodisce_lubotna
+						name_list_polish = cn_grodisce_lubotna
+						name_list_pommeranian = cn_grodisce_lubotna
+					}
+				}
+				b_niska = {
+					province = 19869
+
+					color = { 215 160 130 }
+				}
+				b_zitava = {
+					province = 4135
+
+					color = { 215 110 15 }
+					
+					cultural_names = {
+						name_list_franconian = cn_zittau
+						name_list_saxon = cn_zittau
+						name_list_swabian = cn_zittau
+						name_list_bavarian = cn_zittau
+					}
+				}
+				b_ostritz = {
+					province = 19870
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_wostrowc
+						name_list_polish = cn_wostrowc
+						name_list_pommeranian = cn_wostrowc
+						name_list_czech = cn_ostrice
+						name_list_slovien = cn_ostrice
+					}
+				}
+				b_lubaw = {
+					province = 19871
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						name_list_franconian = cn_lobau
+						name_list_saxon = cn_lobau
+						name_list_swabian = cn_lobau
+						name_list_bavarian = cn_lobau
+					}
+				}
+			}
+			c_budissin = {
+				color = { 225 180 105 }
+				
+				cultural_names = {
+					name_list_polabian = cn_milchani
+					name_list_polish = cn_milchani
+					name_list_pommeranian = cn_milchani
+				}
+				
+				b_bautzen = {
+					province = 3032
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						#name_list_franconian = cn_bautzen
+						#name_list_saxon = cn_bautzen
+						#name_list_swabian = cn_bautzen
+						#name_list_bavarian = cn_bautzen
+					}
+				}
+				b_muskau = {
+					province = 19872
+
+					color = { 215 160 130 }
+				
+					cultural_names = {
+						name_list_polabian = cn_muzakov
+						name_list_polish = cn_muzakov
+						name_list_pommeranian = cn_muzakov
+					}
+				}
+				b_kamenz = {
+					province = 3141
+
+					color = { 240 205 130 }
+				
+					cultural_names = {
+						name_list_polabian = cn_kamjenc
+						name_list_polish = cn_kamjenc
+						name_list_pommeranian = cn_kamjenc
+					}
+				}
+				b_hoyerswerda = {
+					province = 19873
+
+					color = { 240 205 130 }
+				
+					cultural_names = {
+						name_list_polabian = cn_worjejce
+						name_list_polish = cn_worjejce
+						name_list_pommeranian = cn_worjejce
+					}
+				}
+				b_neschwitz = {
+					province = 19874
+
+					color = { 240 205 130 }
+				
+					cultural_names = {
+						name_list_polabian = cn_nyzwas
+						name_list_polish = cn_nyzwas
+						name_list_pommeranian = cn_nyzwas
+					}
+				}
+				b_korzym = {
+					province = 19875
+
+					color = { 215 160 130 }
+					
+					cultural_names = {
+						name_list_franconian = cn_korse
+						name_list_saxon = cn_korse
+						name_list_swabian = cn_korse
+						name_list_bavarian = cn_korse
+					}
+				}
+			}
+		}
+
+		d_lausitz = {
+			color = { 215 150 145 }
+			
+			capital = c_juterbog #Jüterbog
+			
+			cultural_names = {
+				name_list_polabian = cn_lusatia
+				name_list_polish = cn_lusatia
+				name_list_pommeranian = cn_lusatia
+			}
+
+			c_juterbog = {
+				color = { 215 150 145 }
+				
+				cultural_names = {
+					name_list_polabian = cn_jutriboc
+					name_list_polish = cn_jutriboc
+					name_list_pommeranian = cn_jutriboc
+				}
+
+				b_juterbog = {
+					province = 3180
+
+					color = { 215 150 145 }
+					
+					cultural_names = {
+						name_list_polabian = cn_jutriboc
+						name_list_polish = cn_jutriboc
+						name_list_pommeranian = cn_jutriboc
+					}
+				}
+				b_zinna = {
+					province = 19876
+
+					color = { 215 150 145 }
+				}
+				b_dahme = {
+					province = 3178
+
+					color = { 215 150 145 }
+					
+					cultural_names = {
+						name_list_polabian = cn_damna
+						name_list_polish = cn_damna
+						name_list_pommeranian = cn_damna
+					}
+				}
+				b_zossen = {
+					province = 19877
+
+					color = { 215 150 145 }
+				}
+				b_golssen = {
+					province = 19878
+
+					color = { 215 150 145 }
+					
+					cultural_names = {
+						name_list_polabian = cn_golisyn
+						name_list_polish = cn_golisyn
+						name_list_pommeranian = cn_golisyn
+					}
+				}
+			}
+			c_wittenberg = {
+				color = { 200 140 130 }
+				
+				cultural_names = {
+					name_list_polabian = cn_nizizia
+					name_list_polish = cn_nizizia
+					name_list_pommeranian = cn_nizizia
+					#based on polabian tribe
+				}
+				
+				b_wittenberg = {
+					province = 3173
+
+					color = { 200 140 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_nizizia
+						name_list_polish = cn_nizizia
+						name_list_pommeranian = cn_nizizia
+						#based on polabian tribe
+					}
+				}
+				b_belizi = {
+					province = 3174
+
+					color = { 200 140 130 }
+				}
+				b_jessen = {
+					province = 19879
+
+					color = { 200 140 130 }
+				}
+				b_zahna = {
+					province = 19880
+
+					color = { 200 140 130 }
+				}
+			}
+			c_brene = {
+				color = { 235 170 165 }
+				
+				cultural_names = {
+					name_list_polabian = cn_suslichi
+					name_list_polish = cn_suslichi
+					name_list_pommeranian = cn_suslichi
+					#name_list_polabian = cn_siusili
+					#name_list_polish = cn_siusili
+					#name_list_pommeranian = cn_siusili
+					#based on polabian tribe
+				}
+
+				b_torgau = {
+					province = 3025
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_polabian = cn_torgove
+						name_list_polish = cn_torgove
+						name_list_pommeranian = cn_torgove
+					}
+				}
+				b_strela = {
+					province = 19881
+
+					color = { 235 170 165 }
+				}
+				b_brene = {
+					province = 19882
+
+					color = { 235 170 165 }
+				}
+				b_duben = {
+					province = 3024
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_polabian = cn_dzewin
+						name_list_polish = cn_dzewin
+						name_list_pommeranian = cn_dzewin
+					}
+				}
+				b_belgora = {
+					province = 19883
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_saxon = cn_belgerm
+						name_list_swabian = cn_belgerm
+						name_list_franconian = cn_belgerm
+						name_list_bavarian = cn_belgerm
+					}
+				}
+			}
+			c_lausitz = {
+				color = { 230 150 160 }
+				
+				cultural_names = {
+					name_list_polabian = cn_luzhichani
+					name_list_polish = cn_luzhichani
+					name_list_pommeranian = cn_luzhichani
+				}
+			
+				b_lebusa = {
+					province = 3175
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lubus
+						name_list_polish = cn_lubus
+						name_list_pommeranian = cn_lubus
+					}
+				}
+				b_dobrilugk = {
+					province = 19884
+
+					color = { 235 170 165 }
+				}
+				b_sonnewalde = {
+					province = 19885
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_polabian = cn_grozisco
+						name_list_polish = cn_grozisco
+						name_list_pommeranian = cn_grozisco
+					}
+				}
+				b_prettin = {
+					province = 19886
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_polabian = cn_prelin
+						name_list_polish = cn_prelin
+						name_list_pommeranian = cn_prelin
+					}
+				}
+				b_treskovo = {
+					province = 19887
+
+					color = { 235 170 165 }
+					
+					cultural_names = {
+						name_list_saxon = cn_tristewitz
+						name_list_swabian = cn_tristewitz
+						name_list_franconian = cn_tristewitz
+						name_list_bavarian = cn_tristewitz
+					}
+				}
+			}
+			c_spreewald = {
+				color = { 230 150 160 }
+				
+				cultural_names = {
+					name_list_polabian = cn_blota
+					name_list_polish = cn_blota
+					name_list_pommeranian = cn_blota
+				}
+
+				b_spreewald = {
+					province = 19888
+
+					color = { 230 150 160 }
+					
+					cultural_names = {
+						name_list_polabian = cn_blota
+						name_list_polish = cn_blota
+						name_list_pommeranian = cn_blota
+					}
+				}
+				b_neuzelle = {
+					province = 19889
+
+					color = { 230 150 160 }
+					
+					cultural_names = {
+						name_list_polabian = cn_slawin
+						name_list_polish = cn_slawin
+						name_list_pommeranian = cn_slawin
+					}
+				}
+				b_storkow = {
+					province = 3159
+
+					color = { 230 150 160 }
+				}
+				b_beeskow = {
+					province = 3140
+
+					color = { 230 150 160 }
+					
+					cultural_names = {
+						name_list_polabian = cn_bezkow
+						name_list_polish = cn_bezkow
+						name_list_pommeranian = cn_bezkow
+					}
+				}
+				b_lubben = {
+					province = 19890
+
+					color = { 230 150 160 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lubin
+						name_list_polish = cn_lubin
+						name_list_pommeranian = cn_lubin
+					}
+				}
+			}
+			c_naumberg = {
+				color = { 255 175 180 }
+				
+				cultural_names = {
+					name_list_polabian = cn_zharovianichi
+					name_list_polish = cn_zharovianichi
+					name_list_pommeranian = cn_zharovianichi
+					name_list_franconian = cn_sommerfeld
+					name_list_saxon = cn_sommerfeld
+					name_list_swabian = cn_sommerfeld
+					name_list_bavarian = cn_sommerfeld
+				}
+				
+				b_naumberg = {
+					province = 3143
+
+					color = { 255 175 180 }
+					
+					cultural_names = {
+						name_list_franconian = cn_sommerfeld
+						name_list_saxon = cn_sommerfeld
+						name_list_swabian = cn_sommerfeld
+						name_list_bavarian = cn_sommerfeld
+					}
+				}
+				b_peitz = {
+					province = 19891
+
+					color = { 255 175 180 }
+					
+					cultural_names = {
+						name_list_polabian = cn_pieczyn
+						name_list_polish = cn_pieczyn
+						name_list_pommeranian = cn_pieczyn
+					}
+				}
+				b_forst = {
+					province = 3138
+
+					color = { 255 175 180 }
+					
+					cultural_names = {
+						name_list_polabian = cn_barsc
+						name_list_polish = cn_barsc
+						name_list_pommeranian = cn_barsc
+					}
+				}
+				b_zarov = {
+					province = 19892
+
+					color = { 195 75 60 }
+					
+					cultural_names = {
+						name_list_polish = cn_zary
+						name_list_franconian = cn_sorau
+						name_list_saxon = cn_sorau
+						name_list_swabian = cn_sorau
+						name_list_bavarian = cn_sorau
+					}
+				}
+			}
+			c_cottbus = {
+				color = { 240 205 130 }
+				
+				cultural_names = {
+					name_list_polabian = cn_chosebuz
+					name_list_polish = cn_chosebuz
+					name_list_pommeranian = cn_chosebuz
+				}
+				
+				b_cottbus = {
+					province = 3181
+
+					color = { 240 205 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_chosebuz
+						name_list_polish = cn_chosebuz
+						name_list_pommeranian = cn_chosebuz
+					}
+				}
+				b_finsterwalde = {
+					province = 3182
+
+					color = { 240 205 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_grabin
+						name_list_polish = cn_grabin
+						name_list_pommeranian = cn_grabin
+					}
+				}
+				b_lubbenau = {
+					province = 19893
+
+					color = { 240 205 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lubnjow
+						name_list_polish = cn_lubnjow
+						name_list_pommeranian = cn_lubnjow
+					}
+				}
+				b_luckau = {
+					province = 19894
+
+					color = { 240 205 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_lukow
+						name_list_polish = cn_lukow
+						name_list_pommeranian = cn_lukow
+					}
+				}
+				b_spremberg = {
+					province = 19895
+
+					color = { 240 205 130 }
+					
+					cultural_names = {
+						name_list_polabian = cn_grodk
+						name_list_polish = cn_grodk
+						name_list_pommeranian = cn_grodk
+					}
+				}
+			}
+		}
+	}

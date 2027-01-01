@@ -1,0 +1,6492 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "summary": {
+    "total_h": 50,
+    "total_e": 256,
+    "orphan_e": 0,
+    "titular_e": 2
+  },
+  "macro_regions": {
+    "western_europe": [
+      {
+        "key": "h_britannia",
+        "file": "western_europe/h_britannia.json",
+        "english_name": "Britannia",
+        "capital": "c_london",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 46,
+          "d": 224,
+          "c": 1119
+        },
+        "based_on_mpe": [
+          "e_britannia"
+        ],
+        "historical_entity": "Insular Kingdoms of Britain and Ireland (867)",
+        "kingdoms": [
+          {
+            "key": "e_england",
+            "english_name": "England",
+            "capital": "c_london",
+            "is_titular": false,
+            "counts": {
+              "k": 12,
+              "d": 76,
+              "c": 505
+            },
+            "k_children": [
+              "k_bedford",
+              "k_northumberland",
+              "k_lancaster",
+              "k_york",
+              "k_norfolk",
+              "k_mercia_west",
+              "k_gloucester",
+              "k_canterbury",
+              "k_sussex",
+              "k_somerset",
+              "k_cornwall",
+              "k_east_mercia"
+            ],
+            "based_on_mpe": [
+              "k_england"
+            ],
+            "historical_entity": "Anglo-Saxon Heptarchy & Viking Great Army Frontier (867)"
+          },
+          {
+            "key": "e_ireland",
+            "english_name": "Ireland",
+            "capital": "c_dublin",
+            "is_titular": false,
+            "counts": {
+              "k": 13,
+              "d": 62,
+              "c": 267
+            },
+            "k_children": [
+              "k_meath",
+              "k_ulster",
+              "k_oriel",
+              "k_ailech",
+              "k_connacht",
+              "k_iar_connacht",
+              "k_breifne",
+              "k_leinster",
+              "k_ossory",
+              "k_munster",
+              "k_ormond",
+              "k_desmond",
+              "k_brega"
+            ],
+            "based_on_mpe": [
+              "k_ireland"
+            ],
+            "historical_entity": "Ériu / High Kingship of Tara (867)"
+          },
+          {
+            "key": "e_scotland",
+            "english_name": "Pictland",
+            "capital": "c_st_johnston",
+            "is_titular": false,
+            "counts": {
+              "k": 12,
+              "d": 54,
+              "c": 244
+            },
+            "k_children": [
+              "k_albany",
+              "k_atholl",
+              "k_the_isles",
+              "k_strathclyde",
+              "k_galloway",
+              "k_western_isles",
+              "k_argyll",
+              "k_hebrides",
+              "k_lothian",
+              "k_moray",
+              "k_sutherland",
+              "k_aberdeen"
+            ],
+            "based_on_mpe": [
+              "k_scotland"
+            ],
+            "historical_entity": "Kingdom of the Picts (Fortriu / Alba), Alt Clut & Suðreyjar (867)"
+          },
+          {
+            "key": "e_wales",
+            "english_name": "Wales",
+            "capital": "c_ceredigion",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 32,
+              "c": 103
+            },
+            "k_children": [
+              "k_gwynedd",
+              "k_powys",
+              "k_deheubarth",
+              "k_morgannwg",
+              "k_dyfed",
+              "k_cardiganshire",
+              "k_gwent",
+              "k_brecknockshire",
+              "k_radnor"
+            ],
+            "based_on_mpe": [
+              "k_wales"
+            ],
+            "historical_entity": "Wales / Cymru (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_carolingian",
+        "file": "western_europe/titular_hegemonies.json",
+        "english_name": "Carolingian Empire",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_carolingian"
+        ],
+        "historical_entity": "Carolingian Empire (Treaty of Verdun / Mersen, 867)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_france",
+        "file": "western_europe/h_france.json",
+        "english_name": "West Francia",
+        "capital": "c_paris",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 44,
+          "d": 286,
+          "c": 1451
+        },
+        "based_on_mpe": [
+          "e_france"
+        ],
+        "historical_entity": "West Frankish Kingdom & Burgundian Realms (867)",
+        "kingdoms": [
+          {
+            "key": "e_aquitaine",
+            "english_name": "Aquitaine",
+            "capital": "c_bordeaux",
+            "is_titular": false,
+            "counts": {
+              "k": 16,
+              "d": 94,
+              "c": 457
+            },
+            "k_children": [
+              "k_berry",
+              "k_bordeaux",
+              "k_saintonge",
+              "k_agenais",
+              "k_perigord",
+              "k_toulouse",
+              "k_albi",
+              "k_rouergue",
+              "k_gevaudan",
+              "k_limousin",
+              "k_poitou",
+              "k_auvergne",
+              "k_bourbon",
+              "k_la_marche",
+              "k_quercy",
+              "k_foix"
+            ],
+            "based_on_mpe": [
+              "k_aquitaine"
+            ],
+            "historical_entity": "Kingdom of Aquitaine (Regnum Aquitaniae, 867)"
+          },
+          {
+            "key": "e_brittany",
+            "english_name": "Brittany",
+            "capital": "c_vannes",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 28,
+              "c": 120
+            },
+            "k_children": [
+              "k_brittany",
+              "k_cornouaille",
+              "k_nantes",
+              "k_dumnonia",
+              "k_rennes"
+            ],
+            "based_on_mpe": [
+              "k_brittany"
+            ],
+            "historical_entity": "Kingdom of Brittany (King Salomon, 867)"
+          },
+          {
+            "key": "e_france",
+            "english_name": "West Francia",
+            "capital": "c_paris",
+            "is_titular": false,
+            "counts": {
+              "k": 15,
+              "d": 117,
+              "c": 629
+            },
+            "k_children": [
+              "k_ile_de_france",
+              "k_valois",
+              "k_tours",
+              "k_blois",
+              "k_anjou",
+              "k_maine",
+              "k_orleans",
+              "k_archreims",
+              "k_champagne",
+              "k_burgundy",
+              "k_nevers",
+              "k_flanders",
+              "k_artois",
+              "k_neustria",
+              "k_sens"
+            ],
+            "based_on_mpe": [
+              "k_france"
+            ],
+            "historical_entity": "Kingdom of West Francia (Regnum Francorum Occidentalium, 867)"
+          },
+          {
+            "key": "e_gascony",
+            "english_name": "Vasconia",
+            "capital": "c_tursan",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 22,
+              "c": 95
+            },
+            "k_children": [
+              "k_gascogne",
+              "k_armagnac",
+              "k_bigorre",
+              "k_comminges"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Duchy / Regnum of Vasconia (Sancho III Mitarra, 867)"
+          },
+          {
+            "key": "e_gothia",
+            "english_name": "Gothia",
+            "capital": "c_montseret",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 25,
+              "c": 150
+            },
+            "k_children": [
+              "k_septimania",
+              "k_narbonne",
+              "k_barcelona",
+              "k_urgell"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "March of Gothia & Marca Hispanica (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_spain",
+        "file": "western_europe/h_spain.json",
+        "english_name": "Hispania",
+        "capital": "c_toledo",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 9,
+          "k": 31,
+          "d": 170,
+          "c": 961
+        },
+        "based_on_mpe": [
+          "e_spain"
+        ],
+        "historical_entity": "Umayyad Emirate of Córdoba & Northern Christian Kingdoms (867)",
+        "kingdoms": [
+          {
+            "key": "e_andalusia",
+            "english_name": "Al-Andalus",
+            "capital": "c_cordoba",
+            "is_titular": false,
+            "counts": {
+              "k": 10,
+              "d": 48,
+              "c": 250
+            },
+            "k_children": [
+              "k_toledo",
+              "k_march_middle",
+              "k_cordoba",
+              "k_sevilla",
+              "k_jaen",
+              "k_granada",
+              "k_malaga",
+              "k_huelva",
+              "k_almeria",
+              "k_sidonia"
+            ],
+            "based_on_mpe": [
+              "k_andalusia"
+            ],
+            "historical_entity": "Umayyad Emirate of Córdoba — Core & Middle March (867)"
+          },
+          {
+            "key": "e_asturias",
+            "english_name": "Asturias",
+            "capital": "c_oviedo",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 6,
+              "c": 42
+            },
+            "k_children": [
+              "k_cantabria",
+              "k_asturias"
+            ],
+            "based_on_mpe": [
+              "k_asturias",
+              "k_leon",
+              "k_castille",
+              "k_spanish_galicia",
+              "k_portugal"
+            ],
+            "historical_entity": "Kingdom of Asturias (Regnum Asturorum, Alfonso III, 867)"
+          },
+          {
+            "key": "e_castilla",
+            "english_name": "Castile",
+            "capital": "c_burgos",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 10,
+              "c": 58
+            },
+            "k_children": [
+              "k_castilla"
+            ],
+            "based_on_mpe": [
+              "d_castilla"
+            ],
+            "historical_entity": "Kingdom of Castile (continuity subdivision from Asturias-León)"
+          },
+          {
+            "key": "e_galicia",
+            "english_name": "Galicia",
+            "capital": "c_corunna",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 18,
+              "c": 109
+            },
+            "k_children": [
+              "k_galicia",
+              "k_porto"
+            ],
+            "based_on_mpe": [
+              "d_galicia"
+            ],
+            "historical_entity": "Kingdom of Galicia (910 partition of Asturias)"
+          },
+          {
+            "key": "e_leon",
+            "english_name": "León",
+            "capital": "c_leon",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 12,
+              "c": 59
+            },
+            "k_children": [
+              "k_leon"
+            ],
+            "based_on_mpe": [
+              "d_leon"
+            ],
+            "historical_entity": "Kingdom of León (910 partition of Asturias)"
+          },
+          {
+            "key": "e_marida",
+            "english_name": "Mérida",
+            "capital": "c_merida",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 26,
+              "c": 154
+            },
+            "k_children": [
+              "k_beja",
+              "k_algarve",
+              "k_ribatejo",
+              "k_coimbra",
+              "k_marida"
+            ],
+            "based_on_mpe": [
+              "k_badajoz"
+            ],
+            "historical_entity": "Umayyad Lower March — Mérida & Gharb al-Andalus (al-Thaghr al-Adna, 867)"
+          },
+          {
+            "key": "e_navarra",
+            "english_name": "Pamplona",
+            "capital": "c_pamplona",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 48
+            },
+            "k_children": [
+              "k_aragon",
+              "k_navarra",
+              "k_viscaya"
+            ],
+            "based_on_mpe": [
+              "k_navarra"
+            ],
+            "historical_entity": "Kingdom of Pamplona & Pyrenean Aragon (García Íñiguez, 867)"
+          },
+          {
+            "key": "e_upper_march",
+            "english_name": "Zaragoza",
+            "capital": "c_zaragoza",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 19,
+              "c": 116
+            },
+            "k_children": [
+              "k_zaragoza",
+              "k_najera",
+              "k_larida"
+            ],
+            "based_on_mpe": [
+              "k_aragon"
+            ],
+            "historical_entity": "Umayyad Upper March & Banu Qasi Ebro Realm (al-Thaghr al-A'la, 867)"
+          },
+          {
+            "key": "e_valencia",
+            "english_name": "Valencia",
+            "capital": "c_valencia",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 22,
+              "c": 125
+            },
+            "k_children": [
+              "k_valencia",
+              "k_denia",
+              "k_murcia",
+              "k_mallorca"
+            ],
+            "based_on_mpe": [
+              "k_valencia"
+            ],
+            "historical_entity": "Eastern Al-Andalus — Valencia, Murcia (Tudmir) & Balearics (867)"
+          }
+        ]
+      }
+    ],
+    "central_northern_europe": [
+      {
+        "key": "h_baltia",
+        "file": "central_northern_europe/h_baltia.json",
+        "english_name": "Baltia",
+        "capital": "c_kernave",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 18,
+          "d": 66,
+          "c": 264
+        },
+        "based_on_mpe": [],
+        "historical_entity": "Baltic & Southeastern Baltic Finnic Tribal Sphere (Prussians, Lithuanians, Curonians, Latgalians, Estonians, 867)",
+        "kingdoms": [
+          {
+            "key": "e_curonia",
+            "english_name": "Curonia",
+            "capital": "c_alsvanga",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 11,
+              "c": 43
+            },
+            "k_children": [
+              "k_courland",
+              "k_semigallia",
+              "k_ceklis"
+            ],
+            "based_on_mpe": [
+              "k_lithuania"
+            ],
+            "historical_entity": "Curonian and Semigallian tribal confederations (867)"
+          },
+          {
+            "key": "e_esthonia",
+            "english_name": "Estonia",
+            "capital": "c_reval",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 17,
+              "c": 66
+            },
+            "k_children": [
+              "k_esthonia",
+              "k_livonia",
+              "k_saare_laane",
+              "k_virumaa",
+              "k_ugandi"
+            ],
+            "based_on_mpe": [
+              "k_esthonia"
+            ],
+            "historical_entity": "Estonian (Chud / Eistland) & Livonian Finnic Tribal Lands (867)"
+          },
+          {
+            "key": "e_latgalia",
+            "english_name": "Latgalia",
+            "capital": "c_turaida",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 8,
+              "c": 31
+            },
+            "k_children": [
+              "k_latgalians",
+              "k_selonia",
+              "k_jersika"
+            ],
+            "based_on_mpe": [
+              "k_lithuania"
+            ],
+            "historical_entity": "Latgalian and Selonian tribal principalities (867)"
+          },
+          {
+            "key": "e_lithuania",
+            "english_name": "Lithuania",
+            "capital": "c_kernave",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 13,
+              "c": 49
+            },
+            "k_children": [
+              "k_lithuanians",
+              "k_samogitia",
+              "k_upyte"
+            ],
+            "based_on_mpe": [
+              "k_lithuania"
+            ],
+            "historical_entity": "Lithuanian (Aukštaitija) & Samogitian Tribal Lands (867)"
+          },
+          {
+            "key": "e_prussia",
+            "english_name": "Prussia",
+            "capital": "c_elblag",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 17,
+              "c": 75
+            },
+            "k_children": [
+              "k_sudovia",
+              "k_prussia",
+              "k_galindia",
+              "k_bartia"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Old Prussian (Bruzi), Galindian & Sudovian (Yotvingian) Tribes (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_germany",
+        "file": "central_northern_europe/h_germany.json",
+        "english_name": "Germania",
+        "capital": "c_frankfurt",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 7,
+          "k": 54,
+          "d": 414,
+          "c": 1759
+        },
+        "based_on_mpe": [
+          "e_germany"
+        ],
+        "historical_entity": "Kingdom of East Francia & Kingdom of Lotharingia (867)",
+        "kingdoms": [
+          {
+            "key": "e_alemania",
+            "english_name": "Alemania",
+            "capital": "c_ulm",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 47,
+              "c": 188
+            },
+            "k_children": [
+              "k_breisgau",
+              "k_swabia",
+              "k_ulm",
+              "k_thurgau",
+              "k_currezia"
+            ],
+            "based_on_mpe": [
+              "k_east_francia"
+            ],
+            "historical_entity": "Stem Duchy of Alemania / Swabia (East Francia, 867)"
+          },
+          {
+            "key": "e_bavaria",
+            "english_name": "Bavaria",
+            "capital": "c_regensburg",
+            "is_titular": false,
+            "counts": {
+              "k": 10,
+              "d": 69,
+              "c": 325
+            },
+            "k_children": [
+              "k_bavaria",
+              "k_bavaria_alpin",
+              "k_nordgau",
+              "k_salzburg",
+              "k_traungau",
+              "k_augsburg",
+              "k_marcha_orientalis",
+              "k_norital",
+              "k_passau",
+              "k_cham"
+            ],
+            "based_on_mpe": [
+              "k_bavaria"
+            ],
+            "historical_entity": "Regnum Bavariae / Stem Duchy of Bavaria (East Francia, 867)"
+          },
+          {
+            "key": "e_carinthia",
+            "english_name": "Carantania",
+            "capital": "c_sankt_veit",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 24,
+              "c": 116
+            },
+            "k_children": [
+              "k_carinthia",
+              "k_krain",
+              "k_carantanian_march"
+            ],
+            "based_on_mpe": [
+              "k_bavaria"
+            ],
+            "historical_entity": "March & Duchy of Carantania / Carinthia (East Francia, 867)"
+          },
+          {
+            "key": "e_franconia",
+            "english_name": "Franconia",
+            "capital": "c_frankfurt",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 67,
+              "c": 263
+            },
+            "k_children": [
+              "k_mainz",
+              "k_west_franconia",
+              "k_neckarfranken",
+              "k_east_franconia",
+              "k_rangau",
+              "k_hesse",
+              "k_thuringia"
+            ],
+            "based_on_mpe": [
+              "k_east_francia"
+            ],
+            "historical_entity": "Stem Duchy of Franconia & Thuringia (East Francia, 867)"
+          },
+          {
+            "key": "e_lotharingia",
+            "english_name": "Lotharingia",
+            "capital": "c_aachen",
+            "is_titular": false,
+            "counts": {
+              "k": 17,
+              "d": 111,
+              "c": 455
+            },
+            "k_children": [
+              "k_upper_lorraine",
+              "k_bar",
+              "k_luxembourg",
+              "k_trier",
+              "k_lower_lorraine",
+              "k_brabant",
+              "k_julich",
+              "k_cleves",
+              "k_koln",
+              "k_holland",
+              "k_utrecht",
+              "k_gelre",
+              "k_frisia",
+              "k_alsace",
+              "k_liege",
+              "k_maasgau",
+              "k_salland"
+            ],
+            "based_on_mpe": [
+              "k_lotharingia",
+              "k_frisia"
+            ],
+            "historical_entity": "Lower Lotharingia / Meuse-Rhine-Frisia Core of Lotharingia (867; formally partitioned 959)"
+          },
+          {
+            "key": "e_saxony",
+            "english_name": "Saxony",
+            "capital": "c_minden",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 66,
+              "c": 261
+            },
+            "k_children": [
+              "k_holstein",
+              "k_bremen",
+              "k_westfalen",
+              "k_angria",
+              "k_luneburg",
+              "k_ostfalen",
+              "k_nordthuringgau"
+            ],
+            "based_on_mpe": [
+              "k_saxony"
+            ],
+            "historical_entity": "Stem Duchy of Saxony (East Francia, 867)"
+          },
+          {
+            "key": "e_upper_burgundy",
+            "english_name": "Upper Burgundy",
+            "capital": "c_besancon",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 30,
+              "c": 151
+            },
+            "k_children": [
+              "k_upper_burgundy",
+              "k_transjurania",
+              "k_geneva",
+              "k_savoie",
+              "k_valais"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Upper Burgundy & Transjurania (Lotharingian Southern Wing under Lothair II, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_scandinavia",
+        "file": "central_northern_europe/h_scandinavia.json",
+        "english_name": "Scandinavia",
+        "capital": "c_lund",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 43,
+          "d": 190,
+          "c": 839
+        },
+        "based_on_mpe": [
+          "e_scandinavia"
+        ],
+        "historical_entity": "Norse, Sámi & Finnic Northern World (867)",
+        "kingdoms": [
+          {
+            "key": "e_denmark",
+            "english_name": "Denmark",
+            "capital": "c_lejre",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 35,
+              "c": 166
+            },
+            "k_children": [
+              "k_sjaelland",
+              "k_skane",
+              "k_jylland",
+              "k_slesvig",
+              "k_nordfriesland",
+              "k_halland"
+            ],
+            "based_on_mpe": [
+              "k_denmark"
+            ],
+            "historical_entity": "Danish Petty Kingdom & Islands (867)"
+          },
+          {
+            "key": "e_finland",
+            "english_name": "Finland",
+            "capital": "c_turku",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 21,
+              "c": 75
+            },
+            "k_children": [
+              "k_finland",
+              "k_savo",
+              "k_pohjanmaa",
+              "k_karelia",
+              "k_viena_karelia",
+              "k_tavastia"
+            ],
+            "based_on_mpe": [
+              "k_finland"
+            ],
+            "historical_entity": "Finnic, Tavastian, Kven & Karelian Tribal Lands (867)"
+          },
+          {
+            "key": "e_norway",
+            "english_name": "Norway",
+            "capital": "c_nidaros",
+            "is_titular": false,
+            "counts": {
+              "k": 15,
+              "d": 69,
+              "c": 314
+            },
+            "k_children": [
+              "k_trondelag",
+              "k_viken",
+              "k_agder",
+              "k_rogaland",
+              "k_hordalandi",
+              "k_vestlandi",
+              "k_trandalog",
+              "k_dalir",
+              "k_halogaland",
+              "k_iceland",
+              "k_northern_isles",
+              "k_jamtland",
+              "k_vestfirdingafjordungur",
+              "k_nordlendingafjordungur",
+              "k_austfirdingafjordungur"
+            ],
+            "based_on_mpe": [
+              "k_norway"
+            ],
+            "historical_entity": "Norwegian Fylki Petty Kingdoms & North Atlantic (867)"
+          },
+          {
+            "key": "e_sapmi",
+            "english_name": "Sápmi",
+            "capital": "c_biton",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 24,
+              "c": 79
+            },
+            "k_children": [
+              "k_aarjetje",
+              "k_vuovdisamieana",
+              "k_duortnoseatnu",
+              "k_giemajohka",
+              "k_guoldat"
+            ],
+            "based_on_mpe": [
+              "k_sapmi"
+            ],
+            "historical_entity": "Sápmi Siida Territories (867)"
+          },
+          {
+            "key": "e_sweden",
+            "english_name": "Sweden",
+            "capital": "c_vendel",
+            "is_titular": false,
+            "counts": {
+              "k": 11,
+              "d": 41,
+              "c": 205
+            },
+            "k_children": [
+              "k_svealand",
+              "k_sodermannaland",
+              "k_bergslagen",
+              "k_vastergotland",
+              "k_varmland",
+              "k_ostergotland",
+              "k_smaland",
+              "k_norrland",
+              "k_gotland",
+              "k_dalarna",
+              "k_tioharad"
+            ],
+            "based_on_mpe": [
+              "k_sweden"
+            ],
+            "historical_entity": "Svear & Götar Petty Kingdoms (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_west_slavia",
+        "file": "central_northern_europe/h_west_slavia.json",
+        "english_name": "West Slavia",
+        "capital": "c_velingrad",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 11,
+          "k": 40,
+          "d": 216,
+          "c": 1119
+        },
+        "based_on_mpe": [
+          "e_west_slavia"
+        ],
+        "historical_entity": "West Slavic, Polabian & Carpathian-Bug Tribal/Principality Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_bohemia",
+            "english_name": "Bohemia",
+            "capital": "c_praha",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 29,
+              "c": 168
+            },
+            "k_children": [
+              "k_bohemia",
+              "k_lucany",
+              "k_plzen",
+              "k_doudleby",
+              "k_libice"
+            ],
+            "based_on_mpe": [
+              "k_bohemia"
+            ],
+            "historical_entity": "Bohemian Tribal Dukes / Přemyslid Sphere (867)"
+          },
+          {
+            "key": "e_mazovia",
+            "english_name": "Mazovia",
+            "capital": "c_plock",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 14,
+              "c": 48
+            },
+            "k_children": [
+              "k_mazovia",
+              "k_czersk"
+            ],
+            "based_on_mpe": [
+              "k_poland"
+            ],
+            "historical_entity": "Mazovian Lekhitic tribal sphere and later Duchy of Mazovia (867)"
+          },
+          {
+            "key": "e_moravia",
+            "english_name": "Great Moravia",
+            "capital": "c_velingrad",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 69
+            },
+            "k_children": [
+              "k_moravia",
+              "k_olomouc",
+              "k_znojmo"
+            ],
+            "based_on_mpe": [
+              "k_moravia"
+            ],
+            "historical_entity": "Principality of Great Moravia (Rastislav, 867)"
+          },
+          {
+            "key": "e_nitra",
+            "english_name": "Nitra",
+            "capital": "c_nyitra",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 20,
+              "c": 115
+            },
+            "k_children": [
+              "k_nyitra",
+              "k_ungvar",
+              "k_transcarpathia",
+              "k_zolyom"
+            ],
+            "based_on_mpe": [
+              "k_nitra"
+            ],
+            "historical_entity": "Principality of Nitra (Great Moravian Sphere, 867)"
+          },
+          {
+            "key": "e_polabia",
+            "english_name": "Polabia",
+            "capital": "c_mecklemburg",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 27,
+              "c": 118
+            },
+            "k_children": [
+              "k_wagria",
+              "k_rugen",
+              "k_polabia",
+              "k_hevellia",
+              "k_veletia",
+              "k_obodritia"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Obodrite, Veleti, Hevelli & Rani Polabian Confederations (867)"
+          },
+          {
+            "key": "e_polania",
+            "english_name": "Polania",
+            "capital": "c_gniezno",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 17,
+              "c": 113
+            },
+            "k_children": [
+              "k_polania",
+              "k_kuyavia",
+              "k_leczyca"
+            ],
+            "based_on_mpe": [
+              "k_poland"
+            ],
+            "historical_entity": "Polans (Polanie), Goplans (Kuyavia) & Mazovians (867)"
+          },
+          {
+            "key": "e_pomerania",
+            "english_name": "Pomerania",
+            "capital": "c_szczecin",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 19,
+              "c": 95
+            },
+            "k_children": [
+              "k_pommerania",
+              "k_kolobrzeg",
+              "k_slawno",
+              "k_pomerelia",
+              "k_lubusz"
+            ],
+            "based_on_mpe": [
+              "k_pomerania"
+            ],
+            "historical_entity": "Pomeranian, Kashubian & Leubuzzi Tribal Lands (867)"
+          },
+          {
+            "key": "e_silesia",
+            "english_name": "Silesia",
+            "capital": "c_breslau",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 24,
+              "c": 101
+            },
+            "k_children": [
+              "k_upper_silesia",
+              "k_lower_silesia",
+              "k_glogow",
+              "k_ratibor"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Silesian Tribes (Ślężanie, Dziadoszanie, Opolanie, Golensizi, 867)"
+          },
+          {
+            "key": "e_sorbia",
+            "english_name": "Sorbia",
+            "capital": "c_dresden",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 23,
+              "c": 110
+            },
+            "k_children": [
+              "k_lausitz",
+              "k_serimunt",
+              "k_daleminzia"
+            ],
+            "based_on_mpe": [
+              "k_sorbia"
+            ],
+            "historical_entity": "Sorbian & Polabian Tribal Confederation (Limes Sorabicus, 867)"
+          },
+          {
+            "key": "e_vistulania",
+            "english_name": "Vistulania",
+            "capital": "c_krakow",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 12,
+              "c": 84
+            },
+            "k_children": [
+              "k_vistulania",
+              "k_sandomierz"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Vistulan Tribal Principality (Wiślanie, 867)"
+          },
+          {
+            "key": "e_volhynia",
+            "english_name": "Volhynia",
+            "capital": "c_cherven_VOL",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 22,
+              "c": 98
+            },
+            "k_children": [
+              "k_volhynia",
+              "k_cherven_cities",
+              "k_white_croatia"
+            ],
+            "based_on_mpe": [
+              "k_galicia-volhynia"
+            ],
+            "historical_entity": "Volhynian (Buzhane), Lendian (Cherven) & White Croat Tribal Sphere (867)"
+          }
+        ]
+      }
+    ],
+    "mediterranean_mena": [
+      {
+        "key": "h_arabia",
+        "file": "mediterranean_mena/h_arabia.json",
+        "english_name": "Arabia",
+        "capital": "c_damascus",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 9,
+          "k": 39,
+          "d": 201,
+          "c": 997
+        },
+        "based_on_mpe": [
+          "e_arabia"
+        ],
+        "historical_entity": "Abbasid Caliphate Core, Egypt & Arabian Peninsula (867)",
+        "kingdoms": [
+          {
+            "key": "e_aleppo",
+            "english_name": "Aleppo",
+            "capital": "c_halab",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 6,
+              "c": 35
+            },
+            "k_children": [
+              "k_aleppo"
+            ],
+            "based_on_mpe": [
+              "d_aleppo"
+            ],
+            "historical_entity": "Hamdanid Emirate of Aleppo (944 subdivision of Syria)"
+          },
+          {
+            "key": "e_arabia",
+            "english_name": "Arabia",
+            "capital": "c_al-madina",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 40,
+              "c": 228
+            },
+            "k_children": [
+              "k_jawf",
+              "k_amman",
+              "k_medina",
+              "k_mecca",
+              "k_asir",
+              "k_najd",
+              "k_yamama",
+              "k_tayy"
+            ],
+            "based_on_mpe": [
+              "k_arabia"
+            ],
+            "historical_entity": "Arabian Peninsula: Hijaz, Najd & Bedouin Confederations (867)"
+          },
+          {
+            "key": "e_bahrayn",
+            "english_name": "Bahrayn",
+            "capital": "c_al-hasa",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 10,
+              "c": 41
+            },
+            "k_children": [
+              "k_al-hasa",
+              "k_bahrain"
+            ],
+            "based_on_mpe": [
+              "k_oman"
+            ],
+            "historical_entity": "Abbasid Province of al-Bahrayn / al-Hasa (867; Qarmatian state 899)"
+          },
+          {
+            "key": "e_egypt",
+            "english_name": "Egypt",
+            "capital": "c_fustat",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 39,
+              "c": 219
+            },
+            "k_children": [
+              "k_cyrenaica",
+              "k_alexandria",
+              "k_delta",
+              "k_al-wahat",
+              "k_al-said",
+              "k_eastern_desert",
+              "k_sinai",
+              "k_fustat"
+            ],
+            "based_on_mpe": [
+              "k_egypt"
+            ],
+            "historical_entity": "Abbasid Province of Misr (al-Fustat) & Barqa (867)"
+          },
+          {
+            "key": "e_filastin",
+            "english_name": "Filastin",
+            "capital": "c_ar-ramla",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 22,
+              "c": 90
+            },
+            "k_children": [
+              "k_sidon",
+              "k_palestine",
+              "k_urdunn",
+              "k_sharat"
+            ],
+            "based_on_mpe": [
+              "k_jerusalem"
+            ],
+            "historical_entity": "Abbasid Jund Filastin & Jund al-Urdunn (867)"
+          },
+          {
+            "key": "e_oman",
+            "english_name": "Oman",
+            "capital": "c_muscat",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 18,
+              "c": 66
+            },
+            "k_children": [
+              "k_oman",
+              "k_hajar",
+              "k_mazun"
+            ],
+            "based_on_mpe": [
+              "k_oman"
+            ],
+            "historical_entity": "Second Ibadi Imamate of Oman, al-Hajar & al-Bahrayn (867)"
+          },
+          {
+            "key": "e_syria",
+            "english_name": "Syria",
+            "capital": "c_damascus",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 18,
+              "c": 85
+            },
+            "k_children": [
+              "k_homs",
+              "k_damascus",
+              "k_palmyra",
+              "k_lebanon"
+            ],
+            "based_on_mpe": [
+              "k_syria"
+            ],
+            "historical_entity": "Abbasid Bilad al-Sham (Junds of Dimashq, Hims & Qinnasrin, 867)"
+          },
+          {
+            "key": "e_thughur",
+            "english_name": "Cilicia",
+            "capital": "c_tarsus",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 19,
+              "c": 102
+            },
+            "k_children": [
+              "k_melitene",
+              "k_cilicia",
+              "k_antioch"
+            ],
+            "based_on_mpe": [
+              "k_antioch"
+            ],
+            "historical_entity": "Abbasid Frontier Marches of al-Thughur wa-l-Awasim (Tarsus, Antioch & Malatya, 867)"
+          },
+          {
+            "key": "e_yemen",
+            "english_name": "Yemen",
+            "capital": "c_sanaa",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 29,
+              "c": 131
+            },
+            "k_children": [
+              "k_sanaa",
+              "k_jawf-al-yamani",
+              "k_taizz",
+              "k_hadramawt",
+              "k_mahra",
+              "k_socotra"
+            ],
+            "based_on_mpe": [
+              "k_yemen"
+            ],
+            "historical_entity": "Yu'firid, Ziyadid & Highland Tribal Yemen (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_byzantium",
+        "file": "mediterranean_mena/h_byzantium.json",
+        "english_name": "Rhomania",
+        "capital": "c_constantinople",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 19,
+          "k": 79,
+          "d": 512,
+          "c": 2575
+        },
+        "based_on_mpe": [
+          "e_byzantium"
+        ],
+        "historical_entity": "Basileia Rhomaion (Byzantine Empire & Balkan-Caucasian Sphere, 867)",
+        "kingdoms": [
+          {
+            "key": "e_anatolia",
+            "english_name": "Anatolia",
+            "capital": "c_amorion",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 36,
+              "c": 232
+            },
+            "k_children": [
+              "k_seleukeia",
+              "k_elbistan",
+              "k_cibyrrhaeot",
+              "k_anatolia",
+              "k_cappadocia",
+              "k_charsianon"
+            ],
+            "based_on_mpe": [
+              "k_anatolia"
+            ],
+            "historical_entity": "Byzantine Themes of Anatolikon, Kappadokia, Charsianon, Seleukeia & Kibyrrhaiotai (867)"
+          },
+          {
+            "key": "e_armenia",
+            "english_name": "Armenia",
+            "capital": "c_dvin",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 40,
+              "c": 161
+            },
+            "k_children": [
+              "k_mesopotamia",
+              "k_dzopk",
+              "k_vaspurakan",
+              "k_taron",
+              "k_greater_armenia",
+              "k_artsakh",
+              "k_tashir"
+            ],
+            "based_on_mpe": [
+              "k_armenia"
+            ],
+            "historical_entity": "Principality of Armenia (Bagratid Sphere & Abbasid Ostikanate of Dvin, 867)"
+          },
+          {
+            "key": "e_armeniakon",
+            "english_name": "Armeniakon",
+            "capital": "c_amaseia",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 33,
+              "c": 164
+            },
+            "k_children": [
+              "k_paphlagonia",
+              "k_klimata",
+              "k_armeniac",
+              "k_sebasteia",
+              "k_chaldia",
+              "k_coloneia"
+            ],
+            "based_on_mpe": [
+              "k_pontus"
+            ],
+            "historical_entity": "Byzantine Themes of Armeniakon, Chaldia, Paphlagonia, Koloneia & Cherson (867)"
+          },
+          {
+            "key": "e_bulgaria",
+            "english_name": "Bulgaria",
+            "capital": "c_pliska",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 65,
+              "c": 330
+            },
+            "k_children": [
+              "k_vidin",
+              "k_branicevo",
+              "k_turnovo",
+              "k_sredets",
+              "k_dobrudja",
+              "k_bulgaria",
+              "k_prilep",
+              "k_philippopolis",
+              "k_syrmia"
+            ],
+            "based_on_mpe": [
+              "k_bulgaria"
+            ],
+            "historical_entity": "First Bulgarian Empire / Khanate (Knyaz Boris I Michael at Pliska, 867)"
+          },
+          {
+            "key": "e_croatia",
+            "english_name": "Croatia",
+            "capital": "c_knin",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 71,
+              "c": 352
+            },
+            "k_children": [
+              "k_dalmatia",
+              "k_croatia",
+              "k_slavonia",
+              "k_bosna",
+              "k_lower_bosna",
+              "k_realusora",
+              "k_usora",
+              "k_ragusa"
+            ],
+            "based_on_mpe": [
+              "k_croatia"
+            ],
+            "historical_entity": "Duchy of Croatia (Duke Domagoj) & Byzantine Dalmatian Coastal Cities (867)"
+          },
+          {
+            "key": "e_cyprus",
+            "english_name": "Cyprus",
+            "capital": "c_larnaka",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 7,
+              "c": 33
+            },
+            "k_children": [
+              "k_cyprus"
+            ],
+            "based_on_mpe": [
+              "k_cyprus"
+            ],
+            "historical_entity": "Byzantine-Arab Condominium of Cyprus (867)"
+          },
+          {
+            "key": "e_epirus",
+            "english_name": "Epirus",
+            "capital": "c_dyracchion",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 22,
+              "c": 103
+            },
+            "k_children": [
+              "k_epirus",
+              "k_dyrrachion",
+              "k_cephalonia"
+            ],
+            "based_on_mpe": [
+              "k_epirus"
+            ],
+            "historical_entity": "Byzantine Themes of Dyrrhachion, Kephallenia & Nikopolis (867)"
+          },
+          {
+            "key": "e_georgia",
+            "english_name": "Georgia",
+            "capital": "c_tbilisi",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 27,
+              "c": 123
+            },
+            "k_children": [
+              "k_tao-klarjeti",
+              "k_kartli",
+              "k_abkhazia",
+              "k_imeretia",
+              "k_racha",
+              "k_georgia",
+              "k_kakheti",
+              "k_hereti"
+            ],
+            "based_on_mpe": [
+              "k_georgia"
+            ],
+            "historical_entity": "Georgian Principalities & Emirate of Tbilisi (867)"
+          },
+          {
+            "key": "e_hellas",
+            "english_name": "Hellas",
+            "capital": "c_athens",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 22,
+              "c": 122
+            },
+            "k_children": [
+              "k_athens",
+              "k_achaia"
+            ],
+            "based_on_mpe": [
+              "k_hellas"
+            ],
+            "historical_entity": "Byzantine Themes of Hellas & Peloponnesos (867)"
+          },
+          {
+            "key": "e_krete",
+            "english_name": "Krete",
+            "capital": "c_iraklio",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 7,
+              "c": 32
+            },
+            "k_children": [
+              "k_krete"
+            ],
+            "based_on_mpe": [
+              "k_krete"
+            ],
+            "historical_entity": "Emirate of Crete (Iqritish, 867)"
+          },
+          {
+            "key": "e_langobardia",
+            "english_name": "Langobardia",
+            "capital": "c_benevento",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 40,
+              "c": 164
+            },
+            "k_children": [
+              "k_benevento",
+              "k_capua",
+              "k_gaeta",
+              "k_napoli",
+              "k_amalfi",
+              "k_apulia",
+              "k_salerno"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Lombard Principalities (Benevento, Salerno, Capua), Campanian Duchies & Emirate of Bari / Langobardia (867)"
+          },
+          {
+            "key": "e_opsikion",
+            "english_name": "Opsikion",
+            "capital": "c_nikaea",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 15,
+              "c": 108
+            },
+            "k_children": [
+              "k_opsikion",
+              "k_optimatoi",
+              "k_bucellaria"
+            ],
+            "based_on_mpe": [
+              "k_nikaea"
+            ],
+            "historical_entity": "Byzantine Themes of Opsikion, Optimaton & Boukellarion (867)"
+          },
+          {
+            "key": "e_serbia",
+            "english_name": "Serbia",
+            "capital": "c_raska",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 31,
+              "c": 150
+            },
+            "k_children": [
+              "k_rashka",
+              "k_duklja",
+              "k_travunia",
+              "k_srem"
+            ],
+            "based_on_mpe": [
+              "k_serbia"
+            ],
+            "historical_entity": "Principality of Serbia (Vlastimirović Sphere, 867)"
+          },
+          {
+            "key": "e_sicily",
+            "english_name": "Sicily",
+            "capital": "c_palermo",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 27,
+              "c": 123
+            },
+            "k_children": [
+              "k_calabria",
+              "k_val_di_mazara",
+              "k_val_demone",
+              "k_val_di_noto"
+            ],
+            "based_on_mpe": [
+              "k_sicily"
+            ],
+            "historical_entity": "Aghlabid Emirate of Sicily (Siqilliya) & Byzantine Theme of Sikelia-Calabria (867)"
+          },
+          {
+            "key": "e_syunik",
+            "english_name": "Syunik",
+            "capital": "c_kapan",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 4,
+              "c": 16
+            },
+            "k_children": [
+              "k_suenik"
+            ],
+            "based_on_mpe": [
+              "d_suenik"
+            ],
+            "historical_entity": "Kingdom of Syunik (987 elevation from Bagratid Armenia)"
+          },
+          {
+            "key": "e_thessalonika",
+            "english_name": "Thessalonika",
+            "capital": "c_thessaloniki",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 18,
+              "c": 102
+            },
+            "k_children": [
+              "k_strymon",
+              "k_thessalonika",
+              "k_thessaly"
+            ],
+            "based_on_mpe": [
+              "k_thessalonika"
+            ],
+            "historical_entity": "Byzantine Themes of Thessalonika, Strymon & Thessalia (867)"
+          },
+          {
+            "key": "e_thrace",
+            "english_name": "Thrace",
+            "capital": "c_constantinople",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 26,
+              "c": 136
+            },
+            "k_children": [
+              "k_thrace",
+              "k_makedonia",
+              "k_aegean_islands"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Imperial City of Constantinople & Themes of Thrace, Macedonia (Adrianople) & Aigaion Pelagos (867)"
+          },
+          {
+            "key": "e_thrakesion",
+            "english_name": "Thrakesion",
+            "capital": "c_smyrna",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 17,
+              "c": 107
+            },
+            "k_children": [
+              "k_ephese",
+              "k_thracesia"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Byzantine Themes of Thrakesion & Samos (Western Aegean Anatolia, 867)"
+          },
+          {
+            "key": "e_venice",
+            "english_name": "Venice",
+            "capital": "c_venezia",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 4,
+              "c": 17
+            },
+            "k_children": [
+              "k_venice"
+            ],
+            "based_on_mpe": [
+              "k_venice"
+            ],
+            "historical_entity": "Duchy of Venice (Dogado of Orso I Participazio, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_dar_al_islam",
+        "file": "mediterranean_mena/titular_hegemonies.json",
+        "english_name": "Dar Al Islam",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_dar_al_islam"
+        ],
+        "historical_entity": "Dar al-Islam (Titular Super-Hegemony)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_eastern_roman_empire",
+        "file": "mediterranean_mena/titular_hegemonies.json",
+        "english_name": "Eastern Roman Empire",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_eastern_roman_empire"
+        ],
+        "historical_entity": "Eastern Roman Empire (Titular Super-Hegemony)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_italy",
+        "file": "mediterranean_mena/h_italy.json",
+        "english_name": "Italia",
+        "capital": "c_roma",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 28,
+          "d": 205,
+          "c": 884
+        },
+        "based_on_mpe": [
+          "e_italy"
+        ],
+        "historical_entity": "Regnum Italiae & Patrimonium Sancti Petri (867)",
+        "kingdoms": [
+          {
+            "key": "e_italy",
+            "english_name": "Italia",
+            "capital": "c_pavia",
+            "is_titular": false,
+            "counts": {
+              "k": 13,
+              "d": 99,
+              "c": 430
+            },
+            "k_children": [
+              "k_friuli",
+              "k_verona",
+              "k_piedmonte",
+              "k_lombardia",
+              "k_trent",
+              "k_genoa",
+              "k_emilia",
+              "k_pisa",
+              "k_toscana",
+              "k_istria",
+              "k_cispadana",
+              "k_asti_tanaro",
+              "k_upper_lombardy"
+            ],
+            "based_on_mpe": [
+              "k_italy"
+            ],
+            "historical_entity": "Regnum Italiae (Kingdom of Italy under Emperor Louis II at Pavia, 867)"
+          },
+          {
+            "key": "e_provence",
+            "english_name": "Provence",
+            "capital": "c_arles",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 34,
+              "c": 170
+            },
+            "k_children": [
+              "k_provence",
+              "k_provence_march",
+              "k_forcalquier",
+              "k_dauphine",
+              "k_lyon"
+            ],
+            "based_on_mpe": [
+              "k_burgundy"
+            ],
+            "historical_entity": "Kingdom of Provence & Viennois (Regnum Provinciae, Emperor Louis II / Lothair II, 867)"
+          },
+          {
+            "key": "e_romagna",
+            "english_name": "Romagna",
+            "capital": "c_vaticano",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 49,
+              "c": 186
+            },
+            "k_children": [
+              "k_romagna",
+              "k_ancona",
+              "k_spoleto",
+              "k_perugia",
+              "k_latium"
+            ],
+            "based_on_mpe": [
+              "k_romagna"
+            ],
+            "historical_entity": "Patrimony of St. Peter (Papal States), Exarchate of Ravenna & Duchy of Spoleto (867)"
+          },
+          {
+            "key": "e_sardinia",
+            "english_name": "Sardinia",
+            "capital": "c_cagliari",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 23,
+              "c": 98
+            },
+            "k_children": [
+              "k_corsica",
+              "k_sardinia",
+              "k_arborea",
+              "k_logudoro",
+              "k_gallura"
+            ],
+            "based_on_mpe": [
+              "k_sardinia"
+            ],
+            "historical_entity": "Sardinian Giudicati & Carolingian Corsica (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_maghreb",
+        "file": "mediterranean_mena/h_maghreb.json",
+        "english_name": "Maghreb",
+        "capital": "c_kairouan",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 29,
+          "d": 132,
+          "c": 532
+        },
+        "based_on_mpe": [
+          "e_maghreb"
+        ],
+        "historical_entity": "Maghreb & Sahara (Aghlabid, Rustamid, Idrisid & Berber Confederations, 867)",
+        "kingdoms": [
+          {
+            "key": "e_africa",
+            "english_name": "Ifriqiya",
+            "capital": "c_kairouan",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 35,
+              "c": 166
+            },
+            "k_children": [
+              "k_kairouan",
+              "k_tunis",
+              "k_kroumerie",
+              "k_gabes",
+              "k_jerid",
+              "k_tripolitania",
+              "k_syrte"
+            ],
+            "based_on_mpe": [
+              "k_africa"
+            ],
+            "historical_entity": "Aghlabid Emirate of Ifriqiya (Muhammad II ibn Ahmad, 867)"
+          },
+          {
+            "key": "e_anbiya",
+            "english_name": "Sanhaja",
+            "capital": "c_wadan",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 10,
+              "c": 29
+            },
+            "k_children": [
+              "k_zammour",
+              "k_adrar",
+              "k_touat",
+              "k_taghaza"
+            ],
+            "based_on_mpe": [
+              "k_anbiya"
+            ],
+            "historical_entity": "Sanhaja / Anbiya Western Saharan Confederations (867)"
+          },
+          {
+            "key": "e_maghreb",
+            "english_name": "Maghreb",
+            "capital": "c_fes",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 41,
+              "c": 152
+            },
+            "k_children": [
+              "k_sous",
+              "k_tafilalt",
+              "k_fes",
+              "k_rif",
+              "k_canarias",
+              "k_tamasna",
+              "k_madeira"
+            ],
+            "based_on_mpe": [
+              "k_maghreb"
+            ],
+            "historical_entity": "Idrisid Emirate of Fes, Barghawata Confederacy & Midrarid Sijilmasa (867)"
+          },
+          {
+            "key": "e_sahara",
+            "english_name": "Sahara",
+            "capital": "c_zawila",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 14,
+              "c": 46
+            },
+            "k_children": [
+              "k_tadmekka",
+              "k_ghat",
+              "k_air",
+              "k_kawar",
+              "k_fezzan"
+            ],
+            "based_on_mpe": [
+              "k_sahara"
+            ],
+            "historical_entity": "Tuareg, Garamantian & Tibesti Saharan Confederations (867)"
+          },
+          {
+            "key": "e_tahert",
+            "english_name": "Tahert",
+            "capital": "c_tahart",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 32,
+              "c": 139
+            },
+            "k_children": [
+              "k_tlemcen",
+              "k_tahert",
+              "k_alger",
+              "k_zab",
+              "k_mzab",
+              "k_kutama"
+            ],
+            "based_on_mpe": [
+              "k_tahert"
+            ],
+            "historical_entity": "Rustamid Ibadi Imamate of Tahert & Central Maghreb (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_persia",
+        "file": "mediterranean_mena/h_persia.json",
+        "english_name": "Persia",
+        "capital": "c_isfahan",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 12,
+          "k": 44,
+          "d": 248,
+          "c": 1287
+        },
+        "based_on_mpe": [
+          "e_persia"
+        ],
+        "historical_entity": "Iranian-Mesopotamian Sphere (Abbasid, Tahirid, Saffarid & Alid, 867)",
+        "kingdoms": [
+          {
+            "key": "e_arran",
+            "english_name": "Arran",
+            "capital": "c_barda",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 4,
+              "c": 18
+            },
+            "k_children": [
+              "k_albania"
+            ],
+            "based_on_mpe": [
+              "d_albania"
+            ],
+            "historical_entity": "Shaddadid Emirate of Arran (951 subdivision of Shirvan/Arran)"
+          },
+          {
+            "key": "e_daylam",
+            "english_name": "Daylam",
+            "capital": "c_daylam",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 29,
+              "c": 132
+            },
+            "k_children": [
+              "k_daylam",
+              "k_tabaristan",
+              "k_gurgan",
+              "k_azerbaijan",
+              "k_norshirakan"
+            ],
+            "based_on_mpe": [
+              "k_daylam"
+            ],
+            "historical_entity": "Zaydi Alids of Tabaristan, Daylamite Highlands & Sajid/Abbasid Azerbaijan (867)"
+          },
+          {
+            "key": "e_diyarbakr",
+            "english_name": "Diyar Bakr",
+            "capital": "c_amid",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 6,
+              "c": 28
+            },
+            "k_children": [
+              "k_diyarbakr"
+            ],
+            "based_on_mpe": [
+              "d_diyarbakr"
+            ],
+            "historical_entity": "Marwanid Emirate of Diyar Bakr (983 subdivision of Jazira)"
+          },
+          {
+            "key": "e_ghazna",
+            "english_name": "Ghazna",
+            "capital": "c_ghazna",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 10,
+              "c": 46
+            },
+            "k_children": [
+              "k_zabulistan"
+            ],
+            "based_on_mpe": [
+              "d_zabulistan"
+            ],
+            "historical_entity": "Ghaznavid Emirate of Ghazna (977 subdivision of Zabulistan/Kabulistan)"
+          },
+          {
+            "key": "e_hormuz",
+            "english_name": "Hormuz",
+            "capital": "c_hormuz",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 5,
+              "c": 30
+            },
+            "k_children": [
+              "k_hormuz"
+            ],
+            "based_on_mpe": [
+              "d_hormuz"
+            ],
+            "historical_entity": "Kingdom of Hormuz (11th-c. maritime subdivision of Fars/Persia)"
+          },
+          {
+            "key": "e_jazira",
+            "english_name": "Jazira",
+            "capital": "c_mosul",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 24,
+              "c": 132
+            },
+            "k_children": [
+              "k_diyarrabia",
+              "k_diyarmudar",
+              "k_korduk",
+              "k_euphrates",
+              "k_shahrazur"
+            ],
+            "based_on_mpe": [
+              "k_jazira"
+            ],
+            "historical_entity": "Abbasid al-Jazira & Kurdish Highlands (867)"
+          },
+          {
+            "key": "e_kabulistan",
+            "english_name": "Kabulistan",
+            "capital": "c_kabul",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 8,
+              "c": 45
+            },
+            "k_children": [
+              "k_kabul"
+            ],
+            "based_on_mpe": [
+              "k_kabulistan"
+            ],
+            "historical_entity": "Kabulistan & Zabulistan Frontier (867)"
+          },
+          {
+            "key": "e_khorasan",
+            "english_name": "Khorasan",
+            "capital": "c_nishapur",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 42,
+              "c": 233
+            },
+            "k_children": [
+              "k_nishapur",
+              "k_kumis",
+              "k_merv",
+              "k_guzgan",
+              "k_ghur",
+              "k_herat",
+              "k_balkh",
+              "k_nasa",
+              "k_kohestan"
+            ],
+            "based_on_mpe": [
+              "k_khorasan"
+            ],
+            "historical_entity": "Tahirid Governorate of Khorasan (867)"
+          },
+          {
+            "key": "e_mesopotamia",
+            "english_name": "Mesopotamia",
+            "capital": "c_samarra",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 28,
+              "c": 147
+            },
+            "k_children": [
+              "k_samarra",
+              "k_wasit",
+              "k_kufa",
+              "k_basra",
+              "k_baghdad"
+            ],
+            "based_on_mpe": [
+              "k_mesopotamia"
+            ],
+            "historical_entity": "Abbasid Sawad & Samarra Caliphate Core (867)"
+          },
+          {
+            "key": "e_persia",
+            "english_name": "Persia",
+            "capital": "c_isfahan",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 60,
+              "c": 316
+            },
+            "k_children": [
+              "k_isfahan",
+              "k_kirman",
+              "k_yazd",
+              "k_rayy",
+              "k_hamadan",
+              "k_fars",
+              "k_khuzestan",
+              "k_kermanshah",
+              "k_darabgerd"
+            ],
+            "based_on_mpe": [
+              "k_persia"
+            ],
+            "historical_entity": "Western & Southern Iran (Abbasid Jibal, Fars, Kirman & Khuzestan, 867)"
+          },
+          {
+            "key": "e_shirvan",
+            "english_name": "Shirvan",
+            "capital": "c_shemakha",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 7,
+              "c": 32
+            },
+            "k_children": [
+              "k_shirvan"
+            ],
+            "based_on_mpe": [
+              "k_shirvan"
+            ],
+            "historical_entity": "Shirvanshah & Arran Principalities (867)"
+          },
+          {
+            "key": "e_sistan",
+            "english_name": "Sistan",
+            "capital": "c_zaranj",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 25,
+              "c": 128
+            },
+            "k_children": [
+              "k_makran",
+              "k_turan",
+              "k_jabal_kufs",
+              "k_sistan",
+              "k_paradan"
+            ],
+            "based_on_mpe": [
+              "k_makran"
+            ],
+            "historical_entity": "Saffarid Emirate of Sistan & Baloch-Makran Confederations (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_roman_empire",
+        "file": "mediterranean_mena/titular_hegemonies.json",
+        "english_name": "Roman Empire",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_roman_empire"
+        ],
+        "historical_entity": "Roman Empire (Titular Super-Hegemony)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_roman_republic",
+        "file": "mediterranean_mena/titular_hegemonies.json",
+        "english_name": "Roman Republic",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_roman_republic"
+        ],
+        "historical_entity": "Roman Republic (Titular Super-Hegemony)",
+        "kingdoms": []
+      }
+    ],
+    "eastern_europe_steppe": [
+      {
+        "key": "h_carpathia",
+        "file": "eastern_europe_steppe/h_carpathia.json",
+        "english_name": "Carpathia",
+        "capital": "c_visegrad_hun",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 14,
+          "d": 92,
+          "c": 493
+        },
+        "based_on_mpe": [
+          "e_carpathia"
+        ],
+        "historical_entity": "Carpathian Basin & Lower Danube Macro-Zone (867)",
+        "kingdoms": [
+          {
+            "key": "e_dacia",
+            "english_name": "Transylvania",
+            "capital": "c_feher",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 16,
+              "c": 82
+            },
+            "k_children": [
+              "k_transylvania",
+              "k_szekelyfold"
+            ],
+            "based_on_mpe": [
+              "k_dacia"
+            ],
+            "historical_entity": "Transylvanian Basin & Carpathian Passes (867)"
+          },
+          {
+            "key": "e_lower_danube",
+            "english_name": "Lower Danube",
+            "capital": "c_giurgiu",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 15,
+              "c": 87
+            },
+            "k_children": [
+              "k_transylvanian_alps",
+              "k_muntenia",
+              "k_oltenia"
+            ],
+            "based_on_mpe": [
+              "k_wallachia"
+            ],
+            "historical_entity": "Lower Danube / Muntenia-Oltenia Bulgarian March (867)"
+          },
+          {
+            "key": "e_pannonia",
+            "english_name": "Pannonia",
+            "capital": "c_visegrad_hun",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 42,
+              "c": 246
+            },
+            "k_children": [
+              "k_visegrad",
+              "k_gyor",
+              "k_somogy",
+              "k_bacs",
+              "k_bihar",
+              "k_temes"
+            ],
+            "based_on_mpe": [
+              "k_hungary"
+            ],
+            "historical_entity": "Pannonian Basin / Lower Pannonia & Tisza Frontier (867)"
+          },
+          {
+            "key": "e_prut_dniester",
+            "english_name": "Prut-Dniester",
+            "capital": "c_suceava",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 19,
+              "c": 78
+            },
+            "k_children": [
+              "k_bukovina",
+              "k_tivertsi",
+              "k_bugeac"
+            ],
+            "based_on_mpe": [
+              "k_moldavia"
+            ],
+            "historical_entity": "Prut-Dniester / Tivertsi-Bulgar Steppe Frontier (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_caspian-pontic_steppe",
+        "file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+        "english_name": "Khazaria",
+        "capital": "c_itil",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 23,
+          "d": 105,
+          "c": 333
+        },
+        "based_on_mpe": [
+          "e_caspian-pontic_steppe"
+        ],
+        "historical_entity": "Khazar Khaganate & Pontic-Caspian Steppe (867)",
+        "kingdoms": [
+          {
+            "key": "e_caspian_steppe",
+            "english_name": "Caspian Steppe",
+            "capital": "c_itil",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 30,
+              "c": 82
+            },
+            "k_children": [
+              "k_khazaria",
+              "k_itil",
+              "k_pecheneg",
+              "k_mugodzhar_hills",
+              "k_aqtobe",
+              "k_atyrau",
+              "k_manatau"
+            ],
+            "based_on_mpe": [
+              "k_caspian_steppe"
+            ],
+            "historical_entity": "Lower Volga Khazaria & Pecheneg Trans-Volga Steppe (867)"
+          },
+          {
+            "key": "e_caucasus",
+            "english_name": "Caucasus",
+            "capital": "c_samander",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 39,
+              "c": 130
+            },
+            "k_children": [
+              "k_tmutarakan",
+              "k_azov",
+              "k_alania",
+              "k_ossetia",
+              "k_zichia",
+              "k_ciscaucasia",
+              "k_sarir",
+              "k_simsir",
+              "k_derbent"
+            ],
+            "based_on_mpe": [
+              "k_caucasus"
+            ],
+            "historical_entity": "North Caucasus / Alania, Khazar March & Dagestan (867)"
+          },
+          {
+            "key": "e_pontic_steppe",
+            "english_name": "Pontic Steppe",
+            "capital": "c_okachiv",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 36,
+              "c": 121
+            },
+            "k_children": [
+              "k_yedisan",
+              "k_kizilyedisan",
+              "k_levedia",
+              "k_red_levedia",
+              "k_don_valley",
+              "k_tana",
+              "k_crimea"
+            ],
+            "based_on_mpe": [
+              "k_pontic_steppe"
+            ],
+            "historical_entity": "Magyar Etelköz & Levedia Steppe Confederation (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_kimakia",
+        "file": "eastern_europe_steppe/h_kimakia.json",
+        "english_name": "Kimäkia",
+        "capital": "c_semey",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 6,
+          "k": 28,
+          "d": 103,
+          "c": 275
+        },
+        "based_on_mpe": [
+          "e_tartaria"
+        ],
+        "historical_entity": "Kimek Khaganate, Karluk Yabgu & Qocho Uyghur Steppe Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_kimek",
+            "english_name": "Irtysh",
+            "capital": "c_semey",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 17,
+              "c": 43
+            },
+            "k_children": [
+              "k_semey",
+              "k_jinghiz",
+              "k_degelen",
+              "k_kentarlau",
+              "k_akaltay"
+            ],
+            "based_on_mpe": [
+              "k_kipchak"
+            ],
+            "historical_entity": "Kimek Khaganate Metropolitan Irtysh Heartland (867)"
+          },
+          {
+            "key": "e_qara_dala",
+            "english_name": "Qara Dala",
+            "capital": "c_atbasar",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 15,
+              "c": 37
+            },
+            "k_children": [
+              "k_ulytau",
+              "k_atbasar",
+              "k_kurgan",
+              "k_kush-murun",
+              "k_tobol-ishim"
+            ],
+            "based_on_mpe": [
+              "k_qara_dala"
+            ],
+            "historical_entity": "Kimek-Kipchak Tobol-Ishim Steppe (867)"
+          },
+          {
+            "key": "e_qocho",
+            "english_name": "Qocho",
+            "capital": "c_kara_khoja",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 21,
+              "c": 58
+            },
+            "k_children": [
+              "k_kara_khoja",
+              "k_beshbalik",
+              "k_altay",
+              "k_gurbantunggut",
+              "k_barkol_gobi"
+            ],
+            "based_on_mpe": [
+              "k_dzungaria"
+            ],
+            "historical_entity": "Kingdom of Qocho & Beshbalik (Beiting) Uyghur Sphere (867)"
+          },
+          {
+            "key": "e_saryarka",
+            "english_name": "Saryarka",
+            "capital": "c_karkaraly",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 14,
+              "c": 33
+            },
+            "k_children": [
+              "k_karkaraly",
+              "k_tokumbay",
+              "k_karabas",
+              "k_betpa"
+            ],
+            "based_on_mpe": [
+              "k_saryarka"
+            ],
+            "historical_entity": "Central Kimek Confederation (Saryarka-Betpak, 867)"
+          },
+          {
+            "key": "e_turgay",
+            "english_name": "Turgay",
+            "capital": "c_turgay",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 14,
+              "c": 35
+            },
+            "k_children": [
+              "k_turgay",
+              "k_kokturgay",
+              "k_saryarka",
+              "k_qyzylsaryarka"
+            ],
+            "based_on_mpe": [
+              "k_cuman"
+            ],
+            "historical_entity": "Western Kimek-Kipchak Turgay Steppe Confederation (867)"
+          },
+          {
+            "key": "e_zhetysu",
+            "english_name": "Zhetysu",
+            "capital": "c_balasaghun",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 22,
+              "c": 69
+            },
+            "k_children": [
+              "k_zhetysu",
+              "k_alakol",
+              "k_tarbagatai",
+              "k_ili-alatau",
+              "k_talas_alatau"
+            ],
+            "based_on_mpe": [
+              "k_zhetysu"
+            ],
+            "historical_entity": "Karluk Yabguate (Zhetysu & Chu-Talas, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_mongolia",
+        "file": "eastern_europe_steppe/h_mongolia.json",
+        "english_name": "Ötüken",
+        "capital": "c_karabalgasun",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 7,
+          "k": 36,
+          "d": 123,
+          "c": 367
+        },
+        "based_on_mpe": [
+          "e_mongolia"
+        ],
+        "historical_entity": "Yenisei Kyrgyz Khaganate & Tatar-Mongolic Plateau (867)",
+        "kingdoms": [
+          {
+            "key": "e_angara",
+            "english_name": "Angara",
+            "capital": "c_krasnoyarsk",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 15,
+              "c": 46
+            },
+            "k_children": [
+              "k_yenisei_kan",
+              "k_chuna_valley",
+              "k_lena",
+              "k_angara"
+            ],
+            "based_on_mpe": [
+              "k_angara"
+            ],
+            "historical_entity": "Angara-Lena / Kurykan & Evenki Taiga Sphere (867)"
+          },
+          {
+            "key": "e_bargujin",
+            "english_name": "Bargujin",
+            "capital": "c_ulan_ude",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 15,
+              "c": 47
+            },
+            "k_children": [
+              "k_uda_valley",
+              "k_dauria",
+              "k_bargujin_tukum",
+              "k_baigaluuls",
+              "k_tsagaanbaigal"
+            ],
+            "based_on_mpe": [
+              "k_buryatia"
+            ],
+            "historical_entity": "Bargujin-Baikal / Khori-Bargut & Kurykan Sphere (867)"
+          },
+          {
+            "key": "e_gobi",
+            "english_name": "Gobi",
+            "capital": "c_mong_zhen",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 18,
+              "c": 49
+            },
+            "k_children": [
+              "k_em_tataria",
+              "k_em_wuguguo",
+              "k_gobi_dadaels",
+              "k_gobi_shatuoguo",
+              "k_gobi_ongi"
+            ],
+            "based_on_mpe": [
+              "k_gobi"
+            ],
+            "historical_entity": "Gobi / Tatar, Ongi & Shatuo Steppe Sphere (867)"
+          },
+          {
+            "key": "e_khangai",
+            "english_name": "Khangai",
+            "capital": "c_tovkhon",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 23,
+              "c": 66
+            },
+            "k_children": [
+              "k_ovorkhangai",
+              "k_arkhangai",
+              "k_khovsgol",
+              "k_gobi_altai",
+              "k_ubsunur_hollow",
+              "k_zavkhan",
+              "k_khovd"
+            ],
+            "based_on_mpe": [
+              "k_naimania"
+            ],
+            "historical_entity": "Khangai & Sekiz-Oghuz / Yenisei Kyrgyz Western Sphere (867)"
+          },
+          {
+            "key": "e_otuken",
+            "english_name": "Orkhon",
+            "capital": "c_karabalgasun",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 25,
+              "c": 83
+            },
+            "k_children": [
+              "k_orkhon",
+              "k_ogrash",
+              "k_selenga_valley",
+              "k_EM_onon",
+              "k_EM_yujuelu",
+              "k_EM_wajiezi"
+            ],
+            "based_on_mpe": [
+              "k_otuken"
+            ],
+            "historical_entity": "Otuken / Yenisei Kirghiz Steppe Sphere (867)"
+          },
+          {
+            "key": "e_tuva",
+            "english_name": "Tuva",
+            "capital": "c_arzhan",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 11,
+              "c": 28
+            },
+            "k_children": [
+              "k_togina",
+              "k_tannu_ola",
+              "k_katu_yaryk",
+              "k_western_sayan"
+            ],
+            "based_on_mpe": [
+              "k_tuva"
+            ],
+            "historical_entity": "Tuva / Upper Yenisei Kirghiz-Tuba Sphere (867)"
+          },
+          {
+            "key": "e_yenisei_kyrgyz",
+            "english_name": "Yenisei",
+            "capital": "c_abakan",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 16,
+              "c": 48
+            },
+            "k_children": [
+              "k_khakass_hollow",
+              "k_blue_khakassia",
+              "k_shoria",
+              "k_kargassia",
+              "k_eastern_sayan"
+            ],
+            "based_on_mpe": [
+              "k_khakassia"
+            ],
+            "historical_entity": "Yenisei Kyrgyz Khaganate Heartland (Minusinsk Basin, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_russia",
+        "file": "eastern_europe_steppe/h_russia.json",
+        "english_name": "Rus'",
+        "capital": "c_kiev",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 30,
+          "d": 122,
+          "c": 563
+        },
+        "based_on_mpe": [
+          "e_russia"
+        ],
+        "historical_entity": "Land of Rus' (Gardariki) & Finnic-Slavic Forest Zone (867)",
+        "kingdoms": [
+          {
+            "key": "e_bjarmaland",
+            "english_name": "Bjarmaland",
+            "capital": "c_kholmogory",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 15,
+              "c": 53
+            },
+            "k_children": [
+              "k_biarmia",
+              "k_chudia",
+              "k_vologda",
+              "k_ustyug"
+            ],
+            "based_on_mpe": [
+              "k_bjarmaland"
+            ],
+            "historical_entity": "Bjarmaland / Zavolochye Finnic Sphere (867)"
+          },
+          {
+            "key": "e_novgorod",
+            "english_name": "Northern Rus'",
+            "capital": "c_novgorod",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 21,
+              "c": 86
+            },
+            "k_children": [
+              "k_novgorod",
+              "k_vepsia",
+              "k_luki",
+              "k_pskov",
+              "k_vodi"
+            ],
+            "based_on_mpe": [
+              "k_novgorod"
+            ],
+            "historical_entity": "Northern Rus / Ilmen-Ladoga Sphere (Gardariki, 867)"
+          },
+          {
+            "key": "e_opolye",
+            "english_name": "Opolye",
+            "capital": "c_timerovo",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 25,
+              "c": 104
+            },
+            "k_children": [
+              "k_opolye",
+              "k_ryazan",
+              "k_murom",
+              "k_nizhny_novgorod",
+              "k_moskva_oka",
+              "k_vladimir_suzdal",
+              "k_tver"
+            ],
+            "based_on_mpe": [
+              "k_opolye"
+            ],
+            "historical_entity": "Volga-Oka / Merya-Muroma-Vyatich Sphere (867)"
+          },
+          {
+            "key": "e_polotsk",
+            "english_name": "Polotsk",
+            "capital": "c_polotsk",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 27,
+              "c": 140
+            },
+            "k_children": [
+              "k_grodno",
+              "k_pinsk",
+              "k_minsk",
+              "k_polotsk",
+              "k_smolensk",
+              "k_radimich"
+            ],
+            "based_on_mpe": [
+              "k_white_rus"
+            ],
+            "historical_entity": "Polochans, Smolensk Krivichs & Dregovichi Sphere (867)"
+          },
+          {
+            "key": "e_ruthenia",
+            "english_name": "Southern Rus'",
+            "capital": "c_kiev",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 34,
+              "c": 180
+            },
+            "k_children": [
+              "k_kiev",
+              "k_turov",
+              "k_pereyaslavl",
+              "k_chernigov",
+              "k_karachev",
+              "k_drevlians",
+              "k_novgorod_seversky",
+              "k_novosil"
+            ],
+            "based_on_mpe": [
+              "k_ruthenia"
+            ],
+            "historical_entity": "Southern Rus / Polian-Drevlian-Severian Sphere (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_siberia",
+        "file": "eastern_europe_steppe/h_siberia.json",
+        "english_name": "Ob-Irtysh",
+        "capital": "c_tyumen",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 16,
+          "d": 55,
+          "c": 175
+        },
+        "based_on_mpe": [
+          "e_siberia"
+        ],
+        "historical_entity": "Ob-Irtysh & Yugra Taiga-Steppe Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_irtysh_tobol",
+            "english_name": "Tobol",
+            "capital": "c_sibir",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 12,
+              "c": 42
+            },
+            "k_children": [
+              "k_tobol_irtysh",
+              "k_ishim",
+              "k_tara",
+              "k_lanikaz"
+            ],
+            "based_on_mpe": [
+              "k_sibir"
+            ],
+            "historical_entity": "Irtysh-Tobol Kimek-Ugrian Forest-Steppe Sphere (867)"
+          },
+          {
+            "key": "e_ob",
+            "english_name": "Ob",
+            "capital": "c_ob",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 31,
+              "c": 99
+            },
+            "k_children": [
+              "k_salair",
+              "k_aley",
+              "k_altaishan",
+              "k_ala_tau",
+              "k_vasyugan_mire",
+              "k_baraba_steppe",
+              "k_kulyndy_steppe",
+              "k_narym"
+            ],
+            "based_on_mpe": [
+              "k_ob"
+            ],
+            "historical_entity": "Upper Ob / Samoyed-Kimek-Altai Sphere (867)"
+          },
+          {
+            "key": "e_yugra",
+            "english_name": "Yugra",
+            "capital": "c_tyumen",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 12,
+              "c": 34
+            },
+            "k_children": [
+              "k_ostyaki",
+              "k_konda",
+              "k_pelym",
+              "k_kazym"
+            ],
+            "based_on_mpe": [
+              "k_yugra"
+            ],
+            "historical_entity": "Yugra / Ob-Ugrian (Khanty-Mansi) Sphere (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_turan",
+        "file": "eastern_europe_steppe/h_turan.json",
+        "english_name": "Turan",
+        "capital": "c_bukhara",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 5,
+          "k": 22,
+          "d": 99,
+          "c": 370
+        },
+        "based_on_mpe": [
+          "e_turan"
+        ],
+        "historical_entity": "Transoxiana, Oghuz Yabgu & Tarim Basin Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_khotan",
+            "english_name": "Khotan",
+            "capital": "c_khotan",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 22,
+              "c": 85
+            },
+            "k_children": [
+              "k_khotan",
+              "k_kashgar",
+              "k_karashar",
+              "k_charkliq",
+              "k_loulan"
+            ],
+            "based_on_mpe": [
+              "k_khotan"
+            ],
+            "historical_entity": "Tarim Basin / Kingdom of Khotan & Tocharian Oases (867)"
+          },
+          {
+            "key": "e_khwarazm",
+            "english_name": "Khwarazm",
+            "capital": "c_kath",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 7,
+              "c": 33
+            },
+            "k_children": [
+              "k_khorezm",
+              "k_gurganj"
+            ],
+            "based_on_mpe": [
+              "d_khorezm"
+            ],
+            "historical_entity": "Kingdom of Khwarazm (Afrighid Khwarazmshahs, 867)"
+          },
+          {
+            "key": "e_oghuz_il",
+            "english_name": "Oghuz il",
+            "capital": "c_yangikent",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 28,
+              "c": 68
+            },
+            "k_children": [
+              "k_transcaspiana",
+              "k_garabogazkol",
+              "k_jemba",
+              "k_aral_il",
+              "k_barsuki",
+              "k_aral_karakum",
+              "k_uzboy"
+            ],
+            "based_on_mpe": [
+              "k_oghuz_il"
+            ],
+            "historical_entity": "Oghuz Yabgu Confederation (Aral-Caspian Steppe, 867)"
+          },
+          {
+            "key": "e_syr_darya",
+            "english_name": "Syr Darya",
+            "capital": "c_chah",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 11,
+              "c": 38
+            },
+            "k_children": [
+              "k_syr_darya",
+              "k_chah",
+              "k_muyunkum"
+            ],
+            "based_on_mpe": [
+              "k_syr_darya"
+            ],
+            "historical_entity": "Syr Darya / Karluk-Oghuz Frontier & Chach (867)"
+          },
+          {
+            "key": "e_transoxiana",
+            "english_name": "Sogdia",
+            "capital": "c_bukhara",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 31,
+              "c": 146
+            },
+            "k_children": [
+              "k_soghd",
+              "k_badakhshan",
+              "k_khuttal",
+              "k_osrushana",
+              "k_ferghana"
+            ],
+            "based_on_mpe": [
+              "k_transoxiana"
+            ],
+            "historical_entity": "Samanid Transoxiana, Khwarazm & Pamir Principalities (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_volga-ural",
+        "file": "eastern_europe_steppe/h_volga-ural.json",
+        "english_name": "Volga-Ural",
+        "capital": "c_bolghar",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 20,
+          "d": 66,
+          "c": 205
+        },
+        "based_on_mpe": [
+          "e_volga-ural"
+        ],
+        "historical_entity": "Volga-Ural",
+        "kingdoms": [
+          {
+            "key": "e_bashkiria",
+            "english_name": "Bashkiria",
+            "capital": "c_ufa",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 15,
+              "c": 42
+            },
+            "k_children": [
+              "k_bugurslan",
+              "k_bashkiria",
+              "k_sakmara",
+              "k_uraltau",
+              "k_vogulia"
+            ],
+            "based_on_mpe": [
+              "k_bashkiria"
+            ],
+            "historical_entity": "Magna Hungaria / Bashkir Southern Ural Sphere (867)"
+          },
+          {
+            "key": "e_mordvinia",
+            "english_name": "Mordvinia",
+            "capital": "c_cheboksary",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 20,
+              "c": 63
+            },
+            "k_children": [
+              "k_mordvinia",
+              "k_saran",
+              "k_voronezh",
+              "k_chuvashia",
+              "k_khopyor",
+              "k_tambov",
+              "k_oskol"
+            ],
+            "based_on_mpe": [
+              "k_mordvinia"
+            ],
+            "historical_entity": "Burtas & Mordvin (Erzya-Moksha) Sphere (867)"
+          },
+          {
+            "key": "e_permia",
+            "english_name": "Permia",
+            "capital": "c_perm",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 12,
+              "c": 42
+            },
+            "k_children": [
+              "k_perm",
+              "k_ural",
+              "k_udmurtia"
+            ],
+            "based_on_mpe": [
+              "k_permia"
+            ],
+            "historical_entity": "Great Perm / Komi-Udmurt Kama Sphere (867)"
+          },
+          {
+            "key": "e_volga_bulgaria",
+            "english_name": "Volga Bulgaria",
+            "capital": "c_bolghar",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 19,
+              "c": 58
+            },
+            "k_children": [
+              "k_volga_bulgaria",
+              "k_kazan",
+              "k_jalmat",
+              "k_martyuba",
+              "k_bersula"
+            ],
+            "based_on_mpe": [
+              "k_volga_bulgaria"
+            ],
+            "historical_entity": "Volga-Kama Bulgar Sphere (867)"
+          }
+        ]
+      }
+    ],
+    "east_se_asia": [
+      {
+        "key": "h_amur",
+        "file": "east_se_asia/h_amur.json",
+        "english_name": "Amur",
+        "capital": "c_eman_nurgan",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 12,
+          "d": 49,
+          "c": 175
+        },
+        "based_on_mpe": [
+          "e_amur"
+        ],
+        "historical_entity": "Amur-Heishui & Ainu-Emishi Frontier Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_amur",
+            "english_name": "Amur",
+            "capital": "c_eman_boli",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 22,
+              "c": 65
+            },
+            "k_children": [
+              "k_eman_boli",
+              "k_eman_sikhotebei",
+              "k_eman_samagero",
+              "k_eman_nivkhia",
+              "k_eman_amar",
+              "k_eman_bureya"
+            ],
+            "based_on_mpe": [
+              "k_amur"
+            ],
+            "historical_entity": "Heishui Mohe & Lower Amur River Tribes (867)"
+          },
+          {
+            "key": "e_aynumosir",
+            "english_name": "Aynumosir",
+            "capital": "c_kusunkotan",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 11,
+              "c": 38
+            },
+            "k_children": [
+              "k_sahaliyan",
+              "k_menas",
+              "k_sum"
+            ],
+            "based_on_mpe": [
+              "k_aynumosir"
+            ],
+            "historical_entity": "Ainu / Satsumon & Okhotsk Coastal Sphere (867)"
+          },
+          {
+            "key": "e_hitakami",
+            "english_name": "Hitakami",
+            "capital": "c_koganeyama_taga",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 16,
+              "c": 72
+            },
+            "k_children": [
+              "k_hitakami",
+              "k_nushiro",
+              "k_isawa"
+            ],
+            "based_on_mpe": [
+              "k_hitakami"
+            ],
+            "historical_entity": "Hitakami / Emishi Confederacies & Mutsu-Dewa March (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_andong",
+        "file": "east_se_asia/h_andong.json",
+        "english_name": "Andong",
+        "capital": "c_Liao_Shangjing",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 24,
+          "d": 101,
+          "c": 333
+        },
+        "based_on_mpe": [
+          "e_andong"
+        ],
+        "historical_entity": "Balhae, Khitan Yaolian, Kumo Xi (Raole) & Shiwei Northeast Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_balhae",
+            "english_name": "Balhae",
+            "capital": "c_Liao_Shangjing",
+            "is_titular": false,
+            "counts": {
+              "k": 12,
+              "d": 47,
+              "c": 154
+            },
+            "k_children": [
+              "k_BAL_parhae",
+              "k_BAL_moe_su",
+              "k_BAL_buyeo",
+              "k_BAL_amnok_jangryeong",
+              "k_BAL_southern_balhae",
+              "k_BAL_dongpyeong",
+              "k_BAL_cheolli",
+              "k_BAL_hoewon",
+              "k_BAL_anwon",
+              "k_salsu",
+              "k_yodong",
+              "k_BAL_solbin"
+            ],
+            "based_on_mpe": [
+              "k_balhae",
+              "k_luzhen"
+            ],
+            "historical_entity": "Kingdom of Balhae / Bohai (King Dae Geonhwang, 867)"
+          },
+          {
+            "key": "e_khitan",
+            "english_name": "Khitan",
+            "capital": "c_Liao_Linhuang",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 11,
+              "c": 39
+            },
+            "k_children": [
+              "k_xar_moron",
+              "k_yaolian"
+            ],
+            "based_on_mpe": [
+              "k_khitan"
+            ],
+            "historical_entity": "Khitan Yaolian Khaganate (867)"
+          },
+          {
+            "key": "e_raole",
+            "english_name": "Raole",
+            "capital": "c_Liao_Dading",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 14,
+              "c": 44
+            },
+            "k_children": [
+              "k_liaoxi",
+              "k_yanyun_yuyi",
+              "k_kumo_xi"
+            ],
+            "based_on_mpe": [
+              "k_raole"
+            ],
+            "historical_entity": "Kumo Xi (Raole) & Liaoxi Steppe Frontier (867)"
+          },
+          {
+            "key": "e_shiwei",
+            "english_name": "Shiwei",
+            "capital": "c_FIC_Amur_Jiahuangtou",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 29,
+              "c": 96
+            },
+            "k_children": [
+              "k_SW_qingxingan",
+              "k_SW_lingxiguo",
+              "k_SW_ruzheguo",
+              "k_SW_puyudao",
+              "k_SW_sushenguo",
+              "k_SW_heicheziguo",
+              "k_SW_dashiweiguo"
+            ],
+            "based_on_mpe": [
+              "k_shiwei"
+            ],
+            "historical_entity": "Shiwei Forest-Steppe Confederation (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_china",
+        "file": "east_se_asia/h_china.json",
+        "english_name": "China",
+        "capital": "c_changan",
+        "is_titular": false,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 24,
+          "k": 87,
+          "d": 387,
+          "c": 1719
+        },
+        "based_on_mpe": [
+          "h_china"
+        ],
+        "historical_entity": "Great Tang Empire (867, Emperor Yizong)",
+        "kingdoms": [
+          {
+            "key": "e_annan",
+            "english_name": "Annan",
+            "capital": "c_thang_long",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 21,
+              "c": 77
+            },
+            "k_children": [
+              "k_hai_dong",
+              "k_nghe_an",
+              "k_lam_tay",
+              "k_jiaozhi"
+            ],
+            "based_on_mpe": [
+              "k_viet"
+            ],
+            "historical_entity": "Jinghai Jiedushi / Annan Protectorate (Gao Pian, 867)"
+          },
+          {
+            "key": "e_daibei",
+            "english_name": "Daibei",
+            "capital": "c_yunzhong",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 14,
+              "c": 42
+            },
+            "k_children": [
+              "k_yunshuo",
+              "k_sanggan",
+              "k_xinan"
+            ],
+            "based_on_mpe": [
+              "k_daibei"
+            ],
+            "historical_entity": "Datong / Daibei & Northern Frontier Commands (867)"
+          },
+          {
+            "key": "e_dongchuan",
+            "english_name": "Dongchuan",
+            "capital": "c_qi_1",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 13,
+              "c": 56
+            },
+            "k_children": [
+              "k_dongchuan",
+              "k_wuxin"
+            ],
+            "based_on_mpe": [
+              "k_dongchuan"
+            ],
+            "historical_entity": "Jiannan East (Dongchuan) Jiedushi (867)"
+          },
+          {
+            "key": "e_fujian",
+            "english_name": "Fujian",
+            "capital": "c_min",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 45
+            },
+            "k_children": [
+              "k_weiwu",
+              "k_pinghai",
+              "k_jianning"
+            ],
+            "based_on_mpe": [
+              "k_fujian"
+            ],
+            "historical_entity": "Fujian Observation Circuit (867)"
+          },
+          {
+            "key": "e_guannei",
+            "english_name": "Guannei",
+            "capital": "c_changan",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 27,
+              "c": 123
+            },
+            "k_children": [
+              "k_yongxing",
+              "k_fengxiang",
+              "k_jinshang",
+              "k_binning",
+              "k_fufang",
+              "k_jingyuan",
+              "k_qincheng",
+              "k_xingfeng"
+            ],
+            "based_on_mpe": [
+              "k_guannei"
+            ],
+            "historical_entity": "Guannei Imperial Core & Fengxiang-Binning Circuits (867)"
+          },
+          {
+            "key": "e_hebei",
+            "english_name": "Hebei",
+            "capital": "c_guixiang_weizhou",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 15,
+              "c": 111
+            },
+            "k_children": [
+              "k_weibo",
+              "k_xingming",
+              "k_chengde",
+              "k_cangjing",
+              "k_heyang"
+            ],
+            "based_on_mpe": [
+              "k_hebei"
+            ],
+            "historical_entity": "Hebei Autonomous Fanzhen (Weibo, Chengde, Youzhou, 867)"
+          },
+          {
+            "key": "e_hedong",
+            "english_name": "Hedong",
+            "capital": "c_yuci_taiyuan",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 16,
+              "c": 99
+            },
+            "k_children": [
+              "k_hedong",
+              "k_yanmen",
+              "k_hezhong",
+              "k_zelu"
+            ],
+            "based_on_mpe": [
+              "k_hedong"
+            ],
+            "historical_entity": "Hedong & Hezhong Circuits (867)"
+          },
+          {
+            "key": "e_henan",
+            "english_name": "Henan",
+            "capital": "c_luoyang",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 16,
+              "c": 101
+            },
+            "k_children": [
+              "k_dongji",
+              "k_biansong",
+              "k_shanguo",
+              "k_zhenghua",
+              "k_chenxu"
+            ],
+            "based_on_mpe": [
+              "k_henan"
+            ],
+            "historical_entity": "Henan / Dongdu-Biansong Circuits (867)"
+          },
+          {
+            "key": "e_hexi",
+            "english_name": "Hexi",
+            "capital": "c_guzang",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 24,
+              "c": 76
+            },
+            "k_children": [
+              "k_hexi",
+              "k_longyou",
+              "k_qilian",
+              "k_gansu",
+              "k_guasha"
+            ],
+            "based_on_mpe": [
+              "k_hexi"
+            ],
+            "historical_entity": "Hexi / Guiyi Circuit (Zhang Yichao, 867)"
+          },
+          {
+            "key": "e_huainan",
+            "english_name": "Huainan",
+            "capital": "c_guangling_jiangdu",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 10,
+              "c": 51
+            },
+            "k_children": [
+              "k_huainan",
+              "k_huaixi"
+            ],
+            "based_on_mpe": [
+              "k_huainan"
+            ],
+            "historical_entity": "Huainan Jiedushi (867)"
+          },
+          {
+            "key": "e_hunan",
+            "english_name": "Hunan",
+            "capital": "c_changsha",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 10,
+              "c": 36
+            },
+            "k_children": [
+              "k_hunan",
+              "k_lingling"
+            ],
+            "based_on_mpe": [
+              "k_hunan"
+            ],
+            "historical_entity": "Hunan Observation Circuit (867)"
+          },
+          {
+            "key": "e_jiangdong",
+            "english_name": "Jiangdong",
+            "capital": "c_jiangning",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 9,
+              "c": 54
+            },
+            "k_children": [
+              "k_jiangdong",
+              "k_xuanshe"
+            ],
+            "based_on_mpe": [
+              "k_jiangdong"
+            ],
+            "historical_entity": "Zhexi / Jiangdong & Xuan-She Circuits (867)"
+          },
+          {
+            "key": "e_jiangxi",
+            "english_name": "Jiangxi",
+            "capital": "c_aicheng_jiangxi",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 14,
+              "c": 57
+            },
+            "k_children": [
+              "k_jiangxi",
+              "k_dingjiang",
+              "k_zhaoxin"
+            ],
+            "based_on_mpe": [
+              "k_jiangxi"
+            ],
+            "historical_entity": "Jiangnan West (Jiangxi) Observation Circuit (867)"
+          },
+          {
+            "key": "e_kuizhou",
+            "english_name": "Kuizhou",
+            "capital": "c_fengjie",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 17,
+              "c": 58
+            },
+            "k_children": [
+              "k_kuizhong",
+              "k_qianzhong",
+              "k_wuxi"
+            ],
+            "based_on_mpe": [
+              "k_kuizhou"
+            ],
+            "historical_entity": "Kuizhou & Qianzhong Circuits (867)"
+          },
+          {
+            "key": "e_liangzhe",
+            "english_name": "Liangzhe",
+            "capital": "c_haiyan",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 12,
+              "c": 59
+            },
+            "k_children": [
+              "k_zhexi",
+              "k_zhedong"
+            ],
+            "based_on_mpe": [
+              "k_liangzhe"
+            ],
+            "historical_entity": "Zhedong & Zhexi (Liangzhe) Circuits (867)"
+          },
+          {
+            "key": "e_lingnan_circuit",
+            "english_name": "Lingnan",
+            "capital": "c_nanhai",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 23,
+              "c": 95
+            },
+            "k_children": [
+              "k_lingnan",
+              "k_huixun",
+              "k_gaoliang",
+              "k_qiongguan"
+            ],
+            "based_on_mpe": [
+              "k_lingnan"
+            ],
+            "historical_entity": "Lingnan East (Guangzhou) Jiedushi (867)"
+          },
+          {
+            "key": "e_lingxi",
+            "english_name": "Lingxi",
+            "capital": "c_lingui",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 21,
+              "c": 69
+            },
+            "k_children": [
+              "k_guiguan",
+              "k_jingjiang",
+              "k_rongguan",
+              "k_yongguan"
+            ],
+            "based_on_mpe": [
+              "k_lingxi"
+            ],
+            "historical_entity": "Lingnan West (Guiguan, Rongguan, Yongguan) Circuits (867)"
+          },
+          {
+            "key": "e_qianzhong",
+            "english_name": "Qianzhong",
+            "capital": "c_shian",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 18,
+              "c": 54
+            },
+            "k_children": [
+              "k_luodian",
+              "k_luoshi",
+              "k_shimen",
+              "k_zangke",
+              "k_xiyuan"
+            ],
+            "based_on_mpe": [
+              "k_qianzhong"
+            ],
+            "historical_entity": "Qianzhong & Southwest Jimi Prefectures (867)"
+          },
+          {
+            "key": "e_qingxu",
+            "english_name": "Qingxu",
+            "capital": "c_yidu_2",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 19,
+              "c": 133
+            },
+            "k_children": [
+              "k_ziqing",
+              "k_yanhai",
+              "k_xusi",
+              "k_yuncao"
+            ],
+            "based_on_mpe": [
+              "k_qingxu"
+            ],
+            "historical_entity": "Pinglu / Ziqing & Yanhai Circuits (867)"
+          },
+          {
+            "key": "e_shannan",
+            "english_name": "Shannan",
+            "capital": "c_xiangyang",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 20,
+              "c": 101
+            },
+            "k_children": [
+              "k_xiangdeng",
+              "k_jingnan",
+              "k_eyue"
+            ],
+            "based_on_mpe": [
+              "k_shannan"
+            ],
+            "historical_entity": "Shannan East & Jingnan Circuits (867)"
+          },
+          {
+            "key": "e_xia",
+            "english_name": "Xia",
+            "capital": "c_huile",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 24,
+              "c": 72
+            },
+            "k_children": [
+              "k_shuofang",
+              "k_xiasui",
+              "k_tiande",
+              "k_langshan",
+              "k_xiutu",
+              "k_juyan"
+            ],
+            "based_on_mpe": [
+              "k_xia"
+            ],
+            "historical_entity": "Shuofang, Xiasui & Tangut Ordos Marches (867)"
+          },
+          {
+            "key": "e_xichuan",
+            "english_name": "Xichuan",
+            "capital": "c_chengdu",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 12,
+              "c": 43
+            },
+            "k_children": [
+              "k_xichuan",
+              "k_qiongnan"
+            ],
+            "based_on_mpe": [
+              "k_xichuan"
+            ],
+            "historical_entity": "Jiannan West (Xichuan) Jiedushi (867)"
+          },
+          {
+            "key": "e_xingyuan",
+            "english_name": "Xingyuan",
+            "capital": "c_nanzheng",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 13,
+              "c": 48
+            },
+            "k_children": [
+              "k_xingyuan",
+              "k_lilang",
+              "k_baqu"
+            ],
+            "based_on_mpe": [
+              "k_xingyuan"
+            ],
+            "historical_entity": "Shannan West (Xingyuan) Jiedushi (867)"
+          },
+          {
+            "key": "e_youji",
+            "english_name": "Youji",
+            "capital": "c_ji",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 10,
+              "c": 59
+            },
+            "k_children": [
+              "k_youzhou",
+              "k_yideng",
+              "k_yingmo"
+            ],
+            "based_on_mpe": [
+              "k_youji"
+            ],
+            "historical_entity": "Lulong / Youzhou & Yiwu Circuits (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_japan",
+        "file": "east_se_asia/h_japan.json",
+        "english_name": "Japan",
+        "capital": "c_kyo",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 9,
+          "d": 68,
+          "c": 476
+        },
+        "based_on_mpe": [
+          "e_japan"
+        ],
+        "historical_entity": "Heian Ritsuryo State (867, Emperor Seiwa)",
+        "kingdoms": [
+          {
+            "key": "e_azuma",
+            "english_name": "Azuma",
+            "capital": "c_fuwa",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 28,
+              "c": 199
+            },
+            "k_children": [
+              "k_tokaido",
+              "k_tosando",
+              "k_hokurikudo"
+            ],
+            "based_on_mpe": [
+              "k_azuma"
+            ],
+            "historical_entity": "Tokaido, Tosando & Hokurikudo Eastern Circuits (867)"
+          },
+          {
+            "key": "e_ruucuu",
+            "english_name": "Ruucuu",
+            "capital": "c_simajiri",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 2,
+              "c": 9
+            },
+            "k_children": [
+              "k_ruucuu"
+            ],
+            "based_on_mpe": [
+              "k_ruucuu"
+            ],
+            "historical_entity": "Ryukyu & Amami Island Chiefdoms (867)"
+          },
+          {
+            "key": "e_tsukushi",
+            "english_name": "Tsukushi",
+            "capital": "c_dazaifu",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 11,
+              "c": 86
+            },
+            "k_children": [
+              "k_saikaido"
+            ],
+            "based_on_mpe": [
+              "k_tsukushi"
+            ],
+            "historical_entity": "Saikaido Circuit & Dazaifu Viceroyalty (867)"
+          },
+          {
+            "key": "e_yamato",
+            "english_name": "Yamato",
+            "capital": "c_kyo",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 27,
+              "c": 182
+            },
+            "k_children": [
+              "k_kinai",
+              "k_nankaido",
+              "k_sanindo",
+              "k_sanyodo"
+            ],
+            "based_on_mpe": [
+              "k_yamato"
+            ],
+            "historical_entity": "Kinai, Nankaido, San'indo & San'yodo Western Circuits (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_jingyang",
+        "file": "east_se_asia/titular_hegemonies.json",
+        "english_name": "Jingyang",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "e_jingyang"
+        ],
+        "historical_entity": "Jingyang (Jingchu-Jiangnan Macro-Region, Titular Division Era)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_kambuja",
+        "file": "east_se_asia/h_kambuja.json",
+        "english_name": "Kambuja",
+        "capital": "c_hariharalaya",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 13,
+          "d": 74,
+          "c": 302
+        },
+        "based_on_mpe": [
+          "e_kambuja"
+        ],
+        "historical_entity": "Angkorian Kambuja (Jayavarman III), Sikhottabong-Mekong & Champa (867)",
+        "kingdoms": [
+          {
+            "key": "e_angkor",
+            "english_name": "Angkor",
+            "capital": "c_hariharalaya",
+            "is_titular": false,
+            "counts": {
+              "k": 8,
+              "d": 45,
+              "c": 186
+            },
+            "k_children": [
+              "k_baigaur",
+              "k_vyadhapura",
+              "k_angkor",
+              "k_ratanakiri",
+              "k_angkor_borey",
+              "k_sreshtapura",
+              "k_chandhrapura",
+              "k_isanapura"
+            ],
+            "based_on_mpe": [
+              "k_funan"
+            ],
+            "historical_entity": "Angkorian Kambuja Core (Jayavarman III at Hariharalaya, 867)"
+          },
+          {
+            "key": "e_champa",
+            "english_name": "Champa",
+            "capital": "c_dong_duong",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 12,
+              "c": 42
+            },
+            "k_children": [
+              "k_indrapura",
+              "k_vijaya"
+            ],
+            "based_on_mpe": [
+              "k_champa"
+            ],
+            "historical_entity": "Kingdom of Champa (Panduranga-Indrapura Coastal Principalities, 867)"
+          },
+          {
+            "key": "e_sikhottabong",
+            "english_name": "Sikhottabong",
+            "capital": "c_sikhottabong",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 17,
+              "c": 74
+            },
+            "k_children": [
+              "k_muang_phuan",
+              "k_canasapura",
+              "k_sikhottabong"
+            ],
+            "based_on_mpe": [
+              "k_chenla"
+            ],
+            "historical_entity": "Sikhottabong (Sri Gotapura), Canasapura & Khorat-Mekong Polities (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_liangyi",
+        "file": "east_se_asia/titular_hegemonies.json",
+        "english_name": "Liangyi",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "e_liangyi"
+        ],
+        "historical_entity": "Liangyi (Ba-Shu / Sichuan-Yunnan Macro-Region, Titular Division Era)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_lingnan",
+        "file": "east_se_asia/titular_hegemonies.json",
+        "english_name": "Lingnan",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "e_lingnan"
+        ],
+        "historical_entity": "Lingnan (Southern Yue Macro-Region, Titular Division Era)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_lusung",
+        "file": "east_se_asia/h_lusung.json",
+        "english_name": "Lusung",
+        "capital": "c_PHI_Tondo",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 8,
+          "d": 37,
+          "c": 124
+        },
+        "based_on_mpe": [
+          "e_nusantara"
+        ],
+        "historical_entity": "Lusung / Philippine–Formosan Austronesian Maritime Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_kabisay-an",
+            "english_name": "Kabisay-an",
+            "capital": "c_PHI_Irong_Irong",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 14,
+              "c": 50
+            },
+            "k_children": [
+              "k_PHI_visayas",
+              "k_PHI_maguindanao",
+              "k_PHI_butuan"
+            ],
+            "based_on_mpe": [
+              "k_kabisay-an"
+            ],
+            "historical_entity": "Visayan and Mindanao Maritime Sphere (867)"
+          },
+          {
+            "key": "e_liuqiu",
+            "english_name": "Liuqiu",
+            "capital": "c_taiwan_changhua",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 10,
+              "c": 28
+            },
+            "k_children": [
+              "k_liuqiu"
+            ],
+            "based_on_mpe": [
+              "k_liuqiu"
+            ],
+            "historical_entity": "Formosan Austronesian Tribal Confederations (867)"
+          },
+          {
+            "key": "e_lusung",
+            "english_name": "Lusung",
+            "capital": "c_PHI_Tondo",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 13,
+              "c": 46
+            },
+            "k_children": [
+              "k_PHI_tondo",
+              "k_PHI_ilocana",
+              "k_PHI_cagayan",
+              "k_PHI_sandao"
+            ],
+            "based_on_mpe": [
+              "k_lusung"
+            ],
+            "historical_entity": "Luzon & Mindoro Barangay Polities (Tondo, Ma-i, Pangasinan, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_nusantara",
+        "file": "east_se_asia/h_nusantara.json",
+        "english_name": "Nusantara",
+        "capital": "c_JAV_Mataram",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 23,
+          "d": 103,
+          "c": 371
+        },
+        "based_on_mpe": [
+          "e_nusantara"
+        ],
+        "historical_entity": "Nusantara / Java Sea & Spice Islands (Java, Bali, Borneo, Sulawesi, Maluku, 867)",
+        "kingdoms": [
+          {
+            "key": "e_maluku",
+            "english_name": "Maluku",
+            "capital": "c_MAL_Ternate",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 16,
+              "c": 50
+            },
+            "k_children": [
+              "k_SuMa_halmahera",
+              "k_SuMa_maluku",
+              "k_IDO_lesser_sunda",
+              "k_IDO_timor",
+              "k_papua"
+            ],
+            "based_on_mpe": [
+              "k_maluku"
+            ],
+            "historical_entity": "Maluku Spice Islands, Lesser Sunda, Timor & Papua Chiefdoms (867)"
+          },
+          {
+            "key": "e_sulawesi",
+            "english_name": "Sulawesi",
+            "capital": "c_SUL_Malangke",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 30,
+              "c": 93
+            },
+            "k_children": [
+              "k_SuMa_luwu",
+              "k_SuMa_konawe",
+              "k_SuMa_minahasa",
+              "k_SuMa_tompotika",
+              "k_gowa_talloq",
+              "k_bone"
+            ],
+            "based_on_mpe": [
+              "k_sulawesi"
+            ],
+            "historical_entity": "Sulawesi Bugis-Makassar, Luwu & Minahasa Chiefdoms (867)"
+          },
+          {
+            "key": "e_tanjungnagara",
+            "english_name": "Tanjungnagara",
+            "capital": "c_BOR_Sambas",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 21,
+              "c": 64
+            },
+            "k_children": [
+              "k_BOR_tanjungpura",
+              "k_BOR_barune",
+              "k_BOR_santubong",
+              "k_BOR_nan_sarunai",
+              "k_BOR_kutai"
+            ],
+            "based_on_mpe": [
+              "k_tanjungnagara"
+            ],
+            "historical_entity": "Borneo Maritime & Dayak Interior Polities (Kutai, Vijayapura/Brunei, Tanjungpura, Nan Sarunai, 867)"
+          },
+          {
+            "key": "e_yavakadvipa",
+            "english_name": "Yavakadvipa",
+            "capital": "c_JAV_Mataram",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 36,
+              "c": 164
+            },
+            "k_children": [
+              "k_JAV_mataram",
+              "k_kalingga_java",
+              "k_lumajang_java",
+              "k_JAV_taruma",
+              "k_galuh_java",
+              "k_IDO_bali",
+              "k_kanjuruhan"
+            ],
+            "based_on_mpe": [
+              "k_yavakadvipa"
+            ],
+            "historical_entity": "Kingdom of Mataram (Sanjaya-Sailendra Java) & Sunda-Bali (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_samhan",
+        "file": "east_se_asia/h_samhan.json",
+        "english_name": "Samhan",
+        "capital": "c_Goryeo_Gyeongsang_Gyeongju",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 13,
+          "d": 46,
+          "c": 242
+        },
+        "based_on_mpe": [
+          "e_goryeo"
+        ],
+        "historical_entity": "Unified Silla (Samhan) & Tamna Korean Peninsula (867, King Gyeongmun)",
+        "kingdoms": [
+          {
+            "key": "e_baekje",
+            "english_name": "Baekje",
+            "capital": "c_geumma_korea",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 14,
+              "c": 76
+            },
+            "k_children": [
+              "k_chungju",
+              "k_tamna",
+              "k_jeonju",
+              "k_muju"
+            ],
+            "based_on_mpe": [
+              "k_baekje"
+            ],
+            "historical_entity": "Southwestern Unified Silla (Ungju, Jeonju, Muju) & Tamna (867)"
+          },
+          {
+            "key": "e_goguryeo",
+            "english_name": "Goguryeo",
+            "capital": "c_Goryeo_Bukgye_Seogyeong",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 17,
+              "c": 84
+            },
+            "k_children": [
+              "k_haeju",
+              "k_paegang",
+              "k_sakju",
+              "k_hanju",
+              "k_songak"
+            ],
+            "based_on_mpe": [
+              "k_goguryeo"
+            ],
+            "historical_entity": "Northern Unified Silla (Hanju, Sakju & Paegangjin March, 867)"
+          },
+          {
+            "key": "e_silla",
+            "english_name": "Silla",
+            "capital": "c_Goryeo_Gyeongsang_Gyeongju",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 15,
+              "c": 82
+            },
+            "k_children": [
+              "k_gyeongju",
+              "k_jinju",
+              "k_myeongju",
+              "k_sangju"
+            ],
+            "based_on_mpe": [
+              "k_silla"
+            ],
+            "historical_entity": "Unified Silla Core — Sangju, Yangju, Kangju & Myeongju (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_srivijaya",
+        "file": "east_se_asia/h_srivijaya.json",
+        "english_name": "Srivijaya",
+        "capital": "c_SUM_Palembang",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 2,
+          "k": 12,
+          "d": 69,
+          "c": 271
+        },
+        "based_on_mpe": [
+          "e_srivijaya"
+        ],
+        "historical_entity": "Srivijayan Thalassocracy & Sanjaya-Sailendra Mataram (867)",
+        "kingdoms": [
+          {
+            "key": "e_langkasuka",
+            "english_name": "Langkasuka",
+            "capital": "c_MAL_Patani",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 20,
+              "c": 89
+            },
+            "k_children": [
+              "k_MAL_langkasuka",
+              "k_MAL_pahang",
+              "k_tambralinga"
+            ],
+            "based_on_mpe": [
+              "k_hujung_medini"
+            ],
+            "historical_entity": "Langkasuka, Tambralinga & Kataha Malay Peninsula Polities (867)"
+          },
+          {
+            "key": "e_malayadvipa",
+            "english_name": "Malayadvipa",
+            "capital": "c_SUM_Palembang",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 49,
+              "c": 182
+            },
+            "k_children": [
+              "k_SUM_palembang",
+              "k_SUM_jambi",
+              "k_SUM_riau",
+              "k_SUM_minangkabau",
+              "k_nias",
+              "k_handumans",
+              "k_lamuri",
+              "k_pannai",
+              "k_tulangbawang"
+            ],
+            "based_on_mpe": [
+              "k_malayadvipa"
+            ],
+            "historical_entity": "Srivijayan Core (Palembang-Jambi-Barus-Lamuri, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_suvarnabhumi",
+        "file": "east_se_asia/h_suvarnabhumi.json",
+        "english_name": "Suvarnabhumi",
+        "capital": "c_pagan",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 26,
+          "d": 141,
+          "c": 615
+        },
+        "based_on_mpe": [
+          "e_suvarnabhumi"
+        ],
+        "historical_entity": "Pyu-Pagan, Mon Ramannadesa, Dvaravati & Shan-Nanzhao Sphere (867)",
+        "kingdoms": [
+          {
+            "key": "e_arakan",
+            "english_name": "Arakan",
+            "capital": "c_vaisali",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 7,
+              "c": 27
+            },
+            "k_children": [
+              "k_arakan",
+              "k_ramu",
+              "k_sandoway"
+            ],
+            "based_on_mpe": [
+              "k_arakan"
+            ],
+            "historical_entity": "Kingdom of Arakan / Candra Vesali (867)"
+          },
+          {
+            "key": "e_dvaravati",
+            "english_name": "Dvaravati",
+            "capital": "c_lavo_thai",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 48,
+              "c": 206
+            },
+            "k_children": [
+              "k_lop_buri",
+              "k_muang_sua",
+              "k_tun_sun",
+              "k_haripunjaya",
+              "k_chaliang",
+              "k_mengle"
+            ],
+            "based_on_mpe": [
+              "k_dvaravati"
+            ],
+            "historical_entity": "Mon Dvaravati, Haripunjaya & Muang Sua Polities (867)"
+          },
+          {
+            "key": "e_nanzhao",
+            "english_name": "Nanzhao",
+            "capital": "c_dali_1",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 26,
+              "c": 151
+            },
+            "k_children": [
+              "k_jianchuan",
+              "k_huichuan",
+              "k_yinsheng",
+              "k_tuodong",
+              "k_tonghai",
+              "k_taihe",
+              "k_yongchang"
+            ],
+            "based_on_mpe": [
+              "k_dali"
+            ],
+            "historical_entity": "Kingdom of Nanzhao (Shilong, 867)"
+          },
+          {
+            "key": "e_pagan",
+            "english_name": "Pagan",
+            "capital": "c_pagan",
+            "is_titular": false,
+            "counts": {
+              "k": 10,
+              "d": 60,
+              "c": 231
+            },
+            "k_children": [
+              "k_pagan",
+              "k_tagaung",
+              "k_sriksetra",
+              "k_ramannadesa",
+              "k_mongnai",
+              "k_kengtung",
+              "k_hukawng",
+              "k_ava",
+              "k_hanthawaddy",
+              "k_hsenwi"
+            ],
+            "based_on_mpe": [
+              "k_pagan"
+            ],
+            "historical_entity": "Early Pagan & Pyu City-States (Śrīkṣetra, Halin, Tagaung) & Mon Rāmaññadeśa (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_tibet",
+        "file": "east_se_asia/h_tibet.json",
+        "english_name": "Tibet",
+        "capital": "c_potala",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 10,
+          "k": 42,
+          "d": 149,
+          "c": 429
+        },
+        "based_on_mpe": [
+          "e_tibet"
+        ],
+        "historical_entity": "Post-Imperial Tibetan Sphere (Era of Fragmentation, 867)",
+        "kingdoms": [
+          {
+            "key": "e_amdo",
+            "english_name": "Amdo",
+            "capital": "c_rusar_huangzhong",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 27,
+              "c": 69
+            },
+            "k_children": [
+              "k_tuyuhun",
+              "k_nagormo",
+              "k_amdo",
+              "k_zadoi",
+              "k_qumarleb",
+              "k_aksay",
+              "k_huangzhong"
+            ],
+            "based_on_mpe": [
+              "k_amdo"
+            ],
+            "historical_entity": "Amdo / Kokonor Tuyuhun & Tangut-Tibetan Frontier (867)"
+          },
+          {
+            "key": "e_gyalrong",
+            "english_name": "Gyalrong",
+            "capital": "c_barkam",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 19,
+              "c": 57
+            },
+            "k_children": [
+              "k_gyalrong",
+              "k_chakla",
+              "k_golog",
+              "k_malho",
+              "k_gainlho"
+            ],
+            "based_on_mpe": [
+              "k_gyalrong"
+            ],
+            "historical_entity": "Gyalrong & Qiangic-Tibetan Highland Chiefdoms (867)"
+          },
+          {
+            "key": "e_kham",
+            "english_name": "Kham",
+            "capital": "c_qamdo",
+            "is_titular": false,
+            "counts": {
+              "k": 9,
+              "d": 27,
+              "c": 73
+            },
+            "k_children": [
+              "k_qamdo",
+              "k_boyul",
+              "k_nyingchi",
+              "k_nangqen",
+              "k_lhatok",
+              "k_lingtsang",
+              "k_dege",
+              "k_batang",
+              "k_litang"
+            ],
+            "based_on_mpe": [
+              "k_kham"
+            ],
+            "historical_entity": "Kham / Eastern Tibetan Clan & Valley Polities (867)"
+          },
+          {
+            "key": "e_lhomon",
+            "english_name": "Lhomon",
+            "capital": "c_bumthang",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 18,
+              "c": 48
+            },
+            "k_children": [
+              "k_bumthang",
+              "k_paro",
+              "k_monyul",
+              "k_lhoyul",
+              "k_dzayul"
+            ],
+            "based_on_mpe": [
+              "k_lhomon"
+            ],
+            "historical_entity": "Lhomon / Monpa-Bhutan-Arunachal Highland Principalities (867)"
+          },
+          {
+            "key": "e_maryul",
+            "english_name": "Maryül",
+            "capital": "c_leh",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 11,
+              "c": 33
+            },
+            "k_children": [
+              "k_ladakh",
+              "k_baltiyul",
+              "k_aksai_chin",
+              "k_rutog"
+            ],
+            "based_on_mpe": [
+              "k_maryul"
+            ],
+            "historical_entity": "Maryul / Ladakh-Baltiyul Himalayan Kingdoms (867)"
+          },
+          {
+            "key": "e_ngari",
+            "english_name": "Ngari",
+            "capital": "c_tsaparang",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 8,
+              "c": 23
+            },
+            "k_children": [
+              "k_ngari",
+              "k_kinnaur"
+            ],
+            "based_on_mpe": [
+              "k_guge"
+            ],
+            "historical_entity": "Ngari / Post-Imperial Zhangzhung & Purang Principalities (867)"
+          },
+          {
+            "key": "e_purang",
+            "english_name": "Purang",
+            "capital": "c_teglakar",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 6,
+              "c": 19
+            },
+            "k_children": [
+              "k_purang"
+            ],
+            "based_on_mpe": [
+              "d_purang"
+            ],
+            "historical_entity": "Kingdom of Purang (c. 930 partition of Ngari)"
+          },
+          {
+            "key": "e_tsang",
+            "english_name": "Tsang",
+            "capital": "c_xigaze",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 13,
+              "c": 42
+            },
+            "k_children": [
+              "k_xigaze",
+              "k_ngamring",
+              "k_nyima",
+              "k_ponpori"
+            ],
+            "based_on_mpe": [
+              "k_tsang"
+            ],
+            "historical_entity": "Tsang / Western Central Tibetan Principalities (867)"
+          },
+          {
+            "key": "e_u",
+            "english_name": "Ü",
+            "capital": "c_zetang",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 17,
+              "c": 55
+            },
+            "k_children": [
+              "k_yarlung",
+              "k_lhasa",
+              "k_nagchu",
+              "k_conyi"
+            ],
+            "based_on_mpe": [
+              "k_u"
+            ],
+            "historical_entity": "U / Central Tibetan Yarlung-Lhasa Rival Factions (Osung vs. Yumtan, 867)"
+          },
+          {
+            "key": "e_zanskar",
+            "english_name": "Zanskar",
+            "capital": "c_padum",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 3,
+              "c": 10
+            },
+            "k_children": [
+              "k_zanskar"
+            ],
+            "based_on_mpe": [
+              "d_zanskar"
+            ],
+            "historical_entity": "Kingdom of Zanskar (c. 930 partition of Maryul)"
+          }
+        ]
+      },
+      {
+        "key": "h_yongliang",
+        "file": "east_se_asia/titular_hegemonies.json",
+        "english_name": "Yongliang",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "e_yongliang"
+        ],
+        "historical_entity": "Yongliang (Guanzhong-Hexi Macro-Region, Titular Division Era)",
+        "kingdoms": []
+      },
+      {
+        "key": "h_zhongyuan",
+        "file": "east_se_asia/titular_hegemonies.json",
+        "english_name": "Zhongyuan",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "e_zhongyuan"
+        ],
+        "historical_entity": "Zhongyuan (Central Plains Macro-Region, Titular Division Era)",
+        "kingdoms": []
+      }
+    ],
+    "india": [
+      {
+        "key": "h_deccan",
+        "file": "india/h_deccan.json",
+        "english_name": "Dakshinapatha",
+        "capital": "c_manyakheta",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 10,
+          "k": 28,
+          "d": 119,
+          "c": 520
+        },
+        "based_on_mpe": [
+          "e_deccan"
+        ],
+        "historical_entity": "Dakshinapatha — Rashtrakuta Imperial Sphere & Dravidian Kingdoms (867)",
+        "kingdoms": [
+          {
+            "key": "e_andhra",
+            "english_name": "Andhra",
+            "capital": "c_vengipura",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 7,
+              "c": 33
+            },
+            "k_children": [
+              "k_vengi",
+              "k_pakanadu"
+            ],
+            "based_on_mpe": [
+              "k_andhra"
+            ],
+            "historical_entity": "Vengi & Pakanadu (Eastern Chalukya Kingdom of Gunaga Vijayaditya III, 867)"
+          },
+          {
+            "key": "e_chola_nadu",
+            "english_name": "Chola Nadu",
+            "capital": "c_tanjavur",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 8,
+              "c": 33
+            },
+            "k_children": [
+              "k_chola_nadu"
+            ],
+            "based_on_mpe": [
+              "d_chola_nadu"
+            ],
+            "historical_entity": "Chola Kingdom of Thanjavur (revival subdivision of Tamilakam)"
+          },
+          {
+            "key": "e_kanara",
+            "english_name": "Kanara",
+            "capital": "c_honnore",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 4,
+              "c": 14
+            },
+            "k_children": [
+              "k_kanara",
+              "k_alupa"
+            ],
+            "based_on_mpe": [
+              "k_kanara"
+            ],
+            "historical_entity": "Alvakheda & Haiva Coast (Alupa-Kadamba Sphere, 867)"
+          },
+          {
+            "key": "e_karnata",
+            "english_name": "Karnata",
+            "capital": "c_manyakheta",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 20,
+              "c": 96
+            },
+            "k_children": [
+              "k_gangavadi",
+              "k_nulambavadi",
+              "k_renandu",
+              "k_manyakheta",
+              "k_ededore"
+            ],
+            "based_on_mpe": [
+              "k_karnata"
+            ],
+            "historical_entity": "Karnata & Gangavadi (Rashtrakuta Core & Western Gangas, 867)"
+          },
+          {
+            "key": "e_lanka",
+            "english_name": "Lanka",
+            "capital": "c_anuradhapura",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 16,
+              "c": 74
+            },
+            "k_children": [
+              "k_dakhina_desa",
+              "k_ruhunu",
+              "k_sinhala"
+            ],
+            "based_on_mpe": [
+              "k_lanka"
+            ],
+            "historical_entity": "Anuradhapura & Rohana (Lambakanna II Dynasty under Sena II, 867)"
+          },
+          {
+            "key": "e_maharastra",
+            "english_name": "Maharastra",
+            "capital": "c_pratishthana",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 25,
+              "c": 108
+            },
+            "k_children": [
+              "k_vidharba",
+              "k_konkana",
+              "k_nasikya",
+              "k_rattapadi",
+              "k_mulaka"
+            ],
+            "based_on_mpe": [
+              "k_maharastra"
+            ],
+            "historical_entity": "Rashtrakuta Maharashtra & Vidarbha (Pratishthana, Lattalura & Konkana, 867)"
+          },
+          {
+            "key": "e_maldives",
+            "english_name": "Maldives",
+            "capital": "c_mahal",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 3,
+              "c": 15
+            },
+            "k_children": [
+              "k_maldives"
+            ],
+            "based_on_mpe": [
+              "k_maldives"
+            ],
+            "historical_entity": "Diva Mahal (Maldives Maritime Atoll Chiefdoms, 867)"
+          },
+          {
+            "key": "e_sabbinadu",
+            "english_name": "Sabbinadu",
+            "capital": "c_balkonda",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 12,
+              "c": 45
+            },
+            "k_children": [
+              "k_sabbinadu",
+              "k_nalgonda",
+              "k_mudigonda"
+            ],
+            "based_on_mpe": [
+              "k_telingana"
+            ],
+            "historical_entity": "Sabbinadu & Vemulavada-Mudigonda Chalukya Realms (867)"
+          },
+          {
+            "key": "e_tamilakam",
+            "english_name": "Tamilakam",
+            "capital": "c_madurai",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 17,
+              "c": 72
+            },
+            "k_children": [
+              "k_pandya_nadu",
+              "k_kongu_nadu",
+              "k_chera_nadu",
+              "k_venadu"
+            ],
+            "based_on_mpe": [
+              "k_tamilakam"
+            ],
+            "historical_entity": "Tamilakam (Pallava, Early Chola, Pandya & Kulasekhara Chera Realms, 867)"
+          },
+          {
+            "key": "e_tondai_nadu",
+            "english_name": "Tondaimandalam",
+            "capital": "c_pallavaram",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 7,
+              "c": 30
+            },
+            "k_children": [
+              "k_tondai_nadu",
+              "k_tagadur"
+            ],
+            "based_on_mpe": [
+              "d_tondai_nadu"
+            ],
+            "historical_entity": "Pallava Kingdom of Tondaimandalam (Kanchipuram, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_gauda",
+        "file": "india/h_gauda.json",
+        "english_name": "Gauda",
+        "capital": "c_gaur",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 8,
+          "k": 24,
+          "d": 98,
+          "c": 385
+        },
+        "based_on_mpe": [
+          "e_bengal"
+        ],
+        "historical_entity": "Gauda — Pala Imperial Sphere, Kamarupa & Utkala (867)",
+        "kingdoms": [
+          {
+            "key": "e_bengal",
+            "english_name": "Bengal",
+            "capital": "c_gaur",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 14,
+              "c": 56
+            },
+            "k_children": [
+              "k_gauda",
+              "k_varendra",
+              "k_suhma",
+              "k_radha"
+            ],
+            "based_on_mpe": [
+              "k_bengal"
+            ],
+            "historical_entity": "Vangala & Gauda-Pala Delta (Gauda, Varendra, Vanga & Radha, 867)"
+          },
+          {
+            "key": "e_dahala",
+            "english_name": "Dahala",
+            "capital": "c_tripuri",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 6,
+              "c": 22
+            },
+            "k_children": [
+              "k_dahala",
+              "k_tummana"
+            ],
+            "based_on_mpe": [
+              "k_gondwana"
+            ],
+            "historical_entity": "Dahala-Mandala / Chedi (Kalachuris of Tripuri under Kokalla I, 867)"
+          },
+          {
+            "key": "e_jaintia",
+            "english_name": "Jaintia",
+            "capital": "c_srihatta",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 4,
+              "c": 12
+            },
+            "k_children": [
+              "k_jaintia"
+            ],
+            "based_on_mpe": [
+              "k_jaintia"
+            ],
+            "historical_entity": "Srihatta & Khasi-Jaintia-Garo Hills (867)"
+          },
+          {
+            "key": "e_kamarupa",
+            "english_name": "Kamarupa",
+            "capital": "c_haruppeswara",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 14,
+              "c": 57
+            },
+            "k_children": [
+              "k_kamarupanagara",
+              "k_para_lauhitya",
+              "k_naga",
+              "k_haruppeswara"
+            ],
+            "based_on_mpe": [
+              "k_kamarupa"
+            ],
+            "historical_entity": "Kamarupa (Mlechchha / Salastambha Dynasty of Pragjyotisha, 867)"
+          },
+          {
+            "key": "e_magadha",
+            "english_name": "Magadha",
+            "capital": "c_pataliputra",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 21,
+              "c": 92
+            },
+            "k_children": [
+              "k_magadha",
+              "k_tirabhukti",
+              "k_kasi",
+              "k_jharkand"
+            ],
+            "based_on_mpe": [
+              "k_bihar"
+            ],
+            "historical_entity": "Magadha, Tirabhukti, Kasi & Jharkhand Forest March (Pala Core, 867)"
+          },
+          {
+            "key": "e_manipur",
+            "english_name": "Manipur",
+            "capital": "c_manipur",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 2,
+              "c": 7
+            },
+            "k_children": [
+              "k_manipur"
+            ],
+            "based_on_mpe": [
+              "k_manipur"
+            ],
+            "historical_entity": "Kangleipak / Meitei Valley & Hill Confederacies (867)"
+          },
+          {
+            "key": "e_utkala",
+            "english_name": "Utkala",
+            "capital": "c_katak",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 28,
+              "c": 100
+            },
+            "k_children": [
+              "k_tosali",
+              "k_daksina_kosala",
+              "k_kalinga",
+              "k_dandakaranya",
+              "k_suvarnapura",
+              "k_khijjinga"
+            ],
+            "based_on_mpe": [
+              "k_orissa"
+            ],
+            "historical_entity": "Utkala, Tosali, Daksina Kosala & Kalinga (Bhauma-Kara, Somavamshi & Eastern Ganga, 867)"
+          },
+          {
+            "key": "e_vanga",
+            "english_name": "Vanga",
+            "capital": "c_bikrampur",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 9,
+              "c": 39
+            },
+            "k_children": [
+              "k_vanga",
+              "k_tripura"
+            ],
+            "based_on_mpe": [
+              "d_vanga"
+            ],
+            "historical_entity": "Chandra / Harikela Kingdom of Vanga (eastern Bengal subdivision)"
+          }
+        ]
+      },
+      {
+        "key": "h_india",
+        "file": "india/titular_hegemonies.json",
+        "english_name": "India",
+        "capital": null,
+        "is_titular": true,
+        "is_true_hegemony": true,
+        "counts": {
+          "e": 0,
+          "k": 0,
+          "d": 0,
+          "c": 0
+        },
+        "based_on_mpe": [
+          "h_india"
+        ],
+        "historical_entity": "Bharatavarsha / Chakravartin Hegemony of India",
+        "kingdoms": []
+      },
+      {
+        "key": "h_pratihara",
+        "file": "india/h_pratihara.json",
+        "english_name": "Aryavarta",
+        "capital": "c_kanyakubja",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 12,
+          "k": 33,
+          "d": 153,
+          "c": 702
+        },
+        "based_on_mpe": [
+          "e_rajastan"
+        ],
+        "historical_entity": "Gurjara-Pratihara Imperial Sphere & Aryavarta Realms (867)",
+        "kingdoms": [
+          {
+            "key": "e_gandhara",
+            "english_name": "Gandhara",
+            "capital": "c_udabhanda",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 9,
+              "c": 44
+            },
+            "k_children": [
+              "k_gandhara",
+              "k_nandana"
+            ],
+            "based_on_mpe": [],
+            "historical_entity": "Hindu Shahi Kingdom of Gandhara & Udabhandapura (867)"
+          },
+          {
+            "key": "e_gurjaratra",
+            "english_name": "Gurjaratra",
+            "capital": "c_anahilapataka",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 15,
+              "c": 72
+            },
+            "k_children": [
+              "k_gurjara_mandala",
+              "k_anartta",
+              "k_saurashtra",
+              "k_lata"
+            ],
+            "based_on_mpe": [
+              "k_gujarat"
+            ],
+            "historical_entity": "Gurjaratra, Saurashtra & Lata (Chavda, Saindhava & Rashtrakuta-Lata Realms, 867)"
+          },
+          {
+            "key": "e_himalaya",
+            "english_name": "Himalaya",
+            "capital": "c_kathmandu",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 16,
+              "c": 57
+            },
+            "k_children": [
+              "k_kurmanchal",
+              "k_khasa",
+              "k_nepal",
+              "k_limbuwan"
+            ],
+            "based_on_mpe": [
+              "k_himalaya"
+            ],
+            "historical_entity": "Katyuri, Khasa, Nepal & Kirata Himalayan Realms (867)"
+          },
+          {
+            "key": "e_jejakabhukti",
+            "english_name": "Jejakabhukti",
+            "capital": "c_mahoba",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 5,
+              "c": 20
+            },
+            "k_children": [
+              "k_jejakabhukti"
+            ],
+            "based_on_mpe": [
+              "d_jejakabhukti"
+            ],
+            "historical_entity": "Chandela Kingdom of Jejakabhukti (subdivision of Pratihara Kanyakubja)"
+          },
+          {
+            "key": "e_kanyakubja",
+            "english_name": "Kanyakubja",
+            "capital": "c_kanyakubja",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 15,
+              "c": 63
+            },
+            "k_children": [
+              "k_kanyakubja",
+              "k_saryupara",
+              "k_antarvedi"
+            ],
+            "based_on_mpe": [
+              "k_kosala"
+            ],
+            "historical_entity": "Kanyakubja & Madhyadesha (Gurjara-Pratihara Imperial Core, 867)"
+          },
+          {
+            "key": "e_kashmir",
+            "english_name": "Kashmir",
+            "capital": "c_srinagara",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 11,
+              "c": 39
+            },
+            "k_children": [
+              "k_kasmira",
+              "k_bolor"
+            ],
+            "based_on_mpe": [
+              "k_kashmir"
+            ],
+            "historical_entity": "Utpala Kingdom of Kashmir & Dardic-Pamir Valleys (867)"
+          },
+          {
+            "key": "e_kuru",
+            "english_name": "Kuru",
+            "capital": "c_indraprastha",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 16,
+              "c": 79
+            },
+            "k_children": [
+              "k_kuru",
+              "k_haritanaka",
+              "k_mathura",
+              "k_vodamayutja"
+            ],
+            "based_on_mpe": [
+              "k_delhi"
+            ],
+            "historical_entity": "Kuru-Haritanaka & Surasena (Indraprastha, Sthanisvara & Mathura, 867)"
+          },
+          {
+            "key": "e_malwa",
+            "english_name": "Malava",
+            "capital": "c_ujjayini",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 12,
+              "c": 57
+            },
+            "k_children": [
+              "k_dadhipadra",
+              "k_akara_dasarna",
+              "k_anupa"
+            ],
+            "based_on_mpe": [
+              "k_malwa"
+            ],
+            "historical_entity": "Avanti-Malava & Akara-Dasarna (Pratihara-Paramara March, 867)"
+          },
+          {
+            "key": "e_marudesa",
+            "english_name": "Marudesa",
+            "capital": "c_shakambhari",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 18,
+              "c": 79
+            },
+            "k_children": [
+              "k_maru",
+              "k_jangladesh",
+              "k_stravani",
+              "k_sapadalaksha"
+            ],
+            "based_on_mpe": [
+              "k_rajputana"
+            ],
+            "historical_entity": "Marudesa & Sapadalaksha (Mandore Pratiharas, Chahamanas of Shakambhari & Guhilas of Medapata, 867)"
+          },
+          {
+            "key": "e_medapata",
+            "english_name": "Medapata",
+            "capital": "c_aghata",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 3,
+              "c": 16
+            },
+            "k_children": [
+              "k_medapata"
+            ],
+            "based_on_mpe": [
+              "d_medapata"
+            ],
+            "historical_entity": "Guhila Kingdom of Medapata / Mewar (subdivision of Marudesa)"
+          },
+          {
+            "key": "e_sindh",
+            "english_name": "Sindh",
+            "capital": "c_mansura",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 12,
+              "c": 65
+            },
+            "k_children": [
+              "k_sauvira",
+              "k_aror"
+            ],
+            "based_on_mpe": [
+              "k_sindh"
+            ],
+            "historical_entity": "Habbarid Emirate of al-Mansura & Sindhu (867)"
+          },
+          {
+            "key": "e_takka",
+            "english_name": "Takka",
+            "capital": "c_lahur",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 21,
+              "c": 111
+            },
+            "k_children": [
+              "k_multan",
+              "k_lahore",
+              "k_trigarta"
+            ],
+            "based_on_mpe": [
+              "k_punjab"
+            ],
+            "historical_entity": "Takka-Desha, Trigarta & Emirate of Multan (867)"
+          }
+        ]
+      }
+    ],
+    "africa": [
+      {
+        "key": "h_abyssinia",
+        "file": "africa/h_abyssinia.json",
+        "english_name": "Abyssinia",
+        "capital": "c_aksum",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 7,
+          "k": 26,
+          "d": 103,
+          "c": 390
+        },
+        "based_on_mpe": [
+          "e_abyssinia"
+        ],
+        "historical_entity": "Abyssinia, Christian Nubia & Horn of Africa Macro-Zone (867)",
+        "kingdoms": [
+          {
+            "key": "e_abwab",
+            "english_name": "Al-Abwab",
+            "capital": "c_al-abwab",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 6,
+              "c": 25
+            },
+            "k_children": [
+              "k_abwab"
+            ],
+            "based_on_mpe": [
+              "d_abwab"
+            ],
+            "historical_entity": "Kingdom of al-Abwab (Nubian Atbara-Nile subdivision)"
+          },
+          {
+            "key": "e_abyssinia",
+            "english_name": "Abyssinia",
+            "capital": "c_aksum",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 20,
+              "c": 77
+            },
+            "k_children": [
+              "k_aksum",
+              "k_dahlaks",
+              "k_gojjam",
+              "k_dembiya",
+              "k_roha",
+              "k_amhara"
+            ],
+            "based_on_mpe": [
+              "k_abyssinia"
+            ],
+            "historical_entity": "Kingdom of Abyssinia / Al-Habasha (Post-Aksumite Kubur-Aksum Realm, 867)"
+          },
+          {
+            "key": "e_blemmyia",
+            "english_name": "Beja",
+            "capital": "c_aydhab",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 16,
+              "c": 60
+            },
+            "k_children": [
+              "k_naqis",
+              "k_bazin",
+              "k_baqlin",
+              "k_qataa"
+            ],
+            "based_on_mpe": [
+              "k_blemmyia"
+            ],
+            "historical_entity": "Beja Confederations (Naqis, Baqlin, Bazin & Qata'a, 867)"
+          },
+          {
+            "key": "e_ennarea",
+            "english_name": "Ennarea",
+            "capital": "c_gambo",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 12,
+              "c": 39
+            },
+            "k_children": [
+              "k_kaffa",
+              "k_sharka",
+              "k_innarya"
+            ],
+            "based_on_mpe": [
+              "k_damot"
+            ],
+            "historical_entity": "Sidama-Ennarea & Omotic Highland Chiefdoms (Pre-Damot, 867)"
+          },
+          {
+            "key": "e_nubia",
+            "english_name": "Nubia",
+            "capital": "c_old_dongola",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 26,
+              "c": 107
+            },
+            "k_children": [
+              "k_nobatia",
+              "k_makuria",
+              "k_shamir",
+              "k_alwa",
+              "k_upper_alodia"
+            ],
+            "based_on_mpe": [
+              "k_nubia"
+            ],
+            "historical_entity": "Christian Nubian Kingdoms (Nobatia, Makuria & Alodia, 867)"
+          },
+          {
+            "key": "e_showa",
+            "english_name": "Showa",
+            "capital": "c_katata",
+            "is_titular": false,
+            "counts": {
+              "k": 1,
+              "d": 4,
+              "c": 15
+            },
+            "k_children": [
+              "k_showa"
+            ],
+            "based_on_mpe": [
+              "d_showa"
+            ],
+            "historical_entity": "Realm / Sultanate of Showa (896 CE Makhzumi subdivision of Abyssinia)"
+          },
+          {
+            "key": "e_zeila",
+            "english_name": "Adal",
+            "capital": "c_zaila",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 19,
+              "c": 67
+            },
+            "k_children": [
+              "k_dawaro",
+              "k_mora",
+              "k_danakil",
+              "k_zaila",
+              "k_sanaag",
+              "k_harla"
+            ],
+            "based_on_mpe": [
+              "k_adal"
+            ],
+            "historical_entity": "Zeila (Zayla'), Afar Dankali Littoral & Harla Plateau Confederations (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_azania",
+        "file": "africa/h_azania.json",
+        "english_name": "Azania",
+        "capital": "c_mogadishu",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 3,
+          "k": 12,
+          "d": 40,
+          "c": 130
+        },
+        "based_on_mpe": [
+          "e_azania"
+        ],
+        "historical_entity": "Azania: Swahili-Benadir Littoral & Cushitic-Bantu Interior (867)",
+        "kingdoms": [
+          {
+            "key": "e_bale",
+            "english_name": "Bale",
+            "capital": "c_dumali",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 30
+            },
+            "k_children": [
+              "k_shabelle",
+              "k_bali",
+              "k_samalo"
+            ],
+            "based_on_mpe": [
+              "k_bale"
+            ],
+            "historical_entity": "Upper Shabelle, Hadiya-Bali & Southern Cushitic Frontier (867)"
+          },
+          {
+            "key": "e_benadir",
+            "english_name": "Benadir",
+            "capital": "c_mogadishu",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 14,
+              "c": 46
+            },
+            "k_children": [
+              "k_hafun",
+              "k_mogadishu",
+              "k_upper_benadir"
+            ],
+            "based_on_mpe": [
+              "k_ajuraan"
+            ],
+            "historical_entity": "Benadir Coast (Maqdishu-Marka-Barawa) & Hawiye-Digil Confederations (867)"
+          },
+          {
+            "key": "e_zanj",
+            "english_name": "Zanj",
+            "capital": "c_unguja_ukuu",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 17,
+              "c": 54
+            },
+            "k_children": [
+              "k_pate",
+              "k_mombasa",
+              "k_bonde_la_ufa",
+              "k_zanzibar",
+              "k_pemba",
+              "k_mrima"
+            ],
+            "based_on_mpe": [
+              "k_zanj"
+            ],
+            "historical_entity": "Land of Zanj: Swahili City-States & East Bantu Interior (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_guinea",
+        "file": "africa/h_guinea.json",
+        "english_name": "Guinea",
+        "capital": "c_ile-ife",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 7,
+          "k": 31,
+          "d": 125,
+          "c": 407
+        },
+        "based_on_mpe": [
+          "e_guinea"
+        ],
+        "historical_entity": "Guinea Forest & Savanna Polities (Yoruba, Igbo, Akan, Gur, Kru, 867)",
+        "kingdoms": [
+          {
+            "key": "e_akan",
+            "english_name": "Akan",
+            "capital": "c_bono_manso",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 17,
+              "c": 57
+            },
+            "k_children": [
+              "k_adiukru",
+              "k_gyaman",
+              "k_brong",
+              "k_eweland",
+              "k_twifo_adanse"
+            ],
+            "based_on_mpe": [
+              "k_akan"
+            ],
+            "historical_entity": "Bono-Begho, Twifo-Adanse & Guan-Ewe Proto-Akan Chiefdoms (867)"
+          },
+          {
+            "key": "e_borgu",
+            "english_name": "Borgu",
+            "capital": "c_nikki",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 9,
+              "c": 28
+            },
+            "k_children": [
+              "k_borgu",
+              "k_savalu"
+            ],
+            "based_on_mpe": [
+              "k_borgu"
+            ],
+            "historical_entity": "Borgu, Bariba & Aja-Ewe Confederations (867)"
+          },
+          {
+            "key": "e_guinea",
+            "english_name": "Upper Guinea",
+            "capital": "c_benna",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 21,
+              "c": 66
+            },
+            "k_children": [
+              "k_sapi",
+              "k_kono",
+              "k_bassa",
+              "k_toro",
+              "k_wenyon",
+              "k_kru"
+            ],
+            "based_on_mpe": [
+              "k_guinea"
+            ],
+            "historical_entity": "Upper Guinea Coast & Forest Chiefdoms (Temne, Mel, Kru, Toro, 867)"
+          },
+          {
+            "key": "e_gur",
+            "english_name": "Volta",
+            "capital": "c_bawku",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 8,
+              "c": 27
+            },
+            "k_children": [
+              "k_dagomba",
+              "k_mamprusi",
+              "k_gurunsi"
+            ],
+            "based_on_mpe": [
+              "k_gur"
+            ],
+            "historical_entity": "Volta Basin Gur, Gurunsi & Guan Chiefdoms (Pre-Mossi-Dagomba, 867)"
+          },
+          {
+            "key": "e_igbo-benue",
+            "english_name": "Benue",
+            "capital": "c_igbo-ukwu",
+            "is_titular": false,
+            "counts": {
+              "k": 7,
+              "d": 31,
+              "c": 106
+            },
+            "k_children": [
+              "k_igboland",
+              "k_nupe",
+              "k_kwararafa",
+              "k_igala",
+              "k_cross_river",
+              "k_nok_plateau",
+              "k_ogbia"
+            ],
+            "based_on_mpe": [
+              "k_igbo-benue"
+            ],
+            "historical_entity": "Igbo (Nri / Igbo-Ukwu), Nupe, Igala & Benue Confederations (867)"
+          },
+          {
+            "key": "e_worodugu",
+            "english_name": "Comoé",
+            "capital": "c_worodugu",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 12,
+              "c": 43
+            },
+            "k_children": [
+              "k_worodugu",
+              "k_lobi",
+              "k_senufo"
+            ],
+            "based_on_mpe": [
+              "k_kong"
+            ],
+            "historical_entity": "Worodugu-Comoé, Senufo & Lobi Savanna-Forest Chiefdoms (Pre-1710 Kong, 867)"
+          },
+          {
+            "key": "e_yorubaland",
+            "english_name": "Yoruba",
+            "capital": "c_ile-ife",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 27,
+              "c": 80
+            },
+            "k_children": [
+              "k_oyo",
+              "k_ife",
+              "k_benin",
+              "k_egba",
+              "k_ijebu"
+            ],
+            "based_on_mpe": [
+              "k_yorubaland"
+            ],
+            "historical_entity": "Yoruba & Edo Sacred Polities (Ile-Ife & Igodomigodo Ogiso Era, 867)"
+          }
+        ]
+      },
+      {
+        "key": "h_kanem",
+        "file": "africa/h_kanem.json",
+        "english_name": "Kanem",
+        "capital": "c_manan",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 4,
+          "k": 18,
+          "d": 77,
+          "c": 265
+        },
+        "based_on_mpe": [
+          "e_kanem_bornu"
+        ],
+        "historical_entity": "Kanem (Duguwa Dynasty), Sao, Early Hausa & Darfur-Wadai Macro-Zone (867)",
+        "kingdoms": [
+          {
+            "key": "e_darfur",
+            "english_name": "Darfur",
+            "capital": "c_el_fasher",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 17,
+              "c": 57
+            },
+            "k_children": [
+              "k_darfur",
+              "k_west_darfur",
+              "k_wadai",
+              "k_kordofan"
+            ],
+            "based_on_mpe": [
+              "k_darfur"
+            ],
+            "historical_entity": "Daju & Zaghawa Darfur-Wadai-Kordofan Confederations (867)"
+          },
+          {
+            "key": "e_hausaland",
+            "english_name": "Hausa",
+            "capital": "c_kano",
+            "is_titular": false,
+            "counts": {
+              "k": 6,
+              "d": 17,
+              "c": 69
+            },
+            "k_children": [
+              "k_kano",
+              "k_katsina",
+              "k_kebbi",
+              "k_gobir",
+              "k_zazzau",
+              "k_daura"
+            ],
+            "based_on_mpe": [
+              "k_hausaland"
+            ],
+            "historical_entity": "Early Hausa Bakwai & Ader Walled Chiefdoms (867)"
+          },
+          {
+            "key": "e_kanem",
+            "english_name": "Kanem",
+            "capital": "c_kanem",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 25,
+              "c": 87
+            },
+            "k_children": [
+              "k_kanem",
+              "k_kagha",
+              "k_komadugu",
+              "k_tibesti"
+            ],
+            "based_on_mpe": [
+              "k_kanem"
+            ],
+            "historical_entity": "Kanem Empire (Duguwa Dynasty) & Lake Chad Marches (867)"
+          },
+          {
+            "key": "e_sao",
+            "english_name": "Sao",
+            "capital": "c_massenya",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 18,
+              "c": 52
+            },
+            "k_children": [
+              "k_baguirmi",
+              "k_salamat",
+              "k_wandala",
+              "k_kotoko"
+            ],
+            "based_on_mpe": [
+              "k_sao"
+            ],
+            "historical_entity": "Sao Civilization & Chari-Logone Walled Chiefdoms (867)"
+          }
+        ]
+      },
+      {
+        "key": "h_wagadu",
+        "file": "africa/h_wagadu.json",
+        "english_name": "Wagadu",
+        "capital": "c_kumbi",
+        "is_titular": false,
+        "is_true_hegemony": false,
+        "counts": {
+          "e": 7,
+          "k": 23,
+          "d": 84,
+          "c": 285
+        },
+        "based_on_mpe": [
+          "e_mali"
+        ],
+        "historical_entity": "Empire of Wagadu (Ghana) & Western Sudanic Sahel (867)",
+        "kingdoms": [
+          {
+            "key": "e_bainuk",
+            "english_name": "Bainuk",
+            "capital": "c_kasa",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 27
+            },
+            "k_children": [
+              "k_wuli",
+              "k_kasa",
+              "k_gabou"
+            ],
+            "based_on_mpe": [
+              "k_kaabu"
+            ],
+            "historical_entity": "Bainuk, Kasanga, Serer & Gambia-Casamance Riverine Chiefdoms (867)"
+          },
+          {
+            "key": "e_ghana",
+            "english_name": "Ghana",
+            "capital": "c_kumbi",
+            "is_titular": false,
+            "counts": {
+              "k": 5,
+              "d": 16,
+              "c": 51
+            },
+            "k_children": [
+              "k_wagadu",
+              "k_mema",
+              "k_tagant",
+              "k_diafunu",
+              "k_kaniaga"
+            ],
+            "based_on_mpe": [
+              "k_ghana"
+            ],
+            "historical_entity": "Wagadu (Ghana) Kingdom of Awkar & Soninke-Sanhaja Sphere (867)"
+          },
+          {
+            "key": "e_gurma",
+            "english_name": "Gurma",
+            "capital": "c_bilanga",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 11,
+              "c": 40
+            },
+            "k_children": [
+              "k_lower_gurma",
+              "k_upper_gurma",
+              "k_bandiagara"
+            ],
+            "based_on_mpe": [
+              "k_gurma"
+            ],
+            "historical_entity": "Gurma, Kurumba, Dogon & Niger-Bend Chiefdoms (867)"
+          },
+          {
+            "key": "e_jenne",
+            "english_name": "Jenne-Jeno",
+            "capital": "c_jenne-jeno",
+            "is_titular": false,
+            "counts": {
+              "k": 2,
+              "d": 6,
+              "c": 21
+            },
+            "k_children": [
+              "k_jenne",
+              "k_bobo"
+            ],
+            "based_on_mpe": [
+              "k_jenne"
+            ],
+            "historical_entity": "Jenne-Jeno Inland Niger Delta Complex & Bobo Chiefdoms (867)"
+          },
+          {
+            "key": "e_kawkaw",
+            "english_name": "Kawkaw",
+            "capital": "c_gao",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 9,
+              "c": 34
+            },
+            "k_children": [
+              "k_kawkaw",
+              "k_dendi",
+              "k_tirakka"
+            ],
+            "based_on_mpe": [
+              "k_songhay"
+            ],
+            "historical_entity": "Kingdom of Kawkaw (Gao), Kukiya & Tirakka Niger-Bend Polities (867)"
+          },
+          {
+            "key": "e_manding",
+            "english_name": "Manding",
+            "capital": "c_niani",
+            "is_titular": false,
+            "counts": {
+              "k": 4,
+              "d": 16,
+              "c": 65
+            },
+            "k_children": [
+              "k_manding",
+              "k_bambuk",
+              "k_futa_jalon",
+              "k_loma"
+            ],
+            "based_on_mpe": [
+              "k_mali"
+            ],
+            "historical_entity": "Manding Kafu Confederations & Bambuk Goldfields (867)"
+          },
+          {
+            "key": "e_takrur",
+            "english_name": "Takrūr",
+            "capital": "c_takrur",
+            "is_titular": false,
+            "counts": {
+              "k": 3,
+              "d": 17,
+              "c": 47
+            },
+            "k_children": [
+              "k_takrur",
+              "k_silla",
+              "k_kayor"
+            ],
+            "based_on_mpe": [
+              "k_takrur"
+            ],
+            "historical_entity": "Takrur, Silla & Pre-Jolof Wolof-Serer Polities (867)"
+          }
+        ]
+      }
+    ]
+  },
+  "titular_e_titles": [
+    {
+      "key": "e_chrysanthemum_throne",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_japan.json",
+      "english_name": "Chrysanthemum Throne",
+      "is_titular": true,
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "k_children": []
+    },
+    {
+      "key": "e_yongson_throne",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_samhan.json",
+      "english_name": "Yongson Throne",
+      "is_titular": true,
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "k_children": []
+    }
+  ],
+  "orphan_e_titles": []
+}

@@ -1,0 +1,757 @@
+	k_aragon = {
+		color = { 190 95 45 }
+
+		capital = c_alto_aragon
+
+		d_zaragoza = {
+			color = { 135 205 185 }
+			capital = c_zaragoza
+
+			c_zaragoza = {
+				color = { 160 90 20 }
+				b_zaragoza = {
+					province = 1887
+
+					color = { 160 90 20 }
+
+					cultural_names = {
+						name_list_bedouin = cn_saraqustah
+						name_list_baranis = cn_saraqustah
+						name_list_butr = cn_saraqustah
+						name_list_zaghawa = cn_saraqustah
+						name_list_levantine = cn_saraqustah
+						name_list_egyptian = cn_saraqustah
+						name_list_maghrebi = cn_saraqustah
+						name_list_andalusian = cn_saraqustah
+						name_list_yemeni = cn_saraqustah
+					}
+				}
+				b_borgia = {
+					province = 18548
+
+					color = { 160 90 20 }
+				}
+				b_cortes = {
+					province = 18549
+
+					color = { 160 90 20 }
+				}
+				b_alcala_de_ebro = {
+					province = 18550
+
+					color = { 160 90 20 }
+				}				
+				b_epila = {
+					province = 18551
+
+					color = { 160 90 20 }
+				}
+				b_cadrete = {
+					province = 18552
+
+					color = { 160 90 20 }
+				}
+				b_muel = {
+					province = 18553
+
+					color = { 160 90 20 }
+				}
+				b_rueda = {
+					province = 18554
+
+					color = { 160 90 20 }
+				}
+				b_alagon = {
+					province = 18555
+
+					color = { 160 90 20 }
+				}
+			}
+			c_zuera = {
+				color = { 110 65 20 }
+				b_almudevar = {
+					province = 18556
+
+					color = { 160 90 20 }
+				}
+				b_zuera = {
+					province = 1886
+
+					color = { 160 90 20 }
+				}
+				b_granen = {
+					province = 18557
+
+					color = { 160 90 20 }
+				}
+				b_alfajarin = {
+					province = 18558
+
+					color = { 160 90 20 }
+				}
+				b_castellar_ebro = {
+					province = 18559
+
+					color = { 160 90 20 }
+				}
+				b_gurrea = {
+					province = 18560
+
+					color = { 160 90 20 }
+				}
+				b_juslibol = {
+					province = 18561
+
+					color = { 160 90 20 }
+				}
+			}
+			c_egea = {
+				color = { 110 65 20 }
+				b_luna = {
+					province = 18562
+
+					color = { 160 90 20 }
+				}
+				b_sadaba = {
+					province = 18563
+
+					color = { 160 90 20 }
+				}
+				b_ejea = {
+					province = 1888
+
+					color = { 160 90 20 }
+				}
+				b_tauste = {
+					province = 18564
+
+					color = { 160 90 20 }
+				}
+				b_castillo_de_sora = {
+					province = 18565
+
+					color = { 160 90 20 }
+				}
+				b_fustinana = {
+					province = 18566
+
+					color = { 160 90 20 }
+				}
+			}
+			c_albarracin = {
+				color = { 135 70 20 }
+				b_albarracin = {
+					province = 1936
+
+					color = { 135 70 20 }
+
+					cultural_names = {
+						name_list_bedouin = cn_al_banu_razin #this name might be anachronistic in the 867 start, since the Banu Razin only controlled the territory from the 11th century.
+						name_list_baranis = cn_al_banu_razin
+						name_list_butr = cn_al_banu_razin
+						name_list_zaghawa = cn_al_banu_razin
+						name_list_levantine = cn_al_banu_razin
+						name_list_egyptian = cn_al_banu_razin
+						name_list_maghrebi = cn_al_banu_razin
+						name_list_andalusian = cn_al_banu_razin
+						name_list_yemeni = cn_al_banu_razin
+					}
+				}
+				b_sierradesanjust = { #Utrillas
+					province = 1943
+
+					color = { 135 70 20 }
+				}
+				b_paracense = {
+					province = 18567
+
+					color = { 135 70 20 }
+				}
+				b_alfambra = {
+					province = 18568
+
+					color = { 135 70 20 }
+				}
+				b_cella = {
+					province = 18569
+
+					color = { 135 70 20 }
+
+					cultural_names = {
+						name_list_bedouin = cn_sahla 
+						name_list_baranis = cn_sahla
+						name_list_butr = cn_sahla
+						name_list_zaghawa = cn_sahla
+						name_list_levantine = cn_sahla
+						name_list_egyptian = cn_sahla
+						name_list_maghrebi = cn_sahla
+						name_list_andalusian = cn_sahla
+						name_list_yemeni = cn_sahla
+					}
+				}
+			}
+			c_belchite = {
+				color = { 110 65 20 }
+				b_belchite = {
+					province = 1891
+
+					color = { 135 70 20 }
+
+					cultural_names = {
+						name_list_bedouin = cn_balsal 
+						name_list_baranis = cn_balsal
+						name_list_butr = cn_balsal
+						name_list_zaghawa = cn_balsal
+						name_list_levantine = cn_balsal
+						name_list_egyptian = cn_balsal
+						name_list_maghrebi = cn_balsal
+						name_list_andalusian = cn_balsal
+						name_list_yemeni = cn_balsal
+					}
+				}
+				b_alloza = {
+					province = 18570
+
+					color = { 135 70 20 }
+				}
+				b_carinena = {
+					province = 18571
+
+					color = { 135 70 20 }
+				}
+				b_fuentes = {
+					province = 18572
+
+					color = { 135 70 20 }
+				}
+				b_hijar = {
+					province = 18573
+
+					color = { 135 70 20 }
+				}
+				b_quinto = {
+					province = 18574
+
+					color = { 135 70 20 }
+				}
+			}
+			c_calatayud = {
+				color = { 125 85 5 }
+				b_calatayud = {
+					province = 1932
+
+					color = { 125 85 5 }
+
+					cultural_names = {
+						name_list_bedouin = cn_qalat_ayyub
+						name_list_baranis = cn_qalat_ayyub
+						name_list_butr = cn_qalat_ayyub
+						name_list_zaghawa = cn_qalat_ayyub
+						name_list_levantine = cn_qalat_ayyub
+						name_list_egyptian = cn_qalat_ayyub
+						name_list_maghrebi = cn_qalat_ayyub
+						name_list_andalusian = cn_qalat_ayyub
+						name_list_yemeni = cn_qalat_ayyub
+					}
+				}
+				b_daroca = {
+					province = 1934
+
+					color = { 125 85 5 }
+				}
+				b_moncayo = {
+					province = 18575
+
+					color = { 125 85 5 }
+				}
+				b_cutanda = {
+					province = 18576
+
+					color = { 125 85 5 }
+				}
+				b_alhamadearagon = {
+					province = 18577
+
+					color = { 125 85 5 }
+
+					cultural_names = {
+						name_list_bedouin = cn_alhammam
+						name_list_baranis = cn_alhammam
+						name_list_butr = cn_alhammam
+						name_list_zaghawa = cn_alhammam
+						name_list_levantine = cn_alhammam
+						name_list_egyptian = cn_alhammam
+						name_list_maghrebi = cn_alhammam
+						name_list_andalusian = cn_alhammam
+						name_list_yemeni = cn_alhammam
+					}
+				}
+			}
+			c_fraga = {
+				color = { 175 75 15 }
+				b_monzon = {
+					province = 8795
+
+					color = { 175 75 15 }
+				}
+				b_fraga = {
+					province = 1882
+
+					color = { 175 75 15 }
+
+					cultural_names = {
+						name_list_bedouin = cn_afraga
+						name_list_baranis = cn_afraga
+						name_list_butr = cn_afraga
+						name_list_zaghawa = cn_afraga
+						name_list_levantine = cn_afraga
+						name_list_egyptian = cn_afraga
+						name_list_maghrebi = cn_afraga
+						name_list_andalusian = cn_afraga
+						name_list_yemeni = cn_afraga
+					}
+				}
+				b_argavieso = {
+					province = 18579
+
+					color = { 175 75 15 }
+				}
+				b_soses = {
+					province = 18580
+
+					color = { 175 75 15 }
+				}
+				b_cinca = {
+					province = 18581
+
+					color = { 175 75 15 }
+				}
+			}
+			c_sastago = {
+				color = { 155 115 50 }
+				b_sastago = {
+					province = 18582
+
+					color = { 175 75 15 }
+				}
+				b_candasnos = {
+					province = 18583
+
+					color = { 175 75 15 }
+				}
+				b_sarinena = {
+					province = 1885
+
+					color = { 175 75 15 }
+				}
+				b_castejon_de_monegros = {
+					province = 18584
+
+					color = { 175 75 15 }
+				}
+				b_pina_de_ebro = {
+					province = 18585
+
+					color = { 175 75 15 }
+				}
+			}
+			c_alcaniz = {
+				color = { 155 115 50 }
+				b_alcaniz = {
+					province = 1892
+
+					color = { 155 115 50 }
+
+					cultural_names = {
+						name_list_bedouin = cn_al_qannis
+						name_list_baranis = cn_al_qannis
+						name_list_butr = cn_al_qannis
+						name_list_zaghawa = cn_al_qannis
+						name_list_levantine = cn_al_qannis
+						name_list_egyptian = cn_al_qannis
+						name_list_maghrebi = cn_al_qannis
+						name_list_andalusian = cn_al_qannis
+						name_list_yemeni = cn_al_qannis
+					}
+				}
+				b_mequinenza = {
+					province = 1883
+
+					color = { 155 115 50 }
+
+					cultural_names = {
+						name_list_bedouin = cn_miknasa
+						name_list_baranis = cn_miknasa
+						name_list_butr = cn_miknasa
+						name_list_zaghawa = cn_miknasa
+						name_list_levantine = cn_miknasa
+						name_list_egyptian = cn_miknasa
+						name_list_maghrebi = cn_miknasa
+						name_list_andalusian = cn_miknasa
+						name_list_yemeni = cn_miknasa
+					}
+				}
+				b_caspe = {
+					province = 18586
+
+					color = { 155 115 50 }
+
+					cultural_names = {
+						name_list_bedouin = cn_qasp
+						name_list_baranis = cn_qasp
+						name_list_butr = cn_qasp
+						name_list_zaghawa = cn_qasp
+						name_list_levantine = cn_qasp
+						name_list_egyptian = cn_qasp
+						name_list_maghrebi = cn_qasp
+						name_list_andalusian = cn_qasp
+						name_list_yemeni = cn_qasp
+					}
+				}
+				b_morella = {
+					province = 1893
+
+					color = { 155 115 50 }
+				}
+				b_valderrobles = {
+					province = 18587
+
+					color = { 155 115 50 }
+				}
+				b_calaceite = {
+					province = 18588
+
+					color = { 155 115 50 }
+
+					cultural_names = {
+						name_list_bedouin = cn_qalaa_zayd
+						name_list_baranis = cn_qalaa_zayd
+						name_list_butr = cn_qalaa_zayd
+						name_list_zaghawa = cn_qalaa_zayd
+						name_list_levantine = cn_qalaa_zayd
+						name_list_egyptian = cn_qalaa_zayd
+						name_list_maghrebi = cn_qalaa_zayd
+						name_list_andalusian = cn_qalaa_zayd
+						name_list_yemeni = cn_qalaa_zayd
+					}
+				}
+				b_calanda = {
+					province = 18589
+
+					color = { 155 115 50 }
+				}
+				b_scatro = {
+					province = 18590
+
+					color = { 155 115 50 }
+				}
+				b_gandesa = {
+					province = 18591
+
+					color = { 155 115 50 }
+				}
+			}
+			c_huesca = {
+				color = { 120 84 38 }
+				b_huesca = {
+					province = 1873
+
+					color = { 120 84 38 }
+				}
+				b_barbastro = {
+					province = 1874
+
+					color = { 120 84 38 }
+				}
+				b_alquezar = {
+					province = 18599
+
+					color = { 175 75 15 }
+				}
+				b_lupinen = {
+					province = 18600
+
+					color = { 175 75 15 }
+				}
+				b_peralta = {
+					province = 18601
+
+					color = { 175 75 15 }
+				}
+			}
+		}
+		d_aragon = {
+			color = { 170 215 145 }
+			capital = c_alto_aragon
+
+			c_alto_aragon = {
+				color = { 110 65 20 }
+				b_jaca = {
+					province = 1807
+
+					color = { 110 65 20 }
+				}
+				b_alto_aragon = {
+					province = 3221
+
+					color = { 110 65 20 }
+				}
+				b_uncastillo = { #8793
+					province = 8793
+
+					color = { 110 65 20 }
+				}
+				b_siresa = {
+					province = 18592
+
+					color = { 110 65 20 }
+				}
+				b_ruesta = {
+					province = 18593
+
+					color = { 110 65 20 }
+				}
+				b_carcastillo = {
+					province = 18594
+
+					color = { 110 65 20 }
+				}
+			}
+			c_sobrarbe = {
+				color = { 110 65 20 }
+				b_sabinanigo = {
+					province = 18595
+
+					color = { 110 65 20 }
+				}
+				b_loarre = {
+					province = 18596
+
+					color = { 110 65 20 }
+				}
+				b_boltana = {
+					province = 1872
+
+					color = { 110 65 20 }
+				}
+				b_biescas = { #8794
+					province = 8794
+
+					color = { 110 65 20 }
+				}
+				b_bielsa = {
+					province = 18597
+
+					color = { 110 65 20 }
+				}
+				b_ainsa = {
+					province = 18598
+
+					color = { 110 65 20 }
+				}
+			}
+			c_ribagorza = {
+				color = { 110 65 20 }
+				b_roda = {
+					province = 18602
+
+					color = { 110 65 20 }
+				}
+				b_ribagorza = {
+					province = 1871
+
+					color = { 110 65 20 }
+				}
+				b_graus = {
+					province = 18603
+
+					color = { 110 65 20 }
+				}
+				b_benasque = {
+					province = 18604
+
+					color = { 110 65 20 }
+				}
+				b_ovarra = {
+					province = 18605
+
+					color = { 110 65 20 }
+				}
+				b_castillo_de_sos = {
+					province = 18606
+
+					color = { 110 65 20 }
+				}
+			}
+		}
+		d_catalunya_nova = {
+			color = { 235 205 130 }
+			capital = c_lleida
+
+			c_lleida = {
+				color = { 160 80 65 }
+				b_lleida = {
+					province = 1881
+
+					color = { 160 80 65 }
+
+					cultural_names = {
+						name_list_bedouin = cn_laridah
+						name_list_baranis = cn_laridah
+						name_list_butr = cn_laridah
+						name_list_zaghawa = cn_laridah
+						name_list_levantine = cn_laridah
+						name_list_egyptian = cn_laridah
+						name_list_maghrebi = cn_laridah
+						name_list_andalusian = cn_laridah
+						name_list_yemeni = cn_laridah
+					}
+				}
+				b_maials = {
+					province = 1880
+
+					color = { 155 90 55 }
+				}
+				b_binefar = {
+					province = 18578
+
+					color = { 155 90 55 }
+				}
+				b_falset = {
+					province = 18670
+
+					color = { 155 90 55 }
+				}
+				b_alguaire = {
+					province = 18671
+
+					color = { 155 90 55 }
+				}
+				b_bell_iloc = {
+					province = 18672
+
+					color = { 160 80 65 }
+				}
+				b_malda = {
+					province = 18673
+
+					color = { 160 80 65 }
+				}
+				b_aspa = {
+					province = 18674
+
+					color = { 160 80 65 }
+				}
+			}
+			c_tarragona = {
+				color = { 155 90 55 }
+				b_tarragona = {
+					province = 1860
+
+					color = { 155 90 55 }
+
+					cultural_names = {
+						name_list_bedouin = cn_tarraquna
+						name_list_baranis = cn_tarraquna
+						name_list_butr = cn_tarraquna
+						name_list_zaghawa = cn_tarraquna
+						name_list_levantine = cn_tarraquna
+						name_list_egyptian = cn_tarraquna
+						name_list_maghrebi = cn_tarraquna
+						name_list_andalusian = cn_tarraquna
+						name_list_yemeni = cn_tarraquna
+					}
+				}
+				b_prades = {
+					province = 1879
+
+					color = { 160 80 65 }
+				}
+				b_tarrega = {
+					province = 18675
+
+					color = { 160 80 65 }
+				}
+				b_valls = {
+					province = 18676
+
+					color = { 160 80 65 }
+				}
+				b_reus = {
+					province = 18677
+
+					color = { 160 80 65 }
+				}
+				b_cervera = {
+					province = 18678
+
+					color = { 170 97 92 }
+				}
+				b_montblanch = {
+					province = 18679
+
+					color = { 170 97 92 }
+				}
+				b_tamarit = {
+					province = 18680
+
+					color = { 170 97 92 }
+				}
+			}
+			c_tortosa_spain = {
+				color = { 155 90 55 }
+				b_moradebro = {
+					province = 18681
+
+					color = { 160 80 65 }
+				}
+				b_tortosa = {
+					province = 1859
+
+					color = { 155 90 55 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_turtusah
+						name_list_baranis = cn_turtusah
+						name_list_butr = cn_turtusah
+						name_list_zaghawa = cn_turtusah
+						name_list_levantine = cn_turtusah
+						name_list_egyptian = cn_turtusah
+						name_list_maghrebi = cn_turtusah
+						name_list_andalusian = cn_turtusah
+						name_list_yemeni = cn_turtusah
+					}
+				}
+				b_xerta = {
+					province = 18682
+					
+					color = { 85 170 125 }
+				}
+				b_amposta = {
+					province = 1858
+					
+					color = { 85 170 125 }
+				}
+				b_flix = {
+					province = 18683
+
+					color = { 155 115 50 }
+				}
+				b_miravet = {
+					province = 18684
+
+					color = { 155 115 50 }
+				}
+				b_ulldecona = {
+					province = 18685
+
+					color = { 155 115 50 }
+				}
+				b_pratdip = {
+					province = 18686
+
+					color = { 155 115 50 }
+				}
+			}
+		}
+	}

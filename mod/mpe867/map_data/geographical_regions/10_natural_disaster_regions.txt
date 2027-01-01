@@ -1,0 +1,371 @@
+﻿# MPE 867: Tier-Shifted Geographical Regions (from 10_natural_disaster_regions.txt)
+
+global_flood_region = {
+	regions = {
+		yellow_river_region yangtze_river_region pearl_river_region tigris_river_region irrawaddy_river_region mekong_river_region amur_river_region
+		nile_river_region niger_river_region
+		po_river_region rhine_river_region elbe_river_region rhone_river_region garonne_river_region seine_river_region loire_river_region vistula_river_region danube_river_region dniester_river_region dnieper_river_region daugava_river_region lovat_river_region volga_river_region don_river_region guadiana_river_region guadalquivir_river_region
+		ganges_river_region indus_river_region kaveri_river_region godavari_river_region mahanadi_river_region tapti_river_region
+	}
+}
+
+yellow_river_region = {
+	duchies = {
+		d_dizhou d_dezhou d_bozhou_1 d_weizhou d_xiangzhou d_weizhou_1
+		d_huaizhou d_hezhong d_tongzhou d_guozhou d_shanzhou_2 d_henan
+		d_zhengzhou d_huazhou d_puzhou_2 d_yunzhou d_qizhou d_zichuan
+		d_qingzhou
+	}
+}
+
+yangtze_river_region = {
+	duchies = {
+		d_taizhou_1 d_yangzhou d_chuzhou_2 d_liyang_2 d_lujiang d_shuzhou
+		d_qizhou_1 d_huangzhou d_hanyang d_fuzhou_3 d_jiangling d_xiazhou_1
+		d_liyang d_langzhou d_tanzhou d_yuezhou_1 d_ezhou d_yunyang
+		d_hongzhou d_raozhou d_nankang d_chizhou d_xuanzhou d_jiangning
+		d_runzhou d_changzhou
+	}
+}
+
+pearl_river_region = {
+	duchies = {
+		d_guangzhou_1 d_duanzhou d_kangzhou d_wuzhou_1 d_zhaozhou_1 d_gongzhou
+		d_tengzhou d_shuangzhou d_xinzhou_1
+	}
+}
+
+tigris_river_region = {
+	duchies = {
+		d_baghdad d_iskaf d_wasit d_batiha d_rusafa d_akhadid
+		d_ubulla d_abbadan d_basra
+	}
+}
+
+irrawaddy_river_region = {
+	duchies = {
+		d_dagon d_kusumi d_hinthada d_sriksetra d_pegu d_magwe
+		d_minbu d_yamethin d_pagan d_ava d_sagaing d_madaya
+		d_takon
+	}
+}
+
+mekong_river_region = {
+	kingdoms = {
+		k_isanapura k_sikhottabong
+	}
+	duchies = {
+		d_ca_mau d_binh_dai d_vyadhapura d_angkor_borey d_kracheh_nokor d_stung_treng
+		d_koh_ker d_prea_vihear d_sanasomboon d_luang_prabang d_nam_ou
+	}
+}
+
+amur_river_region = {
+	duchies = {
+		d_SW_heiergun d_SW_heiheguo d_SW_heilonghean d_SW_heilonglin d_BAL_dazhou d_eman_boli
+		d_eman_mohean d_eman_choripi d_eman_molihewen d_eman_tudali d_eman_kerin d_eman_beihean
+		d_eman_nurgan d_eman_amgun
+	}
+}
+
+nile_river_region = {
+	duchies = {
+		d_kalabsha d_aswan d_qus d_asyut d_ushmun d_bahnasa
+		d_cairo d_giza d_sharkiya d_al-gharbiya d_al-buhaira d_damietta
+	}
+}
+
+niger_river_region = {
+	duchies = {
+		d_dodugu d_massina d_bindugu d_jenne d_kurmina d_kouga
+		d_tirakka d_upper_gurma d_gao d_ansongo d_oudalan d_kukiya
+		d_bura d_say d_dyamare d_zarma d_dendi d_ilo
+		d_yauri d_nupe d_bussa d_ilorin d_igbomina d_kyadya
+		d_opanda d_igala d_edo d_igbo d_ijaw
+	}
+}
+
+po_river_region = {
+	duchies = {
+		d_pavia d_tortona d_cremona d_mantua d_verona d_polesine
+		d_ferrara d_parma d_bologna
+	}
+}
+
+rhine_river_region = {
+	duchies = {
+		d_koblenz d_sayn d_cologne d_bergh d_cleves d_dortmund
+		d_zutphen d_guelders d_antwerpen d_holland d_maastricht d_zeeland
+	}
+}
+
+elbe_river_region = {
+	duchies = {
+		d_dessau d_magdeburg d_stendal d_brandenburg d_havelberg d_dannenberg
+		d_mecklenburg d_luneburg d_hamburg d_stade d_ditmarschen d_storgau
+	}
+}
+
+rhone_river_region = {
+	duchies = {
+		d_uses d_viviers d_lyon d_viennois d_valentinois d_venaissin
+	}
+	counties = {
+		c_montpellier
+	}
+}
+
+garonne_river_region = {
+	duchies = {
+		d_agenais d_armagnac d_marsan d_albret d_bordeaux d_barbezieux
+		d_saintonge d_toulouse
+	}
+}
+
+seine_river_region = {
+	duchies = {
+		d_eu d_rouen d_evreux d_ile_de_france
+	}
+	counties = {
+		c_beaumont
+	}
+}
+
+loire_river_region = {
+	duchies = {
+		d_nantes d_anjou d_saumur d_tourraine
+	}
+}
+
+vistula_river_region = {
+	duchies = {
+		d_radomska d_stezycka d_czerska d_zakroczymska d_gostyninska d_plocka
+		d_kujawy d_dobrzynska d_torun d_berent d_kwedis d_malbork
+		d_danzig
+	}
+}
+
+danube_river_region = {
+	duchies = {
+		d_poszony d_gyor d_komarom d_esztergom d_visegrad d_hont
+		d_szekesfehervar d_tolna d_bodrog d_baranya d_bacs d_vukovar
+		d_szerem d_keve d_beograd d_branicevo d_krasso d_severin
+		d_vidin d_calafat d_vratsa d_craiova d_nikopolis d_giurgiu
+		d_turnovo d_dorostorum d_calarasi d_constanta d_braila d_galati
+		d_tigheci d_chilia
+	}
+}
+
+dniester_river_region = {
+	duchies = {
+		d_odessa d_cetatea_alba d_lapusna d_orhei d_ladyzyn d_soroca
+		d_ushytsia d_hotin d_terebovl d_halych d_lviv
+	}
+}
+
+dnieper_river_region = {
+	duchies = {
+		d_kherson d_oleshye d_lower_dniepr d_khortytsia d_dnipro d_samar
+		d_hradyzk d_cherkassy d_voin d_kiev d_pereyaslavl d_chornobyl
+		d_chernigov d_babruysk d_roslavl d_orsha d_smolensk d_gnezdovo
+	}
+}
+
+daugava_river_region = {
+	duchies = {
+		d_vitebsk d_lukoml d_polotsk d_braslau d_jersika d_selpils
+		d_kokenois d_zemigalians d_vidzeme
+	}
+}
+
+lovat_river_region = {
+	duchies = {
+		d_sebezh d_luki d_rusa d_novgorod d_tikhvin
+	}
+}
+
+volga_river_region = {
+	kingdoms = {
+		k_bersula
+	}
+	duchies = {
+		d_valdai d_toropets d_mozhaysk d_tver d_yaroslavl d_suzdal
+		d_vologda d_plyos d_manturovo d_nizhny_novgorod d_murom d_rakcha
+		d_cykma d_lachyk-uba d_yoshkar-ola d_cheboksary d_mari-turek d_kazan
+		d_ashli d_bolghar d_saratov d_jambalar d_ukek d_sarysyn
+		d_itil d_beksima d_astrakhan d_saqsin
+	}
+}
+
+don_river_region = {
+	kingdoms = {
+		k_oskol
+	}
+	duchies = {
+		d_voronezh d_khursa d_karatayak d_khopyor d_kazanskaya d_golden_hills
+		d_sarkel d_tana d_azov
+	}
+}
+
+guadiana_river_region = {
+	duchies = {
+		d_faro d_beja d_elvas d_caceres d_merida d_medellin
+		d_badajoz d_moura d_niebla
+	}
+}
+
+guadalquivir_river_region = {
+	duchies = {
+		d_cadiz d_sevilla d_cabra d_cordoba d_andujar
+	}
+}
+
+ganges_river_region = {
+	duchies = {
+		d_manikpur d_asni d_prayaga d_chunar d_varanasi d_jaunpur
+		d_sasaram d_kusinagara d_magadha d_mithila d_bangaon d_mudgagiri
+		d_laksmanavati d_gauda d_madhupur d_bikrampur d_candradvipa d_samatata
+		d_nabadwipa d_saptagrama d_tamralipti
+	}
+}
+
+indus_river_region = {
+	duchies = {
+		d_debul d_ranikot d_sonda d_mansura d_siwistan d_bhakkar
+		d_aror d_vijnot d_rajanpur d_uch d_multan d_kafirkot
+		d_karor d_bannu d_nandana
+	}
+}
+
+kaveri_river_region = {
+	duchies = {
+		d_navasarika d_thalner d_mandapika d_burhanpur
+	}
+}
+
+godavari_river_region = {
+	duchies = {
+		d_vengipura d_mosala d_barasuru d_katukuru d_mahur d_balkonda
+	}
+}
+
+mahanadi_river_region = {
+	duchies = {
+		d_suvarnapura d_kodalaka_mandala d_khinjali_mandala d_kataka d_viraja
+	}
+}
+
+tapti_river_region = {
+	kingdoms = {
+		k_tagadur
+	}
+	duchies = {
+		d_cholamandalam d_uraiyur d_kongu
+	}
+}
+
+himalaya_earthquake_region = {
+	empires = {
+		e_zanskar e_purang
+	}
+	kingdoms = {
+		k_kasmira k_bolor k_ladakh k_baltiyul k_aksai_chin k_kinnaur
+		k_kurmanchal k_khasa k_nepal k_limbuwan k_xigaze k_ponpori
+		k_ngamring k_yarlung k_lhasa k_bumthang k_paro k_monyul
+		k_lhoyul k_dzayul k_nyingchi k_boyul
+	}
+	duchies = {
+		d_tsaparang d_kyunglung d_gar d_gegyai d_rutog d_kangra
+	}
+}
+
+sichuan_myanmar_earthquake_region = {
+	kingdoms = {
+		k_haruppeswara k_kamarupanagara k_para_lauhitya k_pagan k_tagaung k_sriksetra
+		k_arakan k_ramannadesa k_hukawng k_yongchang k_mongnai k_mengle
+		k_batang k_litang k_dege k_chakla k_yinsheng k_taihe
+		k_jianchuan k_huichuan k_qiongnan
+	}
+	duchies = {
+		d_suvarnagram d_samatata d_karmanta d_harikela d_tonghai d_shanchan
+		d_dongchuan d_chengdu d_hanzhou d_pengzhou d_maozhou d_mianzhou
+		d_longzhou d_jianzhou_1
+	}
+}
+
+north_china_earthquake_region = {
+	kingdoms = {
+		k_yanmen k_zelu k_yunshuo k_youzhou k_yideng k_yingmo
+		k_heyang k_xingming k_chengde k_zhenghua k_shanguo k_yongxing
+		k_fengxiang k_yodong k_gansu k_hexi
+	}
+	duchies = {
+		d_taiyuan d_liaozhou d_fenzhou d_pingyang d_jiangzhou_2 d_hezhong
+		d_weizhou_4 d_qingzhou d_haizhou d_mizhou d_langya d_xuzhou_1
+		d_suzhou d_huaiyang d_bianzhou d_caozhou d_puzhou_2 d_henan
+		d_jiangning d_runzhou d_changzhou d_weizhou_2 d_qinzhou_1 d_lanzhou_1
+		d_hezhou_2 d_huizhou d_wulan d_xiongzhou d_lingzhou
+	}
+}
+
+south_china_coastaline_earthquake_region = {
+	kingdoms = {
+		k_weiwu k_pinghai k_gaoliang
+	}
+	duchies = {
+		d_chaozhou d_lidong d_yazhou
+	}
+}
+
+mongolia_baikal_earthquake_region = {
+	kingdoms = {
+		k_tsagaanbaigal k_dauria k_bargujin_tukum k_baigaluuls k_selenga_valley k_orkhon
+		k_khovsgol k_gobi_altai k_ovorkhangai k_khovd k_katu_yaryk
+	}
+	duchies = {
+		d_kitoi d_monkh_saridag d_kropot d_khar_us d_western_tannu d_tapsa
+		d_altay d_burqin
+	}
+}
+
+central_asian_earthquake_region = {
+	kingdoms = {
+		k_charkliq k_khotan k_kashgar k_loulan k_karashar k_beshbalik
+		k_kara_khoja k_tarbagatai k_ili-alatau k_badakhshan k_khuttal k_ferghana
+		k_soghd k_osrushana k_talas_alatau
+	}
+	duchies = {
+		d_almaty d_qayaliq d_kopathal d_kaskelen
+	}
+}
+
+north_pacific_earthquake_region = {
+	regions = {
+		world_asia_japan world_asia_sakhalin_hokkaido
+	}
+}
+
+world_asia_southeast_islands_weak_earthquake_region = {
+	kingdoms = {
+		k_BOR_tanjungpura k_BOR_santubong k_BOR_nan_sarunai k_BOR_kutai k_PHI_sandao
+	}
+	duchies = {
+		d_BOR_lahad_datu d_BOR_menjelutung d_BOR_nabawan d_BOR_kudat
+	}
+}
+
+world_asia_north_east_and_korea_weak_earthquake_region = {
+	kingdoms = {
+		k_sakju k_songak k_haeju k_salsu k_paegang k_chungju
+		k_hanju k_jeonju k_muju k_tamna k_BAL_moe_su k_BAL_buyeo
+		k_BAL_amnok_jangryeong k_BAL_cheolli k_BAL_hoewon k_eman_boli k_eman_samagero k_eman_nivkhia
+		k_eman_amar k_eman_bureya k_SW_lingxiguo k_SW_qingxingan k_SW_puyudao k_SW_ruzheguo
+		k_SW_sushenguo
+	}
+}
+
+world_asia_north_east_and_korea = {
+	regions = {
+		world_asia_korea world_asia_north_east
+	}
+}

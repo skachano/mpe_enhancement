@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-27T15:03:30Z",
+  "frontend_build": {
+    "command": "docker exec mpe_enhancement-web-1 npm run build",
+    "exit_code": 0,
+    "modules_transformed": 1583,
+    "bundle_js": "dist/assets/index-p-nQ1jHj.js",
+    "bundle_css": "dist/assets/index-CACbBRRw.css"
+  },
+  "manifest": {
+    "totalProvinces": 27419,
+    "landableProvinces": 24709,
+    "mpeTitleCount": 32379,
+    "shiftedTitleCount": 31522,
+    "provenanceFilesLoaded": 42,
+    "tarraconianAuditsLoaded": 2678,
+    "tarraconianBaronyAuditsLoaded": 242,
+    "tarraconianRegisterLoaded": 2436,
+    "tarraconianMatchedProvinces": 2877
+  },
+  "live_browser_verification": {
+    "url": "http://localhost:5173/",
+    "browser": "/usr/bin/google-chrome-stable --headless=new",
+    "data_requests": {
+      "/data/manifest.json": 200,
+      "/data/titles.json": 200,
+      "/data/provinces.json": 200,
+      "/data/provinces.png": 200
+    },
+    "leaflet_raster_overlay": {
+      "src_prefix": "blob:",
+      "complete": true,
+      "width": 4608,
+      "height": 2304
+    },
+    "footer_stats": "24,709 landable provinces / 31,522 shifted titles",
+    "map_modes_verified": [
+      "Barony (c_)",
+      "County (d_)",
+      "Duchy (k_)",
+      "Kingdom (e_)",
+      "Empire / Heg (h_)",
+      "867 Holding",
+      "867 Historicity",
+      "Audit Status"
+    ],
+    "macro_regions_and_newly_joined_seats_inspected": {
+      "c_oxford": {
+        "province_id": 1558,
+        "audit_match": "c_oxfordshire",
+        "audit_status": "reviewed",
+        "replacement_applied": "Oxnaford"
+      },
+      "c_lund": {
+        "province_id": 70,
+        "audit_match": "c_skane",
+        "audit_status": "reviewed",
+        "replacement_applied": "Uppåkra"
+      },
+      "c_amedi": {
+        "province_id": 23845,
+        "audit_match": "c_kurdistan",
+        "audit_status": "reviewed",
+        "replacement_applied": "Corduene"
+      },
+      "c_deogarh2": {
+        "province_id": 1234,
+        "audit_match": "c_damin_i_koh",
+        "audit_status": "reviewed",
+        "replacement_applied": "Kajangala"
+      },
+      "c_asmat": {
+        "province_id": 12842,
+        "audit_match": "c_papua_selatan",
+        "audit_status": "reviewed",
+        "holding_867": "unsettled_holding"
+      },
+      "c_athlone": {
+        "province_id": 33,
+        "audit_match": "c_athlone",
+        "audit_status": "reviewed",
+        "replacement_applied": "Áth Luain"
+      },
+      "c_kuressare": {
+        "province_id": 88,
+        "audit_match": "c_osel",
+        "audit_status": "reviewed",
+        "exception_reason": "Osilian stronghold center on Saaremaa (Kaarma / Valjala sphere), active Viking Age Estonian hub in 867."
+      },
+      "d_vestfirdir": {
+        "province_id": 1,
+        "audit_status": "reviewed",
+        "historical_type": "fylki"
+      },
+      "c_kiev": {
+        "province_id": 547,
+        "audit_status": "reviewed",
+        "hegemony": "h_russia"
+      },
+      "c_timbuktu": {
+        "province_id": 6609,
+        "audit_status": "reviewed",
+        "hegemony": "h_mali"
+      }
+    },
+    "app_console_errors": [],
+    "page_errors": [],
+    "non_favicon_network_failures": []
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "target_file": "east_se_asia/h_samhan.json",
+  "summary": "Bottom-up 867 CE Unified Silla and Tamna audit for h_samhan: created d_hwawang (Hwawang-gun) to resolve disconnected d_guemju and separate east-bank Nakdong baronies from d_hamyang; moved isolated c_Goryeo_Jeolla_Namyang into contiguous d_seungpyeong; aligned k_haeju/d_haeju, k_sakju, and k_jeonju/d_jeonju capitals to their 867 mainland provincial seats; resolved sibling duplicate barony names in d_gaeseong and d_jinju; fixed MPE typos and replaced anachronistic Goryeo/Joseon toponyms with 757 CE Unified Silla (Samguk Sagi) and pre-867 Tamna names while clearing stale cultural_names.",
+  "create_titles": {
+    "d_hwawang": {
+      "tier": "d",
+      "parent": "k_jinju",
+      "capital": "c_changnyeong_korea",
+      "english_name": "Hwawang",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_changnyeong_korea",
+          "c_hyeonpung_korea",
+          "c_Goryeo_Gyeongsang_Yeongsan"
+        ],
+        "historical_entity": "Hwawang-gun (Changnyeong, 757 CE Unified Silla county)",
+        "historical_type": "county",
+        "continuity_parent": null,
+        "sources": [
+          "Samguk Sagi, Geography Monographs (Jiriji), vol. 34"
+        ],
+        "notes": "Created to group the three contiguous east-bank Nakdong River baronies (Hwawang/Changnyeong, Hyeonhyo/Hyeonpung, and Sangyak/Yeongsan) into an authentic 757-867 Unified Silla county under Gangju/Yangju borderlands, resolving d_guemju's disconnected exclave c_Goryeo_Gyeongsang_Yeongsan and splitting d_hamyang cleanly along the Nakdong River."
+      }
+    }
+  },
+  "reparent": {
+    "c_changnyeong_korea": "d_hwawang",
+    "c_hyeonpung_korea": "d_hwawang",
+    "c_Goryeo_Gyeongsang_Yeongsan": "d_hwawang",
+    "c_Goryeo_Jeolla_Namyang": "d_seungpyeong"
+  },
+  "set_capital": {
+    "k_haeju": "c_Goryeo_Seohae_Haeju",
+    "d_haeju": "c_Goryeo_Seohae_Haeju",
+    "k_sakju": "c_Goryeo_Gyoju_Chunju",
+    "k_jeonju": "c_Goryeo_Jeolla_Jeonju",
+    "d_jeonju": "c_Goryeo_Jeolla_Jeonju"
+  },
+  "update_titles": {
+    "c_Goryeo_Gaeseong_Chuiljeon": {
+      "english_name": "Imjin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Imjin-hyeon (757 CE Unified Silla county on the Imjin River)",
+        "historical_type": "settlement",
+        "notes": "Resolved sibling duplicate 'Chuiljeon' in d_gaeseong using 757 CE Unified Silla Imjin-hyeon (modern Paju/Imjin crossing, west of Imdan)."
+      }
+    },
+    "c_chuiljeon_korea": {
+      "english_name": "Imdan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Imdan-hyeon (757 CE Unified Silla county, later Majeon)",
+        "historical_type": "settlement",
+        "notes": "Resolved sibling duplicate 'Chuiljeon' in d_gaeseong using 757 CE Unified Silla Imdan-hyeon (northern Imjin basin, later Majeon)."
+      }
+    },
+    "c_jeongju_korea": {
+      "english_name": "Haepung",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Haepung-gun (757 CE Unified Silla county, later Jeongju/Pungdeok)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 Goryeo name Jeongju with its 757 CE Unified Silla name Haepung-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Ganghwa": {
+      "english_name": "Haegu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Haegu-gun (757 CE Unified Silla island county, later Ganghwa)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Ganghwa (940 CE) with 757 CE Unified Silla name Haegu-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Seohae_Pyeongju": {
+      "english_name": "Yeongpung",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yeongpung-gun (757 CE Unified Silla county, later Pyeongju/Pyeongsan)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Pyeongju (940 CE) with 757 CE Unified Silla name Yeongpung-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Seohae_Haeju": {
+      "english_name": "Pokji",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pokji-gun (757 CE Unified Silla county, later Haeju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Haeju (940 CE) with 757 CE Unified Silla name Pokji-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Seohae_Hwangju": {
+      "english_name": "Chwiseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chwiseong-gun (757 CE Unified Silla county, later Hwangju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Hwangju (940 CE) with 757 CE Unified Silla name Chwiseong-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Gyoju_Gyoju": {
+      "english_name": "Yeonseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yeonseong-gun (757 CE Unified Silla county, later Gyoju/Hoeyang)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Gyoju with 757 CE Unified Silla name Yeonseong-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Gyoju_Chunju": {
+      "english_name": "Sakju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sakju provincial seat (757 CE Unified Silla, later Chunju/Chuncheon)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Chunju (940 CE) with 757 CE Unified Silla provincial capital name Sakju (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Gyoju_Dongju": {
+      "english_name": "Cheolseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cheolseong-gun (757 CE Unified Silla county, later Dongju/Cheorwon)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Dongju (940 CE) with 757 CE Unified Silla name Cheolseong-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_gwaacheon_korea": {
+      "english_name": "Yuljin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yuljin-gun (757 CE Unified Silla county, later Gwacheon)",
+        "historical_type": "settlement",
+        "notes": "Fixed typo 'Gwaacheon' and replaced Goryeo/Joseon name Gwacheon with 757 CE Unified Silla name Yuljin-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Yangju": {
+      "english_name": "Hanyang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hanyang-gun (757 CE Unified Silla county, later Yangju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Yangju (940 CE) with 757 CE Unified Silla name Hanyang-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Andong": {
+      "english_name": "Gochang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gochang-gun (757 CE Unified Silla county, renamed Andong in 930 CE)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-867 name Andong (930 CE) with 757 CE Unified Silla name Gochang-gun (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_seongju_korea": {
+      "english_name": "Seongsan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Seongsan-gun (757 CE Unified Silla county, later Gyeongsan/Seongju)",
+        "historical_type": "settlement",
+        "notes": "Replaced Goryeo name Seongju (940 CE) with 757 CE Unified Silla name Seongsan-gun (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Jinju": {
+      "english_name": "Gangju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gangju provincial seat (757 CE Unified Silla, later Jinju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Jinju (940 CE) with 757 CE Unified Silla provincial capital name Gangju (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Hadong": {
+      "english_name": "Namhae",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Namhae-gun (757 CE Unified Silla island county)",
+        "historical_type": "city",
+        "notes": "Resolved sibling duplicate 'Hadong' in d_jinju; coastal island province corresponds to 757 CE Unified Silla Namhae-gun (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_changnyeong_korea": {
+      "english_name": "Hwawang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hwawang-gun (757 CE Unified Silla county, later Changnyeong)",
+        "historical_type": "city",
+        "notes": "Replaced Goryeo name Changnyeong (940 CE) with 757 CE Unified Silla name Hwawang-gun (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_hyeonpung_korea": {
+      "english_name": "Hyeonhyo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hyeonhyo-hyeon (757 CE Unified Silla county, later Hyeonpung)",
+        "historical_type": "settlement",
+        "notes": "Replaced Goryeo name Hyeonpung with 757 CE Unified Silla name Hyeonhyo-hyeon (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Yeongsan": {
+      "english_name": "Sangyak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sangyak-hyeon (757 CE Unified Silla county, later Yeongsan)",
+        "historical_type": "city",
+        "notes": "Replaced Goryeo name Yeongsan (940 CE) with 757 CE Unified Silla name Sangyak-hyeon (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Guemju": {
+      "english_name": "Geumgwan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Geumgwan-gyeong (757 CE Unified Silla Secondary Capital, later Gimhae/Geumju)",
+        "historical_type": "city",
+        "notes": "Fixed typo 'Guemju' and replaced Goryeo name Geumju (940 CE) with 757 CE Unified Silla secondary capital name Geumgwan (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Donggye_Deungju": {
+      "english_name": "Sakjeong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sakjeong-gun (757 CE Unified Silla northern march county, later Deungju/Anbyeon)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Deungju with 757 CE Unified Silla name Sakjeong-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Wonju": {
+      "english_name": "Bugwon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bugwon-gyeong (757 CE Unified Silla Secondary Capital, later Wonju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Wonju (940 CE) with 757 CE Unified Silla secondary capital name Bugwon (Samguk Sagi vol. 35)."
+      }
+    },
+    "c_Goryeo_Donggye_Ulleung": {
+      "english_name": "Usan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usan-guk (512 CE Silla tributary island polity on Ulleungdo)",
+        "historical_type": "settlement",
+        "notes": "Replaced later Goryeo/modern name Ulleung with pre-867 polity name Usan (Usan-guk, Samguk Sagi)."
+      }
+    },
+    "c_Goryeo_Gyeongsang_Boryeong": {
+      "english_name": "Samnyeon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Samnyeon-gun (757 CE Unified Silla county, later Boeun/Boryeong)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-867 name with 757 CE Unified Silla inland county name Samnyeon-gun (Samguk Sagi vol. 34)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Hongju": {
+      "english_name": "Gyeolseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gyeolseong-gun (757 CE Unified Silla county, later Hongju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Hongju (940 CE) with 757 CE Unified Silla name Gyeolseong-gun (Samguk Sagi vol. 36)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Gongju": {
+      "english_name": "Ungju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ungju provincial seat (757 CE Unified Silla, later Gongju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Gongju (940 CE) with 757 CE Unified Silla provincial capital name Ungju (Samguk Sagi vol. 36)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Cheonan": {
+      "english_name": "Daemok",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Daemok-gun (757 CE Unified Silla county, later Cheonan founded 930 CE)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-867 Goryeo foundation Cheonan (930 CE) with 757 CE Unified Silla name Daemok-gun (Samguk Sagi vol. 36)."
+      }
+    },
+    "c_Goryeo_Yanggwan_Cheongju": {
+      "english_name": "Seowon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Seowon-gyeong (757 CE Unified Silla Secondary Capital, later Cheongju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Cheongju (940 CE) with 757 CE Unified Silla secondary capital name Seowon (Samguk Sagi vol. 36)."
+      }
+    },
+    "c_Goryeo_Jeolla_Naju": {
+      "english_name": "Geumseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Geumseong-gun (757 CE Unified Silla county, later Naju)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced Goryeo name Naju (940 CE) with 757 CE Unified Silla name Geumseong-gun (Samguk Sagi vol. 36)."
+      }
+    },
+    "c_Goryeo_Tamna_WestTamna": {
+      "english_name": "Halla",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mount Halla (Hallasan, central-western Jeju landmark)",
+        "historical_type": "topographic",
+        "notes": "Replaced MPE placeholder 'Westtamna' with pre-867 Tamna topographic name Halla."
+      }
+    },
+    "c_jeju_korea": {
+      "english_name": "Mora",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mora / Tamna capital (pre-Goryeo seat of Tamna Kingdom)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced post-867 Goryeo administrative name Jeju (1295 CE) with pre-867 Tamna seat name Mora (Tamna/Modora)."
+      }
+    },
+    "c_seogwipo_korea": {
+      "english_name": "Hongno",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hongno (historic southern Tamna coastal settlement)",
+        "historical_type": "settlement",
+        "notes": "Replaced modern/late port name Seogwipo with pre-867 southern Tamna settlement name Hongno."
+      }
+    },
+    "d_gaeseong": {
+      "english_name": "Songak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Songak-gun (757 CE Unified Silla county, Wang family seat before 919 CE Gaegyeong)",
+        "historical_type": "county",
+        "notes": "Aligned with 757-867 Unified Silla Songak-gun (Samguk Sagi vol. 35)."
+      }
+    },
+    "d_ganghwa": {
+      "english_name": "Haegu",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Haegu-gun (757 CE Unified Silla island county)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Ganghwa (940 CE) with 757 CE Unified Silla name Haegu-gun."
+      }
+    },
+    "d_pyeongju": {
+      "english_name": "Ubong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ubong-gun / Yeongpung-gun (757 CE Unified Silla counties)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Pyeongju (940 CE) with 757 CE Unified Silla county name Ubong."
+      }
+    },
+    "d_haeju": {
+      "english_name": "Pokji",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pokji-gun (757 CE Unified Silla county, later Haeju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Haeju (940 CE) with 757 CE Unified Silla name Pokji-gun and moved capital to mainland c_Goryeo_Seohae_Haeju."
+      }
+    },
+    "d_hwangju": {
+      "english_name": "Chwiseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chwiseong-gun (757 CE Unified Silla county, later Hwangju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Hwangju (940 CE) with 757 CE Unified Silla name Chwiseong-gun."
+      }
+    },
+    "d_gyoju": {
+      "english_name": "Yeonseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yeonseong-gun (757 CE Unified Silla county, later Gyoju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Gyoju with 757 CE Unified Silla name Yeonseong-gun."
+      }
+    },
+    "d_chunju": {
+      "english_name": "Sakju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sakju (757 CE Unified Silla provincial seat, later Chunju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Chunju (940 CE) with 757 CE Unified Silla name Sakju."
+      }
+    },
+    "d_dongju": {
+      "english_name": "Cheolseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cheolseong-gun (757 CE Unified Silla county, later Dongju/Cheorwon)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Dongju (940 CE) with 757 CE Unified Silla name Cheolseong-gun."
+      }
+    },
+    "d_seogyeong": {
+      "english_name": "Paegang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Paegangjin (782 CE Unified Silla northwestern garrison, before 918 CE Seogyeong)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Seogyeong (918 CE) with 867 CE Unified Silla Paegangjin garrison name Paegang."
+      }
+    },
+    "d_gwangju": {
+      "english_name": "Hanju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hanju provincial seat (757 CE Unified Silla, later Gwangju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Gwangju (940 CE) with 757 CE Unified Silla provincial seat name Hanju."
+      }
+    },
+    "d_yangju": {
+      "english_name": "Hanyang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hanyang-gun (757 CE Unified Silla county, later Yangju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Yangju (940 CE) with 757 CE Unified Silla name Hanyang-gun."
+      }
+    },
+    "d_gyeongju": {
+      "english_name": "Geumseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Geumseong / Seorabeol (Unified Silla royal capital, renamed Gyeongju in 935 CE)",
+        "historical_type": "county",
+        "notes": "Replaced post-867 Goryeo name Gyeongju (935 CE) with Unified Silla capital name Geumseong."
+      }
+    },
+    "d_andong": {
+      "english_name": "Gochang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gochang-gun (757 CE Unified Silla county, renamed Andong in 930 CE)",
+        "historical_type": "county",
+        "notes": "Replaced post-867 name Andong (930 CE) with 757 CE Unified Silla name Gochang-gun."
+      }
+    },
+    "d_jinju": {
+      "english_name": "Gangju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gangju (757 CE Unified Silla provincial seat, later Jinju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Jinju (940 CE) with 757 CE Unified Silla name Gangju."
+      }
+    },
+    "d_ulju": {
+      "english_name": "Yangju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yangju (757 CE Unified Silla southeastern province/seat, later Yangsan/Ulju)",
+        "historical_type": "county",
+        "notes": "Replaced post-867 Goryeo name Ulju with 757 CE Unified Silla name Yangju."
+      }
+    },
+    "d_guemju": {
+      "english_name": "Geumgwan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Geumgwan-gyeong (757 CE Unified Silla Secondary Capital, later Geumju/Gimhae)",
+        "historical_type": "county",
+        "notes": "Fixed typo 'Guemju', replaced Goryeo name with 757 CE Unified Silla Geumgwan, and removed disconnected exclave c_Goryeo_Gyeongsang_Yeongsan."
+      }
+    },
+    "d_deungju": {
+      "english_name": "Sakjeong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sakjeong-gun (757 CE Unified Silla northern march county, later Deungju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Deungju with 757 CE Unified Silla name Sakjeong-gun."
+      }
+    },
+    "d_wonju": {
+      "english_name": "Bugwon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bugwon-gyeong (757 CE Unified Silla Secondary Capital, later Wonju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Wonju (940 CE) with 757 CE Unified Silla name Bugwon."
+      }
+    },
+    "d_ulleong": {
+      "english_name": "Usan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Usan-guk (Unified Silla tributary island polity on Ulleungdo)",
+        "historical_type": "county",
+        "notes": "Fixed typo 'Ulleong' and replaced with pre-867 island polity name Usan."
+      }
+    },
+    "d_chungju": {
+      "english_name": "Jungwon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jungwon-gyeong (757 CE Unified Silla Secondary Capital, later Chungju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Chungju (940 CE) with 757 CE Unified Silla secondary capital name Jungwon."
+      }
+    },
+    "d_hongju": {
+      "english_name": "Gyeolseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gyeolseong-gun (757 CE Unified Silla county, later Hongju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Hongju (940 CE) with 757 CE Unified Silla name Gyeolseong-gun."
+      }
+    },
+    "d_gongju": {
+      "english_name": "Ungju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ungju (757 CE Unified Silla provincial seat, later Gongju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Gongju (940 CE) with 757 CE Unified Silla name Ungju."
+      }
+    },
+    "d_cheongju": {
+      "english_name": "Seowon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Seowon-gyeong (757 CE Unified Silla Secondary Capital, later Cheongju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Cheongju (940 CE) with 757 CE Unified Silla name Seowon."
+      }
+    },
+    "d_naju": {
+      "english_name": "Muju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Muju / Geumseong-gun (757 CE Unified Silla southwestern province/seat, later Naju)",
+        "historical_type": "county",
+        "notes": "Replaced Goryeo name Naju (940 CE) with 757 CE Unified Silla name Muju."
+      }
+    },
+    "k_gyeongju": {
+      "english_name": "Geumseong",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Geumseong / Silla Royal Capital Province (867 CE Unified Silla)",
+        "historical_type": "theme",
+        "notes": "Replaced post-867 Goryeo name Gyeongju (935 CE) with Unified Silla capital region name Geumseong."
+      }
+    },
+    "k_jinju": {
+      "english_name": "Gangju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gangju (757 CE Unified Silla province, later Jinju)",
+        "historical_type": "theme",
+        "notes": "Replaced Goryeo name Jinju (940 CE) with 757 CE Unified Silla province name Gangju."
+      }
+    },
+    "k_chungju": {
+      "english_name": "Jungwon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jungwon-gyeong (757 CE Unified Silla Secondary Capital district, later Chungju)",
+        "historical_type": "theme",
+        "notes": "Replaced Goryeo name Chungju (940 CE) with 757 CE Unified Silla name Jungwon."
+      }
+    },
+    "k_muju": {
+      "english_name": "Muju",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Muju (757 CE Unified Silla province)",
+        "historical_type": "theme",
+        "notes": "Removed parenthetical '(Mujinju)' from english_name for clean in-game localization."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

@@ -1,0 +1,170 @@
+﻿# MPE 867: Tier-Shifted Geographical Regions (from 11_bounty_regions.txt)
+
+nile_river_bounty_region = {
+	county_modifier = bounty_of_the_nile_modifier
+	duchies = {
+		d_kalabsha d_aswan d_fayyum d_qus d_asyut d_ushmun
+		d_bahnasa d_cairo d_giza d_sharkiya d_al-gharbiya d_al-buhaira
+		d_damietta
+	}
+}
+
+granary_of_the_mediterranean_region = {
+	county_modifier = granary_of_the_mediterranean_modifier
+	duchies = {
+		d_palermo d_butera d_trapani d_messina d_catania d_siracusa
+		d_agrigento d_malta
+	}
+}
+
+cherven_cities_bounty_region = {
+	county_modifier = bounty_of_the_cherven_cities_modifier
+	kingdoms = {
+		k_cherven_cities
+	}
+}
+
+granary_of_hindustan_region = {
+	county_modifier = granary_of_hindustan_modifier
+	duchies = {
+		d_manikpur d_asni d_prayaga d_chunar d_varanasi d_jaunpur
+		d_sasaram d_kusinagara d_mithila d_bangaon d_magadha d_mudgagiri
+		d_laksmanavati d_gauda d_madhupur d_bikrampur d_candradvipa d_samatata
+		d_nabadwipa d_saptagrama d_tamralipti d_pundravardhana d_kanyakubja d_kol
+		d_delhi d_mathura
+	}
+}
+
+granary_of_the_south_region = {
+	county_modifier = granary_of_the_south_modifier
+	duchies = {
+		d_yangzhou d_lujiang d_shuzhou d_yunyang d_jiangling d_hanyang
+		d_liyang d_langzhou d_ezhou d_yuezhou_1 d_huangzhou d_tanzhou
+		d_hongzhou d_raozhou d_nankang d_chizhou d_xuanzhou d_jiangning
+		d_runzhou d_changzhou
+	}
+}
+
+ararat_plain_bounty_region = {
+	county_modifier = bounty_of_the_ararat_plain_modifier
+	duchies = {
+		d_dvin d_hayk d_bagrewand
+	}
+}
+
+malabar_coast_bounty_region = {
+	county_modifier = bounty_of_the_malabar_coast_modifier
+	duchies = {
+		d_alupa d_eranad d_kerala d_venadu
+	}
+}
+
+spice_islands_bounty_region = {
+	county_modifier = bounty_of_the_spice_islands_modifier
+	duchies = {
+		d_SuMa_ternate d_SuMa_tidore d_SuMa_seram
+	}
+}
+
+sichuan_basin_bounty_region = {
+	county_modifier = bounty_of_the_sichuan_basin_modifier
+	kingdoms = {
+		k_xichuan k_qiongnan k_dongchuan k_wuxin
+	}
+}
+
+lower_yangtze_delta_bounty_region = {
+	county_modifier = bounty_of_the_lower_yangtze_delta_modifier
+	duchies = {
+		d_hangzhou d_suzhou_2 d_huzhou d_xiuzhou d_taizhou_1
+	}
+}
+
+fertile_desert_mountains_region = {
+	county_modifier = fertile_desert_mountains_modifier
+	duchies = {
+		d_taizz d_mandab d_zabid d_sanaa d_dathina
+	}
+}
+
+cedars_of_lebanon_region = {
+	county_modifier = cedars_of_lebanon_modifier
+	duchies = {
+		d_beirut d_tripoli
+	}
+}
+
+pearl_fishing_banks_region = {
+	county_modifier = pearl_fishing_banks_modifier
+	duchies = {
+		d_dahlak d_massawa d_bur d_dhafra d_uqayr d_julfar
+		d_qatif d_kotte d_madurai d_lianzhou_1 d_qinzhou_2 d_ise
+		d_PHI_sulu d_aru d_THAI_tenasserim d_PHI_south_palawan d_PHI_bool_and_cebu d_yazhou
+		d_danzhou_1
+	}
+}
+
+walrus_ivory_region = {
+	county_modifier = walrus_ivory_modifier
+	duchies = {
+		d_vestisland d_nordrland d_vastvag d_bothin d_skolt d_ter
+		d_kintus d_viena d_kholmogory d_koutajoki d_akkel d_jovvkuj
+		d_east_kiilt d_karasjohka d_aviovara d_rounala
+	}
+}
+
+naphta_region = {
+	county_modifier = naphta_modifier
+	duchies = {
+		d_shirvan
+	}
+}
+
+dodekapolis_region = {
+	county_modifier = dodekapolis_modifier
+	duchies = {
+		d_ionia d_chios d_aeolis d_lesbos
+	}
+}
+
+mastic_of_chios_region = {
+	provinces = {
+		486
+	}
+	province_modifier = mastic_of_chios_modifier
+}
+
+kashi_lustreware_region = {
+	provinces = {
+		4047
+	}
+	province_modifier = kashi_lustreware_modifier
+}
+
+venetian_glass_region = {
+	provinces = {
+		2517
+	}
+	province_modifier = venetian_glass_modifier
+}
+
+toledo_bladesmiths_region = {
+	county_modifier = toledo_bladesmiths_modifier
+	duchies = {
+		d_toledo
+	}
+}
+
+samarkandi_paper_region = {
+	provinces = {
+		4404
+	}
+	province_modifier = samarkandi_paper_modifier
+}
+
+carrara_marble_region = {
+	county_modifier = carrara_marble_modifier
+	duchies = {
+		d_luni
+	}
+}

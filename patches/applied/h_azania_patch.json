@@ -1,0 +1,592 @@
+{
+  "target_file": "africa/h_azania.json",
+  "summary": "Bottom-up 867 CE audit of h_azania: split disconnected k_zanzibar into contiguous island/mainland duchies (k_zanzibar, k_pemba, k_mrima), resolved duplicate sibling names in d_hiraab, removed anachronistic pagan-era church_holdings (c_warsheikh, c_takaungu_swahili) and post-867 urban/colonial names (Jowhaar, Garissa, Bagamoyo, Kipini, Witu, Gede, Takaungu, Kismayo, Ajuraan, Hiraab, Empusel, etc.), normalized raw hyphenated MPE names, and aligned d_ capitals and names with 867 settlements.",
+  "create_titles": {
+    "k_pemba": {
+      "tier": "k",
+      "parent": "e_zanj",
+      "capital": "c_pemba_island_tumbe",
+      "english_name": "Qanbalu",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": ["c_pemba"],
+        "historical_entity": "Qanbalu (Pemba Island Swahili-Muslim Kingdom, 867)",
+        "historical_type": "realm",
+        "continuity_parent": null,
+        "sources": [
+          "al-Jahiz (Kitab al-Bayan, 9th c.); al-Mas'udi (Muruj al-Dhahab, 916 CE)",
+          "Fleisher & LaViolette excavations at Tumbe (7th-10th c.)"
+        ],
+        "notes": "Split from disconnected k_zanzibar because Pemba Island has no strait connection in h_azania_spatial.json; attested as the independent island polity of Qanbalu in 9th-10th c. Arabic sources."
+      }
+    },
+    "k_mrima": {
+      "tier": "k",
+      "parent": "e_zanj",
+      "capital": "c_pangani",
+      "english_name": "Mrima",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": ["d_zanzibar"],
+        "historical_entity": "Mrima Coast Swahili Ports & Coastal Bantu Chiefdoms (867)",
+        "historical_type": "realm",
+        "continuity_parent": null,
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+          "Chami & Horton Swahili Coast archaeology (Kaole, Pangani)"
+        ],
+        "notes": "Split mainland Mrima coast (d_tanga, d_mrima, d_kaole_swahili) from island k_zanzibar to guarantee 100% spatial contiguity in h_azania_spatial.json and reflect distinct mainland coastal polities in 867."
+      }
+    }
+  },
+  "reparent": {
+    "d_pemba": "k_pemba",
+    "d_tanga": "k_mrima",
+    "d_mrima": "k_mrima",
+    "d_kaole_swahili": "k_mrima"
+  },
+  "set_capital": {
+    "d_gedi_swahili": "c_kilifi_swahili",
+    "d_mto_tana": "c_mto_tana",
+    "d_kaole_swahili": "c_kaole"
+  },
+  "update_titles": {
+    "c_gardafuul": {
+      "english_name": "Aromata",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Promontorium Aromata (Cape Guardafui, pre-867)",
+        "historical_type": "topographic",
+        "notes": "Replaced early-modern/Portuguese-derived 'Gardafuul' with classical pre-867 emporium/headland name Aromata (Periplus of the Erythraean Sea)."
+      }
+    },
+    "c_mudug-north": {
+      "english_name": "North Mudug",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "North Mudug Pastoral Plain (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Mudug-north' to 'North Mudug' matching sibling 'South Mudug'."
+      }
+    },
+    "c_afgooye": {
+      "english_name": "Afgooye",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Afgooye Lower Shabelle Crossing (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded from anachronistic 867 city_holding to unsettled_holding; Afgooye developed into an urban seat only under the late 17th-18th c. Geledi Sultanate."
+      }
+    },
+    "c_warsheikh": {
+      "english_name": "Warsheikh",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Warsheikh Benadir Coastal Anchorage (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic pagan-era church_holding slot in 867 and set to unsettled_holding."
+      }
+    },
+    "c_jowhaar": {
+      "english_name": "Lower Shabelle",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Shabelle Riverine Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1920 Italian colonial foundation 'Jowhaar' (Villaggio Duca degli Abruzzi) with pre-867 riverine hydronym 'Lower Shabelle'."
+      }
+    },
+    "c_galkayo": {
+      "english_name": "West Mudug",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "West Mudug Pastoral Wells (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced early-modern/modern well-town 'Galkayo' with pre-867 pastoral plain toponym 'West Mudug'."
+      }
+    },
+    "c_hobyo-north": {
+      "english_name": "North Hobyo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "North Hobyo Littoral (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Hobyo-north' to 'North Hobyo'."
+      }
+    },
+    "c_dhusamareb": {
+      "english_name": "Galgaduud",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Galgaduud Red-Earth Plateau (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern town name 'Dhusamareb' with indigenous Somali landscape toponym 'Galgaduud'."
+      }
+    },
+    "c_hiraab": {
+      "english_name": "Hiran",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Hiran Shabelle Riverine Clans (867)",
+        "historical_type": "hydronym",
+        "notes": "Resolved sibling duplicate 'Shabelle-Hiran' (shared with c_shabelle-hiran) by naming capital 'Hiran' and converting anachronistic interior 867 castle_holding to tribal_holding."
+      }
+    },
+    "c_beletweyne": {
+      "english_name": "West Hiran",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "West Hiran Shabelle Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town name 'Beletweyne' with directional pre-867 regional hydronym 'West Hiran'."
+      }
+    },
+    "c_shabelle-hiran": {
+      "english_name": "Upper Hiran",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Hiran Shabelle Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Renamed from 'Shabelle-Hiran' to 'Upper Hiran' to eliminate sibling duplication and raw hyphenated formatting."
+      }
+    },
+    "d_hiraab": {
+      "english_name": "Hiran",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hiran (dirah, 867)",
+        "historical_type": "dirah",
+        "notes": "Replaced 17th-c. Hiraab Imamate name with pre-867 regional toponym 'Hiran' aligned with capital c_hiraab."
+      }
+    },
+    "c_jubba-ajuraan": {
+      "english_name": "Middle Jubba",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Jubba Riverine Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced anachronistic 13th-c. 'Jubba-Ajuraan' with pre-867 riverine hydronym 'Middle Jubba'."
+      }
+    },
+    "c_jubba-north": {
+      "english_name": "Upper Jubba",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Jubba Riverine Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Normalized raw hyphenated MPE name 'Jubba-north' to 'Upper Jubba'."
+      }
+    },
+    "c_bug": {
+      "english_name": "Lower Bay",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Bay Interriverine Plain (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced garbled MPE placeholder 'Bug' with pre-867 topographic name 'Lower Bay'."
+      }
+    },
+    "d_jilib": {
+      "english_name": "Marka",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Marka & Barawa Benadir Littoral (867)",
+        "historical_type": "qabila",
+        "notes": "Aligned d_jilib English name with its settled Benadir coastal capital c_marka (Marka) instead of modern inland Jilib; updated stale parent reference from k_west_ajuraan to k_upper_benadir."
+      }
+    },
+    "d_jubba": {
+      "english_name": "Jubba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jubba (hydronym, 867)",
+        "historical_type": "hydronym",
+        "notes": "867 R2 local territorial cell (hydronym) under k_upper_benadir; shifted from MPE c_jubba."
+      }
+    },
+    "d_baydhabo": {
+      "english_name": "Baydhabo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Baydhabo (qabila, 867)",
+        "historical_type": "qabila",
+        "notes": "867 R2 local territorial cell (qabila) under k_upper_benadir; shifted from MPE c_baydhabo."
+      }
+    },
+    "d_qalaafe": {
+      "english_name": "Qalaafe",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Qalaafe (qabila, 867)",
+        "historical_type": "qabila",
+        "notes": "867 R2 local territorial cell (qabila) under k_upper_benadir; shifted from MPE c_qalaafe."
+      }
+    },
+    "d_luuq": {
+      "english_name": "Luuq",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Luuq (qabila, 867)",
+        "historical_type": "qabila",
+        "notes": "867 R2 local territorial cell (qabila) under k_upper_benadir; shifted from MPE c_luuq."
+      }
+    },
+    "c_marehan-north": {
+      "english_name": "West Luuq",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "West Luuq Dawa-Jubba Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced raw hyphenated post-867 clan-migration name 'Marehan-north' with directional pre-867 toponym 'West Luuq'."
+      }
+    },
+    "c_marehan-south": {
+      "english_name": "South Luuq",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "South Luuq Jubba Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced raw hyphenated post-867 clan-migration name 'Marehan-south' with directional pre-867 toponym 'South Luuq'."
+      }
+    },
+    "c_middle_shebelle": {
+      "english_name": "Middle Shebelle",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Middle Shebelle Valley (867)",
+        "historical_type": "hydronym",
+        "notes": "Removed raw hyphen from MPE name 'Middle-Shebelle'."
+      }
+    },
+    "c_gidaya-north": {
+      "english_name": "North Gidaya",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "North Gidaya Highland Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Gidaya-north' to 'North Gidaya'."
+      }
+    },
+    "c_gidaya-east": {
+      "english_name": "East Gidaya",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "East Gidaya Highland Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Gidaya-east' to 'East Gidaya'."
+      }
+    },
+    "c_sidamo-south": {
+      "english_name": "South Sidamo",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "South Sidamo Highland Corridor (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Sidamo-south' to 'South Sidamo' matching sibling 'West Sidamo' and 'East Sidamo'."
+      }
+    },
+    "c_bali-west": {
+      "english_name": "West Bali",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "West Bali Highlands (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Bali-west' to 'West Bali'."
+      }
+    },
+    "c_bali-east": {
+      "english_name": "East Bali",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "East Bali Highlands (867)",
+        "historical_type": "topographic",
+        "notes": "Normalized raw hyphenated MPE name 'Bali-east' to 'East Bali'."
+      }
+    },
+    "c_dawa_south": {
+      "english_name": "South Dawa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "South Dawa Riverine Reach (867)",
+        "historical_type": "hydronym",
+        "notes": "Normalized raw hyphenated MPE name 'Dawa-south' to 'South Dawa'."
+      }
+    },
+    "c_pate_island": {
+      "english_name": "Pate",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Pate & Shanga (Lamu Archipelago Swahili Emporium, 867)",
+        "historical_type": "fortress_seat",
+        "notes": "Simplified 'Pate Island' to authentic pre-867 settlement name 'Pate'."
+      }
+    },
+    "c_kismayo": {
+      "english_name": "Jubba Estuary",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jubba Estuary & Bajuni Littoral (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. town name 'Kismayo' (founded ~1872) with pre-867 coastal hydronym 'Jubba Estuary'."
+      }
+    },
+    "c_kiunga": {
+      "english_name": "Kiunga",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Kiunga Bajuni Coastal Anchorage (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded minor coastal village from anachronistic 867 city_holding to unsettled_holding."
+      }
+    },
+    "c_kipini": {
+      "english_name": "Ozi",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ozi (Tana River Delta, pre-867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-c. port 'Kipini' and anachronistic city_holding with pre-867 Tana/Ozi delta name 'Ozi' as unsettled_holding."
+      }
+    },
+    "c_witu": {
+      "english_name": "Lower Tana",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Tana Coastal Forest (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced mid-19th c. Nabahani foundation 'Witu' with pre-867 hydronym 'Lower Tana'."
+      }
+    },
+    "c_digo_swahili": {
+      "english_name": "Digo",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Digo Coastal Bantu Kaya Communities (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Converted anachronistic hinterland castle_holding to tribal_holding for 867 East Bantu communities."
+      }
+    },
+    "c_jibana_swahili": {
+      "english_name": "Jibana",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Jibana Hinterland Ridge (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic 867 hinterland city_holding to unsettled_holding."
+      }
+    },
+    "c_girijama_swahili": {
+      "english_name": "Girijama",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Giriama Coastal Hinterland (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded anachronistic 867 hinterland city_holding to unsettled_holding."
+      }
+    },
+    "c_gede": {
+      "english_name": "Mida Creek",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mida Creek Tidal Inlet (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 stone town 'Gede' (founded 11th-12th c.) with adjacent pre-867 tidal inlet hydronym 'Mida Creek' and set to unsettled_holding."
+      }
+    },
+    "c_takaungu_swahili": {
+      "english_name": "South Kilifi",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "South Kilifi Littoral (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1837 Mazrui foundation 'Takaungu' and removed anachronistic pagan-era church_holding, setting to unsettled_holding."
+      }
+    },
+    "c_kilifi_swahili": {
+      "english_name": "Kilifi",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Kilifi Creek Coastal Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Promoted natural harbor settlement Kilifi to tribal_holding as the 867 settled capital of d_gedi_swahili (replacing 12th-c. Gede)."
+      }
+    },
+    "d_gedi_swahili": {
+      "english_name": "Kilifi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kilifi Creek Littoral (867)",
+        "historical_type": "hydronym",
+        "notes": "Renamed from post-867 'Gedi' (founded 11th-12th c.) to 'Kilifi' to align with natural harbor capital c_kilifi_swahili."
+      }
+    },
+    "c_kwa_mgogo": {
+      "english_name": "Pare",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pare Highlands (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced minor/modern village name 'Kwa Mgogo' with pre-867 East Bantu highland toponym 'Pare'."
+      }
+    },
+    "c_empusel": {
+      "english_name": "Chyulu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Chyulu Hills Volcanic Range (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced post-867 Maasai toponym 'Empusel' (Amboseli; Maasai arrived 16th-18th c.) with pre-867 landform toponym 'Chyulu'."
+      }
+    },
+    "c_garissa": {
+      "english_name": "Upper Tana",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Tana Riverine Corridor (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1920s British colonial town 'Garissa' with pre-867 riverine hydronym 'Upper Tana' and set to unsettled_holding."
+      }
+    },
+    "c_mto_tana": {
+      "english_name": "Mto Tana",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tana River Valley Communities (867)",
+        "historical_type": "hydronym",
+        "notes": "Set to tribal_holding as the settled 867 capital of d_mto_tana (replacing colonial-era Garissa)."
+      },
+      "historicity_867": {
+        "exception_reason": "867 capital exception: set to tribal_holding as the settled 867 capital of d_mto_tana (replacing colonial-era Garissa)."
+      }
+    },
+    "c_pemba_island_tumbe": {
+      "english_name": "Tumbe",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Tumbe (Qanbalu, Pemba Island 7th-10th c. Emporium)",
+        "historical_type": "fortress_seat",
+        "notes": "Cleaned MPE prefix 'Pemba Island Tumbe' to authentic 7th-10th c. Swahili town name 'Tumbe'."
+      }
+    },
+    "c_pemba_island_ras_mkumbuu": {
+      "english_name": "Ras Mkumbuu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ras Mkumbuu Peninsula (Pemba, 867)",
+        "historical_type": "topographic",
+        "notes": "Cleaned MPE prefix 'Pemba Island Ras Mkumbuu' to 'Ras Mkumbuu'."
+      }
+    },
+    "c_vumba_kuu": {
+      "english_name": "Umba River",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Umba River Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-17th c. Swahili town 'Vumba Kuu' with pre-867 river estuary hydronym 'Umba River'."
+      }
+    },
+    "c_tumbatu": {
+      "english_name": "Tumbatu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Tumbatu Islet (North Unguja, 867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Downgraded from anachronistic 867 city_holding to unsettled_holding; Tumbatu's stone town flourished in the 11th-14th centuries."
+      }
+    },
+    "c_zanzibar_swahili": {
+      "english_name": "West Unguja",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "West Unguja Littoral (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 19th-c. Stone Town 'Zanzibar' slot with pre-867 island quadrant 'West Unguja' (distinguishing from 867 capital Unguja Ukuu)."
+      }
+    },
+    "c_saadani_swahili": {
+      "english_name": "Wami Estuary",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Wami River Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-19th c. caravan port 'Saadani' with pre-867 river estuary hydronym 'Wami Estuary'."
+      }
+    },
+    "c_bagamoyo_swahili": {
+      "english_name": "Ruvu Estuary",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ruvu (Kingani) River Estuary (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced late 18th-c. caravan port 'Bagamoyo' and its castle_holding with pre-867 river estuary 'Ruvu Estuary' (unsettled_holding), shifting d_kaole_swahili capital to archaeologically attested 8th-c. Kaole."
+      }
+    },
+    "c_kaole": {
+      "english_name": "Kaole",
+      "cultural_names": {},
+      "holding_867": "castle_holding",
+      "based_on": {
+        "historical_entity": "Kaole (8th-13th c. Swahili Coastal Emporium)",
+        "historical_type": "fortress_seat",
+        "notes": "Promoted archaeologically attested 8th-c. Swahili port Kaole to castle_holding as capital of d_kaole_swahili (replacing 18th-c. Bagamoyo)."
+      }
+    },
+    "k_zanzibar": {
+      "english_name": "Zanzibar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Unguja Ukuu (Zanzibar Island Swahili Emporium, 867)",
+        "historical_type": "realm",
+        "notes": "Scoped k_zanzibar to contiguous Unguja Island (d_zanzibar) after splitting off Pemba Island (k_pemba / Qanbalu) and mainland Mrima coast (k_mrima) for 100% spatial contiguity."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

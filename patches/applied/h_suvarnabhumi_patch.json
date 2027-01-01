@@ -1,0 +1,624 @@
+{
+  "target_file": "east_se_asia/h_suvarnabhumi.json",
+  "summary": "Bottom-up 867 CE structural, contiguity, capital, holding, and toponym audit of h_suvarnabhumi: resolves all 3 disconnected counties (d_chiang_rung, d_moeng_hon, d_sawangkaburi) and all 3 disconnected duchies (k_ramannadesa, k_hanthawaddy, k_ava); merges singleton d_mongkung into d_laikha; splits 8-barony d_luang_prabang into Muang Sua and d_nam_ou while resolving the duplicate sibling Muang Sua name; removes MPE Thai/Asian key-prefix artifacts, colonial/post-867 toponyms, stale post-867 cultural_names, and anachronistic upland/post-867 church_holdings.",
+  "create_titles": {
+    "d_nam_ou": {
+      "tier": "d",
+      "parent": "k_muang_sua",
+      "capital": "c_phonxay",
+      "english_name": "Nam Ou",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "c_luang_prabang"
+        ],
+        "historical_entity": "Nam Ou River Basin (Upper Lao-Tai Uplands)",
+        "historical_type": "tribal_territory",
+        "continuity_parent": null,
+        "sources": [
+          "Stuart-Fox, A History of Laos; Wyatt, Thailand: A Short History"
+        ],
+        "notes": "Split from oversized 8-barony d_luang_prabang along the Nam Ou watershed to separate the eastern upland corridor from the Mekong confluence core of Muang Sua."
+      }
+    }
+  },
+  "reparent": {
+    "c_chiang_lo": "d_moeng_hon",
+    "c_moeng_hing": "d_chiang_rung",
+    "c_moeng_yang": "d_chiang_rung",
+    "c_ban_lan": "d_chakangrao",
+    "c_yommarad": "d_phichit",
+    "d_krapan": "k_hanthawaddy",
+    "d_yamethin": "k_pagan",
+    "c_mongkung": "d_laikha",
+    "c_phonxay": "d_nam_ou",
+    "c_viengkham": "d_nam_ou",
+    "c_muang_ngoi": "d_nam_ou",
+    "c_muang_mai": "d_nam_ou"
+  },
+  "set_capital": {},
+  "update_titles": {
+    "k_lop_buri": {
+      "english_name": "Lavo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kingdom of Lavo (Dvaravati Eastern Core)",
+        "historical_type": "realm",
+        "notes": "Uses authentic 867 CE Mon/Sanskrit polity name Lavo (Lavapuri) rather than later Thai Lop Buri."
+      }
+    },
+    "d_lop_buri": {
+      "english_name": "Lavo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lavo (Lavapuri)",
+        "historical_type": "county",
+        "notes": "Aligned with 867 CE capital c_lavo_thai (Lavo)."
+      }
+    },
+    "d_luang_prabang": {
+      "english_name": "Muang Sua",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Muang Sua (Mekong-Nam Khan Confluence)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-1353/1560 name Luang Prabang with authentic 867 CE name Muang Sua, aligned with capital c_luang_prabang."
+      }
+    },
+    "d_nan_asia": {
+      "english_name": "Nan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nan River Basin (Mueang Nan)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed MPE disambiguator suffix 'Asia'; aligned with capital c_nan."
+      }
+    },
+    "d_THAI_phetchaburi": {
+      "english_name": "Phetchaburi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phetchaburi (Dvaravati Vajarapuri)",
+        "historical_type": "county",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "d_THAI_tenasserim": {
+      "english_name": "Tenasserim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tenasserim (Mon Tanaosi)",
+        "historical_type": "county",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "d_thanbyuzayat": {
+      "english_name": "Wagaru Coast",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wagaru Coast (Lower Salween-Ye Littoral)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1942 railway-town name Thanbyuzayat with authentic coastal name aligned with capital c_thanbyuzayat."
+      }
+    },
+    "d_yamethin": {
+      "english_name": "Samon Valley",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Samon River Valley (Pyu-Burman Dry Zone)",
+        "historical_type": "county",
+        "notes": "Replaced post-867 name Yamethin (~1100 CE) with Samon Valley aligned with capital c_nyaungyan, and reparented to contiguous k_pagan."
+      }
+    },
+    "d_toungoo": {
+      "english_name": "Sittaung Upper Basin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Sittaung Basin",
+        "historical_type": "county",
+        "notes": "Replaced post-867 name Toungoo (founded 1279 CE) with hydronym aligned with capital c_toungoo."
+      }
+    },
+    "d_nyaungshwe": {
+      "english_name": "Lake Inle Basin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lake Inle Basin (Southern Shan Plateau)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-867 name Nyaungshwe (founded 1359 CE) with hydronym aligned with capital c_nyaungshwe."
+      }
+    },
+    "d_phetchabun": {
+      "english_name": "Si Thep",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Si Thep (Dvaravati Pa Sak City)",
+        "historical_type": "county",
+        "notes": "Replaced post-867 name Phetchabun (~1250 CE) with major 6th-11th c. Dvaravati center Si Thep aligned with capital c_wichian_buri."
+      }
+    },
+    "d_chiang_mai": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nopburi (Ping Valley Lawa-Mon Basin)",
+        "historical_type": "county",
+        "notes": "Cleared stale post-867 Tai cultural name cn_chiang_mai (founded 1296 CE)."
+      }
+    },
+    "d_phitsanulok": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Song Khwae (Nan-Khwae Noi Confluence)",
+        "historical_type": "county",
+        "notes": "Cleared stale 15th-c. cultural name cn_phitsanulok."
+      }
+    },
+    "d_chiang_rai": {
+      "english_name": "Kok River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kok River Basin (Pre-Mangrai Yonok)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced post-867 name Chiang Rai (founded 1262 CE by Mangrai) with pre-867 hydronym."
+      }
+    },
+    "d_ayutthaya": {
+      "english_name": "Chao Phraya Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Chao Phraya-Pa Sak Confluence",
+        "historical_type": "county",
+        "notes": "Replaced post-867 name Ayutthaya (founded 1351 CE) with pre-867 river-confluence name."
+      }
+    },
+    "d_thonburi": {
+      "english_name": "West Chao Phraya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Lower Chao Phraya Delta",
+        "historical_type": "county",
+        "notes": "Replaced 16th-c./1767 name Thonburi with pre-867 hydronym aligned with capital c_thonburi."
+      }
+    },
+    "c_THAI_Phetchaburi": {
+      "english_name": "Phetchaburi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Phetchaburi (Dvaravati Vajarapuri)",
+        "historical_type": "monastery",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "c_THAI_Tenasserim": {
+      "english_name": "Tenasserim",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tenasserim (Mon Tanaosi)",
+        "historical_type": "monastery",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "c_THAI_Chumpon": {
+      "english_name": "Chumpon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Chumpon (Isthmian Maritime Port)",
+        "historical_type": "monastery",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "c_THAI_Na_Rang": {
+      "english_name": "Na Rang",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Na Rang (Isthmian Coast)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "c_THAI_Singkhon": {
+      "english_name": "Singkhon Pass",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Singkhon Pass (Tenasserim Hills)",
+        "historical_type": "topographic",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact and grounded in the historic trans-isthmian pass."
+      }
+    },
+    "c_THAI_Kra_Buri": {
+      "english_name": "Kra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kra Isthmus (Kraburi Estuary)",
+        "historical_type": "topographic",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact; aligned with d_kraburi."
+      }
+    },
+    "c_THAI_Mergui": {
+      "english_name": "Mergui",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mergui (Myeik Archipelago Coast)",
+        "historical_type": "monastery",
+        "notes": "Removed MPE 'Thai ' key-prefix artifact."
+      }
+    },
+    "c_asian_wa": {
+      "english_name": "Wa Hills",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Wa Uplands (Salween-Mekong Divide)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed MPE 'Asian ' disambiguator prefix."
+      }
+    },
+    "c_akyab": {
+      "english_name": "Kaladan Mouth",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kaladan River Estuary",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1826 British colonial name Akyab with pre-867 hydronym."
+      }
+    },
+    "c_mrauk_u": {
+      "english_name": "Lemro Valley",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lemro River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced Mrauk U (founded 1430 CE by Min Saw Mon) and set post-867 church_holding to unsettled_holding."
+      }
+    },
+    "c_bandarban": {
+      "english_name": "Sangu River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sangu River Valley (Chittagong Hill Tracts)",
+        "historical_type": "hydronym",
+        "notes": "Replaced early-modern/modern Bengali name Bandarban with local hydronym."
+      }
+    },
+    "c_amarapura": {
+      "english_name": "Taungthaman",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Taungthaman Lake Basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced Amarapura (founded 1783 CE by Bodawpaya) with local hydronym."
+      }
+    },
+    "c_ava": {
+      "english_name": "Myitnge Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Myitnge-Irrawaddy Confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced Ava (founded 1364 CE by Thadominbya) with pre-867 hydronym."
+      }
+    },
+    "c_mingun": {
+      "english_name": "Minwun Range",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Minwun Hills (West Irrawaddy Bank)",
+        "historical_type": "topographic",
+        "notes": "Replaced late-18th-c. Konbaung site Mingun (1790 CE) with local ridge name."
+      }
+    },
+    "c_myinsaing": {
+      "english_name": "Panlaung River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Panlaung River (Kyaukse Irrigation Basin)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-1297 fortress name Myinsaing with local Kyaukse hydronym."
+      }
+    },
+    "c_mekkhaya": {
+      "english_name": "Zawgyi River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Zawgyi River (Kyaukse Irrigation Basin)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-1297 fortress name Mekkhaya with local Kyaukse hydronym."
+      }
+    },
+    "c_yamethin": {
+      "english_name": "Upper Samon",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Samon River",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 town name Yamethin (~1100 CE) with hydronym."
+      }
+    },
+    "c_yawnghwe": {
+      "english_name": "Balu Chaung",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Balu Chaung (Inle Outlet River)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Shan state name Yawnghwe (founded 1359 CE) with local hydronym."
+      }
+    },
+    "c_negrais": {
+      "english_name": "Mawtin Point",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mawtin Zun (Cape Negrais)",
+        "historical_type": "topographic",
+        "notes": "Replaced 16th-c. Portuguese name Negrais with indigenous Burmese/Mon cape name Mawtin Point."
+      }
+    },
+    "c_syriam": {
+      "english_name": "Thanlyin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Thanlyin (Mon Port on Yangon-Bago Confluence)",
+        "historical_type": "city",
+        "notes": "Replaced Portuguese/colonial spelling Syriam with indigenous Thanlyin."
+      }
+    },
+    "c_karen": {
+      "english_name": "Nam Pilu",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Nam Pilu (Balu River Upland Valley)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern town Loikaw and removed anachronistic church_holding in 867 animist Karenni uplands."
+      }
+    },
+    "c_zalon_taung": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zalon Taung Ridge",
+        "historical_type": "topographic",
+        "notes": "Removed anachronistic church_holding in sparse 867 Kachin-Shan uplands."
+      }
+    },
+    "c_pangtara": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pangtara Uplands",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 Myelat plateau."
+      }
+    },
+    "c_ayuthia": {
+      "english_name": "Chao Phraya Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lower Chao Phraya-Pa Sak Confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 name Ayuthia (founded 1351 CE) with pre-867 river-confluence name while keeping settled city_holding capital for d_ayutthaya."
+      }
+    },
+    "c_bangkok": {
+      "english_name": "Chao Phraya Mouth",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Chao Phraya River Mouth",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867/1782 name Bangkok and set anachronistic church_holding to unsettled_holding."
+      }
+    },
+    "c_minburi": {
+      "english_name": "Saen Saep Marsh",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Eastern Chao Phraya Marshlands",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1901 foundation Minburi with pre-867 marshland hydronym."
+      }
+    },
+    "c_thonburi": {
+      "english_name": "West Chao Phraya",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Western Lower Chao Phraya Delta",
+        "historical_type": "hydronym",
+        "notes": "Replaced 16th-c./1767 name Thonburi with pre-867 hydronym."
+      }
+    },
+    "c_nonthaburi": {
+      "english_name": "Lower Chao Phraya",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Chao Phraya Riverbank",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1549 foundation Nonthaburi and set post-867 city_holding to unsettled_holding."
+      }
+    },
+    "c_chiang_mai": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nopburi (Ping Valley Settlement)",
+        "historical_type": "monastery",
+        "notes": "Cleared stale post-867 Tai cultural name cn_chiang_mai (founded 1296 CE)."
+      }
+    },
+    "c_wiang_kum_kam": {
+      "english_name": "Upper Ping",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Ping River Plain",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Mangrai foundation Wiang Kum Kam (1286 CE) with pre-867 hydronym."
+      }
+    },
+    "c_phitsanulok": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Song Khwae (Nan-Khwae Noi Confluence)",
+        "historical_type": "monastery",
+        "notes": "Cleared stale 15th-c. cultural name cn_phitsanulok."
+      }
+    },
+    "c_nakhon_thai": {
+      "english_name": "Khwae Noi",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Khwae Noi River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Sukhothai-era name Nakhon Thai and set post-867 church_holding to unsettled_holding."
+      }
+    },
+    "c_chiang_rai": {
+      "english_name": "Kok River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kok River Basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Mangrai foundation Chiang Rai (1262 CE) with pre-867 hydronym."
+      }
+    },
+    "c_chiang_saen": {
+      "english_name": "Yonok",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yonok (Upper Mekong Plain)",
+        "historical_type": "settlement",
+        "notes": "Replaced post-867 foundation Chiang Saen (1327 CE) with earlier Yonok toponym."
+      }
+    },
+    "c_kamphaeng_phet": {
+      "english_name": "Mid Ping River",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Middle Ping River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1357 CE Sukhothai fortress Kamphaeng Phet with pre-867 hydronym."
+      }
+    },
+    "c_nakhon_sawan": {
+      "english_name": "Ping-Nan Confluence",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ping-Nan River Confluence",
+        "historical_type": "hydronym",
+        "notes": "Replaced later Thai name Nakhon Sawan with pre-867 hydronym."
+      }
+    },
+    "c_phetchabun": {
+      "english_name": "Upper Pa Sak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Pa Sak River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 name Phetchabun (~1250 CE) with pre-867 hydronym."
+      }
+    },
+    "c_srideb": {
+      "english_name": "Pa Sak Ridge",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pa Sak Upland Ridge",
+        "historical_type": "topographic",
+        "notes": "Disambiguated from sibling capital c_wichian_buri (Si Thep) inside d_phetchabun."
+      }
+    },
+    "c_si_satchanalai": {
+      "english_name": "Upper Yom",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Yom River Valley",
+        "historical_type": "hydronym",
+        "notes": "Replaced 13th-c. Sukhothai name Si Satchanalai with pre-867 hydronym."
+      }
+    },
+    "c_sawankhalok": {
+      "english_name": "Yom Rapids",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yom River Rapids",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-c. Ayutthaya name Sawankhalok with pre-867 hydronym."
+      }
+    },
+    "c_muang_sua": {
+      "english_name": "Nam Khan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Nam Khan River Valley",
+        "historical_type": "hydronym",
+        "notes": "Eliminated duplicate sibling english_name 'Muang Sua' alongside capital c_luang_prabang in d_luang_prabang."
+      }
+    },
+    "c_phonxay": {
+      "english_name": "Nam Ou",
+      "cultural_names": {},
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Nam Ou River Basin",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Lao district name Phonxay and converted anachronistic upland church_holding to tribal_holding as capital of d_nam_ou."
+      }
+    },
+    "c_moeng_hon": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Moeng Hon (Sipsongpanna Tai-Lue Mueang)",
+        "historical_type": "tribal_territory",
+        "notes": "Converted anachronistic 867 upland church_holding to tribal_holding as capital of d_moeng_hon."
+      }
+    },
+    "c_muang_u": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Muang U Uplands",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 animist upland Mengle."
+      }
+    },
+    "c_yibang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Yibang Tea Hills",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 upland Mengle."
+      }
+    },
+    "c_mangtianlian": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Mangtianlian Hills",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 upland Wa-Lahu frontier."
+      }
+    },
+    "c_chiang_klang": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Upper Nan Valley",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 tribal Nan uplands."
+      }
+    },
+    "c_lao_lom": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lao Lom Uplands",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in 867 tribal Mekong uplands."
+      }
+    },
+    "c_ngoenyang": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Ngoenyang (Early Tai-Yuan / Lawa Chiefdom)",
+        "historical_type": "tribal_territory",
+        "notes": "Converted anachronistic 867 church_holding to tribal_holding."
+      }
+    }
+  },
+  "retire_titles": [
+    "d_mongkung"
+  ],
+  "cross_file_requests": []
+}

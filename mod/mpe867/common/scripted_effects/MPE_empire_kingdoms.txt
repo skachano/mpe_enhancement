@@ -1,0 +1,442 @@
+﻿MPE_empire_kingdoms_effect = {
+
+	if = {
+		limit = {
+			game_start_date >= 927.1.1
+			
+			has_game_rule = MPE_empire_kingdoms_on
+		}
+		
+		title:k_york = { set_title_name = d_yorkshire }
+		title:k_mercia_west = { set_title_name = d_herefordshire }
+		title:k_mercia_west = { set_capital_county = title:d_hereford}
+		title:k_somerset = { set_title_name = d_somersetshire }
+		title:k_somerset = { set_capital_county = title:d_northsomerset}
+		
+		title:d_cumbria = { set_de_jure_liege_title = title:e_scotland }
+		title:d_rheged_north = { set_de_jure_liege_title = title:d_cumbria }
+		title:d_allerdale = { set_de_jure_liege_title = title:d_cumbria }
+		title:e_england = { set_de_jure_liege_title = title:h_england_king }
+		
+		title:d_yorkshire = { set_de_jure_liege_title = title:e_england }
+		#title:c_north_riding = { set_de_jure_liege_title = title:d_yorkshire }
+		#title:c_richmond = { set_de_jure_liege_title = title:d_yorkshire }
+		#title:c_east_riding = { set_de_jure_liege_title = title:d_yorkshire }
+		#title:c_west_riding = { set_de_jure_liege_title = title:d_yorkshire }
+		#title:c_elmet = { set_de_jure_liege_title = title:d_yorkshire }
+		#title:c_hallamshire = { set_de_jure_liege_title = title:d_yorkshire }
+		
+		title:d_herefordshire = { set_de_jure_liege_title = title:e_england }
+		#title:c_hereford = { set_de_jure_liege_title = title:d_herefordshire }
+		#title:c_ewyas = { set_de_jure_liege_title = title:d_herefordshire }
+		#title:c_ergyng = { set_de_jure_liege_title = title:d_herefordshire }
+		title:d_gloucestershire = { set_de_jure_liege_title = title:e_england }
+		title:d_gloucestershire = { set_de_jure_liege_title = title:d_gloucestershire }
+		title:d_winchcombe = { set_de_jure_liege_title = title:d_gloucestershire }
+		title:d_somersetshire = { set_de_jure_liege_title = title:e_england }
+		#title:c_somerset = { set_de_jure_liege_title = title:d_somersetshire }
+		#title:c_northsomerset = { set_de_jure_liege_title = title:d_somersetshire }
+		title:d_devon = { set_de_jure_liege_title = title:e_england }
+		title:d_devon = { set_de_jure_liege_title = title:d_devon }
+		title:d_piltonshire = { set_de_jure_liege_title = title:d_devon }
+		title:d_totneshire = { set_de_jure_liege_title = title:d_devon }
+		title:d_lydefordshire = { set_de_jure_liege_title = title:d_devon }
+		title:d_dorset = { set_de_jure_liege_title = title:e_england }
+		title:d_dorset = { set_de_jure_liege_title = title:d_dorset }
+		title:d_wiltshire = { set_de_jure_liege_title = title:e_england }
+		title:d_wiltshire = { set_de_jure_liege_title = title:d_wiltshire }
+		title:d_hampton = { set_de_jure_liege_title = title:e_england }
+		title:d_hampton = { set_de_jure_liege_title = title:d_hampton }
+		title:d_meon = { set_de_jure_liege_title = title:d_hampton }
+		title:d_ytene = { set_de_jure_liege_title = title:d_hampton }
+		title:d_isle_of_wight = { set_de_jure_liege_title = title:d_hampton }
+		title:d_surrey = { set_de_jure_liege_title = title:e_england }
+		title:d_surrey = { set_de_jure_liege_title = title:d_surrey }
+		title:d_surrey_east = { set_de_jure_liege_title = title:d_surrey }
+		title:d_berkshire = { set_de_jure_liege_title = title:e_england }
+		title:d_wokingham_berks = { set_de_jure_liege_title = title:d_berkshire }
+		title:d_middlesex = { set_de_jure_liege_title = title:e_england }
+		title:d_lundenwic = { set_de_jure_liege_title = title:d_middlesex }
+		title:d_essex = { set_de_jure_liege_title = title:e_england }
+		title:d_essex = { set_de_jure_liege_title = title:d_essex }
+		title:d_berecingas = { set_de_jure_liege_title = title:d_essex }
+		title:d_hertfordshire = { set_de_jure_liege_title = title:e_england }
+		title:d_hertfordshire = { set_de_jure_liege_title = title:d_hertfordshire }
+		title:d_waeclingas = { set_de_jure_liege_title = title:d_hertfordshire }
+		title:d_buckinghamshire = { set_de_jure_liege_title = title:e_england }
+		title:d_buckinghamshire = { set_de_jure_liege_title = title:d_buckinghamshire }
+		title:d_oxfordshire = { set_de_jure_liege_title = title:e_england }
+		title:d_oxfordshire = { set_de_jure_liege_title = title:d_oxfordshire }
+		title:d_worcestershire = { set_de_jure_liege_title = title:e_england }
+		title:d_worcestershire = { set_de_jure_liege_title = title:d_worcestershire }
+		title:d_warwickshire = { set_de_jure_liege_title = title:e_england }
+		title:d_warwickshire = { set_de_jure_liege_title = title:d_warwickshire }
+		title:d_northamptonshire = { set_de_jure_liege_title = title:e_england }
+		title:d_northamptonshire = { set_de_jure_liege_title = title:d_northamptonshire }
+		title:d_huntingdonshire = { set_de_jure_liege_title = title:e_england }
+		title:d_huntingdonshire = { set_de_jure_liege_title = title:d_huntingdonshire }
+		title:d_bedfordshire = { set_de_jure_liege_title = title:e_england }
+		title:d_bedford = { set_de_jure_liege_title = title:d_bedfordshire }
+		title:d_shropshire = { set_de_jure_liege_title = title:e_england }
+		title:d_shropshire = { set_de_jure_liege_title = title:d_shropshire }
+		title:d_staffordshire = { set_de_jure_liege_title = title:e_england }
+		title:d_staffordshire = { set_de_jure_liege_title = title:d_staffordshire }
+		title:d_tomsaete = { set_de_jure_liege_title = title:d_staffordshire }
+		title:d_derby = { set_de_jure_liege_title = title:e_england }
+		title:d_derby = { set_de_jure_liege_title = title:d_derby }
+		title:d_nottinghamshire = { set_de_jure_liege_title = title:e_england }
+		title:d_nottinghamshire = { set_de_jure_liege_title = title:d_nottinghamshire }
+		title:d_cheshire = { set_de_jure_liege_title = title:e_england }
+		title:d_cheshire = { set_de_jure_liege_title = title:d_cheshire }
+		title:d_leyland = { set_de_jure_liege_title = title:d_cheshire }
+		title:d_salford = { set_de_jure_liege_title = title:d_cheshire }
+		title:d_lincolnshire = { set_de_jure_liege_title = title:e_england }
+		title:d_lincolnshire = { set_de_jure_liege_title = title:d_lincolnshire }
+		title:d_kesteven = { set_de_jure_liege_title = title:d_lincolnshire }
+		title:d_lindsey_fens = { set_de_jure_liege_title = title:d_lincolnshire }
+		title:d_leicestershire = { set_de_jure_liege_title = title:e_england }
+		title:d_leicestershire = { set_de_jure_liege_title = title:d_leicestershire }
+		title:d_rutland = { set_de_jure_liege_title = title:d_leicestershire }
+		title:d_cambridgeshire = { set_de_jure_liege_title = title:e_england }
+		title:d_cambridgeshire = { set_de_jure_liege_title = title:d_cambridgeshire }
+		title:d_suffolk = { set_de_jure_liege_title = title:e_england }
+		title:d_suffolk = { set_de_jure_liege_title = title:d_suffolk }
+		title:d_blything = { set_de_jure_liege_title = title:d_suffolk }
+		
+		title:k_gascogne = { set_de_jure_liege_title = title:e_gascogne_duchy }
+		title:k_armagnac = { set_de_jure_liege_title = title:e_gascogne_duchy }
+		title:k_bigorre = { set_de_jure_liege_title = title:e_gascogne_duchy }
+		title:k_comminges = { set_de_jure_liege_title = title:e_gascogne_duchy }
+		title:d_bazadais = { set_de_jure_liege_title = title:k_bordeaux }
+		title:k_bourbon = { set_de_jure_liege_title = title:e_france }
+		
+		title:k_dumnonia = { set_de_jure_liege_title = title:e_brittany_duchy }
+		title:k_nantes = { set_de_jure_liege_title = title:e_brittany_duchy }
+		title:k_rennes = { set_de_jure_liege_title = title:e_brittany_duchy }
+		title:k_cornouaille = { set_de_jure_liege_title = title:e_brittany_duchy }
+		title:d_vannes = { set_de_jure_liege_title = title:e_brittany_duchy }
+		title:d_vannes = { set_de_jure_liege_title = title:d_vannes }
+		title:d_hennebont = { set_de_jure_liege_title = title:d_vannes }
+		title:d_redon = { set_de_jure_liege_title = title:d_vannes }
+		title:d_porhoet = { set_de_jure_liege_title = title:d_vannes }
+		title:d_rohan = { set_de_jure_liege_title = title:d_vannes }
+		
+		title:k_saintonge = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_bordeaux = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_poitou = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_agenais = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_perigord = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_limousin = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_auvergne = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		title:k_la_marche = { set_de_jure_liege_title = title:e_aquitaine_duchy }
+		
+		title:k_neustria = { set_de_jure_liege_title = title:e_normandy_duchy }
+		title:k_burgundy = { set_de_jure_liege_title = title:e_burgundy_duchy }
+		title:k_nevers = { set_de_jure_liege_title = title:e_burgundy_duchy }
+		title:k_champagne = { set_de_jure_liege_title = title:e_champagne_county }
+		title:k_flanders = { set_de_jure_liege_title = title:e_flanders_county }
+		title:k_artois = { set_de_jure_liege_title = title:e_flanders_county }
+		title:k_toulouse = { set_de_jure_liege_title = title:e_toulouse_county }
+		title:k_albi = { set_de_jure_liege_title = title:e_toulouse_county }
+		title:k_rouergue = { set_de_jure_liege_title = title:e_toulouse_county }
+		title:k_quercy = { set_de_jure_liege_title = title:e_toulouse_county }
+		title:k_gevaudan = { set_de_jure_liege_title = title:e_toulouse_county }
+		title:k_septimania = { set_de_jure_liege_title = title:e_toulouse_county }
+		
+		title:e_france = { set_de_jure_liege_title = title:h_france_king }
+		title:e_provence = { set_de_jure_liege_title = title:h_hre }
+		
+	}
+	
+	if = {
+		limit = {
+			game_start_date = 1066.9.15
+			
+			has_game_rule = MPE_empire_kingdoms_on
+		}
+		
+		character:214 = { get_title = title:h_france_king}
+		character:240 = { get_title = title:e_aquitaine_duchy}
+		character:336 = { get_title = title:e_toulouse_county}
+		character:240 = { get_title = title:e_gascogne_duchy}
+		character:210 = { get_title = title:e_burgundy_duchy}
+		character:394 = { get_title = title:e_champagne_county}
+		character:364 = { get_title = title:e_flanders_county}
+		character:140 = { get_title = title:e_normandy_duchy}
+		character:348 = { get_title = title:e_brittany_duchy}
+		character:122 = { get_title = title:h_england_king}
+		title:h_england_king = { add_title_law = saxon_elective_succession_law }
+		title:h_england_king = { copy_title_history  = title:e_england }
+		title:h_france_king = { copy_title_history  = title:e_france }
+		title:e_aquitaine_duchy = { copy_title_history  = title:k_saintonge }
+		title:e_toulouse_county = { copy_title_history  = title:k_toulouse }
+		title:e_gascogne_duchy = { copy_title_history  = title:k_gascogne }
+		title:e_burgundy_duchy = { copy_title_history  = title:k_burgundy }
+		title:e_champagne_county = { copy_title_history  = title:k_champagne }
+		title:e_flanders_county = { copy_title_history  = title:k_flanders }
+		title:e_normandy_duchy = { copy_title_history  = title:k_neustria }
+		title:e_brittany_duchy = { copy_title_history  = title:e_brittany }
+		
+		character:40026 = {set_primary_title_to = title:d_thouars}
+	}
+	
+	if = {
+		limit = {
+			game_start_date = 1178.10.1
+			
+			has_game_rule = MPE_empire_kingdoms_on
+		}
+		
+		character:205500 = { get_title = title:h_france_king}
+		character:205730 = { get_title = title:e_aquitaine_duchy}
+		character:205530 = { get_title = title:e_toulouse_county}
+		character:205730 = { get_title = title:e_gascogne_duchy}
+		character:206000 = { get_title = title:e_burgundy_duchy}
+		character:205966 = { get_title = title:e_champagne_county}
+		character:212591 = { get_title = title:e_flanders_county}
+		character:204500 = { get_title = title:e_normandy_duchy}
+		character:205740 = { get_title = title:e_brittany_duchy}
+		character:204500 = { get_title = title:h_england_king}
+		
+		character:138035 = {set_primary_title_to = title:d_thouars}
+		
+		title:d_hals = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_wasserburg = { set_de_jure_liege_title = title:k_bavaria }
+		title:c_formbach = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_scharding = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_deggendorf = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_passau = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_geisenhausen = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_ortenburg = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_frontenhausen = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_isengau = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_falkenstein = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_chiemgau = { set_de_jure_liege_title = title:k_bavaria }
+		
+		title:k_passau = { set_de_jure_liege_title = title:e_bavaria_herzog }
+		title:k_cham = { set_de_jure_liege_title = title:e_bavaria_herzog }
+		
+		title:h_england_king = { copy_title_history  = title:e_england }
+		title:h_france_king = { copy_title_history  = title:e_france }
+		title:e_aquitaine_duchy = { copy_title_history  = title:k_saintonge }
+		title:e_toulouse_county = { copy_title_history  = title:k_toulouse }
+		title:e_gascogne_duchy = { copy_title_history  = title:k_gascogne }
+		title:e_burgundy_duchy = { copy_title_history  = title:k_burgundy }
+		title:e_champagne_county = { copy_title_history  = title:k_champagne }
+		title:e_flanders_county = { copy_title_history  = title:k_flanders }
+		title:e_normandy_duchy = { copy_title_history  = title:k_neustria }
+		title:e_brittany_duchy = { copy_title_history  = title:e_brittany }
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		character:205730 = {
+			change_liege = {
+				liege = character:204500
+				change = scope:change
+			}
+		}
+		character:205600 = {
+			change_liege = {
+				liege = character:205730
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+	}
+	
+	if = {
+		limit = {
+			game_start_date = 867.1.1
+			
+			has_game_rule = MPE_empire_kingdoms_on
+		}
+		
+		character:90107 = { get_title = title:h_east_francia}
+		character:90104 = { get_title = title:h_west_francia}
+		character:30228 = { get_title = title:h_universum_regnum}
+		character:42018 = { get_title = title:e_bavaria}
+		character:90123 = { get_title = title:e_aquitaine}
+		
+		character:168302 = { get_title = title:k_carinthia}
+		character:carantanian0001 = { get_title = title:k_krain}
+		character:167798 = { get_title = title:k_carantanian_march}
+		character:167796 = { get_title = title:k_marcha_orientalis}
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		character:167799 = {
+			change_liege = {
+				liege = character:167798
+				change = scope:change
+			}
+		}
+		character:167800 = {
+			change_liege = {
+				liege = character:167798
+				change = scope:change
+			}
+		}
+		character:167801 = {
+			change_liege = {
+				liege = character:167798
+				change = scope:change
+			}
+		}
+		character:7969 = {
+			change_liege = {
+				liege = character:168302
+				change = scope:change
+			}
+		}
+		character:kranj867_01 = {
+			change_liege = {
+				liege = character:carantanian0001
+				change = scope:change
+			}
+		}
+		character:167797 = {
+			change_liege = {
+				liege = character:167796
+				change = scope:change
+			}
+		}
+		character:raabs867_01 = {
+			change_liege = {
+				liege = character:167796
+				change = scope:change
+			}
+		}
+		character:127007 = {
+			change_liege = {
+				liege = character:90123
+				change = scope:change
+			}
+		}
+		character:168149 = {
+			change_liege = {
+				liege = character:90123
+				change = scope:change
+			}
+		}
+		character:163060 = {
+			change_liege = {
+				liege = character:90123
+				change = scope:change
+			}
+		}
+		character:168137 = {
+			change_liege = {
+				liege = character:90123
+				change = scope:change
+			}
+		}
+		character:163056 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+	}
+	
+	if = {
+		limit = {
+			game_start_date = 867.1.1
+			
+			has_game_rule = MPE_empire_kingdoms_off
+		}
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+		}
+		character:167797 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		character:167799 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		character:167800 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		character:167801 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		character:kranj867_01 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		character:raabs867_01 = {
+			change_liege = {
+				liege = character:42018
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+	}
+	
+	if = {
+		limit = {
+			game_start_date = 1178.10.1
+			
+			has_game_rule = MPE_empire_kingdoms_off
+		}
+		
+		title:k_bordeaux = { set_de_jure_liege_title = title:e_france }
+		title:k_agenais = { set_de_jure_liege_title = title:e_france }
+		title:k_quercy = { set_de_jure_liege_title = title:e_france }
+		title:k_rouergue = { set_de_jure_liege_title = title:e_france }
+		title:k_albi = { set_de_jure_liege_title = title:e_france }
+		
+		title:d_hals = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_wasserburg = { set_de_jure_liege_title = title:k_bavaria }
+		title:c_formbach = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_scharding = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_deggendorf = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_passau = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_geisenhausen = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_ortenburg = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_frontenhausen = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_isengau = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_falkenstein = { set_de_jure_liege_title = title:k_bavaria }
+		title:d_chiemgau = { set_de_jure_liege_title = title:k_bavaria }
+		
+		character:138035 = {set_primary_title_to = title:d_thouars}
+	}
+}
+
+MPE_early_medieval_kingdoms_effect = {
+
+	title:k_cornwall = { set_de_jure_liege_title = title:k_cornwall }
+	title:d_essex = { set_de_jure_liege_title = title:k_essex }
+	title:k_sussex = { set_de_jure_liege_title = title:k_sussex }
+	title:k_canterbury = { set_de_jure_liege_title = title:k_kent }
+	
+	title:k_gwynedd = { set_de_jure_liege_title = title:k_gwynedd }
+	title:k_morgannwg = { set_de_jure_liege_title = title:k_morgannwg }
+	title:k_powys = { set_de_jure_liege_title = title:k_powys }
+	title:k_deheubarth = { set_de_jure_liege_title = title:k_deheubarth }
+	
+	title:k_thuringia = { set_de_jure_liege_title = title:k_thuringia }
+	title:k_hesse = { set_de_jure_liege_title = title:k_thuringia }
+	title:k_nordthuringgau = { set_de_jure_liege_title = title:k_thuringia }
+
+}

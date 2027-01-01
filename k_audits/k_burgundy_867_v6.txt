@@ -1,0 +1,2240 @@
+	k_burgundy = {
+		color = { 134 0 37 }
+
+		capital	= c_venaissin # Arles
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					OR = {
+						culture = culture:french
+						culture = culture:norman
+						culture = culture:occitan
+					}
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+
+		d_provence = {
+			color = { 175 45 75 }
+			capital = c_arles
+
+			c_arles = { # Arles (Pagus Arelatensis)
+				color = { 175 45 75 }
+				b_arles = {
+					province = 2017
+					
+					color = { 180 30 70 }
+				}
+				b_baux = {
+					province = 16173
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_bauc
+						name_list_catalan = cn_bauc
+					}
+				}
+				b_tharascone = {
+					province = 16174
+					
+					color = { 180 30 70 }
+				}
+				b_fos = {
+					province = 16175
+					
+					color = { 180 30 70 }
+				}
+				b_istres = {
+					province = 16176
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_istre
+						name_list_catalan = cn_istre
+					}
+				}
+				b_camargue = {
+					province = 16177
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_camarga
+						name_list_catalan = cn_camarga
+					}
+				}
+				b_chateaurenard = {
+					province = 16178
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_casteurainard
+						name_list_catalan = cn_casteurainard
+					}
+				}
+				b_martigues = {
+					province = 16179
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_lo_martegue
+						name_list_catalan = cn_lo_martegue
+					}
+				}
+			}
+			c_provence = { # Aix (Pagus Aquensis)
+				color = { 175 45 75 }
+				b_aix = {
+					province = 2023
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_ais
+						name_list_catalan = cn_ais
+					}
+				}
+				b_salon = {
+					province = 16180
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_selon
+						name_list_catalan = cn_selon
+					}
+				}
+				b_marignane = {
+					province = 16181
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_marinhana
+						name_list_catalan = cn_marinhana
+					}
+				}
+				b_gardanne = {
+					province = 16182
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_gardana
+						name_list_catalan = cn_gardana
+					}
+				}
+				b_trets = {
+					province = 16183
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_tretz
+						name_list_catalan = cn_tretz
+					}
+				}
+				b_greoux = {
+					province = 16184
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_greus
+						name_list_catalan = cn_greus
+					}
+				}
+				b_peyrolles = {
+					province = 16185
+					
+					color = { 165 20 65 }
+					
+					cultural_names = {
+						name_list_occitan = cn_peirola
+						name_list_catalan = cn_peirola
+					}
+				}
+				b_vernegues = {
+					province = 16186
+					
+					color = { 165 20 65 }
+					
+					cultural_names = {
+						name_list_occitan = cn_vernegue
+						name_list_catalan = cn_vernegue
+					}
+				}
+				b_meyrargues = {
+					province = 26956
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_mairarga
+						name_list_catalan = cn_mairarga
+					}
+				}
+			}
+			c_castellane = { # Digne / Senez (Pagus Diniensis)
+				color = { 175 45 75 }
+				b_digne = {
+					province = 2026
+					
+					color = { 195 75 90 }
+				}
+				b_castellane = {
+					province = 2025
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_castelana
+						name_list_catalan = cn_castelana
+					}
+				}
+				b_thorame = {
+					province = 8720
+					
+					color = { 195 75 90 }
+					
+					cultural_names = {
+						name_list_occitan = cn_torama
+						name_list_catalan = cn_torama
+					}
+				}
+				b_senez = {
+					province = 16187
+					
+					color = { 195 75 90 }
+					
+					cultural_names = {
+						name_list_occitan = cn_senec
+						name_list_catalan = cn_senec
+					}
+				}
+				b_estoublon = {
+					province = 16188
+					
+					color = { 195 75 90 }
+					
+					cultural_names = {
+						name_list_occitan = cn_estoblon
+						name_list_catalan = cn_estoblon
+					}
+				}
+			}
+			c_regensis = { # Riez (Pagus Regensis)
+				color = { 175 45 75 }
+				b_riez = {
+					province = 16190
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_ries
+						name_list_catalan = cn_ries
+					}
+				}
+				b_rougon = {
+					province = 16189
+					
+					color = { 195 75 90 }
+					
+					cultural_names = {
+						name_list_occitan = cn_rogon
+						name_list_catalan = cn_rogon
+					}
+				}
+				b_ampus = {
+					province = 16191
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_empus
+						name_list_catalan = cn_empus
+					}
+				}
+				b_salernes = {
+					province = 16192
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_salerna
+						name_list_catalan = cn_salerna
+					}
+				}
+			}
+			c_provence2 = { # Toulon (Pagus Tolonensis)
+				color = { 175 45 75 }
+				b_toulon = {
+					province = 2019
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_tolon
+						name_list_catalan = cn_tolon
+					}
+				}
+				b_hyeres = {
+					province = 16193
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_ieras
+						name_list_catalan = cn_ieras
+					}
+				}
+				b_gareut = {
+					province = 16194
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_french = cn_gareoult
+						name_list_norman = cn_gareoult
+					}
+				}
+				b_ollioules = {
+					province = 16195
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_oliulas
+						name_list_catalan = cn_oliulas
+					}
+				}
+				b_signes = {
+					province = 16196
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_sinha
+						name_list_catalan = cn_sinha
+					}
+				}
+			}
+			c_marseille = { # Marseille (Pagus Massiliensis)
+				color = { 175 45 75 }
+				b_marseille = {
+					province = 2018
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_marselha
+						name_list_catalan = cn_marselha
+					}
+				}
+				b_cassis = {
+					province = 16197
+					
+					color = { 165 50 105 }
+				}
+				b_riboux = {
+					province = 16198
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_ribous
+						name_list_catalan = cn_ribous
+					}
+				}
+				b_aubagne = {
+					province = 26973
+					
+					color = { 165 50 105 }
+					
+					cultural_names = {
+						name_list_occitan = cn_aubanha
+						name_list_catalan = cn_aubanha
+					}
+				}
+			}
+			c_fraxinet = { # Fréjus (Pagus Forojuliensis)
+				color = { 175 45 75 }
+				b_frejus = {
+					province = 16201
+					
+					color = { 165 50 105 }
+				}
+				b_fraxinet = {
+					province = 16199
+					
+					color = { 165 50 105 }
+				
+					cultural_names = {
+						name_list_bedouin = cn_farakhshanit
+						name_list_butr = cn_farakhshanit
+						name_list_baranis = cn_farakhshanit
+						name_list_zaghawa = cn_farakhshanit
+						name_list_levantine = cn_farakhshanit
+						name_list_egyptian = cn_farakhshanit
+						name_list_maghrebi = cn_farakhshanit
+						name_list_andalusian = cn_farakhshanit
+						name_list_yemeni = cn_farakhshanit
+						#name_list_siculo_arabic = cn_farakhshanit
+					}
+				}
+				b_saint_tropez = {
+					province = 16200
+					
+					color = { 165 50 105 }
+
+					cultural_names = {
+						name_list_occitan = cn_sant_tropetz
+						name_list_catalan = cn_sant_tropetz
+					}
+				}
+				b_flassans = {
+					province = 16202
+					
+					color = { 165 50 105 }
+
+					cultural_names = {
+						name_list_occitan = cn_flassan
+						name_list_catalan = cn_flassan
+					}
+				}
+				b_brignoles = {
+					province = 2024
+					
+					color = { 165 50 105 }
+
+					cultural_names = {
+						name_list_occitan = cn_brinhola
+						name_list_catalan = cn_brinhola
+					}
+				}
+				b_dragugnian = {
+					province = 16203
+					
+					color = { 165 50 105 }
+
+					cultural_names = {
+						name_list_occitan = cn_draguinhan
+						name_list_catalan = cn_draguinhan
+					}
+				}
+				b_thoronet = {
+					province = 16204
+					
+					color = { 165 50 105 }
+
+					cultural_names = {
+						name_list_occitan = cn_toronet
+						name_list_catalan = cn_toronet
+					}
+				}
+			}
+			c_nice = { # Nice / Vence (Pagus Niciensis)
+				color = { 175 45 75 }
+				b_nice = {
+					province = 2021
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_nica
+						name_list_catalan = cn_nica
+						name_list_italian = cn_nizza
+						name_list_cisalpine = cn_nizza
+						name_list_sicilian = cn_nizza
+					}
+				}
+				b_vence = {
+					province = 16205
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_venca
+						name_list_catalan = cn_venca
+						name_list_italian = cn_venza
+						name_list_cisalpine = cn_venza
+						name_list_sicilian = cn_venza
+					}
+				}
+				b_coaraze = {
+					province = 16206
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_coarasa
+						name_list_catalan = cn_coarasa
+						name_list_italian = cn_coarasa
+						name_list_cisalpine = cn_coarasa
+						name_list_sicilian = cn_coarasa
+					}
+				}
+				b_puget = {
+					province = 16207
+					
+					color = { 195 75 90 }
+				}
+				b_beuil = {
+					province = 16208
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_buelh
+						name_list_catalan = cn_buelh
+						name_list_italian = cn_boglio
+						name_list_cisalpine = cn_boglio
+						name_list_sicilian = cn_boglio
+					}
+				}
+				b_tende = {
+					province = 16209
+
+					color = { 244 141 120 }
+
+					cultural_names = {
+						name_list_occitan = cn_tenda
+						name_list_catalan = cn_tenda
+						name_list_italian = cn_tenda
+						name_list_cisalpine = cn_tenda
+						name_list_sicilian = cn_tenda
+					}
+				}
+			}
+			c_glandeves = { # Glandèves (Pagus Glannatensis)
+				color = { 175 45 75 }
+				b_glandeves = {
+					province = 8721
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_glanate
+						name_list_catalan = cn_glanate
+						name_list_italian = cn_glanate
+						name_list_cisalpine = cn_glanate
+						name_list_sicilian = cn_glanate
+					}
+				}
+				b_entraunes = {
+					province = 16210
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_entraunas
+						name_list_catalan = cn_entraunas
+						name_list_italian = cn_entraunas
+						name_list_cisalpine = cn_entraunas
+						name_list_sicilian = cn_entraunas
+					}
+				}
+				b_larche = {
+					province = 16211
+
+					color = { 195 130 145 }
+
+					cultural_names = {
+						name_list_occitan = cn_larcha
+						name_list_catalan = cn_larcha
+						name_list_italian = cn_larcha
+						name_list_cisalpine = cn_larcha
+						name_list_sicilian = cn_larcha
+					}
+				}
+				b_saint_auban = {
+					province = 16212
+					
+					color = { 195 75 90 }
+				}
+			}
+			c_grasse = { # Antibes / Grasse (Pagus Antipolitanus)
+				color = { 175 45 75 }
+				b_antibes = {
+					province = 2020
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_antibol
+						name_list_catalan = cn_antibol
+						name_list_italian = cn_antibo
+						name_list_cisalpine = cn_antibo
+						name_list_sicilian = cn_antibo
+					}
+				}
+				b_grasse = {
+					province = 16213
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_grassa
+						name_list_catalan = cn_grassa
+						name_list_italian = cn_grassa
+						name_list_cisalpine = cn_grassa
+						name_list_sicilian = cn_grassa
+					}
+				}
+				b_cannes = {
+					province = 16214
+					
+					color = { 195 75 90 }
+
+					cultural_names = {
+						name_list_occitan = cn_canas
+						name_list_catalan = cn_canas
+						name_list_italian = cn_canne
+						name_list_cisalpine = cn_canne
+						name_list_sicilian = cn_canne
+					}
+				}
+				b_seranon = {
+					province = 16215
+					
+					color = { 195 75 90 }
+				}
+				b_thorenc = {
+					province = 16216
+					
+					color = { 195 75 90 }
+				}
+				b_lerins = {
+					province = 16217
+					
+					color = { 195 75 90 }
+				}
+			}
+		}
+		d_provence_march = {
+			color = { 195 75 95 }
+			capital = c_venaissin
+
+			c_venaissin = { # Avignonnais / Venaissin (Pagus Avennicus)
+				color = { 195 75 95 }
+				b_avignon = {
+					province = 2059
+					
+					color = { 180 30 70 }
+				}
+				b_venasque = {
+					province = 16218
+					
+					color = { 180 30 70 }
+				}
+				b_cavaillon = {
+					province = 16219
+					
+					color = { 180 30 70 }
+				}
+				b_carpentras = {
+					province = 16220
+					
+					color = { 180 30 70 }
+				}
+				b_caumont = {
+					province = 16221
+					
+					color = { 180 30 70 }
+				}
+			}
+			c_tricastin = { # Tricastin (Pagus Tricastinus)
+				color = { 195 75 95 }
+				b_tricastin = {
+					province = 16222
+					
+					color = { 180 30 70 }
+				}
+				b_vaison = {
+					province = 16223
+					
+					color = { 180 30 70 }
+				}
+				b_grillon = {
+					province = 16224
+					
+					color = { 180 30 70 }
+				}
+			}
+			c_orange = { # Orange (Pagus Arausicus)
+				color = { 195 75 95 }
+				b_orange = {
+					province = 2062
+					
+					color = { 180 30 70 }
+				}
+				b_gigondas = {
+					province = 16225
+					
+					color = { 180 30 70 }
+				}
+			}
+			c_valentinois = { # Valentinois (Pagus Valentinensis)
+				color = { 195 75 95 }
+				b_valence = {
+					province = 8717
+					
+					color = { 195 70 95 }
+				}
+				b_romans = {
+					province = 2068
+					
+					color = { 120 10 80 }
+				}
+				b_livron = {
+					province = 16228
+					
+					color = { 120 10 80 }
+				}
+				b_barcilona = {
+					province = 16229
+					
+					color = { 120 10 80 }
+				}
+				b_crest = {
+					province = 16230
+					
+					color = { 120 10 80 }
+				}
+				b_monteil = {
+					province = 16231
+					
+					color = { 195 70 95 }
+				}
+				b_grignan = {
+					province = 16232
+					
+					color = { 195 70 95 }
+				}
+			}
+			c_diois = { # Diois & Baronnies (Pagus Diensis)
+				color = { 195 75 95 }
+				b_die = {
+					province = 16233
+					
+					color = { 195 70 95 }
+				}
+				b_chatillon_en_diois = {
+					province = 2066
+					
+					color = { 195 70 95 }
+				}
+				b_vercors = {
+					province = 16234
+					
+					color = { 120 10 80 }
+				}
+				b_dieulefit = {
+					province = 16235
+					
+					color = { 120 10 80 }
+				}
+				b_nyons = {
+					province = 16226
+					
+					color = { 180 30 70 }
+				}
+				b_montalban = {
+					province = 2067
+					
+					color = { 180 30 70 }
+				}
+				b_mevouillon = {
+					province = 16227
+					
+					color = { 180 30 70 }
+					
+					cultural_names = {
+						name_list_occitan = cn_mevolhon
+						name_list_catalan = cn_mevolhon
+					}
+				}
+			}
+		}
+		d_forcalquier = {
+			color = { 160 65 105 }
+			capital = c_forcalquier
+
+			c_gap = { # Gapençais (Pagus Vapincensis)
+				color = { 160 65 105 }
+				b_gap = {
+					province = 2028
+					
+					color = { 165 20 65 }
+				}
+				b_serres_alpes = {
+					province = 16242
+					
+					color = { 180 30 70 }
+				}
+				b_saint_bonnet_champsaur = {
+					province = 16243
+					
+					color = { 120 10 80 }
+				}
+				b_montorcier = {
+					province = 16244
+					
+					color = { 120 10 80 }
+				}
+				b_tallard = {
+					province = 16245
+					
+					color = { 120 10 80 }
+				}
+				b_montmaur = {
+					province = 16246
+					
+					color = { 120 10 80 }
+				}
+			}
+			c_embrun = { # Embrunais (Pagus Ebrodunensis)
+				color = { 160 65 105 }
+				b_embrun = {
+					province = 2027
+					
+					color = { 165 20 65 }
+				}
+				b_chorges = {
+					province = 16247
+					
+					color = { 165 20 65 }
+				}
+				b_sedena = {
+					province = 16248
+					
+					color = { 195 75 90 }
+				}
+				b_astoin = {
+					province = 16249
+					
+					color = { 195 75 90 }
+				}
+				b_vars = {
+					province = 16250
+					
+					color = { 195 75 90 }
+				}
+				b_barcelonnette = {
+					province = 16251
+					
+					color = { 195 75 90 }
+				}
+			}
+			c_briancon = { # Briançonnais (Pagus Brigantinus)
+				color = { 160 65 105 }
+				b_briancon = {
+					province = 8718
+					
+					color = { 120 10 80 }
+				}
+			}
+			c_forcalquier = { # Sisteronais (Pagus Sistaricensis)
+				color = { 160 65 105 }
+				b_sisteron = {
+					province = 16236
+					
+					color = { 165 20 65 }
+				}
+				b_forcalquier = {
+					province = 2061
+					
+					color = { 165 20 65 }
+				}
+				b_manosque = {
+					province = 16241
+					
+					color = { 165 20 65 }
+					
+					cultural_names = {
+						name_list_occitan = cn_manosca
+						name_list_catalan = cn_manosca
+					}
+				}
+				b_chateau_arnoux = {
+					province = 16240
+					
+					color = { 165 20 65 }
+					
+					cultural_names = {
+						name_list_occitan = cn_castel_arnos
+						name_list_catalan = cn_castel_arnos
+						name_list_roman = cn_castrum_arnulphi
+					}
+				}
+			}
+			c_apt = { # Aptois (Pagus Aptensis)
+				color = { 170 75 110 }
+				b_apt = {
+					province = 2060
+					
+					color = { 165 20 65 }
+				}
+				b_sault = {
+					province = 16239
+					
+					color = { 165 20 65 }
+				}
+				b_agoult = {
+					province = 16238
+					
+					color = { 165 20 65 }
+				}
+				b_pertuis = {
+					province = 16237
+					
+					color = { 165 20 65 }
+				}
+			}
+		}
+		d_savoie = {
+			color = { 135 65 90 }
+			capital = c_savoie
+
+			c_savoie = { # Sapaudia (Pagus Saboia)
+				color = { 135 65 90 }
+				b_chambery = {
+					province = 2455
+					
+					color = { 81 8 14 }
+				}
+				b_montmelian = {
+					province = 16254
+					
+					color = { 81 8 14 }
+				}
+				b_chartreuse = {
+					province = 16255
+					
+					color = { 81 8 14 }
+				}
+				b_aix_les_bains = {
+					province = 26991
+					
+					color = { 81 8 14 }
+				}
+			}
+			c_tarentaise = { # Tarentaise (Pagus Tarentasiensis)
+				color = { 135 65 90 }
+				b_moutiers = {
+					province = 2031
+					
+					color = { 81 8 14 }
+				}
+				b_vanoise = {
+					province = 16257
+					
+					color = { 81 8 14 }
+				}
+				b_seez = {
+					province = 16258
+					
+					color = { 81 8 14 }
+				}
+				b_montmayeur = {
+					province = 16259
+					
+					color = { 81 8 14 }
+				}
+				b_morgex = {
+					province = 16260
+					
+					color = { 90 5 15 }
+				}
+				b_tarentaise = {
+					province = 26974
+					
+					color = { 90 5 15 }
+				}
+			}
+			c_maurienne = { # Maurienne (Pagus Mauriannensis)
+				color = { 135 65 90 }
+				b_saint_jean_de_maurienne = {
+					province = 16261
+					
+					color = { 81 8 14 }
+				}
+				b_saint_michel_de_maurienne = {
+					province = 2029
+					
+					color = { 81 8 14 }
+				}
+				b_lachambre = {
+					province = 16262
+					
+					color = { 81 8 14 }
+				}
+				b_termignon = {
+					province = 16263
+					
+					color = { 81 8 14 }
+				}
+			}
+			c_bugey = { # Bugey (Pagus Bellicensis)
+				color = { 135 65 90 }
+				b_belley = {
+					province = 2069
+					
+					color = { 81 8 14 }
+				}
+				b_amberieu = {
+					province = 16264
+					
+					color = { 95 6 70 }
+				}
+				b_seyssel = {
+					province = 16265
+					
+					color = { 199 82 112 }
+				}
+				b_varey = {
+					province = 16266
+					
+					color = { 199 82 112 }
+				}
+				b_valromey = {
+					province = 16267
+					
+					color = { 195 70 95 }
+				}
+				b_saint_rambert = {
+					province = 16268
+					
+					color = { 199 82 112 }
+				}
+			}
+		}
+		d_geneva = {
+			color = { 150 90 120 }
+			capital = c_geneva
+
+			c_geneva = { # Genevois (Pagus Genevensis)
+				color = { 150 90 120 }
+				b_geneva = {
+					province = 2035
+					
+					color = { 175 40 65 }
+				}
+				b_annecy = {
+					province = 2034
+					
+					color = { 175 40 65 }
+				}
+				b_rumilly = {
+					province = 16256
+					
+					color = { 81 8 14 }
+				}
+				b_faverges = {
+					province = 16274
+					
+					color = { 175 40 65 }
+				}
+				b_saint_julien = {
+					province = 16275
+					
+					color = { 175 40 65 }
+				}
+				b_chateau_chaumont = {
+					province = 16276
+					
+					color = { 175 40 65 }
+				}
+				b_talloires = {
+					province = 27049
+					
+					color = { 175 40 65 }
+				}
+			}
+			c_equestres = { # Équestre (Pagus Equestricus)
+				color = { 150 90 120 }
+				b_nyon = {
+					province = 16277
+					
+					color = { 175 40 65 }
+				}
+				b_gex = {
+					province = 16278
+					
+					color = { 175 40 65 }
+				}
+				b_la_cluse = {
+					province = 16279
+					
+					color = { 175 40 65 }
+				}
+			}
+			c_faucigny = { # Faucigny (Pagus Falciniacus)
+				color = { 150 90 120 }
+				b_faucigny = {
+					province = 16280
+					
+					color = { 175 40 65 }
+				}
+				b_cluses = {
+					province = 8719
+					
+					color = { 175 40 65 }
+				}
+				b_sallanches = {
+					province = 16281
+					
+					color = { 175 40 65 }
+				}
+			}
+			c_chablais = { # Chablais (Pagus Caput Lacensis)
+				color = { 150 90 120 }
+				b_chablais = {
+					province = 16282
+					
+					color = { 175 40 65 }
+				}
+				b_thonon_les_bains = {
+					province = 2036
+					
+					color = { 175 40 65 }
+				}
+				b_evian = {
+					province = 16283
+					
+					color = { 175 40 65 }
+				}
+				b_aulps = {
+					province = 26976
+					
+					color = { 175 40 65 }
+				}
+				b_yvoire = {
+					province = 26977
+					
+					color = { 175 40 65 }
+					
+					cultural_names = {
+						name_list_occitan = cn_ivouere
+						name_list_catalan = cn_ivouere
+					}
+				}
+				b_allinges = {
+					province = 27050
+					
+					color = { 175 40 65 }
+				}
+				b_aigle = {
+					province = 2038
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_aelen
+						name_list_franconian = cn_aelen
+						name_list_saxon = cn_aelen
+						name_list_swabian = cn_aelen
+						name_list_bavarian = cn_aelen
+					}
+				}
+				b_martigny = {
+					province = 16273
+					
+					color = { 175 40 65 }
+				}
+			}
+			c_saint_maurice = { # Agaune / St-Maurice Abbey
+				color = { 135 65 90 }
+				b_saint_maurice = {
+					province = 16269
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_sankt_moritz
+						name_list_franconian = cn_sankt_moritz
+						name_list_saxon = cn_sankt_moritz
+						name_list_swabian = cn_sankt_moritz
+						name_list_bavarian = cn_sankt_moritz
+						name_list_roman = cn_sancti_mauritii
+					}
+				}
+				b_martigny_real = {
+					province = 2039
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_martinach
+						name_list_franconian = cn_martinach
+						name_list_saxon = cn_martinach
+						name_list_swabian = cn_martinach
+						name_list_bavarian = cn_martinach
+					}
+				}
+			}
+			c_valais = { # Valais (Pagus Vallensis)
+				color = { 135 65 90 }
+				b_sion = {
+					province = 16270
+					
+					color = { 90 5 25 }
+					
+					cultural_names = {
+						name_list_frankish = cn_sitten
+						name_list_franconian = cn_sitten
+						name_list_saxon = cn_sitten
+						name_list_swabian = cn_sitten
+						name_list_bavarian = cn_sitten
+						name_list_occitan = cn_sion
+						name_list_norman = cn_sion
+						name_list_french = cn_sion
+						name_list_catalan = cn_seduno
+						name_list_italian = cn_seduno
+						name_list_cisalpine = cn_seduno
+						name_list_sicilian = cn_seduno
+					}
+				}
+				b_sierre = {
+					province = 16272
+					
+					color = { 90 5 25 }
+					
+					cultural_names = {
+						name_list_frankish = cn_siders
+						name_list_franconian = cn_siders
+						name_list_saxon = cn_siders
+						name_list_swabian = cn_siders
+						name_list_bavarian = cn_siders
+						name_list_occitan = cn_sierro
+						name_list_norman = cn_sierre
+						name_list_french = cn_sierre
+						name_list_catalan = cn_sierro
+						name_list_italian = cn_sierro
+						name_list_cisalpine = cn_sierro
+						name_list_sicilian = cn_sierro
+					}
+				}
+				b_brig = {
+					province = 16271
+					
+					color = { 90 5 25 }
+					
+					cultural_names = {
+						name_list_frankish = cn_brig
+						name_list_franconian = cn_brig
+						name_list_saxon = cn_brig
+						name_list_swabian = cn_brig
+						name_list_bavarian = cn_brig
+						name_list_occitan = cn_brigue
+						name_list_norman = cn_brigue
+						name_list_french = cn_brigue
+					}
+				}
+				b_leuk = {
+					province = 26978
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_leuk
+						name_list_franconian = cn_leuk
+						name_list_saxon = cn_leuk
+						name_list_swabian = cn_leuk
+						name_list_bavarian = cn_leuk
+						name_list_norman = cn_loeche
+						name_list_french = cn_loeche
+					}
+				}
+				b_visp = {
+					province = 26979
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_visp
+						name_list_franconian = cn_visp
+						name_list_saxon = cn_visp
+						name_list_swabian = cn_visp
+						name_list_bavarian = cn_visp
+					}
+				}
+			}
+		}
+		d_lyon = {
+			color = { 130 45 70 }
+			capital = c_lyon
+
+			c_bresse = { # Bresse (Pagus Brixiensis)
+				color = { 130 45 70 }
+				b_bourg = {
+					province = 2071
+					
+					color = { 199 82 112 }
+				}
+				b_saint_amour = {
+					province = 16350
+					
+					color = { 199 82 112 }
+				}
+				b_bage = {
+					province = 16351
+					
+					color = { 199 82 112 }
+				}
+				b_chatillon_les_dombes = {
+					province = 16352
+					
+					color = { 199 82 112 }
+				}
+				b_romenay = {
+					province = 16353
+					
+					color = { 199 82 112 }
+				}
+				b_nantua = {
+					province = 16354
+					
+					color = { 199 82 112 }
+				}
+				b_poncin = {
+					province = 27055
+					
+					color = { 199 82 112 }
+				}
+			}
+			c_lyon = { # Lyonnais (Pagus Lugdunensis)
+				color = { 130 45 70 }
+				b_lyon = {
+					province = 2065
+					
+					color = { 95 6 70 }
+				}
+				b_anse = {
+					province = 16287
+					
+					color = { 95 6 70 }
+				}
+				b_brignais = {
+					province = 16289
+					
+					color = { 95 6 70 }
+				}
+				b_givors = {
+					province = 16284
+					
+					color = { 95 6 70 }
+				}
+				b_savigny = {
+					province = 16291
+					
+					color = { 85 6 70 }
+				}
+			}
+			c_dombes = { # Dombes / Franc-Lyonnais
+				color = { 140 55 80 }
+				b_dombes = {
+					province = 16285
+					
+					color = { 95 6 70 }
+				}
+				b_trevoux = {
+					province = 16288
+					
+					color = { 95 6 70 }
+				}
+				b_villars = {
+					province = 2070
+					
+					color = { 95 6 70 }
+				}
+				b_montluel = {
+					province = 27048
+					
+					color = { 85 6 70 }
+				}
+				b_varax = {
+					province = 16286
+					
+					color = { 95 6 70 }
+				}
+			}
+			c_beaujeu = { # Beaujolais (Pagus Bellijocensis)
+				color = { 135 50 75 }
+				b_beaujeu = {
+					province = 2301
+					
+					color = { 85 6 70 }
+				}
+				b_limas = {
+					province = 16290
+					
+					color = { 85 6 70 }
+				}
+				b_charlieu = {
+					province = 16292
+					
+					color = { 85 6 70 }
+				}
+				b_pizay = {
+					province = 16293
+					
+					color = { 85 6 70 }
+				}
+				b_thizy_beaujeu = {
+					province = 26986
+					
+					color = { 85 6 70 }
+				}
+				b_lay_beaujeu = {
+					province = 26987
+					
+					color = { 85 6 70 }
+				}
+			}
+			c_forez = { # Forez (Pagus Forensis)
+				color = { 140 55 80 }
+				b_feurs = {
+					province = 2297
+					
+					color = { 166 28 127 }
+				}
+				b_montbrison = {
+					province = 2298
+					
+					color = { 166 28 127 }
+				}
+				b_saint_etienne = {
+					province = 16294
+					
+					color = { 166 28 127 }
+				}
+				b_saint_bonnet = {
+					province = 16297
+					
+					color = { 166 28 127 }
+				}
+				b_jourcey = {
+					province = 16298
+					
+					color = { 166 28 127 }
+				}
+				b_donzy_forez = {
+					province = 26990
+					
+					color = { 166 28 127 }
+				}
+			}
+			c_roanne = { # Roannais (Pagus Rodanensis)
+				color = { 125 42 68 }
+				b_roanne = {
+					province = 2305
+					
+					color = { 166 28 127 }
+				}
+				b_changy = {
+					province = 16295
+					
+					color = { 166 28 127 }
+				}
+				b_pommiers = {
+					province = 16296
+					
+					color = { 166 28 127 }
+				}
+				b_urfe = {
+					province = 26988
+					
+					color = { 166 28 127 }
+				}
+				b_solore = {
+					province = 26989
+					
+					color = { 166 28 127 }
+				}
+			}
+		}
+		d_dauphine = {
+			color = { 165 85 75 }
+			capital = c_viennois
+
+			c_viennois = { # Viennois (Pagus Viennensis)
+				color = { 165 85 75 }
+				b_vienne = {
+					province = 2033
+					
+					color = { 120 10 80 }
+				}
+				b_la_tour_du_pin = {
+					province = 16309
+					
+					color = { 120 10 80 }
+				}
+				b_bressieux = {
+					province = 16310
+					
+					color = { 120 10 80 }
+				}
+				b_paladru = {
+					province = 16311
+					
+					color = { 120 10 80 }
+				}
+				b_bron = {
+					province = 16312
+					
+					color = { 120 10 80 }
+				}
+				b_briord = {
+					province = 16313
+					
+					color = { 120 10 80 }
+				}
+				b_clermont_viennois = {
+					province = 16314
+					
+					color = { 120 10 80 }
+				}
+				b_bourgoin = {
+					province = 16315
+					
+					color = { 120 10 80 }
+				}
+				b_maubec = {
+					province = 16316
+					
+					color = { 120 10 80 }
+				}
+			}
+			c_viviers = { # Vivarais (Pagus Vivariensis)
+				color = { 165 85 75 }
+				b_viviers = {
+					province = 16300
+					
+					color = { 195 70 95 }
+				}
+				b_aubenas = {
+					province = 2063
+					
+					color = { 195 70 95 }
+				}
+				b_privas = {
+					province = 16299
+					
+					color = { 195 70 95 }
+				}
+				b_saint_saturnin = {
+					province = 16302
+					
+					color = { 195 70 95 }
+				}
+				b_chalancon = {
+					province = 16303
+					
+					color = { 195 70 95 }
+				}
+				b_joyeuse = {
+					province = 16304
+					
+					color = { 130 120 230 }
+				}
+				b_cruas = {
+					province = 16305
+					
+					color = { 130 120 230 }
+				}
+				b_tournon = {
+					province = 16306
+					
+					color = { 195 70 95 }
+				}
+				b_saint_felicien = {
+					province = 16307
+					
+					color = { 195 70 95 }
+				}
+				b_crussol = {
+					province = 16308
+					
+					color = { 195 70 95 }
+				}
+			}
+			c_gresivaudan = { # Grésivaudan (Pagus Gratianopolitanus)
+				color = { 165 85 75 }
+				b_grenoble = {
+					province = 2030
+					
+					color = { 120 10 80 }
+				}
+				b_vizzile = {
+					province = 16324
+					
+					color = { 120 10 80 }
+				}
+				b_sermorens = {
+					province = 2032
+					
+					color = { 120 10 80 }
+				}
+				b_saint_antoine = {
+					province = 16325
+					
+					color = { 120 10 80 }
+				}
+				b_theys = {
+					province = 16326
+					
+					color = { 120 10 80 }
+				}
+				b_vif = {
+					province = 16327
+					
+					color = { 120 10 80 }
+				}
+				b_sassenage = {
+					province = 16328
+					
+					color = { 120 10 80 }
+				}
+			}
+			c_albon = { # Albon / Viennois South
+				color = { 165 85 75 }
+				b_albon = {
+					province = 16317
+					
+					color = { 195 70 95 }
+				}
+				b_hauterives = {
+					province = 16318
+					
+					color = { 195 70 95 }
+				}
+				b_tain_rhone = {
+					province = 2064
+					
+					color = { 195 70 95 }
+				}
+				b_mantaille = {
+					province = 16319
+					
+					color = { 195 70 95 }
+				}
+				b_saint_donat = {
+					province = 16321
+					
+					color = { 195 70 95 }
+				}
+			}
+			c_annonay = { # Annonay / Upper Vivarais
+				color = { 155 75 85 }
+				b_annonay = {
+					province = 3258
+					
+					color = { 195 70 95 }
+				}
+				b_condrieu = {
+					province = 16323
+					
+					color = { 195 70 95 }
+				}
+				b_mahun = {
+					province = 16320
+					
+					color = { 195 70 95 }
+				}
+				b_thorrenc = {
+					province = 16322
+					
+					color = { 195 70 95 }
+				}
+			}
+		}
+		d_upper_burgundy = {
+			color = { 140 35 55 }
+			capital = c_besancon
+
+			c_portois = { # Portois (Pagus Portensis)
+				color = { 140 35 55 }
+				b_port_sur_saone = {
+					province = 16337
+
+					color = { 139 20 38 }
+				}
+				b_rupt = {
+					province = 16338
+					
+					color = { 139 20 38 }
+				}
+				b_rougemont = {
+					province = 16339
+					
+					color = { 139 20 38 }
+				}
+				b_gy = {
+					province = 16340
+					
+					color = { 139 20 38 }
+				}
+				b_vesoul = {
+					province = 2077
+					
+					color = { 139 20 38 }
+				}
+				b_luxeuil = {
+					province = 2192
+
+					color = { 139 20 38 }
+				}
+				b_rioz = {
+					province = 16341
+
+					color = { 139 20 38 }
+				}
+				b_lure = {
+					province = 16342
+
+					color = { 139 20 38 }
+				}
+				b_fontenoy = {
+					province = 16611
+
+					color = { 75 75 125 }
+				}
+			}
+			c_escuens = { # Scoding / Escuens (Pagus Scodingorum)
+				color = { 140 35 55 }
+				b_salins = {
+					province = 2072
+					
+					color = { 170 35 70 }
+				}
+				b_saint_claude = {
+					province = 16343
+					
+					color = { 199 82 112 }
+				}
+				b_lons_le_saunier = {
+					province = 16344
+					
+					color = { 170 35 70 }
+				}
+				b_clairvaux_les_lacs = {
+					province = 2457
+					
+					color = { 199 82 112 }
+				}
+				b_champagnole = {
+					province = 16345
+					
+					color = { 199 82 112 }
+				}
+				b_poligny = {
+					province = 16346
+					
+					color = { 199 82 112 }
+				}
+				b_arlay = {
+					province = 16347
+					
+					color = { 199 82 112 }
+				}
+				b_dramelay = {
+					province = 16348
+					
+					color = { 199 82 112 }
+				}
+				b_cuiseaux = {
+					province = 16349
+					
+					color = { 199 82 112 }
+				}
+			}
+			c_dole = { # Amaous (Pagus Amausensis)
+				color = { 140 35 55 }
+				b_amous = {
+					province = 16360
+					
+					color = { 170 35 70 }
+				}
+				b_dole = {
+					province = 2458
+					
+					color = { 170 35 70 }
+				}
+				b_estrabonne = {
+					province = 16355
+					
+					color = { 139 10 38 }
+				}
+				b_auxonne = {
+					province = 2191
+					
+					color = { 170 35 70 }
+				}
+				b_quingey = {
+					province = 16356
+					
+					color = { 170 35 70 }
+				}
+				b_losne = {
+					province = 16357
+					
+					color = { 170 35 70 }
+				}
+				b_pesmes = {
+					province = 16359
+					
+					color = { 170 35 70 }
+				}
+				b_seurre = {
+					province = 27054
+					
+					color = { 170 35 70 }
+				}
+			}
+			c_besancon = { # Lowland Varais (Pagus Varascorum)
+				color = { 140 35 55 }
+				b_besancon = {
+					province = 2076
+					
+					color = { 139 10 38 }
+				}
+				b_baume = {
+					province = 16330
+					
+					color = { 139 10 38 }
+				}
+				b_rigney = {
+					province = 16332
+					
+					color = { 139 10 38 }
+				}
+				b_arguel = {
+					province = 16335
+					
+					color = { 139 10 38 }
+				}
+				b_montfaucon = {
+					province = 16336
+					
+					color = { 139 10 38 }
+				}
+				b_ornans = {
+					province = 2459
+					
+					color = { 139 10 38 }
+				}
+			}
+			c_pontarlier = { # High Jura / Pontarlier
+				color = { 150 45 65 }
+				b_pontarlier = {
+					province = 16329
+					
+					color = { 170 35 70 }
+				}
+				b_morteau = {
+					province = 2075
+					
+					color = { 139 10 38 }
+				}
+				b_maiche = {
+					province = 16334
+					
+					color = { 139 10 38 }
+				}
+				b_cicon = {
+					province = 16333
+					
+					color = { 139 10 38 }
+				}
+				b_neuchatel_urtiere = {
+					province = 16331
+					
+					color = { 139 10 38 }
+				}
+			}
+			c_elsgau = { # Elsgau / Ajoie (Pagus Alsgaugensis)
+				color = { 120 50 85 }
+				b_porrentruy = {
+					province = 16376
+
+					color = { 215 200 215 }
+					
+					cultural_names = {
+						name_list_franconian = cn_pruntrut
+						name_list_saxon = cn_pruntrut
+						name_list_swabian = cn_pruntrut
+						name_list_bavarian = cn_pruntrut
+					}
+				}
+				b_saignelegier = {
+					province = 16377
+
+					color = { 255 215 205 }
+					
+					cultural_names = {
+						name_list_franconian = cn_sankt_leodegar
+						name_list_saxon = cn_sankt_leodegar
+						name_list_swabian = cn_sankt_leodegar
+						name_list_bavarian = cn_sankt_leodegar
+					}
+				}
+				b_saint_ursanne = {
+					province = 16378
+
+					color = { 255 215 205 }
+					
+					cultural_names = {
+						name_list_franconian = cn_sankt_ursitz
+						name_list_saxon = cn_sankt_ursitz
+						name_list_swabian = cn_sankt_ursitz
+						name_list_bavarian = cn_sankt_ursitz
+					}
+				}
+				b_montbelliard = {
+					province = 2057
+
+					color = { 215 200 215 }
+				}
+				b_belfort = {
+					province = 16361
+
+					color = { 215 200 215 }
+				}
+				b_hericourt = {
+					province = 16362
+
+					color = { 215 200 215 }
+				}
+			}
+		}
+		d_transjurania = {
+			color = { 120 50 85 }
+			capital = c_vaud
+
+			c_bern = { # Üechtland / Ufgau (Thun)
+				color = { 120 50 85 }
+				b_thun = {
+					province = 2047
+					
+					color = { 139 30 10 }
+				}
+				b_bern = {
+					province = 2046
+					
+					color = { 139 30 10 }
+				}
+				b_interlaken = {
+					province = 16363
+					
+					color = { 139 30 10 }
+				}
+				b_murten = {
+					province = 16364
+					
+					color = { 139 30 10 }
+				}
+				b_tellenburg = {
+					province = 16365
+					
+					color = { 90 5 15 }
+				}
+				b_laupen = {
+					province = 26981
+					
+					color = { 90 5 15 }
+				}
+				b_koniz = {
+					province = 26982
+					
+					color = { 90 5 15 }
+				}
+				b_grasburg = {
+					province = 26983
+					
+					color = { 90 5 15 }
+				}
+			}
+			c_aargau = { # Oberaargau / Bargengau
+				color = { 120 50 85 }
+				b_bargen = {
+					province = 27083
+					
+					color = { 150 70 15 }
+				}
+				b_biel = {
+					province = 2049
+					
+					color = { 150 70 15 }
+					
+					cultural_names = {
+						name_list_french = cn_bienne
+						name_list_norman = cn_bienne
+						name_list_occitan = cn_bienne
+					}
+				}
+				b_utzenstorf = {
+					province = 16366
+					
+					color = { 150 70 15 }
+				}
+				b_emmental = {
+					province = 16367
+					
+					color = { 150 70 15 }
+				}
+				b_burgdorf = {
+					province = 16368
+					
+					color = { 150 70 15 }
+				}
+				b_wolhusen = {
+					province = 16369
+					
+					color = { 150 70 15 }
+				}
+			}
+			c_ostaargau = { # Unteraargau (Pagus Aragaugensis)
+				color = { 120 50 85 }
+				b_aargau = {
+					province = 16371
+
+					color = { 255 215 205 }
+				}
+				b_lenzburg = {
+					province = 16370
+
+					color = { 255 215 205 }
+				}
+				b_zofingen = {
+					province = 16372
+					
+					color = { 150 70 15 }
+				}
+				b_sempach = {
+					province = 26984
+					
+					color = { 150 70 15 }
+				}
+			}
+			c_sornegau = { # Sornegau (Pagus Sornagaugensis)
+				color = { 120 50 85 }
+				b_solothurn = {
+					province = 27085
+
+					color = { 255 215 205 }
+					
+					cultural_names = {
+						name_list_french = cn_soleure
+						name_list_occitan = cn_soleure
+						name_list_norman = cn_soleure
+						name_list_italian = cn_soletta
+						name_list_cisalpine = cn_soletta
+						name_list_roman = cn_salodurum
+					}
+				}
+				b_delemont = {
+					province = 16379
+
+					color = { 255 215 205 }
+					
+					cultural_names = {
+						name_list_franconian = cn_delsberg
+						name_list_saxon = cn_delsberg
+						name_list_swabian = cn_delsberg
+						name_list_bavarian = cn_delsberg
+					}
+				}
+				b_moutier = {
+					province = 16380
+
+					color = { 255 215 205 }
+					
+					cultural_names = {
+						name_list_franconian = cn_munster
+						name_list_saxon = cn_munster
+						name_list_swabian = cn_munster
+						name_list_bavarian = cn_munster
+					}
+				}
+			}
+			c_sisgau = { # Sisgau (Pagus Sisgaugensis)
+				color = { 120 50 85 }
+				b_sisgau = {
+					province = 27087
+
+					color = { 255 215 205 }
+				}
+				b_frohburg = {
+					province = 16381
+
+					color = { 255 215 205 }
+				}
+				b_liestal = {
+					province = 16382
+
+					color = { 255 215 205 }
+				}
+			}
+			c_vaud = { # Vaud South / Lausanne (Pagus Waldensis)
+				color = { 120 50 85 }
+				b_avenches = {
+					province = 16387
+					
+					color = { 139 30 10 }
+					
+					cultural_names = {
+						name_list_franconian = cn_wiflisburg
+						name_list_saxon = cn_wiflisburg
+						name_list_swabian = cn_wiflisburg
+						name_list_bavarian = cn_wiflisburg
+					}
+				}
+				b_lausanne = {
+					province = 2037
+					
+					color = { 139 30 10 }
+				}
+				b_payerne = {
+					province = 16386
+					
+					color = { 139 30 10 }
+					
+					cultural_names = {
+						name_list_franconian = cn_peterlingen
+						name_list_saxon = cn_peterlingen
+						name_list_swabian = cn_peterlingen
+						name_list_bavarian = cn_peterlingen
+					}
+				}
+				b_aubonne = {
+					province = 16388
+					
+					color = { 139 30 10 }
+					
+					cultural_names = {
+						name_list_franconian = cn_albona
+						name_list_saxon = cn_albona
+						name_list_swabian = cn_albona
+						name_list_bavarian = cn_albona
+					}
+				}
+				b_vevey = {
+					province = 26980
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_vivis
+						name_list_franconian = cn_vivis
+						name_list_saxon = cn_vivis
+						name_list_swabian = cn_vivis
+						name_list_bavarian = cn_vivis
+					}
+				}
+				b_romont = {
+					province = 27092
+					
+					color = { 90 5 15 }
+				}
+				b_gruyeres = {
+					province = 16389
+					
+					color = { 90 5 15 }
+					
+					cultural_names = {
+						name_list_frankish = cn_greyerz
+						name_list_franconian = cn_greyerz
+						name_list_saxon = cn_greyerz
+						name_list_swabian = cn_greyerz
+						name_list_bavarian = cn_greyerz
+					}
+				}
+				b_freibourg = {
+					province = 16385
+					
+					color = { 139 30 10 }
+					
+					cultural_names = {
+						name_list_franconian = cn_freiburg
+						name_list_saxon = cn_freiburg
+						name_list_swabian = cn_freiburg
+						name_list_bavarian = cn_freiburg
+					}
+				}
+			}
+			c_neuchatel = { # Orbe / Neuchâtel (Pagus Urbensis)
+				color = { 130 60 95 }
+				b_orbe = {
+					province = 16375
+					
+					color = { 139 30 10 }
+				}
+				b_yverdon = {
+					province = 16373
+					
+					color = { 135 55 45 }
+					
+					cultural_names = {
+						name_list_frankish = cn_iferten
+						name_list_franconian = cn_iferten
+						name_list_saxon = cn_iferten
+						name_list_swabian = cn_iferten
+						name_list_bavarian = cn_iferten
+					}
+				}
+				b_grandson = {
+					province = 2074
+					
+					color = { 135 55 45 }
+					
+					cultural_names = {
+						name_list_frankish = cn_gransee
+						name_list_franconian = cn_gransee
+						name_list_saxon = cn_gransee
+						name_list_swabian = cn_gransee
+						name_list_bavarian = cn_gransee
+					}
+				}
+				b_neuchatel = {
+					province = 2460
+					
+					color = { 135 55 45 }
+					
+					cultural_names = {
+						name_list_frankish = cn_neuenburg
+						name_list_franconian = cn_neuenburg
+						name_list_saxon = cn_neuenburg
+						name_list_swabian = cn_neuenburg
+						name_list_bavarian = cn_neuenburg
+					}
+				}
+				b_valangin = {
+					province = 27093
+					
+					color = { 139 30 10 }
+				}
+				b_vautravers = {
+					province = 27094
+					
+					color = { 139 30 10 }
+				}
+				b_erguel = {
+					province = 16374
+					
+					color = { 135 55 45 }
+				}
+				b_anestre = {
+					province = 27084
+					
+					color = { 139 30 10 }
+				}
+			}
+		}
+	}

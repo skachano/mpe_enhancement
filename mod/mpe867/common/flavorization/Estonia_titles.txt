@@ -1,0 +1,176 @@
+﻿# MPE 867: +1 Tier-Shifted Flavorization (source: mpe/Estonia_titles.txt)
+### Estonian ###
+
+baron_estonia = {
+	type = character
+	special = holder
+	tier = county
+	priority = 7
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+barony_estonia = {
+	type = title
+	tier = county
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}
+
+count_estonia_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+count_estonia_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+county_estonia = {
+	type = title
+	tier = duchy
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}
+
+duke_estonia_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+duke_estonia_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+duchy_estonia = {
+	type = title
+	tier = kingdom
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}
+
+king_estonia_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+king_estonia_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 70
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+kingdom_estonia = {
+	type = title
+	tier = empire
+	priority = 47
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}
+
+independent_duke_estonia_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	flavourization_rules = { only_independent = yes }
+	priority = 30
+	governments = {  tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+independent_duke_estonia_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	flavourization_rules = { only_independent = yes }
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+independent_duchy_estonia = {
+	type = title
+	tier = kingdom
+	flavourization_rules = { only_independent = yes }
+	priority = 30
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}
+
+independent_king_estonia_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	flavourization_rules = { only_independent = yes }
+	priority = 70
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+independent_king_estonia_female = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	flavourization_rules = { only_independent = yes }
+	priority = 70
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+	flavourization_rules = { top_liege = no }
+}
+
+independent_kingdom_estonia = {
+	type = title
+	tier = empire
+	flavourization_rules = { only_independent = yes }
+	priority = 47
+	governments = { tribal_government feudal_government }
+	name_lists = { name_list_estonian  }
+}

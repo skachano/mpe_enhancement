@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "macro_region": "east_se_asia",
+  "file_id": "titular_hegemonies",
+  "start_date": "867-01-01",
+  "status": "reviewed",
+  "revision": 3,
+  "last_updated": "2026-12-27",
+  "titles": {
+    "h_zhongyuan": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        130,
+        123,
+        23
+      ],
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "english_name": "Zhongyuan",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "e_zhongyuan"
+        ],
+        "historical_entity": "Zhongyuan (Central Plains Macro-Region, Titular Division Era)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/02_china.txt"
+        ],
+        "notes": "Titular Chinese macro-regional division title (Zhongyuan (Central Plains Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_yongliang": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        181,
+        64,
+        32
+      ],
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "english_name": "Yongliang",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "e_yongliang"
+        ],
+        "historical_entity": "Yongliang (Guanzhong-Hexi Macro-Region, Titular Division Era)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/02_china.txt"
+        ],
+        "notes": "Titular Chinese macro-regional division title (Yongliang (Guanzhong-Hexi Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_jingyang": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        109,
+        130,
+        58
+      ],
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "english_name": "Jingyang",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "e_jingyang"
+        ],
+        "historical_entity": "Jingyang (Jingchu-Jiangnan Macro-Region, Titular Division Era)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/02_china.txt"
+        ],
+        "notes": "Titular Chinese macro-regional division title (Jingyang (Jingchu-Jiangnan Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_liangyi": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        60,
+        150,
+        190
+      ],
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "english_name": "Liangyi",
+      "cultural_names": {},
+      "based_on": {
+        "mpe_titles": [
+          "e_liangyi"
+        ],
+        "historical_entity": "Liangyi (Ba-Shu / Sichuan-Yunnan Macro-Region, Titular Division Era)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/02_china.txt"
+        ],
+        "notes": "Titular Chinese macro-regional division title (Liangyi (Ba-Shu / Sichuan-Yunnan Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+      },
+      "historicity_867": null,
+      "children": []
+    },
+    "h_lingnan": {
+      "tier": "h",
+      "parent": null,
+      "capital": null,
+      "color": [
+        232,
+        168,
+        71
+      ],
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "english_name": "Lingnan",
+      "cultural_names": {
+        "name_list_vietnamese": "cn_nam_viet"
+      },
+      "based_on": {
+        "mpe_titles": [
+          "e_lingnan"
+        ],
+        "historical_entity": "Lingnan (Southern Yue Macro-Region, Titular Division Era)",
+        "historical_type": "empire",
+        "sources": [
+          "existing_mods/3726274827/common/landed_titles/02_china.txt"
+        ],
+        "notes": "Titular Chinese macro-regional division title (Lingnan (Southern Yue Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+      },
+      "historicity_867": null,
+      "children": []
+    }
+  }
+}

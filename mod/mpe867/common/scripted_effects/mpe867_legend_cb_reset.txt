@@ -1,0 +1,17 @@
+﻿# MPE 867: Mythical Legend Completion Reset for mpe867_imperial_conquest_cb (§4.6)
+
+mpe867_mythical_legend_restore_imperial_cb_effect = {
+	remove_character_flag = mpe867_used_imperial_conquest_cb
+	if = {
+		limit = { $TYPE$ = heroic }
+		add_character_flag = mpe867_legend_heroic_discount
+	}
+	else_if = {
+		limit = { $TYPE$ = legitimizing }
+		add_character_flag = mpe867_legend_legitimizing_discount
+	}
+	else_if = {
+		limit = { $TYPE$ = holy }
+		add_character_flag = mpe867_legend_holy_discount
+	}
+}

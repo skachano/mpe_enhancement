@@ -1,0 +1,1563 @@
+	k_saxony = {
+		color = { 120 25 25 }
+
+		capital = c_dessau
+
+		can_create = {
+			trigger_if = {
+				limit = {
+					is_ai = yes
+				}
+				OR = {
+					culture = culture:old_saxon
+					culture = culture:anglo_saxon
+				}
+			}
+		}
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+
+		d_holstein = {
+			color = { 172 112 112 }
+			capital = c_hamburg
+
+			c_ditmarschen = { # Dithmarschen (Pagus Thiatmaresgaho)
+				color = { 165 95 100 }
+				b_ditmarschen = {
+					province = 2797
+					
+					color = { 165 95 100 }
+				}
+				b_meldorf = {
+					province = 16791
+					
+					color = { 165 95 100 }
+				}
+				b_heide = {
+					province = 16792
+					
+					color = { 165 95 100 }
+				}
+				b_brunsbuttel = {
+					province = 16793
+					
+					color = { 165 95 100 }
+				}
+			}
+			c_holstein = { # Holsatia & Stör Valley (Pagus Holsatorum)
+				color = { 175 100 115 }
+				b_segeberg = {
+					province = 16794
+					
+					color = { 165 95 100 }
+				}
+				b_neumunster = {
+					province = 2799
+					
+					color = { 165 95 100 }
+				}
+				b_rendsborg = {
+					province = 16795
+					
+					color = { 165 95 100 }
+				}
+				b_kellinghausen = {
+					province = 16796
+					
+					color = { 165 95 100 }
+				}
+				b_hanerau = {
+					province = 16797
+					
+					color = { 165 95 100 }
+				}
+				b_itzehoe = {
+					province = 2798
+					
+					color = { 165 95 100 }
+				}
+				b_steinburg = {
+					province = 16783
+					
+					color = { 165 95 100 }
+				}
+			}
+			c_stormarn = { # Stormarn (Pagus Sturmariorum)
+				color = { 175 100 115 }
+				b_pinneberg = {
+					province = 16781
+					
+					color = { 165 95 100 }
+				}
+				b_wedel = {
+					province = 16782
+					
+					color = { 165 95 100 }
+				}
+				b_ahrensburg = {
+					province = 2805
+
+					color = { 220 170 125 }
+				}
+				b_wohldorf = {
+					province = 16784
+
+					color = { 220 170 125 }
+				}
+			}
+			c_hamburg = { # Hammaburg / Stormarn South
+				color = { 220 170 125 }
+				b_sollenberge = {
+					province = 16760
+
+					color = { 220 170 125 }
+				}
+				b_hamburg = {
+					province = 2802
+
+					color = { 220 170 125 }
+				}
+				b_hachede = {
+					province = 16761
+
+					color = { 220 170 125 }
+				}
+			}
+		}
+		d_bremen = {
+			color = { 178 24 23 }
+			capital = c_bremen
+
+			c_wursten = { # Wursten / Land Wursten
+				color = { 165 95 100 }
+				b_sieveren = {
+					province = 16789
+					
+					color = { 175 100 115 }
+				}
+				b_geestemunde = {
+					province = 16790
+					
+					color = { 175 100 115 }
+				}
+			}
+			c_hadeln = { # Hadeln & Ritzebüttel (Pagus Haduloha)
+				color = { 165 95 100 }
+				b_hadeln = {
+					province = 16787
+					
+					color = { 175 100 115 }
+				}
+				b_ritzebuttel = {
+					province = 16788
+					
+					color = { 175 100 115 }
+				}
+				b_bederkesa = {
+					province = 2791
+					
+					color = { 175 100 115 }
+				}
+				b_cuxhaven = {
+					province = 2792
+					
+					color = { 175 100 115 }
+				}
+			}
+			c_stade = { # Heilangau West / Stade (Pagus Heilanga)
+				color = { 175 100 115 }
+				b_stade = {
+					province = 2795
+					
+					color = { 175 100 115 }
+				}
+				b_harsefeld = {
+					province = 16785
+
+					color = { 220 170 125 }
+				}
+				b_horneburg = {
+					province = 16786
+
+					color = { 220 170 125 }
+				}
+			}
+			c_wigmodia = { # Wigmodia (Pagus Wigmodi)
+				color = { 210 85 95 }
+				b_lesum = {
+					province = 16663
+
+					color = { 220 95 95 }
+	
+					cultural_names = {
+						name_list_anglo_saxon = cn_liestmunde
+						name_list_old_saxon = cn_liestmunde
+						name_list_norse = cn_liestmunde
+						name_list_danish = cn_liestmunde
+						name_list_norwegian = cn_liestmunde
+						name_list_swedish = cn_liestmunde
+						name_list_saxon = cn_liestmunde
+						name_list_bavarian = cn_liestmunde
+						name_list_franconian = cn_liestmunde
+						name_list_swabian = cn_liestmunde
+					}
+				}
+				b_blumenthal = {
+					province = 16664
+
+					color = { 220 95 95 }
+				}
+				b_osterholz = {
+					province = 16665
+
+					color = { 220 95 95 }
+				}
+				b_vorde = {
+					province = 16666
+
+					color = { 220 95 95 }
+				}
+			}
+			c_bremen = { # Bremen & Zeven–Heeslingen (Wigmodia South / Heilangau)
+				color = { 220 95 95 }
+				b_bremen = {
+					province = 2793
+
+					color = { 220 95 95 }
+				}
+				b_zeven = {
+					province = 2796
+
+					color = { 220 95 95 }
+				}
+				b_arahem = {
+					province = 16662
+
+					color = { 220 95 95 }
+				}
+				b_heslinge = {
+					province = 16669
+
+					color = { 220 95 95 }
+				}
+			}
+			c_verden = { # Sturmigau / Verden (Pagus Sturmi)
+				color = { 220 85 80 }
+				b_verden = {
+					province = 2794
+
+					color = { 220 95 95 }
+				}
+				b_rotenburg = {
+					province = 16667
+
+					color = { 220 95 95 }
+				}
+			}
+			c_oldenburg = { # Ammergau (Pagus Ammeri)
+				color = { 195 95 70 }
+				b_oldenburg = {
+					province = 2438
+
+					color = { 195 95 70 }
+				}
+				b_stedingen = {
+					province = 16689
+
+					color = { 195 95 70 }
+				}
+				b_westerstede = {
+					province = 16690
+
+					color = { 195 95 70 }
+				}
+				b_rastede = {
+					province = 16691
+
+					color = { 195 95 70 }
+				}
+			}
+			c_lerigau = { # Lerigau (Pagus Leri)
+				color = { 235 95 85 }
+				b_wildeshausen = {
+					province = 2442
+
+					color = { 195 95 70 }
+				}
+				b_delmenhorst = {
+					province = 16692
+
+					color = { 195 95 70 }
+				}
+				b_wardenburg = {
+					province = 16693
+
+					color = { 195 95 70 }
+				}
+			}
+		}
+		d_westfalen = {
+			color = { 240 160 90 }
+			capital = c_munster
+
+			c_saterland = { # Saterland / Sagelterland (Münsterland NW)
+				color = { 250 170 65 }
+				b_oite = {
+					province = 16698
+
+					color = { 250 170 65 }
+				}
+				b_saterland = {
+					province = 2441
+
+					color = { 250 170 65 }
+				}
+			}
+			c_agradingau = { # Agradingau / Emsland (Pagus Agradingon)
+				color = { 230 175 110 }
+				b_lathen = {
+					province = 16704
+
+					color = { 250 170 65 }
+				}
+				b_meppen = {
+					province = 2439
+
+					color = { 250 170 65 }
+				}
+			}
+			c_hasegau = { # Hasegau (Pagus Hasegowe)
+				color = { 240 160 90 }
+				b_weres = {
+					province = 16696
+
+					color = { 240 160 90 }
+				}
+				b_cloppenburg = {
+					province = 2445
+
+					color = { 240 160 90 }
+				}
+				b_loningen = {
+					province = 16697
+
+					color = { 250 170 65 }
+				}
+			}
+			c_dersagau = { # Dersagau (Pagus Dersaburg)
+				color = { 250 170 65 }
+				b_dersaburg = {
+					province = 16699
+
+					color = { 240 160 90 }
+				}
+				b_vechta = {
+					province = 2444
+
+					color = { 240 160 90 }
+				}
+				b_kalvelage = {
+					province = 16700
+
+					color = { 240 160 90 }
+				}
+			}
+			c_bentheim = { # Obergrafschaft Bentheim (Pagus Tubalgo Edge)
+				color = { 250 170 65 }
+				b_bentheim = {
+					province = 2430
+
+					color = { 250 170 65 }
+				}
+				b_nordhorn = {
+					province = 16705
+
+					color = { 250 170 65 }
+				}
+			}
+			c_tecklenburg = { # Tecklenburg / Venkigau–Grevengau
+				color = { 250 170 65 }
+				b_tecklenburg = {
+					province = 16701
+
+					color = { 250 170 65 }
+				}
+				b_ibbenburen = {
+					province = 2446
+
+					color = { 240 160 90 }
+				}
+				b_lingen = {
+					province = 16702
+
+					color = { 250 170 65 }
+				}
+				b_quackenbruck = {
+					province = 16703
+
+					color = { 250 170 65 }
+				}
+			}
+			c_osnabruck = { # Varngau / Osnabrück (Pagus Farngowe)
+				color = { 240 160 90 }
+				b_osnabruck = {
+					province = 2440
+
+					color = { 240 160 90 }
+				}
+				b_iburg = {
+					province = 16694
+
+					color = { 240 160 90 }
+				}
+				b_bersenbruck = {
+					province = 16695
+
+					color = { 240 160 90 }
+				}
+			}
+			c_hamaland = { # Westmünsterland / Borken–Vreden–Steinfurt
+				color = { 195 30 5 }
+				b_ahaus = {
+					province = 16711
+
+					color = { 195 30 5 }
+				}
+				b_coesfeld = {
+					province = 16712
+
+					color = { 195 30 5 }
+				}
+				b_bocholt = {
+					province = 16713
+
+					color = { 165 120 190 }
+				}
+				b_steinfurt = {
+					province = 16714
+
+					color = { 165 120 190 }
+				}
+				b_vreden = {
+					province = 16715
+
+					color = { 165 120 190 }
+				}
+				b_velen = {
+					province = 16716
+
+					color = { 165 120 190 }
+				}
+			}
+			c_munster = { # Dreingau / Münster (Pagus Threcwiti / Mimigernaford)
+				color = { 230 175 110 }
+				b_munster = {
+					province = 2670
+
+					color = { 230 175 110 }
+				}
+				b_warendorf = {
+					province = 2671
+
+					color = { 230 175 110 }
+				}
+				b_ahlen = {
+					province = 2672
+
+					color = { 230 175 110 }
+				}
+				b_cappenberg = {
+					province = 16707
+
+					color = { 230 175 110 }
+				}
+				b_rheine = {
+					province = 16708
+
+					color = { 230 175 110 }
+				}
+				b_horstmar = {
+					province = 16709
+
+					color = { 230 175 110 }
+				}
+				b_beckum = {
+					province = 16710
+
+					color = { 230 175 110 }
+				}
+			}
+			c_dortmund = { # Borahtra / Westphalian Hellweg (Dortmund)
+				color = { 150 165 185 }
+				b_dortmund = {
+					province = 2673
+
+					color = { 150 165 185 }
+				}
+				b_recklinghausen = {
+					province = 2675
+
+					color = { 150 165 185 }
+				}
+				b_bochum = {
+					province = 16728
+
+					color = { 150 165 185 }
+				}
+			}
+			c_huckeswagen = { # Sauerland–Berg Seam (Hückeswagen–Wipperfürth)
+				color = { 150 165 185 }
+				b_hukeswag = {
+					province = 2678
+
+					color = { 145 135 175 }
+				}
+				b_wipperfurth = {
+					province = 16738
+
+					color = { 145 135 175 }
+				}
+			}
+			c_mark = { # Borahtra–Sauerland (Mark / Hamm)
+				color = { 145 135 175 }
+				b_mark = {
+					province = 2679
+
+					color = { 145 135 175 }
+				}
+				b_hamm = {
+					province = 16733
+
+					color = { 145 135 175 }
+				}
+				b_ludenscheid = {
+					province = 16734
+
+					color = { 145 135 175 }
+				}
+				b_wildenburg = {
+					province = 16735
+
+					color = { 145 135 175 }
+				}
+				b_altena = {
+					province = 16736
+
+					color = { 145 135 175 }
+				}
+				b_hagen = {
+					province = 16737
+
+					color = { 145 135 175 }
+				}
+			}
+			c_werl = { # Hellweg / Soest–Werl (Pagus Westfalon)
+				color = { 230 180 75 }
+				b_werl = {
+					province = 16732
+
+					color = { 230 175 110 }
+				}
+				b_soest = {
+					province = 2674
+
+					color = { 230 175 110 }
+				}
+			}
+			c_arnsberg = { # Locdorp / Arnsberg (Sauerland)
+				color = { 170 170 195 }
+				b_arnsberg = {
+					province = 2680
+
+					color = { 170 170 195 }
+				}
+				b_bilstein = {
+					province = 2681
+
+					color = { 170 170 195 }
+				}
+				b_eversberg = {
+					province = 16729
+
+					color = { 170 170 195 }
+				}
+				b_attendorn = {
+					province = 16730
+
+					color = { 170 170 195 }
+				}
+			}
+		}
+		d_angria = {
+			color = { 205 105 85 }
+			capital = c_minden
+
+			c_diepholz = { # Dergau / Diepholz
+				color = { 220 95 95 }
+				b_diepholz = {
+					province = 2838
+
+					color = { 205 105 85 }
+				}
+				b_twistringen = {
+					province = 16652
+
+					color = { 205 105 85 }
+				}
+				b_bassum = {
+					province = 16653
+
+					color = { 205 105 85 }
+				}
+			}
+			c_bruchhausen = { # Bruchhausen / Largau
+				color = { 205 115 75 }
+				b_bruchhausen = {
+					province = 16654
+
+					color = { 205 105 85 }
+				}
+				b_syke = {
+					province = 16655
+
+					color = { 205 105 85 }
+				}
+				b_ehrenburg = {
+					province = 2837
+
+					color = { 205 105 85 }
+				}
+				b_barenburg = {
+					province = 16656
+
+					color = { 205 105 85 }
+				}
+			}
+			c_hoya = { # Hoya / Middle Weser
+				color = { 205 105 75 }
+				b_hoya = {
+					province = 2839
+
+					color = { 205 105 75 }
+				}
+				b_thedinghausen = {
+					province = 16657
+
+					color = { 205 105 75 }
+				}
+				b_bucken = {
+					province = 16658
+
+					color = { 205 105 75 }
+				}
+			}
+			c_minden = { # Lidbekegau / Minden (Pagus Entergowe)
+				color = { 205 105 85 }
+				b_hockeleve = {
+					province = 16649
+
+					color = { 205 105 85 }
+				}
+				b_minden = {
+					province = 2840
+
+					color = { 205 105 85 }
+				}
+				b_limberg = {
+					province = 16650
+
+					color = { 205 105 85 }
+				}
+				b_rahden_minden = {
+					province = 16651
+
+					color = { 205 105 85 }
+				}
+			}
+			c_ravensberg = { # Herford / Weissgau & Wiedenbrück
+				color = { 230 180 75 }
+				b_ravensberg = {
+					province = 2443
+
+					color = { 240 160 90 }
+				}
+				b_herford = {
+					province = 16727
+
+					color = { 240 160 90 }
+				}
+				b_bielefeld = {
+					province = 2841
+
+					color = { 230 180 75 }
+				}
+				b_wiedenbruck = {
+					province = 16724
+
+					color = { 230 180 75 }
+				}
+			}
+			c_lippe = { # Theotmalli / Lippe (Pagus Thiatmelli)
+				color = { 190 110 70 }
+				b_lippe = {
+					province = 2844
+
+					color = { 190 110 70 }
+				}
+				b_schwalenberg = {
+					province = 2909
+
+					color = { 190 110 70 }
+				}
+				b_sternberg = {
+					province = 16659
+
+					color = { 190 110 70 }
+				}
+				b_lemgo = {
+					province = 16660
+
+					color = { 190 110 70 }
+				}
+			}
+			c_everstein = { # Augau / Everstein (Pagus Auga)
+				color = { 190 110 70 }
+				b_everstein = {
+					province = 2910
+
+					color = { 190 110 70 }
+				}
+				b_pyrmont = {
+					province = 16661
+
+					color = { 190 110 70 }
+				}
+			}
+			c_schauenburg = { # Bukki / Schaumburg (Pagus Bukki)
+				color = { 220 75 85 }
+				b_schauenburg = {
+					province = 2845
+
+					color = { 220 85 80 }
+				}
+				b_hausberge = {
+					province = 16675
+
+					color = { 220 85 80 }
+				}
+				b_rodenberg = {
+					province = 16676
+
+					color = { 220 85 80 }
+				}
+			}
+			c_wolpe = { # Grindigau / Wölpe (Nienburg)
+				color = { 220 85 80 }
+				b_wolpe = {
+					province = 2846
+
+					color = { 220 85 80 }
+				}
+				b_nienburg = {
+					province = 16670
+
+					color = { 220 85 80 }
+				}
+				b_loccum = {
+					province = 16671
+
+					color = { 220 85 80 }
+				}
+				b_wasten = {
+					province = 16672
+
+					color = { 220 85 80 }
+				}
+				b_ahlden = {
+					province = 16673
+
+					color = { 220 85 80 }
+				}
+			}
+			c_depenau = { # Loingau West / Depenau
+				color = { 220 75 85 }
+				b_depenau = {
+					province = 2897
+
+					color = { 220 85 80 }
+				}
+				b_schwarmstedt = {
+					province = 16674
+
+					color = { 220 85 80 }
+				}
+			}
+			c_wunstorf = { # Marstemgau West / Wunstorf
+				color = { 200 75 75 }
+				b_wunsdorf = {
+					province = 2896
+
+					color = { 200 75 75 }
+				}
+			}
+			c_hannover = { # Marstemgau / Hannover (Pagus Marsthem)
+				color = { 200 75 75 }
+				b_hannover = {
+					province = 2898
+
+					color = { 200 75 75 }
+				}
+				b_calenberg = {
+					province = 16677
+
+					color = { 200 75 75 }
+				}
+				b_hallermund = {
+					province = 16678
+
+					color = { 200 75 75 }
+				}
+				b_lehrte = {
+					province = 16679
+
+					color = { 200 75 75 }
+				}
+			}
+			c_homburg = { # Guddingen / Homburg
+				color = { 190 110 70 }
+				b_homburg = {
+					province = 2912
+
+					color = { 235 95 85 }
+				}
+				b_spiegelberg = {
+					province = 16680
+
+					color = { 235 95 85 }
+				}
+				b_bodenwerder = {
+					province = 16681
+
+					color = { 235 95 85 }
+				}
+			}
+			c_paderborn = { # Padergau (Pagus Paterga)
+				color = { 230 180 75 }
+				b_paderborn = {
+					province = 2847
+
+					color = { 230 180 75 }
+				}
+				b_lippstadt = {
+					province = 2842
+
+					color = { 230 180 75 }
+				}
+				b_driburg = {
+					province = 16725
+
+					color = { 230 180 75 }
+				}
+			}
+			c_almegau = { # Almegau (Pagus Almango)
+				color = { 145 135 175 }
+				b_wewelsburg = {
+					province = 16731
+
+					color = { 240 180 85 }
+				}
+				b_buren = {
+					province = 2843
+
+					color = { 240 180 85 }
+				}
+			}
+			c_corvey = { # Augau / Corvey Abbey (Pagus Huxori)
+				color = { 230 180 75 }
+				b_corvey = {
+					province = 16726
+
+					color = { 230 180 75 }
+				}
+			}
+			c_waldeck = { # Ittergau / Hessengau-Saxon Border (Waldeck)
+				color = { 240 180 85 }
+				b_waldeck = {
+					province = 2850
+
+					color = { 240 180 85 }
+				}
+				b_marsberg = {
+					province = 16717
+
+					color = { 240 180 85 }
+				}
+				b_weidelsburg = {
+					province = 16718
+
+					color = { 240 180 85 }
+				}
+				b_warburg = {
+					province = 16719
+
+					color = { 240 180 85 }
+				}
+				b_brakel = {
+					province = 2848
+
+					color = { 230 180 75 }
+				}
+			}
+			c_wittgenstein = { # Wittgenstein / Upper Lahn–Eder
+				color = { 240 180 85 }
+				b_wittenstein = {
+					province = 2849
+
+					color = { 240 180 85 }
+				}
+				b_brilon = {
+					province = 16720
+
+					color = { 240 180 85 }
+				}
+				b_itterburg = {
+					province = 16721
+
+					color = { 240 180 85 }
+				}
+				b_frankenberg = {
+					province = 16722
+
+					color = { 240 180 85 }
+				}
+				b_battenberg = {
+					province = 16723
+
+					color = { 240 180 85 }
+				}
+			}
+			c_gottingen = { # Leinegau / Rittigau (Pagus Logne / Moronga)
+				color = { 220 160 205 }
+				b_northeim = {
+					province = 17094
+
+					color = { 200 160 181 }
+				}
+				b_gottingen = {
+					province = 2920
+
+					color = { 200 160 181 }
+				}
+				b_plesse = {
+					province = 17095
+
+					color = { 200 160 181 }
+				}
+				b_scharzfeld = {
+					province = 17096
+
+					color = { 200 160 181 }
+				}
+				b_adelebsen = {
+					province = 17097
+
+					color = { 200 160 181 }
+				}
+			}
+			c_gandersheim = { # Suilbergau / Gandersheim (Pagus Sulbirge)
+				color = { 235 95 85 }
+				b_dassel = {
+					province = 2911
+
+					color = { 235 95 85 }
+				}
+				b_gandersheim = {
+					province = 2913
+
+					color = { 235 95 85 }
+				}
+				b_einbeck = {
+					province = 16682
+
+					color = { 235 95 85 }
+				}
+				b_nienover = {
+					province = 16683
+
+					color = { 235 95 85 }
+				}
+			}
+			c_hildesheim = { # Astfala West / Hildesheim (Pagus Ostfala)
+				color = { 235 95 85 }
+				b_hildesheim = {
+					province = 16684
+
+					color = { 235 95 85 }
+				}
+				b_alfeld = {
+					province = 16685
+
+					color = { 235 95 85 }
+				}
+				b_woldenberg = {
+					province = 16686
+
+					color = { 235 95 85 }
+				}
+				b_liebenburg = {
+					province = 2914
+
+					color = { 200 75 75 }
+				}
+				b_salder = {
+					province = 16687
+
+					color = { 200 75 75 }
+				}
+			}
+			c_densigau = { # Liesgau / Ambergau & Werla (Goslar / Harzburg)
+				color = { 200 160 181 }
+				b_goslar = {
+					province = 2918
+
+					color = { 200 160 181 }
+				}
+				b_harzburg = {
+					province = 17093
+
+					color = { 200 160 181 }
+				}
+				b_werlaburg = {
+					province = 16688
+
+					color = { 235 95 85 }
+				}
+			}
+		}
+		d_luneburg = {
+			color = { 180 150 100 }
+			capital = c_luneburg
+
+			c_heilangau = { # Heilangau East (Buxtehude / Harburg)
+				color = { 185 175 130 }
+				b_hollenstedt = {
+					province = 16762
+
+					color = { 220 170 125 }
+				}
+				b_harburg2 = {
+					province = 2803
+
+					color = { 220 170 125 }
+				}
+				b_ramelsloh = {
+					province = 16763
+
+					color = { 220 170 125 }
+				}
+				b_buxtehude = {
+					province = 16764
+
+					color = { 220 170 125 }
+	
+					cultural_names = {
+						name_list_anglo_saxon = cn_buochstadon
+						name_list_old_saxon = cn_buochstadon
+						name_list_norse = cn_buochstadon
+						name_list_danish = cn_buochstadon
+						name_list_norwegian = cn_buochstadon
+						name_list_swedish = cn_buochstadon
+						name_list_saxon = cn_buochstadon
+						name_list_bavarian = cn_buochstadon
+						name_list_franconian = cn_buochstadon
+						name_list_swabian = cn_buochstadon
+					}
+				}
+			}
+			c_luneburg = { # Bardengau (Pagus Bardangao)
+				color = { 200 160 125 }
+				b_bardowick = {
+					province = 2893
+
+					color = { 200 160 125 }
+				}
+				b_ebstorf = {
+					province = 2937
+
+					color = { 200 160 125 }
+				}
+				b_luneburg = {
+					province = 16739
+
+					color = { 200 160 125 }
+				}
+				b_amelinghausen = {
+					province = 16740
+
+					color = { 200 160 125 }
+				}
+				b_winsen = {
+					province = 16741
+
+					color = { 200 160 125 }
+				}
+				b_uelzen = {
+					province = 16742
+
+					color = { 200 160 125 }
+				}
+				b_bodwede = {
+					province = 16743
+
+					color = { 200 160 125 }
+				}
+			}
+			c_dalem = { # Bardengau East / Elbe Crossing (Dalem)
+				color = { 210 165 120 }
+				b_dahlenburg = {
+					province = 16744
+
+					color = { 200 160 125 }
+				
+					cultural_names = {
+						name_list_franconian = cn_dahlenburg
+						name_list_saxon = cn_dahlenburg
+						name_list_swabian = cn_dahlenburg
+						name_list_bavarian = cn_dahlenburg
+						name_list_dutch = cn_dahlenburg
+					}
+				}
+				b_bleckede = {
+					province = 16745
+
+					color = { 200 160 125 }
+				}
+				b_ertene = {
+					province = 16746
+
+					color = { 200 160 125 }
+				
+					cultural_names = {
+						name_list_franconian = cn_ertheneburg
+						name_list_saxon = cn_ertheneburg
+						name_list_swabian = cn_ertheneburg
+						name_list_bavarian = cn_ertheneburg
+						name_list_dutch = cn_ertheneburg
+					}
+				}
+			}
+			c_lohingau = { # Loingau / Soltau–Celle (Pagus Lainga)
+				color = { 200 160 130 }
+				b_celle = {
+					province = 16747
+
+					color = { 200 160 125 }
+				}
+				b_wynhausen = {
+					province = 16748
+
+					color = { 200 160 125 }
+				}
+				b_walsrode = {
+					province = 2903
+
+					color = { 200 160 125 }
+				}
+				b_hermannsburg = {
+					province = 2904
+
+					color = { 200 160 125 }
+				}
+				b_wietzendorf = {
+					province = 16749
+
+					color = { 200 160 125 }
+				}
+				b_hodenhagen = {
+					province = 16750
+
+					color = { 200 160 125 }
+				}
+				b_wienhausen = {
+					province = 16751
+
+					color = { 200 160 125 }
+				}
+				b_soltau = {
+					province = 16668
+
+					color = { 220 95 95 }
+				}
+			}
+			c_dannenberg = { # Wendland North / Drevani (Dannenberg)
+				color = { 185 175 130 }
+				b_dannenberg = {
+					province = 2894
+
+					color = { 185 175 130 }
+					
+					cultural_names = {
+						name_list_czech = cn_drevani
+						name_list_slovien = cn_drevani
+						name_list_polish = cn_drevani
+						name_list_pommeranian = cn_drevani
+						name_list_polabian = cn_drevani
+						name_list_croatian = cn_drevani
+						name_list_bosnian = cn_drevani
+						name_list_serbian = cn_drevani
+					}
+				}
+				b_gartow = {
+					province = 16765
+
+					color = { 185 175 130 }
+				}
+				b_ljauci = {
+					province = 16766
+
+					color = { 185 175 130 }
+					
+					cultural_names = {
+						name_list_swabian = cn_hitzacker
+						name_list_saxon = cn_hitzacker
+						name_list_franconian = cn_hitzacker
+						name_list_bavarian = cn_hitzacker
+						name_list_dutch = cn_hitzacker
+					}
+				}
+			}
+			c_luchow = { # Wendland South / Drevani (Lüchow)
+				color = { 185 175 130 }
+				b_luchow = {
+					province = 2895
+
+					color = { 185 175 130 }
+					
+					cultural_names = {
+						name_list_czech = cn_ljauchuw
+						name_list_slovien = cn_ljauchuw
+						name_list_polish = cn_ljauchuw
+						name_list_pommeranian = cn_ljauchuw
+						name_list_polabian = cn_ljauchuw
+					}
+				}
+				b_tjorska = {
+					province = 16768
+
+					color = { 185 175 130 }
+					
+					cultural_names = {
+						name_list_swabian = cn_bergen
+						name_list_saxon = cn_bergen
+						name_list_franconian = cn_bergen
+						name_list_bavarian = cn_bergen
+						name_list_dutch = cn_bergen
+					}
+				}
+			}
+		}
+		d_ostfalen = {
+			color = { 200 160 125 }
+			capital = c_brunswick
+
+			c_gretinge = { # Gretinge / Flotwedel & Vorsfelde
+				color = { 220 170 125 }
+				b_esche = {
+					province = 16755
+
+					color = { 185 175 130 }
+				}
+				b_wolfsburg = {
+					province = 16756
+
+					color = { 185 175 130 }
+				}
+				b_gifhorn = {
+					province = 2905
+
+					color = { 185 175 130 }
+				}
+				b_nordburg = {
+					province = 16757
+
+					color = { 185 175 130 }
+				}
+				b_vorsfelde = {
+					province = 16780
+
+					color = { 185 175 130 }
+				}
+			}
+			c_brunswick = { # Derlingau West / Brunswick (Pagus Derlingon)
+				color = { 200 160 130 }
+				b_brunswick = {
+					province = 2901
+
+					color = { 200 160 130 }
+				}
+				b_lutter = {
+					province = 16752
+
+					color = { 200 160 130 }
+				}
+				b_peine = {
+					province = 16753
+
+					color = { 200 75 75 }
+				}
+				b_meinersen = {
+					province = 16754
+
+					color = { 185 175 130 }
+				}
+			}
+			c_supplingburg = { # Derlingau East / Supplinburg
+				color = { 200 160 130 }
+				b_supplingburg = {
+					province = 16758
+
+					color = { 200 160 130 }
+				}
+				b_wolfenbuttel = {
+					province = 16759
+
+					color = { 200 160 130 }
+				}
+			}
+			c_haldensleben = { # Nordthüringgau North (Haldensleben)
+				color = { 200 180 115 }
+				b_haldensleben = {
+					province = 16769
+
+					color = { 200 180 115 }
+				}
+				b_schoningen = {
+					province = 16770
+
+					color = { 200 160 130 }
+				}
+				b_helmstedt = {
+					province = 16771
+
+					color = { 200 180 115 }
+				}
+				b_irxleben = {
+					province = 16772
+
+					color = { 200 180 115 }
+				}
+			}
+			c_osterwalde = { # Balsamgau West / Altmark & Arendsee (Osterwalde)
+				color = { 200 180 115 }
+				b_osterburg = {
+					province = 16776
+
+					color = { 200 180 115 }
+				}
+				b_seehausen = {
+					province = 16777
+
+					color = { 200 180 115 }
+				}
+				b_kalbe = {
+					province = 16778
+
+					color = { 200 180 115 }
+				}
+				b_gardelegen = {
+					province = 2907
+
+					color = { 200 180 115 }
+				}
+				b_werben = {
+					province = 2899
+
+					color = { 200 180 115 }
+				}
+				b_salzwedel = {
+					province = 16779
+
+					color = { 185 175 130 }
+				}
+				b_arendsee = {
+					province = 16767
+
+					color = { 185 175 130 }
+					
+					cultural_names = {
+						name_list_czech = cn_lipan
+						name_list_slovien = cn_lipan
+						name_list_polish = cn_lipan
+						name_list_pommeranian = cn_lipan
+						name_list_polabian = cn_lipan
+					}
+				}
+			}
+			c_stendal = { # Balsamgau / Altmark East (Stendal)
+				color = { 200 180 115 }
+				b_stendal = {
+					province = 2900
+
+					color = { 200 180 115 }
+				}
+				b_wolmirstedt = {
+					province = 16773
+
+					color = { 200 180 115 }
+				}
+				b_arneburg = {
+					province = 16774
+
+					color = { 200 180 115 }
+				}
+				b_tangermunde = {
+					province = 16775
+
+					color = { 200 180 115 }
+				}
+			}
+		}
+		d_anhalt = {
+			color = { 195 105 80 }
+			capital = c_magdeburg
+
+			c_magdeburg = { # Nordthüringgau / Magdeburg (805 Frontier)
+				color = { 175 90 75 }
+				b_magdeburg = {
+					province = 2906
+
+					color = { 175 90 75 }
+				}
+				b_sankt_moritz = {
+					province = 17073
+
+					color = { 175 90 75 }
+				}
+				b_unseburg = {
+					province = 17074
+
+					color = { 175 90 75 }
+				}
+			}
+			c_halberstadt = { # Harzgau & Osterwieck (Pagus Hardagao)
+				color = { 170 110 80 }
+				b_werningerode = {
+					province = 2917
+
+					color = { 170 110 80 }
+				}
+				b_halberstadt = {
+					province = 2916
+
+					color = { 170 110 80 }
+				}
+				b_quedlinburg = {
+					province = 17069
+
+					color = { 170 110 80 }
+				}
+				b_oschersleben = {
+					province = 17070
+
+					color = { 170 110 80 }
+				}
+				b_osterwieck = {
+					province = 2902
+
+					color = { 200 160 130 }
+				}
+			}
+			c_blankenburg = { # Harzgau South / Blankenburg
+				color = { 180 115 100 }
+				b_blankenburg = {
+					province = 2932
+
+					color = { 180 115 100 }
+				}
+				b_heimburg = {
+					province = 17078
+
+					color = { 180 115 100 }
+				}
+				b_regenstein = {
+					province = 17079
+
+					color = { 180 115 100 }
+				}
+			}
+			c_ballenstedt = { # Schwabengau West (Ballenstedt)
+				color = { 170 110 80 }
+				b_ballenstedt = {
+					province = 17066
+
+					color = { 180 115 100 }
+				}
+				b_harzgerode = {
+					province = 17067
+
+					color = { 190 130 105 }
+				}
+				b_aschersleben = {
+					province = 17068
+
+					color = { 190 130 105 }
+				}
+			}
+			c_arnstein = { # Schwabengau East / Barby (Arnstein)
+				color = { 170 110 80 }
+				b_arnstein = {
+					province = 2933
+
+					color = { 170 110 80 }
+				}
+				b_barby = {
+					province = 17071
+
+					color = { 170 110 80 }
+				}
+				b_gerbstedt = {
+					province = 17072
+
+					color = { 195 85 65 }
+				}
+			}
+			c_mansfeld = { # Hassegau North / Mansfeld (Pagus Hassagowe)
+				color = { 190 130 105 }
+				b_mansfeld = {
+					province = 2936
+
+					color = { 190 130 105 }
+				}
+				b_sangerhausen = {
+					province = 2934
+
+					color = { 190 130 105 }
+				}
+				b_seeburg_mansfeld = {
+					province = 17080
+
+					color = { 195 85 65 }
+				}
+				b_eisleben = {
+					province = 17081
+
+					color = { 195 85 65 }
+				}
+			}
+			c_mersenburg = { # Hassegau–Merseburg (West of Saale)
+				color = { 195 85 65 }
+				b_mersenburg = {
+					province = 2935
+
+					color = { 195 85 65 }
+				}
+			}
+		}
+	}

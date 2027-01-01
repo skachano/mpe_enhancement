@@ -1,0 +1,125 @@
+{
+  "generated_at": "2027-01-01T15:39:21.179848+00:00",
+  "mod_dir": "/home/siarzhuk/code/personal/01_ck3/mpe_enhancement/mod/mpe867",
+  "landed_titles_and_loc": {
+    "landed_titles_files": [
+      "00_mpe867_titular_hegemonies.txt",
+      "01_western_europe.txt",
+      "01_central_northern_europe.txt",
+      "01_mediterranean_mena.txt",
+      "01_eastern_europe_steppe.txt",
+      "01_east_se_asia.txt",
+      "01_india.txt",
+      "01_africa.txt",
+      "02_china.txt",
+      "07_pam_ecclesiastical_titles.txt",
+      "01_japan_noble_family.txt",
+      "01_korea_noble_family.txt",
+      "01_other_noble_family.txt",
+      "01_patrician_and_merchant_families.txt",
+      "04_china_noble_families.txt",
+      "07_starting_merchant_families.txt",
+      "03_mpe867_non_de_jure_titles.txt"
+    ],
+    "titles_emitted": 56637,
+    "cultural_names_emitted": 5040,
+    "non_de_jure_titles_restored": 3492
+  },
+  "history": {
+    "provinces_emitted": 24709,
+    "generated_baron_vassals": 3105,
+    "pre867_titles_with_history": 4939,
+    "governments_propagated": 176,
+    "character_claims_bridged": 85,
+    "non_de_jure_history_restored": 2358
+  },
+  "mechanics": {
+    "mechanics_files_written": [
+      "gfx/interface/icons/holding_types_tab/unsettled_holding.dds",
+      "common/governments/00_government_types.txt",
+      "common/governments/01_japan_government_types.txt",
+      "common/governments/02_theocratic_government_types.txt",
+      "common/holdings/mpe867_holdings.txt",
+      "common/districts/mpe867_districts.txt",
+      "common/buildings/holding_buildings/mpe867_unsettled_buildings.txt",
+      "common/game_concepts/mpe867_game_concepts.txt",
+      "gfx/interface/illustrations/scripted_illustrations/zz_mpe867_illustrations.txt",
+      "common/scripted_triggers/mpe867_hegemony_triggers.txt",
+      "common/character_interactions/mpe867_found_holding_interaction.txt",
+      "common/decisions/mpe867_decisions.txt",
+      "common/on_action/mpe867_succession_on_actions.txt",
+      "events/mpe867_succession_events.txt",
+      "common/casus_belli_types/mpe867_casus_belli.txt",
+      "common/scripted_effects/mpe867_legend_cb_reset.txt",
+      "localization/english/mpe867_mechanics_l_english.yml"
+    ]
+  },
+  "defines_modifiers_flavor": {
+    "defines_written": [
+      "common/defines/99_mpe867_defines.txt"
+    ],
+    "modifiers_written": [
+      "common/modifiers/mpe867_modifiers.txt"
+    ],
+    "flavorization_files_written": 18,
+    "flavorization_sources": [
+      "vanilla:00_flavorization.txt",
+      "vanilla:00_title_holders.txt",
+      "vanilla:01_domicile.txt",
+      "vanilla:02_vassal_contracts.txt",
+      "vanilla:10_tgp_flavorization.txt",
+      "vanilla:10_tgp_japan_flavorization.txt",
+      "vanilla:10_tgp_korea_flavorization.txt",
+      "vanilla:11_tgp_china_flavorization.txt",
+      "vanilla:20_pam_flavorization.txt",
+      "mpe:01_improved_ireland_title_holders.txt",
+      "mpe:Byzant_titles.txt",
+      "mpe:Estonia_titles.txt",
+      "mpe:Frankish_titles.txt",
+      "mpe:MPE_title_holders.txt",
+      "mpe:Polish_titles.txt",
+      "mpe:Scandinavia_titles.txt",
+      "mpe:Slavic_titles.txt",
+      "mpe867:99_mpe867_core_flavorization.txt"
+    ]
+  },
+  "geographical_and_island_regions": {
+    "region_files_written": [
+      "10_natural_disaster_regions.txt",
+      "11_bounty_regions.txt",
+      "MNR_10_natural_disaster_regions.txt",
+      "MNR_geographical_region.txt",
+      "entrepot_regions.txt",
+      "geographical_region.txt",
+      "tgp_chinesenaming_regions.txt"
+    ],
+    "regions_processed": 889,
+    "title_refs_shifted": 15868,
+    "title_refs_dropped": 23,
+    "graphical_fallback_counties_added": 1737,
+    "island_refs_shifted": 349,
+    "island_refs_dropped": 0
+  },
+  "decisions_effects_and_holy_sites": {
+    "decision_files_rewritten": 50,
+    "decision_title_refs_shifted": 1788,
+    "decision_realm_sizes_scaled": 46,
+    "title_law_files_rewritten": 2,
+    "scripted_effect_files_rewritten": 9,
+    "scripted_effect_title_refs_shifted": 2676,
+    "extra_script_files_rewritten": 13,
+    "extra_script_title_refs_shifted": 1517,
+    "wars_titles_rewritten": 61,
+    "coa_files_written": 5,
+    "coa_blocks_shifted": 221,
+    "coa_blocks_dropped": 6,
+    "bookmark_files_written": 2,
+    "bookmark_titles_shifted": 175,
+    "creation_name_files_rewritten": 2,
+    "creation_name_title_refs_shifted": 431,
+    "trade_good_counties_shifted": 22697,
+    "trade_good_counties_unresolved": 13,
+    "holy_sites_rewritten": 273,
+    "holy_sites_unresolved": 0
+  }
+}

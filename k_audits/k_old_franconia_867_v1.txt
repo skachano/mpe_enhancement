@@ -1,0 +1,1559 @@
+	k_old_franconia = {
+		color = { 210 210 255 }
+
+		capital = c_frankfurt
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				add = @correct_culture_primary_score
+			}
+		}
+
+		d_mainz = {
+			color = { 185 65 65 }
+			capital = c_mainz
+
+			c_stahleck = { # Bacharach / Upper Nahe–Rhine Gorge
+				color = { 165 165 180 }
+				b_stahleck = {
+					province = 16815
+
+					color = { 165 165 180 }
+				}
+				b_boppard = {
+					province = 2695
+
+					color = { 165 165 180 }
+				}
+				b_rheinfels = {
+					province = 16816
+
+					color = { 165 165 180 }
+				}
+			}
+			c_mainz = { # Mainzgau (Pagus Mogontiacensis)
+				color = { 165 165 180 }
+				b_mainz = {
+					province = 2694
+
+					color = { 165 165 180 }
+				}
+				b_neckheim = {
+					province = 16809
+
+					color = { 165 165 180 }
+				}
+				b_bingen = {
+					province = 16810
+
+					color = { 165 165 180 }
+				}
+				b_ingelheim = {
+					province = 16811
+
+					color = { 165 165 180 }
+				}
+			}
+			c_sponheim = { # Nahegau North (Pagus Nachgowe)
+				color = { 140 140 140 }
+				b_sponheim2 = {
+					province = 16852
+					
+					color = { 145 140 153 }
+				}
+				b_kreusnach = {
+					province = 2707
+					
+					color = { 145 140 153 }
+				}
+				b_sponhem = { #Sponheim
+					province = 2696
+
+					color = { 150 140 190 }
+				}
+				b_birkenfeld = {
+					province = 16853
+					
+					color = { 145 140 153 }
+				}
+			}
+			c_raugrave = { # Nahegau South / Kyrburg
+				color = { 145 140 153 }
+				b_grumbach = {
+					province = 16856
+					
+					color = { 145 140 153 }
+				}
+				b_rockenhausen = {
+					province = 2727
+
+					color = { 145 140 153 }
+				}
+				b_kyrburg = {
+					province = 16857
+
+					color = { 145 140 153 }
+				}
+			}
+			c_wildgrave = { # Glan / Upper Nahe (Pagus Nachgowe West)
+				color = { 145 140 153 }
+				b_lichtenberg = {
+					province = 16858
+					
+					color = { 145 140 153 }
+				}
+				b_veldenz = {
+					province = 2701
+					
+					color = { 145 140 153 }
+				}
+				b_cosla = {
+					province = 16859
+
+					color = { 145 140 153 }
+				}
+			}
+			c_worms = { # Wormsgau (Pagus Wormatiensis)
+				color = { 150 150 150 }
+				b_worms = {
+					province = 2731
+					
+					color = { 150 150 150 }
+				}
+				b_alzey = {
+					province = 16824
+					
+					color = { 145 140 153 }
+				}
+				b_oppenheim = {
+					province = 16825
+					
+					color = { 150 150 150 }
+				}
+				b_frankenthal = {
+					province = 16826
+					
+					color = { 150 150 150 }
+				}
+				b_bolanden = {
+					province = 16827
+					
+					color = { 150 150 150 }
+				}
+			}
+			c_kaiserslautern = { # Blies–Lauter / Westrich (Lauter/Kaiserslautern)
+				color = { 145 140 153 }
+				b_kaiserslautern = {
+					province = 2729
+					
+					color = { 145 140 153 }
+				}
+				b_letningen = {
+					province = 2728
+					
+					color = { 145 140 153 }
+				}
+				b_falkensteinburg = {
+					province = 16854
+					
+					color = { 145 140 153 }
+				}
+				b_gravenstein = {
+					province = 16855
+					
+					color = { 145 140 153 }
+				}
+				b_stauf = {
+					province = 26960
+					
+					color = { 145 140 153 }
+				}
+				b_otterberg = {
+					province = 26961
+					
+					color = { 145 140 153 }
+				}
+			}
+			c_speyer = { # Speyergau (Pagus Spirensis)
+				color = { 145 145 160 }
+				b_speyer = {
+					province = 2732
+					
+					color = { 145 145 160 }
+				}
+				b_germersheim = {
+					province = 16830
+					
+					color = { 145 145 160 }
+				}
+				b_friesenheim = {
+					province = 16831
+					
+					color = { 145 145 160 }
+				}
+				b_landau = {
+					province = 16832
+					
+					color = { 145 145 160 }
+				}
+				b_trifels = {
+					province = 16833
+					
+					color = { 145 145 160 }
+				}
+				b_winzingen = {
+					province = 16834
+					
+					color = { 145 145 160 }
+				}
+			}
+			c_weissenburg = { # Speyergau South / Wissembourg Abbey
+				color = { 129 129 129 }
+				b_weissenburg = {
+					province = 2724
+					
+					color = { 145 145 160 }
+				}
+				b_lauterburg = {
+					province = 16836
+					
+					color = { 145 145 160 }
+				}
+				b_fleckenstein = {
+					province = 16837
+
+					color = { 205 205 230 }
+				}
+			}
+		}
+		d_west_franconia = {
+			color = { 170 170 170 }
+			capital = c_frankfurt
+
+			c_diez = { # Niederlahngau (Pagus Loganahi Inferior)
+				color = { 165 165 180 }
+				b_diez = {
+					province = 16807
+					
+					color = { 180 155 175 }
+				}
+				b_usingen = {
+					province = 16808
+					
+					color = { 180 155 175 }
+				}
+			}
+			c_katzenelnbogen = { # Einrichgau (Pagus Heinrici)
+				color = { 140 140 140 }
+				b_logenstein = {
+					province = 16805
+
+					color = { 165 165 180 }
+				}
+				b_katzenelnbogen = {
+					province = 2692
+
+					color = { 165 165 180 }
+				}
+				b_kaub = {
+					province = 16806
+
+					color = { 165 165 180 }
+				}
+			}
+			c_rheingau = { # Rheingau (Pagus Ringowe)
+				color = { 165 165 180 }
+				b_schonau = {
+					province = 16812
+
+					color = { 165 165 180 }
+				}
+				b_geisenheim = {
+					province = 16813
+
+					color = { 165 165 180 }
+				}
+				b_eltville = {
+					province = 16814
+
+					color = { 165 165 180 }
+				}
+			}
+			c_konigssondergau = { # Königssondergau (Royal Fisc Wiesbaden)
+				color = { 140 140 140 }
+				b_wiesbaden = {
+					province = 2693
+
+					color = { 165 165 180 }
+				}
+				b_eppstein = {
+					province = 2854
+
+					color = { 190 190 190 }
+				}
+				b_hochheim = {
+					province = 16803
+
+					color = { 190 190 190 }
+				}
+			}
+			c_niddagau = { # Niddagau (Pagus Nitachgowe)
+				color = { 165 165 180 }
+				b_hoenberg = {
+					province = 2856
+
+					color = { 190 190 190 }
+				}
+				b_kronberg = {
+					province = 16802
+
+					color = { 190 190 190 }
+				}
+			}
+			c_frankfurt = { # Wetterau–Frankfurt (Pagus Wetareiba / Franconofurt)
+				color = { 190 190 190 }
+				b_frankfurt = {
+					province = 2855
+
+					color = { 190 190 190 }
+				}
+				b_karben = {
+					province = 16798
+
+					color = { 190 190 190 }
+				}
+			}
+			c_kinzig = { # Kinzig / East Wetterau (Pagus Wetareiba East)
+				color = { 140 140 140 }
+				b_hanau = {
+					province = 2863
+
+					color = { 190 190 190 }
+				}
+				b_windecken = {
+					province = 16804
+
+					color = { 190 190 190 }
+				}
+				b_budingen = {
+					province = 2865
+					
+					color = { 190 170 170 }
+				}
+				b_altenstadt = {
+					province = 27078
+					
+					color = { 190 170 170 }
+				}
+				b_selbold = {
+					province = 27079
+					
+					color = { 190 170 170 }
+				}
+			}
+			c_rieneck = { # Spessart / Sinn–Main (Pagus Waldsassi Edge)
+				color = { 140 140 140 }
+				b_rieneck = {
+					province = 16818
+
+					color = { 175 160 160 }
+				}
+				b_schluchtern = {
+					province = 2866
+
+					color = { 175 160 160 }
+				}
+				b_lohr = {
+					province = 16819
+
+					color = { 175 160 160 }
+				}
+			}
+			c_klingenberg = { # Maingau East / Aschaffenburg
+				color = { 175 160 160 }
+				b_klingenberg = {
+					province = 2862
+
+					color = { 175 160 160 }
+				}
+				b_gelnhausen = {
+					province = 2864
+
+					color = { 175 160 160 }
+				}
+				b_aschaffenburg = {
+					province = 16817
+
+					color = { 175 160 160 }
+				}
+			}
+			c_maingau = { # Maingau (Pagus Moingowe)
+				color = { 170 170 170 }
+				b_ostheim = {
+					province = 16820
+					
+					color = { 170 170 170 }
+				}
+				b_seligenstadt = {
+					province = 2742
+					
+					color = { 170 170 170 }
+				}
+				b_rotaha = {
+					province = 16821
+					
+					color = { 170 170 170 }
+				}
+			}
+			c_oberrheingau = { # Oberrheingau / Lorsch (Pagus Renensis Superior)
+				color = { 155 165 180 }
+				b_bessingen = {
+					province = 16799
+					
+					color = { 150 150 150 }
+				}
+				b_russelsheim = {
+					province = 2741
+
+					color = { 190 190 190 }
+				}
+				b_offenbach = {
+					province = 16800
+
+					color = { 190 190 190 }
+				}
+				b_besensheim = {
+					province = 2736
+					
+					color = { 150 150 150 }
+				}
+				b_lorsch = {
+					province = 16801
+					
+					color = { 150 150 150 }
+				}
+			}
+		}
+		d_neckarfranken = {
+			color = { 165 115 75 }
+			capital = c_lobdengau
+
+			c_erbach = { # Plumgau / Odenwald (Pagus Plumgowe)
+				color = { 170 170 170 }
+				b_erbach = {
+					province = 2737
+					
+					color = { 170 170 170 }
+				}
+				b_reinheim = {
+					province = 16822
+					
+					color = { 170 170 170 }
+				}
+				b_breuberg = {
+					province = 16823
+					
+					color = { 170 170 170 }
+				}
+			}
+			c_lobdengau = { # Lobdengau (Pagus Lobodunensis)
+				color = { 140 140 140 }
+				b_lobdenburg = {
+					province = 16828
+					
+					color = { 145 145 160 }
+				}
+				b_heidelberg = {
+					province = 2733
+					
+					color = { 145 145 160 }
+				}
+				b_lampertheim = {
+					province = 16829
+					
+					color = { 150 150 150 }
+				}
+				b_weinheim = {
+					province = 2735
+					
+					color = { 170 170 170 }
+				}
+			}
+			c_durne = { # Wingarteiba / Bauland (Pagus Wingartheiba)
+				color = { 145 155 145 }
+				b_durne = {
+					province = 2739
+
+					color = { 145 155 145 }
+				}
+				b_mosbach = {
+					province = 2738
+
+					color = { 145 155 145 }
+				}
+				b_adelsheim = {
+					province = 16847
+
+					color = { 145 155 145 }
+				}
+				b_eberbach = {
+					province = 16848
+
+					color = { 145 155 145 }
+				}
+				b_amorbach = {
+					province = 16849
+
+					color = { 145 155 145 }
+				}
+				b_mildenburg = {
+					province = 16850
+
+					color = { 145 155 145 }
+				}
+				b_lohrbach = {
+					province = 16851
+
+					color = { 145 155 145 }
+				}
+			}
+			c_wertheim = { # Waldsassengau / Main–Tauber Bend
+				color = { 140 140 140 }
+				b_kreuzwertheim = {
+					province = 16845
+
+					color = { 145 155 145 }
+				}
+				b_wertheim = {
+					province = 2868
+
+					color = { 145 155 145 }
+				}
+				b_bischofsheim = {
+					province = 16846
+
+					color = { 145 155 145 }
+				}
+				b_holzkirchen_wertheim = {
+					province = 27075
+
+					color = { 145 155 145 }
+				}
+			}
+			c_elsenzgau = { # Elsenzgau / Kraichgau North (Pagus Alisanzgowe)
+				color = { 145 145 160 }
+				b_wiesloch = {
+					province = 16835
+					
+					color = { 145 145 160 }
+				}
+				b_hockenheim = {
+					province = 2744
+					
+					color = { 145 145 160 }
+				}
+				b_ostringen = {
+					province = 26959
+					
+					color = { 145 145 160 }
+				}
+			}
+			c_pfinzgau = { # Pfinzgau / Kraichgau West (Pagus Phinzigowe)
+				color = { 200 200 215 }
+				b_breteheim = {
+					province = 17019
+
+					color = { 165 159 159 }
+				}
+				b_durlach = {
+					province = 17020
+
+					color = { 165 159 159 }
+				}
+				b_bruchsal = {
+					province = 17021
+
+					color = { 165 159 159 }
+				}
+			}
+			c_laufen = { # Kraichgau / Neckar–Wimpfen (Pagus Creichgowe)
+				color = { 140 140 140 }
+				b_sinsheim = {
+					province = 16840
+					
+					color = { 140 140 140 }
+				}
+				b_lauffen = {
+					province = 2743
+					
+					color = { 140 140 140 }
+				}
+				b_wimpfen = {
+					province = 16841
+					
+					color = { 140 140 140 }
+				}
+				b_dilsberg = {
+					province = 16842
+					
+					color = { 140 140 140 }
+				}
+			}
+			c_vaihingen = { # Enzgau (Pagus Enzigowe)
+				color = { 140 140 140 }
+				b_vaihingen = {
+					province = 2745
+					
+					color = { 140 140 140 }
+				}
+				b_eppingen = {
+					province = 16838
+					
+					color = { 140 140 140 }
+				}
+				b_besigheim = {
+					province = 16839
+					
+					color = { 140 140 140 }
+				}
+			}
+			c_murrgau = { # Murrgau (Pagus Murragowe)
+				color = { 140 140 140 }
+				b_lowenstein = {
+					province = 2772
+					
+					color = { 140 140 140 }
+				}
+				b_marbach = {
+					province = 16843
+					
+					color = { 140 140 140 }
+				}
+				b_winnenden = {
+					province = 16844
+					
+					color = { 140 140 140 }
+				}
+			}
+		}
+		d_east_franconia = {
+			color = { 245 245 255 }
+			capital = c_wurzburg
+
+			c_saalgau = { # Saalgau (Pagus Salagowe)
+				color = { 220 220 240 }
+				b_hammelburg = {
+					province = 2871
+					
+					color = { 255 255 255 }
+				}
+				b_werngau = {
+					province = 16862
+					
+					color = { 255 255 255 }
+				}
+				b_steckelberg = {
+					province = 16863
+
+					color = { 175 160 160 }
+				}
+			}
+			c_wiltberg = { # Grabfeld & Hassgau (Pagus Grapfeld)
+				color = { 255 245 245 }
+				b_wiltberg = {
+					province = 2927
+					
+					color = { 255 245 245 }
+				}
+				b_schweinfurt = {
+					province = 2926
+					
+					color = { 255 245 245 }
+				}
+				b_hassfurt = {
+					province = 16901
+					
+					color = { 255 245 245 }
+				}
+				b_ebern = {
+					province = 16902
+					
+					color = { 255 245 245 }
+				}
+				b_salz = {
+					province = 16903
+					
+					color = { 255 245 245 }
+				}
+				b_hallstadt = {
+					province = 16904
+					
+					color = { 255 245 245 }
+				}
+			}
+			c_coburg = { # Banzgau / Upper Grabfeld
+				color = { 255 240 255 }
+				b_coburg = {
+					province = 2998
+					
+					color = { 255 240 255 }
+				}
+				b_sonneberg = {
+					province = 16868
+					
+					color = { 255 240 255 }
+				}
+				b_banz = {
+					province = 16869
+					
+					color = { 255 240 255 }
+				}
+			}
+			c_lichtenfels = { # Radenzgau North (Pagus Ratenzgowe)
+				color = { 245 245 245 }
+				b_lichtenfels = {
+					province = 2995
+					
+					color = { 255 240 255 }
+				}
+				b_giech = {
+					province = 16870
+					
+					color = { 255 240 255 }
+				}
+				b_redwitz = {
+					province = 16871
+					
+					color = { 255 240 255 }
+				}
+			}
+			c_wurzburg = { # Wern–Main / Gozfeld (Pagus Gozfeld)
+				color = { 255 255 255 }
+				b_wurzburg = {
+					province = 2870
+					
+					color = { 255 255 255 }
+				}
+				b_hochberg = {
+					province = 2869
+					
+					color = { 255 255 255 }
+				}
+				b_karlstadt = {
+					province = 16860
+					
+					color = { 255 255 255 }
+				}
+				b_kitzingen = {
+					province = 16861
+					
+					color = { 255 255 255 }
+				}
+				b_giebelstadt = {
+					province = 27076
+					
+					color = { 255 255 255 }
+				}
+				b_bergtheim = {
+					province = 27077
+					
+					color = { 255 255 255 }
+				}
+			}
+			c_volkfeldgau = { # Volkfeld (Pagus Folcfeld)
+				color = { 240 240 250 }
+				b_casel = {
+					province = 2873
+					
+					color = { 240 240 250 }
+				}
+				b_ebelsbach = {
+					province = 16890
+					
+					color = { 240 240 250 }
+				}
+				b_gochsheim = {
+					province = 16891
+					
+					color = { 240 240 250 }
+				}
+				b_schwarzach = {
+					province = 16892
+					
+					color = { 240 240 250 }
+				}
+			}
+			c_bamberg = { # Radenzgau (Pagus Ratenzgowe)
+				color = { 240 240 250 }
+				b_aurach = {
+					province = 2874
+					
+					color = { 240 240 250 }
+				}
+				b_bamberg = {
+					province = 16885
+					
+					color = { 240 240 250 }
+				}
+				b_burgebrach = {
+					province = 16886
+					
+					color = { 240 240 250 }
+				}
+				b_erlangen = {
+					province = 16887
+					
+					color = { 240 240 255 }
+				}
+				b_forchheim = {
+					province = 16888
+					
+					color = { 240 240 250 }
+				}
+				b_zenna = {
+					province = 16889
+					
+					color = { 240 240 250 }
+				}
+			}
+			c_iphgau = { # Iffgau / Ehegau (Pagus Iphigowe)
+				color = { 255 245 245 }
+				b_iphofen = {
+					province = 2890
+					
+					color = { 240 240 250 }
+				}
+				b_ochsenfurt = {
+					province = 16893
+					
+					color = { 240 240 250 }
+				}
+				b_ippesheim = {
+					province = 16894
+					
+					color = { 240 240 250 }
+				}
+			}
+		}
+		d_rangau = {
+			color = { 210 145 75 }
+			capital = c_rangau
+
+			c_hohenlohe = { # Taubergau / Jagstgau (Pagus Tubergowe)
+				color = { 245 245 245 }
+				b_hohenlohe = {
+					province = 2889
+					
+					color = { 245 245 245 }
+				}
+				b_mergentheim = {
+					province = 16872
+					
+					color = { 245 245 245 }
+				}
+				b_krautheim = {
+					province = 16873
+					
+					color = { 245 245 245 }
+				}
+				b_bartenstein_lohe = {
+					province = 16874
+					
+					color = { 245 245 245 }
+				}
+			}
+			c_kochergau = { # Kochergau (Pagus Chochingowe)
+				color = { 255 245 245 }
+				b_hall = {
+					province = 16875
+					
+					color = { 245 245 245 }
+				}
+				b_neufels = {
+					province = 16876
+					
+					color = { 245 245 245 }
+				}
+				b_weinsberg = {
+					province = 2872
+					
+					color = { 245 245 245 }
+				}
+				b_heilbronn = {
+					province = 16877
+					
+					color = { 245 245 245 }
+				}
+			}
+			c_maulachgau = { # Mulachgau (Pagus Mulachgowe)
+				color = { 255 245 245 }
+				b_crailsheim = {
+					province = 2888
+					
+					color = { 245 255 245 }
+				}
+				b_stockenburg = {
+					province = 16899
+					
+					color = { 245 255 245 }
+				}
+				b_langenburg = {
+					province = 16900
+					
+					color = { 245 255 245 }
+				}
+			}
+			c_gollachgau = { # Gollachgau (Pagus Gollachgowe)
+				color = { 255 245 245 }
+				b_rothenburg2 = {
+					province = 16866
+					
+					color = { 220 220 240 }
+				}
+				b_uffenheim = {
+					province = 2891
+					
+					color = { 220 220 240 }
+				}
+				b_feuchtwangen = {
+					province = 16867
+					
+					color = { 220 220 240 }
+				}
+			}
+			c_rangau = { # Rangau North (Pagus Rangowe)
+				color = { 240 240 255 }
+				b_riedfeld = {
+					province = 16882
+					
+					color = { 240 240 255 }
+				}
+				b_heilsbronn = {
+					province = 2892
+					
+					color = { 240 240 255 }
+				}
+				b_cadolzburg = {
+					province = 16883
+					
+					color = { 240 240 255 }
+				}
+				b_windsheim = {
+					province = 16884
+					
+					color = { 240 240 255 }
+				}
+			}
+			c_ansbach = { # Rangau South / Onoldsbach
+				color = { 220 220 240 }
+				b_ansbach = {
+					province = 2875
+					
+					color = { 220 220 240 }
+				}
+				b_colmberg = {
+					province = 16864
+					
+					color = { 220 220 240 }
+				}
+				b_hasenried = {
+					province = 16865
+					
+					color = { 220 220 240 }
+				}
+			}
+			c_abenberg = { # Rangau East / Rednitz
+				color = { 240 240 255 }
+				b_abenberg = {
+					province = 2876
+					
+					color = { 240 240 255 }
+				}
+				b_weissenburg2 = {
+					province = 16880
+					
+					color = { 240 240 255 }
+				}
+				b_pleinfeld = {
+					province = 16881
+					
+					color = { 240 240 255 }
+				}
+			}
+			c_truhendingen = { # Sualafeld (Pagus Sualafeld)
+				color = { 240 240 250 }
+				b_treuchtlingen = {
+					province = 16905
+
+					color = { 110 100 85 }
+				}
+				b_trubending = {
+					province = 2880
+					
+					color = { 220 220 240 }
+				}
+				b_dinkelsbuhl = {
+					province = 16906
+					
+					color = { 220 220 240 }
+				}
+			}
+			c_drachgau = { # Virngrund / Ries Edge (Drachgau)
+				color = { 255 245 245 }
+				b_aalen = {
+					province = 16878
+					
+					color = { 245 245 245 }
+				}
+				b_ellwangen = {
+					province = 16879
+					
+					color = { 245 255 245 }
+				}
+				b_goggingen = {
+					province = 2887
+					
+					color = { 245 245 245 }
+				}
+			}
+		}
+		d_hesse = {
+			color = { 180 160 160 }
+			capital = c_kassel
+
+			c_lahngau = { # Haigergau / Upper Dill (Pagus Loganahi)
+				color = { 170 145 165 }
+				b_dillenburg = {
+					province = 2852
+					
+					color = { 180 155 175 }
+				}
+				b_siegen = {
+					province = 16923
+
+					color = { 170 170 195 }
+				}
+				b_weilburg = {
+					province = 16924
+					
+					color = { 180 155 175 }
+				}
+				b_haiger = {
+					province = 16925
+					
+					color = { 180 155 175 }
+				}
+			}
+			c_solms = { # Erda / Solms (Middle Lahn)
+				color = { 190 170 170 }
+				b_greifenstein = {
+					province = 16928
+					
+					color = { 180 155 175 }
+				}
+				b_solms = {
+					province = 2853
+					
+					color = { 180 155 175 }
+				}
+			}
+			c_nassau = { # Lower Lahn / Nassau
+				color = { 180 155 175 }
+				b_nassau = {
+					province = 16926
+					
+					color = { 180 155 175 }
+				}
+				b_humbach = {
+					province = 16927
+					
+					color = { 180 155 175 }
+				}
+				b_limburg = {
+					province = 2851
+					
+					color = { 180 155 175 }
+				}
+			}
+			c_gleiberg = { # Oberlahngau (Pagus Loganahi Superior)
+				color = { 180 155 175 }
+				b_gleiberg = {
+					province = 16932
+					
+					color = { 190 170 170 }
+				}
+				b_giessen = {
+					province = 16933
+					
+					color = { 190 170 170 }
+				}
+				b_wetzlar = {
+					province = 2857
+					
+					color = { 190 170 170 }
+				}
+			}
+			c_marburg = { # Oberlahngau North / Lahn–Eder
+				color = { 190 170 170 }
+				b_marburg = {
+					province = 2859
+					
+					color = { 190 170 170 }
+				}
+				b_wetter = {
+					province = 16929
+					
+					color = { 190 170 170 }
+				}
+				b_blankenstein = {
+					province = 16930
+					
+					color = { 190 170 170 }
+				}
+				b_amanaburg = {
+					province = 16931
+					
+					color = { 190 170 170 }
+				}
+			}
+			c_wetter = { # Wetterau North (Pagus Wetareiba)
+				color = { 180 155 175 }
+				b_munzenberg = {
+					province = 16934
+					
+					color = { 190 170 170 }
+				}
+				b_friedberg2 = {
+					province = 16935
+					
+					color = { 190 170 170 }
+				}
+				b_nidda = {
+					province = 2861
+					
+					color = { 190 170 170 }
+				}
+				b_gedern = {
+					province = 27089
+					
+					color = { 190 170 170 }
+				}
+			}
+			c_ziegenhain = { # Oberhessen / Fritzlar (Pagus Hassorum)
+				color = { 180 155 175 }
+				b_ziegenhain = {
+					province = 2858
+					
+					color = { 180 160 160 }
+				}
+				b_fritzlar = {
+					province = 16912
+					
+					color = { 180 160 160 }
+				}
+				b_borken = {
+					province = 16913
+					
+					color = { 180 160 160 }
+				}
+				b_alsfeld = {
+					province = 16914
+					
+					color = { 190 170 170 }
+				}
+				b_immichenhain = {
+					province = 16915
+					
+					color = { 190 170 170 }
+				}
+				b_schwarzenborn = {
+					province = 16916
+					
+					color = { 190 170 170 }
+				}
+			}
+			c_kassel = { # Hessengau (Pagus Hassorum / Chatti)
+				color = { 180 160 160 }
+				b_kassel = {
+					province = 2860
+					
+					color = { 180 160 160 }
+				}
+				b_hofgeismar = {
+					province = 2915
+					
+					color = { 180 160 160 }
+				}
+				b_krukenburg = {
+					province = 16907
+					
+					color = { 180 160 160 }
+				}
+				b_boyneburg = {
+					province = 16908
+					
+					color = { 180 160 160 }
+				}
+				b_wallenstein = {
+					province = 16909
+					
+					color = { 180 160 160 }
+				}
+				b_melsungen = {
+					province = 16910
+					
+					color = { 180 160 160 }
+				}
+				b_reichenbach = {
+					province = 16911
+					
+					color = { 180 160 160 }
+				}
+			}
+			c_wartenberg = { # Buchonia West / Vogelsberg
+				color = { 190 155 165 }
+				b_lauterbach = {
+					province = 2867
+					
+					color = { 195 155 155 }
+				}
+				b_hosenfeld = {
+					province = 16919
+					
+					color = { 195 155 155 }
+				}
+				b_herbstein = {
+					province = 16920
+					
+					color = { 195 155 155 }
+				}
+				b_kyricheim = {
+					province = 16921
+					
+					color = { 195 155 155 }
+				}
+			}
+			c_hersfeld = { # Hersfeld Abbey Immunity (Pagus Hassorum East)
+				color = { 180 155 175 }
+				b_hersfeld = {
+					province = 2923
+					
+					color = { 195 155 155 }
+				}
+				b_bebra = {
+					province = 16922
+					
+					color = { 195 155 155 }
+				}
+			}
+			c_fulda = { # Buchonia / Fulda Abbey (Pagus Grapfeld North)
+				color = { 195 155 155 }
+				b_fulda = {
+					province = 2924
+					
+					color = { 195 155 155 }
+				}
+				b_neidhartshausen = {
+					province = 16917
+					
+					color = { 195 155 155 }
+				}
+				b_hunfeld = {
+					province = 16918
+					
+					color = { 195 155 155 }
+				}
+			}
+		}
+		d_thuringia = {
+			color = { 200 160 181 }
+			capital = c_gleichen
+
+			c_hanstein = { # Werragau / Eichsfeld West
+				color = { 220 160 205 }
+				b_hanstein = {
+					province = 17098
+
+					color = { 200 160 181 }
+				}
+				b_witzenhausen = {
+					province = 17099
+
+					color = { 200 160 181 }
+				}
+				b_munden = {
+					province = 2922
+					
+					color = { 180 160 160 }
+				}
+				b_eschwege = {
+					province = 17100
+					
+					color = { 180 160 160 }
+				}
+			}
+			c_gleichenstein = { # Eichsfeld / Germaramark
+				color = { 205 155 200 }
+				b_gleichenstein = {
+					province = 2919
+
+					color = { 205 155 200 }
+				}
+				b_muhlhausen = {
+					province = 2921
+
+					color = { 205 155 200 }
+				}
+				b_langensalza = {
+					province = 17101
+
+					color = { 205 155 200 }
+				}
+				b_heiligenstadt = {
+					province = 17102
+
+					color = { 205 155 200 }
+				}
+			}
+			c_hohenstein = { # Helmegau (Pagus Helmegowe)
+				color = { 200 145 155 }
+				b_hohenstein = {
+					province = 2931
+
+					color = { 180 115 100 }
+				}
+				b_stolberg = {
+					province = 17103
+
+					color = { 180 115 100 }
+				}
+				b_nordhausen = {
+					province = 17104
+
+					color = { 180 115 100 }
+				}
+			}
+			c_klettenberg = { # Ohmfeld / Lower Helmegau
+				color = { 210 160 180 }
+				b_klettenberg = {
+					province = 17106
+
+					color = { 205 155 200 }
+				}
+				b_lohra = {
+					province = 17107
+
+					color = { 205 155 200 }
+				}
+				b_duderstadt = {
+					province = 17108
+
+					color = { 205 155 200 }
+				}
+			}
+			c_sondershausen = { # Helmegau South / Hainleite
+				color = { 200 145 155 }
+				b_sondershausen = {
+					province = 17105
+
+					color = { 180 115 100 }
+				}
+				b_ebeleben = {
+					province = 2928
+
+					color = { 205 155 200 }
+				}
+			}
+			c_beichlingen = { # Nabelgau / Kyffhäuser
+				color = { 200 160 181 }
+				b_beichtinen = {
+					province = 3007
+
+					color = { 220 160 205 }
+				}
+				b_tilleda = {
+					province = 17089
+
+					color = { 190 130 105 }
+				}
+				b_memleben = {
+					province = 17090
+
+					color = { 190 130 105 }
+				}
+			}
+			c_querfurt = { # Hassegau / Friesenfeld (Pagus Hassagowe)
+				color = { 220 160 205 }
+				b_querfurt = {
+					province = 17091
+
+					color = { 220 160 205 }
+				}
+				b_wiehe = {
+					province = 17092
+
+					color = { 220 160 205 }
+				}
+			}
+			c_gleichen = { # Altgau / Erfurt (Pagus Turingorum)
+				color = { 220 160 205 }
+				b_gleichen = {
+					province = 3006
+
+					color = { 220 160 205 }
+				}
+				b_erfurt = {
+					province = 17086
+
+					color = { 220 160 205 }
+				}
+				b_tonna = {
+					province = 17087
+
+					color = { 220 160 205 }
+				}
+				b_gotha = {
+					province = 17088
+
+					color = { 220 160 205 }
+				}
+			}
+			c_schmalkalden = { # Westergau / Wartburg–Ringgau
+				color = { 220 160 205 }
+				b_schmalkalden = {
+					province = 3010
+
+					color = { 220 160 205 }
+				}
+				b_eisenach = {
+					province = 3009
+
+					color = { 220 160 205 }
+				}
+				b_wartburg = {
+					province = 17084
+
+					color = { 220 160 205 }
+				}
+				b_hallenburg = {
+					province = 17085
+
+					color = { 220 160 205 }
+				}
+			}
+			c_kefernburg = { # Längwitz / Arnstadt (Pagus Langewizi)
+				color = { 200 145 155 }
+				b_kafernburg = {
+					province = 3008
+
+					color = { 210 160 180 }
+				}
+				b_arnstadt = {
+					province = 17111
+
+					color = { 210 160 180 }
+				}
+				b_ilmenau = {
+					province = 17112
+
+					color = { 210 160 180 }
+				}
+			}
+			c_orlamunde = { # Ilmgau / Husitin (Pagus Husitin)
+				color = { 210 160 180 }
+				b_orlamunde = {
+					province = 3005
+
+					color = { 210 160 180 }
+				}
+				b_weimar = {
+					province = 17109
+
+					color = { 210 160 180 }
+				}
+				b_jena = {
+					province = 17110
+
+					color = { 210 160 180 }
+				}
+			}
+			c_lobdaburg = { # Orlagau (Pagus Orla)
+				color = { 200 145 155 }
+				b_arnshaugk = {
+					province = 3003
+
+					color = { 200 145 155 }
+				}
+				b_saalfeld = {
+					province = 17115
+
+					color = { 200 145 155 }
+				}
+				b_lobdaburg = {
+					province = 17116
+
+					color = { 200 145 155 }
+				}
+				b_schleiz = {
+					province = 17117
+
+					color = { 200 145 155 }
+					
+					cultural_names = {
+						name_list_polabian = cn_slowicz
+						name_list_polish = cn_slowicz
+						name_list_pommeranian = cn_slowicz
+					}
+				}
+				b_auma = {
+					province = 17118
+
+					color = { 200 145 155 }
+				}
+			}
+			c_schwarzburg = { # Sorabian March / Upper Saale
+				color = { 220 145 155 }
+				b_schwarzburg = {
+					province = 17113
+
+					color = { 210 160 180 }
+				}
+				b_lutenberg = {
+					province = 17114
+
+					color = { 210 160 180 }
+				}
+				b_lobenstein = {
+					province = 2999
+
+					color = { 210 160 180 }
+				}
+			}
+			c_henneberg = { # Tullifeld / Grabfeld East
+				color = { 220 160 181 }
+				b_henneberg = {
+					province = 2925
+
+					color = { 220 160 181 }
+				}
+				b_schleusingen = {
+					province = 17119
+
+					color = { 220 160 181 }
+				}
+				b_meiningen = {
+					province = 17120
+
+					color = { 220 160 181 }
+				}
+				b_salzungen = {
+					province = 17121
+					
+					color = { 195 155 155 }
+				}
+			}
+		}
+	}

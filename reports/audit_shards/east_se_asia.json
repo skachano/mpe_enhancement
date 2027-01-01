@@ -1,0 +1,3814 @@
+{
+  "schema_version": "1.0",
+  "macro_region": "east_se_asia",
+  "start_date": "867-01-01",
+  "summary": {
+    "baseline_h": 15,
+    "baseline_e": 63,
+    "revised_h": 15,
+    "revised_e": 63,
+    "landable_provinces_total": 5056,
+    "dispositions_h": {
+      "retained": 13,
+      "locked_hegemony": 1,
+      "renamed": 1
+    },
+    "dispositions_e": {
+      "retained": 53,
+      "renamed": 7,
+      "reparented": 3
+    }
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_amur",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Amur",
+      "disposition": "retained",
+      "target_keys": [
+        "h_amur"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 frontier sphere covering Heishui Mohe / Lower Amur, Ainu-Satsumon (Aynumosir), and Emishi-Heian Hitakami.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_amur",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_amur",
+      "baseline_english_name": "Amur",
+      "disposition": "retained",
+      "target_keys": [
+        "e_amur"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Heishui Mohe & Lower Amur River Tribes (867)); retained under h_amur.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_aynumosir",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_amur",
+      "baseline_english_name": "Aynumosir",
+      "disposition": "retained",
+      "target_keys": [
+        "e_aynumosir"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Ainu / Satsumon & Okhotsk Coastal Sphere (867)); retained under h_amur.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hitakami",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_amur",
+      "baseline_english_name": "Hitakami",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hitakami"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Hitakami / Mutsu-Dewa Emishi-Heian March (867)); retained under h_amur.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_andong",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Andong",
+      "disposition": "retained",
+      "target_keys": [
+        "h_andong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Absorbed k_salsu (ex-k_yukju) into e_balhae; renamed k_LIAO_dongjing->k_yodong, k_LIAO_linhuang->k_xar_moron, k_LIAO_shangjing->k_yaolian, k_LIAO_zhongjing->k_kumo_xi, k_BAL_yeojintang->k_BAL_solbin."
+      ],
+      "rationale_867": "Tang-rooted Andong Northeast sphere covering Balhae (at its 867 zenith under King Dae Geonhwang), Khitan Yaolian, Kumo Xi (Raole), Mohe, and Shiwei.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_balhae",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_andong",
+      "baseline_english_name": "Balhae",
+      "disposition": "retained",
+      "target_keys": [
+        "e_balhae"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Absorbed k_salsu (ex-k_yukju) from e_goguryeo; k_LIAO_dongjing -> k_yodong."
+      ],
+      "rationale_867": "Authentic 867 Kingdom of Balhae under King Dae Geonhwang; absorbs k_salsu (ex-k_yukju) from e_goguryeo and renames k_LIAO_dongjing to k_yodong.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_khitan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_andong",
+      "baseline_english_name": "Khitan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_khitan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_LIAO_linhuang -> k_xar_moron; k_LIAO_shangjing -> k_yaolian."
+      ],
+      "rationale_867": "Authentic 867 Khitan Yaolian Khaganate; post-867 Liao k_ keys renamed k_xar_moron and k_yaolian.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_luzhen",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_andong",
+      "baseline_english_name": "Luzhen",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_mohe"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_BAL_yeojintang -> k_BAL_solbin."
+      ],
+      "rationale_867": "Luzhen/Jurchen ethnonym is post-867 (10th c.); renamed to e_mohe covering Mohe tribes and Balhae's northeastern provinces (Dongpyeong, Cheolli, Hoewon, Solbin, Anwon).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_raole",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_andong",
+      "baseline_english_name": "Raole",
+      "disposition": "retained",
+      "target_keys": [
+        "e_raole"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_LIAO_zhongjing -> k_kumo_xi."
+      ],
+      "rationale_867": "Authentic 867 Kumo Xi (Raole) confederation; post-867 k_LIAO_zhongjing renamed k_kumo_xi.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_shiwei",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_andong",
+      "baseline_english_name": "Shiwei",
+      "disposition": "retained",
+      "target_keys": [
+        "e_shiwei"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Shiwei Forest-Steppe Confederation (867)); retained under h_andong.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_china",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "China",
+      "disposition": "locked_hegemony",
+      "target_keys": [
+        "h_china"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Added k_yongchang (Yunnanese duchies from e_pagan) to e_nanzhao; renamed k_dali->k_taihe and k_thang_long->k_jiaozhi."
+      ],
+      "rationale_867": "R3 locked de jure true hegemony (Great Tang Empire under Emperor Yizong, 867 CE) with flattened 5-macro-circuit intermediate layer and 25 direct e_ circuits.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_daibei",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Daibei",
+      "disposition": "retained",
+      "target_keys": [
+        "e_daibei"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Datong / Daibei & Northern Frontier Commands (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_dali",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Dali",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_nanzhao"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_dali -> k_taihe; absorbed k_yongchang (Yunnanese duchies) from e_pagan."
+      ],
+      "rationale_867": "Dali was not founded until 937 CE; renamed to e_nanzhao (Kingdom of Nanzhao under Shilong, 867 CE), k_dali renamed k_taihe, and Yongchang-Tengchong Yunnan duchies transferred from e_pagan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_dongchuan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Dongchuan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_dongchuan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Jiannan East (Dongchuan) Jiedushi (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_fujian",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Fujian",
+      "disposition": "retained",
+      "target_keys": [
+        "e_fujian"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Fujian Observation Circuit (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_guannei",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Guannei",
+      "disposition": "retained",
+      "target_keys": [
+        "e_guannei"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Guannei Imperial Core & Fengxiang-Binning Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hebei",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Hebei",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hebei"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Hebei Autonomous Fanzhen (Weibo, Chengde, Youzhou, 867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hedong",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Hedong",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hedong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Hedong & Hezhong Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_henan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Henan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_henan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Henan / Dongdu-Biansong Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hexi",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Hexi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hexi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Hexi / Guiyi Circuit (Zhang Yichao, 867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_huainan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Huainan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_huainan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Huainan Jiedushi (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hunan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Hunan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_hunan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Hunan Observation Circuit (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_jiangdong",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Jiangdong",
+      "disposition": "retained",
+      "target_keys": [
+        "e_jiangdong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Zhexi / Jiangdong & Xuan-She Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_jiangxi",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Jiangxi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_jiangxi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Jiangnan West (Jiangxi) Observation Circuit (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_kuizhou",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Kuizhou",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kuizhou"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Kuizhou & Qianzhong Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_liangzhe",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Liangzhe",
+      "disposition": "retained",
+      "target_keys": [
+        "e_liangzhe"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Zhedong & Zhexi (Liangzhe) Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_lingnan_circuit",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Lingnan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lingnan_circuit"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Lingnan East (Guangzhou) Jiedushi (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_lingxi",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Lingxi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lingxi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Lingnan West (Guiguan, Rongguan, Yongguan) Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_qianzhong",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Qianzhong",
+      "disposition": "retained",
+      "target_keys": [
+        "e_qianzhong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Qianzhong & Southwest Jimi Prefectures (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_qingxu",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Qingxu",
+      "disposition": "retained",
+      "target_keys": [
+        "e_qingxu"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Pinglu / Ziqing & Yanhai Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_shannan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Shannan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_shannan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Shannan East & Jingnan Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_viet",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Viet",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_annan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_thang_long -> k_jiaozhi."
+      ],
+      "rationale_867": "Independent Dai Co Viet did not exist in 867 CE; renamed to e_annan (Tang Jinghai Jiedushi / Annan Protectorate under Gao Pian at Dai La, 867 CE), k_thang_long renamed k_jiaozhi.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_xia",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Xia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_xia"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Shuofang, Xiasui & Tangut Ordos Marches (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_xichuan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Xichuan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_xichuan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Jiannan West (Xichuan) Jiedushi (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_xingyuan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Xingyuan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_xingyuan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Shannan West (Xingyuan) Jiedushi (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_youji",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_china",
+      "baseline_english_name": "Youji",
+      "disposition": "retained",
+      "target_keys": [
+        "e_youji"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Lulong / Youzhou & Yiwu Circuits (867)); retained under h_china.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_goryeo",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Goryeo",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_samhan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_yukju (renamed k_salsu) to e_balhae; renamed k_donggye->k_myeongju, k_bukgye->k_paegang, k_gyoju->k_sakju, k_gwangju->k_hanju, k_gaeseong->k_songak.",
+        "Renamed k_naju->k_muju."
+      ],
+      "rationale_867": "Goryeo was not founded until 918 CE; reframed as Unified Silla (Samhan) under King Gyeongmun (867 CE), with k_yukju transferred to e_balhae as k_salsu and post-867 Goryeo k_ titles renamed.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_baekje",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_goryeo",
+      "baseline_english_name": "Baekje",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_baekje"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_naju->k_muju."
+      ],
+      "rationale_867": "Reparented from retired h_goryeo to h_samhan (southwestern Unified Silla provinces Ungju, Jeonju, Muju and autonomous Tamna in 867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_goguryeo",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_goryeo",
+      "baseline_english_name": "Goguryeo",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_goguryeo"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_yukju -> k_salsu transferred to e_balhae; k_bukgye->k_paegang, k_gyoju->k_sakju, k_gwangju->k_hanju, k_gaeseong->k_songak."
+      ],
+      "rationale_867": "Reparented from retired h_goryeo to h_samhan (northern Unified Silla Hanju, Sakju, Paegangjin in 867 CE); k_yukju transferred to e_balhae as k_salsu.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_silla",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_goryeo",
+      "baseline_english_name": "Silla",
+      "disposition": "reparented",
+      "target_keys": [
+        "e_silla"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_donggye -> k_myeongju."
+      ],
+      "rationale_867": "Reparented from retired h_goryeo to h_samhan (Unified Silla royal core in 867 CE; k_donggye renamed k_myeongju).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_japan",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Japan",
+      "disposition": "retained",
+      "target_keys": [
+        "h_japan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 Heian Ritsuryo state under Emperor Seiwa and Fujiwara no Yoshifusa.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_azuma",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_japan",
+      "baseline_english_name": "Azuma",
+      "disposition": "retained",
+      "target_keys": [
+        "e_azuma"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Tokaido, Tosando & Hokurikudo Eastern Circuits (867)); retained under h_japan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_tsukushi",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_japan",
+      "baseline_english_name": "Tsukushi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tsukushi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Saikaido Circuit & Dazaifu Viceroyalty (867)); retained under h_japan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_yamato",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_japan",
+      "baseline_english_name": "Yamato",
+      "disposition": "retained",
+      "target_keys": [
+        "e_yamato"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Kinai, Nankaido, San'indo & San'yodo Western Circuits (867)); retained under h_japan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_jingyang",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Jingyang",
+      "disposition": "retained",
+      "target_keys": [
+        "h_jingyang"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "R3 locked Chinese Division-era titular hegemony in titular_hegemonies.json.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_kambuja",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Kambuja",
+      "disposition": "retained",
+      "target_keys": [
+        "h_kambuja"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_phonsavan->k_muang_phuan and k_mukdahan->k_canasapura."
+      ],
+      "rationale_867": "Authentic 867 Angkorian Kambuja (Jayavarman III at Hariharalaya), Mekong-Khorat Sikhottabong, and Indrapura Champa.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_champa",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_kambuja",
+      "baseline_english_name": "Champa",
+      "disposition": "retained",
+      "target_keys": [
+        "e_champa"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Kingdom of Champa (Panduranga-Indrapura Coastal Principalities, 867)); retained under h_kambuja.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_chenla",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_kambuja",
+      "baseline_english_name": "Chenla",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_sikhottabong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_phonsavan->k_muang_phuan; k_mukdahan->k_canasapura."
+      ],
+      "rationale_867": "Chenla ended by 802 CE; renamed to e_sikhottabong (Sri Gotapura, Canasapura & Middle Mekong/Khorat polities in 867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_funan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_kambuja",
+      "baseline_english_name": "Funan",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_angkor"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Funan collapsed in the 6th c. CE; renamed to e_angkor with 867 capital at Hariharalaya (Jayavarman III's Angkorian Kambuja core).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_liangyi",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Liangyi",
+      "disposition": "retained",
+      "target_keys": [
+        "h_liangyi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "R3 locked Chinese Division-era titular hegemony in titular_hegemonies.json.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_lingnan",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Lingnan",
+      "disposition": "retained",
+      "target_keys": [
+        "h_lingnan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "R3 locked Chinese Division-era titular hegemony in titular_hegemonies.json.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_nusantara",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Nusantara",
+      "disposition": "retained",
+      "target_keys": [
+        "h_nusantara"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic macro-sphere for 867 Eastern Nusantara maritime polities and Austronesian tribal confederations.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_kabisay-an",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Kabisay-An",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kabisay-an"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Visayan & Mindanao Kedatuan / Rajahnates (Butuan, Sugbu, Maguindanao, 867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_liuqiu",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Liuqiu",
+      "disposition": "retained",
+      "target_keys": [
+        "e_liuqiu"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Formosan Austronesian Tribal Confederations (867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_lusung",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Lusung",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lusung"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Luzon & Mindoro Barangay Polities (Tondo, Ma-i, Pangasinan, 867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_maluku",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Maluku",
+      "disposition": "retained",
+      "target_keys": [
+        "e_maluku"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Maluku Spice Islands, Lesser Sunda, Timor & Papua Chiefdoms (867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_ruucuu",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Ruucuu",
+      "disposition": "retained",
+      "target_keys": [
+        "e_ruucuu"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Ryukyu & Amami Island Chiefdoms (867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_sulawesi",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Sulawesi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_sulawesi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Sulawesi Bugis-Makassar, Luwu & Minahasa Chiefdoms (867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_tanjungnagara",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_nusantara",
+      "baseline_english_name": "Tanjungnagara",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tanjungnagara"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Borneo Maritime & Dayak Interior Polities (Kutai, Vijayapura/Brunei, Tanjungpura, Nan Sarunai, 867)); retained under h_nusantara.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_srivijaya",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Srivijaya",
+      "disposition": "retained",
+      "target_keys": [
+        "h_srivijaya"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_SUM_aceh->k_lamuri and k_janggala_java->k_kanjuruhan."
+      ],
+      "rationale_867": "Authentic 867 Srivijayan thalassocracy and Sanjaya-Sailendra Mataram.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_hujung_medini",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_srivijaya",
+      "baseline_english_name": "Hujung Medini",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_langkasuka"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Hujung Medini is a 15th-century Johor/Malacca term; renamed to e_langkasuka (Langkasuka, Tambralinga & Kataha Malay Peninsula polities in 867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_malayadvipa",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_srivijaya",
+      "baseline_english_name": "Malayadvipa",
+      "disposition": "retained",
+      "target_keys": [
+        "e_malayadvipa"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_SUM_aceh -> k_lamuri."
+      ],
+      "rationale_867": "Authentic 867 Srivijayan Sumatran core; post-867 k_SUM_aceh renamed k_lamuri.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_yavakadvipa",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_srivijaya",
+      "baseline_english_name": "Yavakadvipa",
+      "disposition": "retained",
+      "target_keys": [
+        "e_yavakadvipa"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_janggala_java -> k_kanjuruhan."
+      ],
+      "rationale_867": "Authentic 867 Mataram (Medang) Java & Sunda-Bali; post-867 k_janggala_java (1045 CE) renamed k_kanjuruhan.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_suvarnabhumi",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Suvarnabhumi",
+      "disposition": "retained",
+      "target_keys": [
+        "h_suvarnabhumi"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Split k_yongchang (Yunnanese duchies to e_nanzhao, Shan/Wa duchies to k_kengtung); renamed k_tengchong->k_hukawng and k_sukhothai->k_chaliang.",
+        "Renamed k_sipsongpanna->k_mengle."
+      ],
+      "rationale_867": "Authentic 867 Mainland SE Asia sphere (early Pagan & Pyu city-states, Mon Dvaravati-Ramannadesa, Vesali Arakan).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_arakan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_suvarnabhumi",
+      "baseline_english_name": "Arakan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_arakan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Kingdom of Arakan / Candra Vesali (867)); retained under h_suvarnabhumi.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_dvaravati",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_suvarnabhumi",
+      "baseline_english_name": "Dvaravati",
+      "disposition": "retained",
+      "target_keys": [
+        "e_dvaravati"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_sukhothai -> k_chaliang.",
+        "k_sipsongpanna->k_mengle."
+      ],
+      "rationale_867": "Authentic 867 Mon Dvaravati, Haripunjaya & Muang Sua sphere; post-867 k_sukhothai renamed k_chaliang.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_pagan",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_suvarnabhumi",
+      "baseline_english_name": "Pagan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_pagan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Split k_yongchang (Yunnanese duchies to e_nanzhao, Shan/Wa to k_kengtung); k_tengchong -> k_hukawng."
+      ],
+      "rationale_867": "Retained for early Pagan (est. c. 849) & Pyu city-states + Mon Ramannadesa (867); Yunnanese Yongchang-Tengchong duchies moved to e_nanzhao, Shan/Wa split into k_kengtung, and Upper Irrawaddy renamed k_hukawng.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_tibet",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Tibet",
+      "disposition": "retained",
+      "target_keys": [
+        "h_tibet"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_sagya->k_ponpori and k_xining->k_huangzhong."
+      ],
+      "rationale_867": "Authentic 867 Post-Imperial Tibetan sphere during the Era of Fragmentation (Silbu'i Du, post-842 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_amdo",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Amdo",
+      "disposition": "retained",
+      "target_keys": [
+        "e_amdo"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_xining -> k_huangzhong."
+      ],
+      "rationale_867": "Authentic 867 Amdo / Kokonor Tuyuhun & Tibetan-Tangut frontier; post-867 k_xining (1104 CE) renamed k_huangzhong.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_guge",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Gugé",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_ngari"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Kingdom of Guge was not founded until the 10th c. CE; renamed to e_ngari (Ngari / post-imperial Zhangzhung & Purang principalities in 867 CE).",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_gyalrong",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Gyalrong",
+      "disposition": "retained",
+      "target_keys": [
+        "e_gyalrong"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Gyalrong & Qiangic-Tibetan Highland Chiefdoms (867)); retained under h_tibet.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_kham",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Kham",
+      "disposition": "retained",
+      "target_keys": [
+        "e_kham"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Kham / Eastern Tibetan Clan & Valley Polities (867)); retained under h_tibet.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_lhomon",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Lhomon",
+      "disposition": "retained",
+      "target_keys": [
+        "e_lhomon"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Lhomon / Monpa-Bhutan-Arunachal Highland Principalities (867)); retained under h_tibet.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_maryul",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Maryül",
+      "disposition": "retained",
+      "target_keys": [
+        "e_maryul"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (Maryul / Ladakh-Baltiyul Himalayan Kingdoms (867)); retained under h_tibet.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_tsang",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Tsang",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tsang"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [
+        "k_sagya -> k_ponpori."
+      ],
+      "rationale_867": "Authentic 867 Tsang central Tibetan principalities; post-867 k_sagya (1073 CE) renamed k_ponpori.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "e_u",
+      "tier": "e",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": "h_tibet",
+      "baseline_english_name": "Ü",
+      "disposition": "retained",
+      "target_keys": [
+        "e_u"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Authentic 867 historical unit (U / Central Tibetan Yarlung-Lhasa Rival Factions (Osung vs. Yumtan, 867)); retained under h_tibet.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_yongliang",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Yongliang",
+      "disposition": "retained",
+      "target_keys": [
+        "h_yongliang"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "R3 locked Chinese Division-era titular hegemony in titular_hegemonies.json.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    },
+    {
+      "baseline_key": "h_zhongyuan",
+      "tier": "h",
+      "baseline_macro_region": "east_se_asia",
+      "baseline_parent": null,
+      "baseline_english_name": "Zhongyuan",
+      "disposition": "retained",
+      "target_keys": [
+        "h_zhongyuan"
+      ],
+      "target_macro_regions": [
+        "east_se_asia"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "R3 locked Chinese Division-era titular hegemony in titular_hegemonies.json.",
+      "sources": [
+        "patches/macro_h_e_skeleton.json"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "e_amur",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_amur.json",
+      "parent": "h_amur",
+      "capital": "c_eman_boli",
+      "english_name": "Amur",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_amur"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_eman_boli",
+        "k_eman_sikhotebei",
+        "k_eman_samagero",
+        "k_eman_nivkhia",
+        "k_eman_amar",
+        "k_eman_bureya"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 22,
+        "c": 65
+      },
+      "rationale_867": "867 audit: Heishui Mohe & Lower Amur River Tribes (867) (from MPE k_amur)."
+    },
+    {
+      "key": "e_aynumosir",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_amur.json",
+      "parent": "h_amur",
+      "capital": "c_kusunkotan",
+      "english_name": "Aynumosir",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_aynumosir"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_sahaliyan",
+        "k_menas",
+        "k_sum"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 11,
+        "c": 38
+      },
+      "rationale_867": "867 audit: Ainu / Satsumon & Okhotsk Coastal Sphere (867) (from MPE k_aynumosir)."
+    },
+    {
+      "key": "e_hitakami",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_amur.json",
+      "parent": "h_amur",
+      "capital": "c_koganeyama_taga",
+      "english_name": "Hitakami",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_hitakami"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hitakami",
+        "k_nushiro"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 7,
+        "c": 72
+      },
+      "rationale_867": "867 audit: Hitakami / Mutsu-Dewa Emishi-Heian March (867) (from MPE k_hitakami)."
+    },
+    {
+      "key": "h_amur",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_amur.json",
+      "parent": null,
+      "capital": "c_eman_nurgan",
+      "english_name": "Amur",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_amur"
+      ],
+      "e_children": [
+        "e_amur",
+        "e_aynumosir",
+        "e_hitakami"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 11,
+        "d": 40,
+        "c": 175
+      },
+      "rationale_867": "R2 forest-steppe river-basin & maritime tribal sphere spanning Heishui Mohe, Nivkh, Ainu/Satsumon, and Northern Honshu Emishi marches (867)."
+    },
+    {
+      "key": "e_balhae",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": "h_andong",
+      "capital": "c_Liao_Shangjing",
+      "english_name": "Balhae",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_balhae"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_BAL_parhae",
+        "k_BAL_moe_su",
+        "k_BAL_buyeo",
+        "k_BAL_amnok_jangryeong",
+        "k_BAL_southern_balhae",
+        "k_yodong",
+        "k_salsu"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 29,
+        "c": 101
+      },
+      "rationale_867": "867 audit: Kingdom of Balhae / Bohai (King Dae Geonhwang, 867) (from MPE k_balhae)."
+    },
+    {
+      "key": "e_shiwei",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": "h_andong",
+      "capital": "c_FIC_Amur_Jiahuangtou",
+      "english_name": "Shiwei",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_shiwei"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_SW_qingxingan",
+        "k_SW_lingxiguo",
+        "k_SW_ruzheguo",
+        "k_SW_puyudao",
+        "k_SW_sushenguo",
+        "k_SW_heicheziguo",
+        "k_SW_dashiweiguo"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 29,
+        "c": 96
+      },
+      "rationale_867": "867 audit: Shiwei Forest-Steppe Confederation (867) (from MPE k_shiwei)."
+    },
+    {
+      "key": "e_khitan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": "h_andong",
+      "capital": "c_Liao_Linhuang",
+      "english_name": "Khitan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_khitan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_xar_moron",
+        "k_yaolian"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 11,
+        "c": 39
+      },
+      "rationale_867": "867 audit: Khitan Yaolian Khaganate (867) (from MPE k_khitan)."
+    },
+    {
+      "key": "e_raole",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": "h_andong",
+      "capital": "c_Liao_Dading",
+      "english_name": "Raole",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_raole"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kumo_xi",
+        "k_liaoxi",
+        "k_yanyun_yuyi"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 45
+      },
+      "rationale_867": "867 audit: Kumo Xi (Raole) & Liaoxi Steppe Frontier (867) (from MPE k_raole)."
+    },
+    {
+      "key": "h_andong",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": null,
+      "capital": "c_Liao_Shangjing",
+      "english_name": "Andong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_andong"
+      ],
+      "e_children": [
+        "e_balhae",
+        "e_shiwei",
+        "e_khitan",
+        "e_mohe",
+        "e_raole"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 24,
+        "d": 101,
+        "c": 334
+      },
+      "rationale_867": "867 Northeast sphere centered on Balhae (King Dae Geonhwang at Shangjing Longquanfu), Khitan Yaolian Khaganate, Shiwei, Kumo Xi, and Mohe marches."
+    },
+    {
+      "key": "e_mohe",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_andong.json",
+      "parent": "h_andong",
+      "capital": "c_EMan_Yizhou",
+      "english_name": "Mohe",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_luzhen"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_BAL_dongpyeong",
+        "k_BAL_cheolli",
+        "k_BAL_hoewon",
+        "k_BAL_solbin",
+        "k_BAL_anwon"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 53
+      },
+      "rationale_867": "Renamed from post-867 e_luzhen (Luzhen/Jurchen ethnonym attested 10th c.) to e_mohe, reflecting the 867 Mohe peoples and Balhae's northeastern provinces (Dongpyeong, Cheolli, Hoewon, Solbin, Anwon)."
+    },
+    {
+      "key": "e_henan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_luoyang",
+      "english_name": "Henan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_henan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dongji",
+        "k_biansong",
+        "k_shanguo",
+        "k_zhenghua",
+        "k_chenxu"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 15,
+        "c": 101
+      },
+      "rationale_867": "867 audit: Henan / Dongdu-Biansong Circuits (867) (from MPE k_henan)."
+    },
+    {
+      "key": "e_qingxu",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_yidu_2",
+      "english_name": "Qingxu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_qingxu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ziqing",
+        "k_yanhai",
+        "k_xusi",
+        "k_yuncao"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 17,
+        "c": 133
+      },
+      "rationale_867": "867 audit: Pinglu / Ziqing & Yanhai Circuits (867) (from MPE k_qingxu)."
+    },
+    {
+      "key": "e_hebei",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_guixiang_weizhou",
+      "english_name": "Hebei",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_hebei"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_weibo",
+        "k_xingming",
+        "k_chengde",
+        "k_cangjing",
+        "k_heyang"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 15,
+        "c": 111
+      },
+      "rationale_867": "867 audit: Hebei Autonomous Fanzhen (Weibo, Chengde, Youzhou, 867) (from MPE k_hebei)."
+    },
+    {
+      "key": "e_hedong",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_yuci_taiyuan",
+      "english_name": "Hedong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_hedong"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hedong",
+        "k_yanmen",
+        "k_hezhong",
+        "k_zelu"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 15,
+        "c": 99
+      },
+      "rationale_867": "867 audit: Hedong & Hezhong Circuits (867) (from MPE k_hedong)."
+    },
+    {
+      "key": "e_youji",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_ji",
+      "english_name": "Youji",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_youji"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_youzhou",
+        "k_yideng",
+        "k_yingmo"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 10,
+        "c": 58
+      },
+      "rationale_867": "867 audit: Lulong / Youzhou & Yiwu Circuits (867) (from MPE k_youji)."
+    },
+    {
+      "key": "e_daibei",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_yunzhong",
+      "english_name": "Daibei",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_daibei"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_yunshuo",
+        "k_sanggan",
+        "k_xinan"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 42
+      },
+      "rationale_867": "867 audit: Datong / Daibei & Northern Frontier Commands (867) (from MPE k_daibei)."
+    },
+    {
+      "key": "e_guannei",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_changan",
+      "english_name": "Guannei",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_guannei"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_yongxing",
+        "k_fengxiang",
+        "k_jinshang",
+        "k_binning",
+        "k_fufang",
+        "k_jingyuan",
+        "k_qincheng",
+        "k_xingfeng"
+      ],
+      "counts": {
+        "k": 8,
+        "d": 26,
+        "c": 123
+      },
+      "rationale_867": "867 audit: Guannei Imperial Core & Fengxiang-Binning Circuits (867) (from MPE k_guannei)."
+    },
+    {
+      "key": "e_hexi",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_guzang",
+      "english_name": "Hexi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_hexi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hexi",
+        "k_longyou",
+        "k_qilian",
+        "k_gansu",
+        "k_guasha"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 23,
+        "c": 74
+      },
+      "rationale_867": "867 audit: Hexi / Guiyi Circuit (Zhang Yichao, 867) (from MPE k_hexi)."
+    },
+    {
+      "key": "e_xia",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_huile",
+      "english_name": "Xia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_xia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_shuofang",
+        "k_xiasui",
+        "k_tiande",
+        "k_langshan",
+        "k_xiutu",
+        "k_juyan"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 24,
+        "c": 72
+      },
+      "rationale_867": "867 audit: Shuofang, Xiasui & Tangut Ordos Marches (867) (from MPE k_xia)."
+    },
+    {
+      "key": "e_jiangdong",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_jiangning",
+      "english_name": "Jiangdong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_jiangdong"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_jiangdong",
+        "k_xuanshe"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 8,
+        "c": 54
+      },
+      "rationale_867": "867 audit: Zhexi / Jiangdong & Xuan-She Circuits (867) (from MPE k_jiangdong)."
+    },
+    {
+      "key": "e_liangzhe",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_haiyan",
+      "english_name": "Liangzhe",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_liangzhe"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_zhexi",
+        "k_zhedong"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 11,
+        "c": 59
+      },
+      "rationale_867": "867 audit: Zhedong & Zhexi (Liangzhe) Circuits (867) (from MPE k_liangzhe)."
+    },
+    {
+      "key": "e_fujian",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_min",
+      "english_name": "Fujian",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_fujian"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_weiwu",
+        "k_pinghai",
+        "k_jianning"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 9,
+        "c": 45
+      },
+      "rationale_867": "867 audit: Fujian Observation Circuit (867) (from MPE k_fujian)."
+    },
+    {
+      "key": "e_huainan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_guangling_jiangdu",
+      "english_name": "Huainan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_huainan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_huainan",
+        "k_huaixi"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 10,
+        "c": 51
+      },
+      "rationale_867": "867 audit: Huainan Jiedushi (867) (from MPE k_huainan)."
+    },
+    {
+      "key": "e_jiangxi",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_aicheng_jiangxi",
+      "english_name": "Jiangxi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_jiangxi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_jiangxi",
+        "k_dingjiang",
+        "k_zhaoxin"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 57
+      },
+      "rationale_867": "867 audit: Jiangnan West (Jiangxi) Observation Circuit (867) (from MPE k_jiangxi)."
+    },
+    {
+      "key": "e_shannan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_xiangyang",
+      "english_name": "Shannan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_shannan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_xiangdeng",
+        "k_jingnan",
+        "k_eyue"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 19,
+        "c": 101
+      },
+      "rationale_867": "867 audit: Shannan East & Jingnan Circuits (867) (from MPE k_shannan)."
+    },
+    {
+      "key": "e_hunan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_changsha",
+      "english_name": "Hunan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_hunan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hunan",
+        "k_lingling"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 9,
+        "c": 36
+      },
+      "rationale_867": "867 audit: Hunan Observation Circuit (867) (from MPE k_hunan)."
+    },
+    {
+      "key": "e_xichuan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_chengdu",
+      "english_name": "Xichuan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_xichuan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_xichuan",
+        "k_qiongnan"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 12,
+        "c": 43
+      },
+      "rationale_867": "867 audit: Jiannan West (Xichuan) Jiedushi (867) (from MPE k_xichuan)."
+    },
+    {
+      "key": "e_xingyuan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_nanzheng",
+      "english_name": "Xingyuan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_xingyuan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_xingyuan",
+        "k_lilang",
+        "k_baqu"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 13,
+        "c": 48
+      },
+      "rationale_867": "867 audit: Shannan West (Xingyuan) Jiedushi (867) (from MPE k_xingyuan)."
+    },
+    {
+      "key": "e_dongchuan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_qi_1",
+      "english_name": "Dongchuan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_dongchuan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_dongchuan",
+        "k_wuxin"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 12,
+        "c": 56
+      },
+      "rationale_867": "867 audit: Jiannan East (Dongchuan) Jiedushi (867) (from MPE k_dongchuan)."
+    },
+    {
+      "key": "e_kuizhou",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_fengjie",
+      "english_name": "Kuizhou",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_kuizhou"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kuizhong",
+        "k_qianzhong",
+        "k_wuxi"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 17,
+        "c": 58
+      },
+      "rationale_867": "867 audit: Kuizhou & Qianzhong Circuits (867) (from MPE k_kuizhou)."
+    },
+    {
+      "key": "e_qianzhong",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_shian",
+      "english_name": "Qianzhong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_qianzhong"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_luodian",
+        "k_luoshi",
+        "k_shimen",
+        "k_zangke",
+        "k_xiyuan"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 54
+      },
+      "rationale_867": "867 audit: Qianzhong & Southwest Jimi Prefectures (867) (from MPE k_qianzhong)."
+    },
+    {
+      "key": "e_lingnan_circuit",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_nanhai",
+      "english_name": "Lingnan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_lingnan_circuit"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_lingnan",
+        "k_huixun",
+        "k_gaoliang",
+        "k_qiongguan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 22,
+        "c": 95
+      },
+      "rationale_867": "867 audit: Lingnan East (Guangzhou) Jiedushi (867) (from MPE k_lingnan)."
+    },
+    {
+      "key": "e_lingxi",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_lingui",
+      "english_name": "Lingxi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_lingxi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_guiguan",
+        "k_jingjiang",
+        "k_rongguan",
+        "k_yongguan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 69
+      },
+      "rationale_867": "867 audit: Lingnan West (Guiguan, Rongguan, Yongguan) Circuits (867) (from MPE k_lingxi)."
+    },
+    {
+      "key": "h_china",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": null,
+      "capital": "c_changan",
+      "english_name": "China",
+      "is_titular": false,
+      "is_true_hegemony": true,
+      "origin": "locked_hegemony",
+      "derived_from_baseline": [
+        "h_china"
+      ],
+      "e_children": [
+        "e_henan",
+        "e_qingxu",
+        "e_hebei",
+        "e_hedong",
+        "e_youji",
+        "e_daibei",
+        "e_guannei",
+        "e_hexi",
+        "e_xia",
+        "e_jiangdong",
+        "e_liangzhe",
+        "e_fujian",
+        "e_huainan",
+        "e_jiangxi",
+        "e_shannan",
+        "e_hunan",
+        "e_xichuan",
+        "e_xingyuan",
+        "e_dongchuan",
+        "e_kuizhou",
+        "e_qianzhong",
+        "e_nanzhao",
+        "e_lingnan_circuit",
+        "e_lingxi",
+        "e_annan"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 94,
+        "d": 401,
+        "c": 1867
+      },
+      "rationale_867": "De jure h_china hegemony with 25 flattened Tang-era circuit/jiedushi e_ children and imperial capital Chang'an (867)."
+    },
+    {
+      "key": "e_nanzhao",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_dali_1",
+      "english_name": "Nanzhao",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_dali"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_taihe",
+        "k_jianchuan",
+        "k_huichuan",
+        "k_yinsheng",
+        "k_tuodong",
+        "k_tonghai",
+        "k_yongchang"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 26,
+        "c": 151
+      },
+      "rationale_867": "Renamed from post-867 e_dali (Kingdom of Dali founded 937 CE) to e_nanzhao (Kingdom of Nanzhao under Shilong in 867 CE); absorbs Yongchang-Tengchong western Yunnan circuits from e_pagan while remaining directly under h_china per R3."
+    },
+    {
+      "key": "e_annan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_china.json",
+      "parent": "h_china",
+      "capital": "c_thang_long",
+      "english_name": "Annan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_viet"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_hai_dong",
+        "k_nghe_an",
+        "k_lam_tay",
+        "k_jiaozhi"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 21,
+        "c": 77
+      },
+      "rationale_867": "Renamed from post-867 e_viet (Independent Dai Co Viet 968 CE) to e_annan; on 1 Jan 867 CE Gao Pian governed the Tang Jinghai Circuit / Annan Protectorate from Dai La (Songping)."
+    },
+    {
+      "key": "e_yamato",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_japan.json",
+      "parent": "h_japan",
+      "capital": "c_kyo",
+      "english_name": "Yamato",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_yamato"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kinai",
+        "k_nankaido",
+        "k_east_sanindo",
+        "k_west_sanindo",
+        "k_west_sanyodo",
+        "k_east_sanyodo"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 27,
+        "c": 183
+      },
+      "rationale_867": "867 audit: Kinai, Nankaido, San'indo & San'yodo Western Circuits (867) (from MPE k_yamato)."
+    },
+    {
+      "key": "e_azuma",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_japan.json",
+      "parent": "h_japan",
+      "capital": "c_fuwa",
+      "english_name": "Azuma",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_azuma"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_east_bando",
+        "k_west_bando",
+        "k_tokaido",
+        "k_tosando",
+        "k_hokurikudo"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 28,
+        "c": 198
+      },
+      "rationale_867": "867 audit: Tokaido, Tosando & Hokurikudo Eastern Circuits (867) (from MPE k_azuma)."
+    },
+    {
+      "key": "e_tsukushi",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_japan.json",
+      "parent": "h_japan",
+      "capital": "c_dazaifu",
+      "english_name": "Tsukushi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_tsukushi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_north_saikaido",
+        "k_south_saikaido"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 11,
+        "c": 86
+      },
+      "rationale_867": "867 audit: Saikaido Circuit & Dazaifu Viceroyalty (867) (from MPE k_tsukushi)."
+    },
+    {
+      "key": "h_japan",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_japan.json",
+      "parent": null,
+      "capital": "c_kyo",
+      "english_name": "Japan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_japan"
+      ],
+      "e_children": [
+        "e_yamato",
+        "e_azuma",
+        "e_tsukushi"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 13,
+        "d": 66,
+        "c": 467
+      },
+      "rationale_867": "867 Heian-era Ritsuryo Japan organized into Gokishichido circuits (k_) and 66 Kuni provinces (d_)."
+    },
+    {
+      "key": "e_champa",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_kambuja.json",
+      "parent": "h_kambuja",
+      "capital": "c_dong_duong",
+      "english_name": "Champa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_champa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_indrapura",
+        "k_vijaya"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 12,
+        "c": 42
+      },
+      "rationale_867": "867 audit: Kingdom of Champa (Panduranga-Indrapura Coastal Principalities, 867) (from MPE k_champa)."
+    },
+    {
+      "key": "h_kambuja",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_kambuja.json",
+      "parent": null,
+      "capital": "c_hariharalaya",
+      "english_name": "Kambuja",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_kambuja"
+      ],
+      "e_children": [
+        "e_angkor",
+        "e_sikhottabong",
+        "e_champa"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 9,
+        "d": 71,
+        "c": 302
+      },
+      "rationale_867": "867 Kambuja ruled by Jayavarman III from Hariharalaya, post-Chenla Khorat/Middle Mekong polities, and Champa coastal principalities."
+    },
+    {
+      "key": "e_angkor",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_kambuja.json",
+      "parent": "h_kambuja",
+      "capital": "c_hariharalaya",
+      "english_name": "Angkor",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_funan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_baigaur",
+        "k_vyadhapura",
+        "k_angkor",
+        "k_ratanakiri",
+        "k_angkor_borey"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 42,
+        "c": 186
+      },
+      "rationale_867": "Renamed from pre-802 e_funan (Funan collapsed in the 6th c.) to e_angkor with 867 capital at Hariharalaya (Jayavarman III)."
+    },
+    {
+      "key": "e_sikhottabong",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_kambuja.json",
+      "parent": "h_kambuja",
+      "capital": "c_sikhottabong",
+      "english_name": "Sikhottabong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_chenla"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_muang_phuan",
+        "k_canasapura"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 17,
+        "c": 74
+      },
+      "rationale_867": "Renamed from pre-802 e_chenla to e_sikhottabong (Sri Gotapura / Middle Mekong & Khorat Plateau polities in 867 CE)."
+    },
+    {
+      "key": "e_lusung",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_PHI_Tondo",
+      "english_name": "Lusung",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_lusung"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_PHI_tondo",
+        "k_PHI_ilocana",
+        "k_PHI_cagayan",
+        "k_PHI_sandao"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 13,
+        "c": 46
+      },
+      "rationale_867": "867 audit: Luzon & Mindoro Barangay Polities (Tondo, Ma-i, Pangasinan, 867) (from MPE k_lusung)."
+    },
+    {
+      "key": "e_kabisay-an",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_PHI_Irong_Irong",
+      "english_name": "Kabisay-An",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kabisay-an"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_PHI_visayas",
+        "k_PHI_maguindanao",
+        "k_PHI_butuan"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 50
+      },
+      "rationale_867": "867 audit: Visayan & Mindanao Kedatuan / Rajahnates (Butuan, Sugbu, Maguindanao, 867) (from MPE k_kabisay-an)."
+    },
+    {
+      "key": "e_liuqiu",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_taiwan_changhua",
+      "english_name": "Liuqiu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_liuqiu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_liuqiu"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 10,
+        "c": 28
+      },
+      "rationale_867": "867 audit: Formosan Austronesian Tribal Confederations (867) (from MPE k_liuqiu)."
+    },
+    {
+      "key": "e_tanjungnagara",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_BOR_Sambas",
+      "english_name": "Tanjungnagara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_tanjungnagara"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_BOR_tanjungpura",
+        "k_BOR_barune",
+        "k_BOR_santubong",
+        "k_BOR_nan_sarunai",
+        "k_BOR_kutai"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 21,
+        "c": 64
+      },
+      "rationale_867": "867 audit: Borneo Maritime & Dayak Interior Polities (Kutai, Vijayapura/Brunei, Tanjungpura, Nan Sarunai, 867) (from MPE k_tanjungnagara)."
+    },
+    {
+      "key": "e_sulawesi",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_SUL_Malangke",
+      "english_name": "Sulawesi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sulawesi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_SuMa_luwu",
+        "k_SuMa_konawe",
+        "k_SuMa_minahasa",
+        "k_SuMa_tompotika"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 30,
+        "c": 93
+      },
+      "rationale_867": "867 audit: Sulawesi Bugis-Makassar, Luwu & Minahasa Chiefdoms (867) (from MPE k_sulawesi)."
+    },
+    {
+      "key": "e_maluku",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_MAL_Ternate",
+      "english_name": "Maluku",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_maluku"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_SuMa_halmahera",
+        "k_SuMa_maluku",
+        "k_IDO_lesser_sunda",
+        "k_IDO_timor",
+        "k_papua"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 16,
+        "c": 50
+      },
+      "rationale_867": "867 audit: Maluku Spice Islands, Lesser Sunda, Timor & Papua Chiefdoms (867) (from MPE k_maluku)."
+    },
+    {
+      "key": "e_ruucuu",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": "h_nusantara",
+      "capital": "c_simajiri",
+      "english_name": "Ruucuu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_ruucuu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ruucuu"
+      ],
+      "counts": {
+        "k": 1,
+        "d": 2,
+        "c": 9
+      },
+      "rationale_867": "867 audit: Ryukyu & Amami Island Chiefdoms (867) (from MPE k_ruucuu)."
+    },
+    {
+      "key": "h_nusantara",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_nusantara.json",
+      "parent": null,
+      "capital": "c_PHI_Tondo",
+      "english_name": "Nusantara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_nusantara"
+      ],
+      "e_children": [
+        "e_lusung",
+        "e_kabisay-an",
+        "e_liuqiu",
+        "e_tanjungnagara",
+        "e_sulawesi",
+        "e_maluku",
+        "e_ruucuu"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 23,
+        "d": 106,
+        "c": 340
+      },
+      "rationale_867": "867 Insular Southeast Asia & Western Pacific Austronesian/Papuan barangay, datu, kedatuan, and tribal confederations."
+    },
+    {
+      "key": "e_goguryeo",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_samhan.json",
+      "parent": "h_samhan",
+      "capital": "c_Goryeo_Bukgye_Seogyeong",
+      "english_name": "Goguryeo",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_goguryeo"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_songak",
+        "k_haeju",
+        "k_sakju",
+        "k_paegang",
+        "k_hanju"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 16,
+        "c": 84
+      },
+      "rationale_867": "Reparented under h_samhan; post-867 Goryeo k_ titles renamed to Unified Silla equivalents (k_paegang, k_sakju, k_hanju, k_songak) and k_yukju (North Pyongan) transferred to e_balhae as k_salsu."
+    },
+    {
+      "key": "e_silla",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_samhan.json",
+      "parent": "h_samhan",
+      "capital": "c_Goryeo_Gyeongsang_Gyeongju",
+      "english_name": "Silla",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_silla"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gyeongju",
+        "k_jinju",
+        "k_myeongju"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 82
+      },
+      "rationale_867": "Retained under h_samhan; eastern border k_donggye renamed k_myeongju (Unified Silla 9-province nomenclature)."
+    },
+    {
+      "key": "e_baekje",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_samhan.json",
+      "parent": "h_samhan",
+      "capital": "c_geumma_korea",
+      "english_name": "Baekje",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_baekje"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_chungju",
+        "k_muju",
+        "k_tamna",
+        "k_jeonju"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 11,
+        "c": 76
+      },
+      "rationale_867": "Reparented under h_samhan; represents southwestern Silla provinces (Ungju, Jeonju, Muju) and Tamna prior to 892 Later Baekje."
+    },
+    {
+      "key": "h_samhan",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_samhan.json",
+      "parent": null,
+      "capital": "c_Goryeo_Gyeongsang_Gyeongju",
+      "english_name": "Samhan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_goryeo"
+      ],
+      "e_children": [
+        "e_goguryeo",
+        "e_silla",
+        "e_baekje"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 12,
+        "d": 41,
+        "c": 242
+      },
+      "rationale_867": "Renamed from post-867 h_goryeo (founded 918 CE) to h_samhan (Unified Silla / Samhan, ruled by King Gyeongmun on 1 Jan 867 CE, alongside autonomous Tamna)."
+    },
+    {
+      "key": "e_yavakadvipa",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_srivijaya.json",
+      "parent": "h_srivijaya",
+      "capital": "c_JAV_Mataram",
+      "english_name": "Yavakadvipa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_yavakadvipa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_JAV_mataram",
+        "k_kalingga_java",
+        "k_kanjuruhan",
+        "k_lumajang_java",
+        "k_JAV_taruma",
+        "k_galuh_java",
+        "k_IDO_bali"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 35,
+        "c": 164
+      },
+      "rationale_867": "867 audit: Kingdom of Mataram (Sanjaya-Sailendra Java) & Sunda-Bali (867) (from MPE k_yavakadvipa)."
+    },
+    {
+      "key": "e_malayadvipa",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_srivijaya.json",
+      "parent": "h_srivijaya",
+      "capital": "c_SUM_Palembang",
+      "english_name": "Malayadvipa",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_malayadvipa"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_SUM_palembang",
+        "k_SUM_jambi",
+        "k_SUM_riau",
+        "k_lamuri",
+        "k_SUM_minangkabau",
+        "k_nias",
+        "k_handumans"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 49,
+        "c": 182
+      },
+      "rationale_867": "867 audit: Srivijayan Core (Palembang-Jambi-Barus-Lamuri, 867) (from MPE k_malayadvipa)."
+    },
+    {
+      "key": "h_srivijaya",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_srivijaya.json",
+      "parent": null,
+      "capital": "c_SUM_Palembang",
+      "english_name": "Srivijaya",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_srivijaya"
+      ],
+      "e_children": [
+        "e_yavakadvipa",
+        "e_malayadvipa",
+        "e_langkasuka"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 16,
+        "d": 104,
+        "c": 435
+      },
+      "rationale_867": "867 Srivijayan maritime confederation (Palembang, Malayu-Jambi, Kataha, Langkasuka) and Central Javanese Mataram (Rakai Kayuwangi)."
+    },
+    {
+      "key": "e_langkasuka",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_srivijaya.json",
+      "parent": "h_srivijaya",
+      "capital": "c_MAL_Patani",
+      "english_name": "Langkasuka",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_hujung_medini"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_MAL_langkasuka",
+        "k_MAL_pahang"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 20,
+        "c": 89
+      },
+      "rationale_867": "Renamed from 15th-century e_hujung_medini (Johor/Malacca-era term) to e_langkasuka (867 Malay Peninsula Srivijayan sphere: Langkasuka, Tambralinga, Kataha, Pahang)."
+    },
+    {
+      "key": "e_pagan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_suvarnabhumi.json",
+      "parent": "h_suvarnabhumi",
+      "capital": "c_pagan",
+      "english_name": "Pagan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_pagan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_pagan",
+        "k_tagaung",
+        "k_sriksetra",
+        "k_ramannadesa",
+        "k_mongnai",
+        "k_kengtung",
+        "k_hukawng"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 61,
+        "c": 231
+      },
+      "rationale_867": "867 audit: Pyu-Pagan, Mon Ramannadesa & Nanzhao-Shan Frontier (867) (from MPE k_pagan)."
+    },
+    {
+      "key": "e_arakan",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_suvarnabhumi.json",
+      "parent": "h_suvarnabhumi",
+      "capital": "c_vaisali",
+      "english_name": "Arakan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_arakan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_arakan",
+        "k_ramu",
+        "k_sandoway"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 7,
+        "c": 27
+      },
+      "rationale_867": "867 audit: Kingdom of Arakan / Candra Vesali (867) (from MPE k_arakan)."
+    },
+    {
+      "key": "e_dvaravati",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_suvarnabhumi.json",
+      "parent": "h_suvarnabhumi",
+      "capital": "c_lavo_thai",
+      "english_name": "Dvaravati",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_dvaravati"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_lop_buri",
+        "k_muang_sua",
+        "k_chaliang",
+        "k_tun_sun",
+        "k_haripunjaya",
+        "k_mengle"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 45,
+        "c": 206
+      },
+      "rationale_867": "867 audit: Mon Dvaravati, Haripunjaya & Muang Sua Polities (867) (from MPE k_dvaravati)."
+    },
+    {
+      "key": "h_suvarnabhumi",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_suvarnabhumi.json",
+      "parent": null,
+      "capital": "c_pagan",
+      "english_name": "Suvarnabhumi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_suvarnabhumi"
+      ],
+      "e_children": [
+        "e_pagan",
+        "e_arakan",
+        "e_dvaravati"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 16,
+        "d": 113,
+        "c": 464
+      },
+      "rationale_867": "867 Mainland Western Southeast Asia: early walled Pagan, Pyu successor cities, Mon Ramannadesa & Dvaravati, Haripunjaya, Vesali Arakan, and Nanzhao-aligned Shan/Tai marches."
+    },
+    {
+      "key": "e_u",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_zetang",
+      "english_name": "Ü",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_u"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_yarlung",
+        "k_lhasa",
+        "k_nagchu",
+        "k_conyi"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 17,
+        "c": 55
+      },
+      "rationale_867": "867 audit: U / Central Tibetan Yarlung-Lhasa Rival Factions (Osung vs. Yumtan, 867) (from MPE k_u)."
+    },
+    {
+      "key": "e_tsang",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_xigaze",
+      "english_name": "Tsang",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_tsang"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_xigaze",
+        "k_ponpori",
+        "k_ngamring",
+        "k_nyima"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 13,
+        "c": 42
+      },
+      "rationale_867": "867 audit: Tsang / Western Central Tibetan Principalities (867) (from MPE k_tsang)."
+    },
+    {
+      "key": "e_kham",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_qamdo",
+      "english_name": "Kham",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_kham"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_qamdo",
+        "k_boyul",
+        "k_nyingchi",
+        "k_nangqen",
+        "k_lhatok",
+        "k_lingtsang",
+        "k_dege",
+        "k_batang",
+        "k_litang"
+      ],
+      "counts": {
+        "k": 9,
+        "d": 27,
+        "c": 73
+      },
+      "rationale_867": "867 audit: Kham / Eastern Tibetan Clan & Valley Polities (867) (from MPE k_kham)."
+    },
+    {
+      "key": "e_amdo",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_rusar_huangzhong",
+      "english_name": "Amdo",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_amdo"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_huangzhong",
+        "k_tuyuhun",
+        "k_nagormo",
+        "k_amdo",
+        "k_zadoi",
+        "k_qumarleb",
+        "k_aksay"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 27,
+        "c": 69
+      },
+      "rationale_867": "867 audit: Amdo / Kokonor Tuyuhun & Tangut-Tibetan Frontier (867) (from MPE k_amdo)."
+    },
+    {
+      "key": "e_gyalrong",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_barkam",
+      "english_name": "Gyalrong",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_gyalrong"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_gyalrong",
+        "k_chakla",
+        "k_golog",
+        "k_malho",
+        "k_gainlho"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 19,
+        "c": 57
+      },
+      "rationale_867": "867 audit: Gyalrong & Qiangic-Tibetan Highland Chiefdoms (867) (from MPE k_gyalrong)."
+    },
+    {
+      "key": "e_maryul",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_leh",
+      "english_name": "Maryül",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_maryul"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ladakh",
+        "k_zanskar",
+        "k_baltiyul",
+        "k_aksai_chin",
+        "k_rutog"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 14,
+        "c": 43
+      },
+      "rationale_867": "867 audit: Maryul / Ladakh-Baltiyul Himalayan Kingdoms (867) (from MPE k_maryul)."
+    },
+    {
+      "key": "e_lhomon",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_bumthang",
+      "english_name": "Lhomon",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_lhomon"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bumthang",
+        "k_paro",
+        "k_monyul",
+        "k_lhoyul",
+        "k_dzayul"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 48
+      },
+      "rationale_867": "867 audit: Lhomon / Monpa-Bhutan-Arunachal Highland Principalities (867) (from MPE k_lhomon)."
+    },
+    {
+      "key": "h_tibet",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": null,
+      "capital": "c_potala",
+      "english_name": "Tibet",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_tibet"
+      ],
+      "e_children": [
+        "e_u",
+        "e_tsang",
+        "e_kham",
+        "e_amdo",
+        "e_gyalrong",
+        "e_ngari",
+        "e_maryul",
+        "e_lhomon"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 42,
+        "d": 149,
+        "c": 430
+      },
+      "rationale_867": "867 post-imperial Tibet following the 842 assassination of Langdarma and 866-869 Kheng-log rebellions across U-Tsang, Kham, Amdo, Gyalrong, Guge-Purang, Maryul, and Lhomon."
+    },
+    {
+      "key": "e_ngari",
+      "tier": "e",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/h_tibet.json",
+      "parent": "h_tibet",
+      "capital": "c_tsaparang",
+      "english_name": "Ngari",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_guge"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ngari",
+        "k_kinnaur",
+        "k_purang"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 14,
+        "c": 43
+      },
+      "rationale_867": "Renamed from post-867 e_guge (Kingdom of Guge founded 10th c. by Kyide Nyimagon's descendants) to e_ngari (Zhangzhung / Ngari Western Tibetan realm during the 867 Era of Fragmentation)."
+    },
+    {
+      "key": "h_zhongyuan",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Zhongyuan",
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_zhongyuan"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Titular Chinese macro-regional division title (Zhongyuan (Central Plains Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+    },
+    {
+      "key": "h_yongliang",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Yongliang",
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_yongliang"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Titular Chinese macro-regional division title (Yongliang (Guanzhong-Hexi Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+    },
+    {
+      "key": "h_jingyang",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Jingyang",
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_jingyang"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Titular Chinese macro-regional division title (Jingyang (Jingchu-Jiangnan Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+    },
+    {
+      "key": "h_liangyi",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Liangyi",
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_liangyi"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Titular Chinese macro-regional division title (Liangyi (Ba-Shu / Sichuan-Yunnan Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+    },
+    {
+      "key": "h_lingnan",
+      "tier": "h",
+      "macro_region": "east_se_asia",
+      "file": "east_se_asia/titular_hegemonies.json",
+      "parent": null,
+      "capital": null,
+      "english_name": "Lingnan",
+      "is_titular": true,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_lingnan"
+      ],
+      "e_children": [],
+      "k_children": [],
+      "counts": {
+        "k": 0,
+        "d": 0,
+        "c": 0
+      },
+      "rationale_867": "Titular Chinese macro-regional division title (Lingnan (Southern Yue Macro-Region, Titular Division Era)); flattened in 867 so h_china directly governs the 25 Tang circuits."
+    }
+  ],
+  "k_boundary_adjustments": [
+    {
+      "k_key": "k_salsu",
+      "baseline_k_key": "k_yukju",
+      "action": "reparented_and_renamed",
+      "from_e": "e_goguryeo",
+      "to_e": "e_balhae",
+      "rationale_867": "k_yukju (Goryeo Six Garrisons, 993 CE) is post-867; in 867 CE North Pyongan between the Cheongcheon (Salsu) and Yalu (Amnok) rivers was Balhae's southern Amnok frontier north of Unified Silla's Paegangjin command."
+    },
+    {
+      "k_key": "k_yongchang",
+      "baseline_k_key": "k_yongchang",
+      "action": "split_and_reparented",
+      "from_e": "e_pagan",
+      "to_e": "e_nanzhao",
+      "rationale_867": "Split k_yongchang & k_tengchong: western Yunnan duchies (Yongchang, Jingmadian, Tengchong, Nandian) formed Nanzhao's 867 Yongchang Jiedu and move to e_nanzhao."
+    },
+    {
+      "k_key": "k_kengtung",
+      "baseline_k_key": "k_yongchang",
+      "action": "split_new_k",
+      "from_e": "e_pagan",
+      "to_e": "e_pagan",
+      "rationale_867": "Created from the Shan/Wa hill duchies (Kengtung, Moeng Laem, Manglon, Wa) of baseline k_yongchang to remain under e_pagan."
+    },
+    {
+      "k_key": "k_hukawng",
+      "baseline_k_key": "k_tengchong",
+      "action": "renamed_after_split",
+      "from_e": "e_pagan",
+      "to_e": "e_pagan",
+      "rationale_867": "Remaining Upper Irrawaddy / Kachin duchies (Momauk, Myitkyina, Hukawng, Monyin, Hpakant, Mogaung, Putao, Changbang) after transferring Tengchong/Nandian to k_yongchang under e_nanzhao."
+    },
+    {
+      "k_key": "k_muang_phuan",
+      "baseline_k_key": "k_phonsavan",
+      "action": "renamed",
+      "from_e": "e_sikhottabong",
+      "to_e": "e_sikhottabong",
+      "rationale_867": "Phonsavan was founded in the 1970s CE; renamed to k_muang_phuan (Muang Phuan / Xiangkhouang Plateau)."
+    },
+    {
+      "k_key": "k_canasapura",
+      "baseline_k_key": "k_mukdahan",
+      "action": "renamed",
+      "from_e": "e_sikhottabong",
+      "to_e": "e_sikhottabong",
+      "rationale_867": "Mukdahan was founded in 1770 CE; renamed to k_canasapura (Canasapura / Mun-Chi Basin, 867)."
+    },
+    {
+      "k_key": "k_mengle",
+      "baseline_k_key": "k_sipsongpanna",
+      "action": "renamed",
+      "from_e": "e_dvaravati",
+      "to_e": "e_dvaravati",
+      "rationale_867": "Sipsongpanna dates to c. 1180 CE; renamed to k_mengle (Mengle / Upper Mekong Tai-Mon sphere, 867)."
+    },
+    {
+      "k_key": "k_muju",
+      "baseline_k_key": "k_naju",
+      "action": "renamed",
+      "from_e": "e_baekje",
+      "to_e": "e_baekje",
+      "rationale_867": "Naju was named in 903–918 CE; renamed to k_muju (Muju / Mujinju circuit of Unified Silla, 867)."
+    }
+  ],
+  "cross_region_proposals": []
+}

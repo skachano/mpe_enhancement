@@ -1,0 +1,1174 @@
+{
+"target_file": "india/h_gauda.json",
+"summary": "Bottom-up 1 January 867 CE audit of india/h_gauda.json: fixed discontiguous d_candradvipa (c_barguna -> d_vanga), discontiguous d_kataka (c_athgarh -> d_kodalaka_mandala), discontiguous e_bengal (k_tripura -> e_vanga), and 1-barony fragment d_patkai (c_patkai -> d_ao, retired d_patkai); swapped misplaced Kasi border baronies (c_kathiraon -> d_varanasi, c_durgaganj -> d_jaunpur); re-capitalized and renamed anachronistic seats (d_kotivarsa -> c_kotivarsa, d_jaunpur -> Manaich, d_bhati -> Narasunda, d_tripura/k_tripura -> c_tripura, d_chatigama -> c_chatigama, d_guvahati -> Pragyotisapura, d_koch -> Kampitha, d_lakhimpur -> Subansiri, d_yajatinagara -> Terasinga); replaced post-867 Sena, Sultanate, Ahom, Mughal, colonial, and modern barony names with attested pre-867 settlements, hydronyms, and landforms, and removed anachronistic holdings; logged cross_file_requests for western Narmada (d_narmada -> h_pratihara).",
+"create_titles": {},
+"reparent": {
+"c_barguna": "d_vanga",
+"c_athgarh": "d_kodalaka_mandala",
+"c_patkai": "d_ao",
+"k_tripura": "e_vanga",
+"c_kathiraon": "d_varanasi",
+"c_durgaganj": "d_jaunpur"
+},
+"set_capital": {
+"d_kotivarsa": "c_kotivarsa",
+"d_chatigama": "c_chatigama",
+"d_tripura": "c_tripura",
+"k_tripura": "c_tripura"
+},
+"update_titles": {
+"c_laksmanavati": {
+"english_name": "Mahananda",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Mahananda River Reach near Gaur (867)",
+"historical_type": "hydronym",
+"notes": "Replaced post-867 Sena eponym Laksmanavati (Lakshmana Sena, r. 1178-1206 CE) with the Mahananda River flowing past Gaur."
+},
+"holding_867": "unsettled_holding"
+},
+"c_rampur_boalia": {
+"english_name": "Padma",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Padma River Reach of Western Varendra (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 18th-century twin-village name Rampur Boalia (Rajshahi) with the Padma distributary."
+},
+"holding_867": "unsettled_holding"
+},
+"c_rohanpur": {
+"english_name": "Punarbhaba",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Punarbhaba River Confluence (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-medieval/modern Rohanpur with the ancient Punarbhaba River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kotivarsa": {
+"holding_867": "castle_holding",
+"based_on": {
+"historical_entity": "Kotivarsa (Bangarh / Devikot) Vishaya Seat (867)",
+"historical_type": "fortress_seat",
+"notes": "Promoted authentic Gupta-Pala administrative seat of Kotivarsa-vishaya to castle capital of d_kotivarsa, replacing post-867 Ramavati (founded c. 1080 by Ramapala)."
+}
+},
+"c_ramavati": {
+"english_name": "Atrai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Atrai (Atreyi) River Basin of Dinajpur (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed Ramavati (founded c. 1080-1100 CE by Ramapala) to the ancient Atrai River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kishanganj": {
+"english_name": "Kankai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kankai River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Mughal/British -ganj market town Kishanganj with the Kankai River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ikdala": {
+"english_name": "Tangan",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tangan River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 14th-century Ilyas Shahi Sultanate fort Ikdala (1353 CE) with the Tangan River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_agmahl": {
+"english_name": "Ganga Narrows",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ganga River Pass at Kajangala (867)",
+"historical_type": "topographic",
+"notes": "Replaced 1595 CE Mughal foundation Agmahl (Agmahal/Rajmahal) with the Ganga Narrows pass."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kushtia": {
+"english_name": "Garai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Garai Distributary of the Padma (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Mughal/early-modern Kushtia with the Garai River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_nadia": {
+"english_name": "Jalangi",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Jalangi River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced post-867 Sena foundation Nadia (c. 1063-1100 CE) with the Jalangi River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kashipur": {
+"english_name": "Panchakot",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Panchakot Hill Tract of Western Radha (867)",
+"historical_type": "topographic",
+"notes": "Replaced early-modern Kashipur estate name with the older Panchakot hill tract."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ghoraghat": {
+"english_name": "Karatoya",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Karatoya River Corridor of Varendra (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed late-medieval Sultanate-Mughal outpost Ghoraghat to the ancient Karatoya River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bokainagar": {
+"english_name": "Lauhitya Reach",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Old Brahmaputra (Lauhitya) Channel (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 15th/16th-century Koch/Baro-Bhuyan fort Bokainagar to the Lauhitya Reach."
+},
+"holding_867": "unsettled_holding"
+},
+"c_dhakeshwari_jatiya_mandir": {
+"english_name": "Buriganga",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Buriganga River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Removed anachronistic 12th-century Ballala Sena / 20th-century national title Dhakeshwari Jatiya Mandir; replaced with Buriganga River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bhairab": {
+"english_name": "Meghna Confluence",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Old Brahmaputra-Meghna Confluence (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 19th-century zamindar town Bhairab with Meghna Confluence."
+},
+"holding_867": "unsettled_holding"
+},
+"d_bhati": {
+"english_name": "Narasunda",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Narasunda-Lauhitya Lowland Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Mughal-era Baro-Bhuyan regional name Bhati (16th c.) with Narasunda, matching its 867 riverine seat."
+}
+},
+"c_kishoreganj": {
+"english_name": "Narasunda",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Narasunda River Seat of Eastern Varendra (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 19th-century British-era -ganj town Kishoreganj with the Narasunda River seat."
+},
+"holding_867": "castle_holding"
+},
+"c_netrokona": {
+"english_name": "Kamsa",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kamsa (Kangsha) River Basin (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 19th-century colonial district town Netrokona with the Kamsa River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_nasirabad": {
+"english_name": "Sutia",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sutia River Channel (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 16th-century Sultanate eponym Nasirabad (Nasiruddin Nusrat Shah) with the Sutia River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bakshiganj": {
+"english_name": "Jinjiram",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Jinjiram River Borderland (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Mughal/British -ganj market town Bakshiganj with the Jinjiram River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_pabna": {
+"english_name": "Ichamati",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ichamati River Tract of Southern Varendra (867)",
+"historical_type": "hydronym",
+"notes": "Replaced early-modern Pabna with the Ichamati River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_somapur": {
+"holding_867": "church_holding",
+"based_on": {
+"historical_entity": "Somapura Mahavihara (Pala Royal Monastery, 867)",
+"historical_type": "monastery",
+"notes": "Updated Somapur from city_holding to church_holding to reflect Somapura Mahavihara, founded by Dharmapala (c. 781-821 CE)."
+}
+},
+"c_jamalpur": {
+"english_name": "Singhajani",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Singhajani Pre-Islamic Settlement on the Brahmaputra (867)",
+"historical_type": "settlement",
+"notes": "Replaced 16th-century Sufi eponym Jamalpur (Shah Jamal) with its pre-Islamic name Singhajani."
+},
+"holding_867": "unsettled_holding"
+},
+"c_nabadwipa": {
+"english_name": "Ajay",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ajay River Valley of Radha (867)",
+"historical_type": "hydronym",
+"notes": "Replaced post-867 Nabadwipa (first attested 1063 CE) with the ancient Ajay River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kotchandpur": {
+"english_name": "Kapotaksha",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kapotaksha River Basin (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-medieval/Mughal Kotchandpur with the Kapotaksha River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jashore": {
+"english_name": "Chitra",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Chitra River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-16th-century foundation Jashore (Jessore/Yashohara) with the Chitra River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_vijayapura": {
+"english_name": "Damodar",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Damodar River Valley of Southern Radha (867)",
+"historical_type": "hydronym",
+"notes": "Replaced post-867 Sena eponym Vijayapura (Vijaya Sena, r. 1095-1159 CE) with the Damodar River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ekdala": {
+"english_name": "Dhaleshwari",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Dhaleshwari River Channel of Bikrampur (867)",
+"historical_type": "hydronym",
+"notes": "Removed anachronistic 14th-century Sultanate fort Ekdala (and erroneous church_holding) in Bikrampur; replaced with Dhaleshwari River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_fathabad": {
+"english_name": "Kumar",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kumar River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 15th-century Bengal Sultanate eponym Fathabad with the Kumar River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_chandpur": {
+"english_name": "Dakatia",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Dakatia River Confluence (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed late-medieval port Chandpur to the Dakatia River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_rajbari": {
+"english_name": "Chandana",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Chandana River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 17th/18th-century zamindar name Rajbari with the Chandana River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bhola": {
+"english_name": "Tetulia",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tetulia Channel of the Meghna Estuary (867)",
+"historical_type": "hydronym",
+"notes": "Replaced early-modern/colonial Bhola with the Tetulia River estuary."
+},
+"holding_867": "unsettled_holding"
+},
+"c_patuakhali": {
+"english_name": "Payra",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Payra River Estuary (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 18th/19th-century Patuakhali with the Payra River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_barguna": {
+"english_name": "Bishkhali",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Bishkhali River Estuary of Vanga (867)",
+"historical_type": "hydronym",
+"notes": "Reparented to d_vanga for contiguity and replaced early-modern Barguna with the Bishkhali River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bagerhat": {
+"english_name": "Bhairab",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Bhairab River Tract of Vanga (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 15th-century Khalifatabad/Bagerhat foundation with the Bhairab River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ishwaripur": {
+"english_name": "Malancha",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Malancha Estuary of the Sundarbans (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-16th-century Pratapaditya capital Ishwaripur with the Malancha estuary."
+},
+"holding_867": "unsettled_holding"
+},
+"c_gopalganj": {
+"english_name": "Madhumati",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Madhumati River Channel (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 19th-century -ganj town Gopalganj with the Madhumati River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_khulna": {
+"english_name": "Pasur",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Pasur River Channel (867)",
+"historical_type": "hydronym",
+"notes": "Replaced early-modern Khulna with the Pasur River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_mainamati": {
+"english_name": "Rohitagiri",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Rohitagiri / Lalmai Monastic Ridge of Samatata (867)",
+"historical_type": "monastery",
+"notes": "Replaced 11th-century Queen Mayanamati eponym Mainamati with Rohitagiri, the pre-867 name of the Lalmai Buddhist monastic complex (Salban Vihara)."
+},
+"holding_867": "church_holding"
+},
+"c_kaptai": {
+"english_name": "Sangu",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sangu River Hill Tract (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded modern hill town Kaptai to unsettled_holding (re-capitalized d_chatigama to ancient port Chātigāma) and renamed to Sangu River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_lunglei": {
+"english_name": "Chhimtuipui",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Chhimtuipui (Kaladan) River Hills (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 19th-century colonial outpost Lunglei with the Chhimtuipui River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_tripura": {
+"holding_867": "tribal_holding",
+"based_on": {
+"historical_entity": "Tipra / Tripura Tribal Seat (867)",
+"historical_type": "tribal_territory",
+"notes": "Promoted indigenous Tipra/Tripura seat to tribal_holding capital of d_tripura and k_tripura, replacing 1838 CE foundation Agartala."
+}
+},
+"c_agartala": {
+"english_name": "Haora",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Haora River Valley of Tripura (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 1838 CE foundation Agartala to the Haora River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_udaipur": {
+"english_name": "Gomati",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Gomati River Valley of Tripura (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-16th-century Udai Manikya eponym Udaipur with the Gomati River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kailashahar": {
+"english_name": "Manu",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Manu River Valley of Harikela (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded late-medieval Kailashahar (removing anachronistic church_holding) and renamed to the Manu River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_mizoram": {
+"english_name": "Tuirial",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tuirial River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 20th-century Indian state name Mizoram (1972) with the Tuirial River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_sairang": {
+"english_name": "Tuivai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tuivai River Hills (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern town Sairang with the Tuivai River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jangalbari": {
+"english_name": "Surma",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Surma River Valley of Srihatta (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 16th-century Isa Khan fort Jangalbari to the Surma River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_nabiganj": {
+"english_name": "Kushiyara",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kushiyara River Channel of Srihatta (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Islamic -ganj town Nabiganj with the Kushiyara River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_habiganj": {
+"english_name": "Khowai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Khowai River Valley of Srihatta (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Islamic -ganj town Habiganj with the Khowai River."
+},
+"holding_867": "unsettled_holding"
+},
+"d_koch": {
+"english_name": "Kampitha",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kampitha Western Division of Kamarupa (867)",
+"historical_type": "county",
+"notes": "Replaced 16th-century Koch dynasty name with Kampitha, the traditional pre-867 division of Kamarupa between the Sankosh and Rupahi rivers."
+}
+},
+"c_kokrajhar": {
+"english_name": "Sankosh",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sankosh River Frontier Seat of Western Kamarupa (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 20th-century railway town Kokrajhar with the Sankosh River frontier seat."
+},
+"holding_867": "tribal_holding"
+},
+"c_bongaigaon": {
+"english_name": "Manas",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Manas River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern town Bongaigaon with the Manas River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_dhubri": {
+"english_name": "Gadadhar",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Gadadhar River Confluence (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-medieval/colonial town Dhubri with the Gadadhar River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_koch_bihar": {
+"english_name": "Torsa",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Torsa River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 16th-century Koch Kingdom capital Koch Bihar (Cooch Behar) with the Torsa River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_lakhipur": {
+"english_name": "Krishnai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Krishnai River Valley of Ratnapitha (867)",
+"historical_type": "hydronym",
+"notes": "Replaced early-modern zamindari estate Lakhipur with the Krishnai River."
+},
+"holding_867": "unsettled_holding"
+},
+"d_guvahati": {
+"english_name": "Pragyotisapura",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Pragyotisapura (Pragjyotishapura) District of Kamarupa (867)",
+"historical_type": "county",
+"notes": "Aligned d_guvahati English name with its ancient 867 capital Pragyotisapura rather than modern Guwahati."
+}
+},
+"c_kamakhya": {
+"holding_867": "church_holding",
+"based_on": {
+"historical_entity": "Kamakhya Shakti Pitha Temple Complex on Nilachal Hill (867)",
+"historical_type": "monastery",
+"notes": "Updated Kamakhya from city_holding to church_holding to reflect its status as Kamarupa's premier pre-867 Shakti Pitha temple complex."
+}
+},
+"c_silchar": {
+"english_name": "Barak",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Barak River Valley of Cachar (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1832 CE British colonial foundation Silchar with the Barak River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_patkai": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Patkai Mountain Range & Passes (867)",
+"historical_type": "topographic",
+"notes": "Merged 1-barony fragment d_patkai into d_ao and set the Patkai mountain pass slot to unsettled_holding."
+}
+},
+"c_kohima": {
+"english_name": "Kewhira",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kewhira Angami Naga Settlement (867)",
+"historical_type": "tribal_territory",
+"notes": "Replaced 1879 British anglicization Kohima with indigenous Angami Naga Kewhira."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jorhat": {
+"english_name": "Bhogdoi",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Bhogdoi River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1794 CE late-Ahom capital Jorhat with the Bhogdoi River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_carguya": {
+"english_name": "Dihing",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Burhi Dihing River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Removed anachronistic 16th-century Ahom capital Carguya (and erroneous church_holding); replaced with the Dihing River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_rangpur_assam": {
+"english_name": "Disang",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Disang River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1707 CE Ahom capital Rangpur (Rudra Singha) with the Disang River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_solaguri": {
+"english_name": "Jhanji",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Jhanji River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Ahom-era village Solaguri with the Jhanji River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_garhgaon": {
+"english_name": "Darika",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Darika River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1540 CE Ahom capital Garhgaon (Suklenmung) with the Darika River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_tinsukia": {
+"english_name": "Lohit",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Lohit River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 1884 CE British railway town Tinsukia to the Lohit River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_sadiya": {
+"english_name": "Dibang",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Dibang River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced medieval Chutia town Sadiya with the Dibang River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_matak": {
+"english_name": "Noa Dihing",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Noa Dihing River Basin (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-18th-century Matak/Moamoria polity name with the Noa Dihing River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_dibrugarh": {
+"english_name": "Dibru",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Dibru River Channel (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 18th/19th-century fort town Dibrugarh with the Dibru River."
+},
+"holding_867": "unsettled_holding"
+},
+"d_lakhimpur": {
+"english_name": "Subansiri",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Subansiri (Suvarnasri) Valley of Upper Kamarupa (867)",
+"historical_type": "hydronym",
+"notes": "Replaced medieval Lakhimpur with ancient Subansiri (Suvarnasri) Valley."
+}
+},
+"c_lakhimpur_assam": {
+"english_name": "Subansiri",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Subansiri (Suvarnasri) River Seat (867)",
+"historical_type": "hydronym",
+"notes": "Replaced medieval Lakhimpur with Subansiri (Suvarnasri), attested in early Kamarupa texts."
+},
+"holding_867": "tribal_holding"
+},
+"c_ghuguha_dol": {
+"english_name": "Ranganadi",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ranganadi River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 18th-century Ahom temple Ghuguha Dol with the Ranganadi River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_dhemaji": {
+"english_name": "Jiadhal",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Jiadhal River Basin (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern/late-Ahom town Dhemaji with the Jiadhal River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bihar_sharif": {
+"english_name": "Nalanda",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Nalanda Mahavihara of Magadha (867)",
+"historical_type": "monastery",
+"notes": "Replaced Sultanate honorific Bihar Sharif with neighboring pre-867 Nalanda Mahavihara, flourishing under Pala patronage in 867."
+},
+"holding_867": "church_holding"
+},
+"c_chandauli": {
+"english_name": "Karmanasa",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Karmanasa River Border of Magadha (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 17th-century town Chandauli to the ancient Karmanasa River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bikramganj": {
+"english_name": "Sona",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sona (Son) River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Mughal/British -ganj town Bikramganj with the ancient Sona River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_samastipur": {
+"english_name": "Bagmati",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Bagmati River Valley of Tirabhukti (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 14th-century Bengal Sultanate eponym Samastipur (Shamsuddin Ilyas Shah) to the ancient Bagmati River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_darbhanga": {
+"english_name": "Kamala",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kamala River Valley of Mithila (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded late-medieval Darbhanga (removing anachronistic church_holding) and renamed to the Kamala River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_hajipur": {
+"english_name": "Gandaki",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Gandaki River Confluence of Licchavi (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 14th-century Sultanate eponym Hajipur (Haji Ilyas Shah, c. 1350) with the ancient Gandaki River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_mirganj": {
+"english_name": "Daha",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Daha River Tract of Kusinagara (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Islamic -ganj town Mirganj with the Daha River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jalalghar": {
+"english_name": "Parman",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Parman River Basin (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1722 CE fort Jalalghar (Jalalgarh) with the Parman River."
+},
+"holding_867": "unsettled_holding"
+},
+"d_jaunpur": {
+"english_name": "Manaich",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Manaich (Gomati) District of Kasi (867)",
+"historical_type": "county",
+"notes": "Replaced 1359 CE Delhi Sultanate foundation Jaunpur (Firuz Shah Tughlaq) with pre-Sultanate Manaich on the Gomti."
+}
+},
+"c_jaunpur": {
+"english_name": "Manaich",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Manaich Pre-Sultanate Seat on the Gomti (867)",
+"historical_type": "fortress_seat",
+"notes": "Replaced 1359 CE Tughlaq foundation Jaunpur with its attested pre-Sultanate predecessor Manaich."
+},
+"holding_867": "castle_holding"
+},
+"c_azamgarh": {
+"english_name": "Tamsa",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tamsa (Tons) River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1665 CE Mughal foundation Azamgarh (Azam Khan) with the ancient Tamsa River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jalalpur": {
+"english_name": "Sai",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sai River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced Islamic eponym Jalalpur with the Sai River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_badlapur": {
+"english_name": "Pili",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Pili River Tract (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-medieval/modern village Badlapur with the Pili River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_sarnath": {
+"holding_867": "church_holding",
+"based_on": {
+"historical_entity": "Sarnath (Mrigadava) Buddhist Monastic Center (867)",
+"historical_type": "monastery",
+"notes": "Updated Sarnath to church_holding to reflect its active 9th-century Pala-era Buddhist monastic complex."
+}
+},
+"c_gopiganj": {
+"english_name": "Varuna",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Varuna River Valley of Varanasi (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 18th-century -ganj town Gopiganj to the ancient Varuna River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_babatpur": {
+"english_name": "Asi",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Asi River Reach of Varanasi (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern town Babatpur with the ancient Asi River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_durgaganj": {
+"english_name": "Basuhi",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Basuhi River Tract of Manaich (867)",
+"historical_type": "hydronym",
+"notes": "Reparented to d_jaunpur (Manaich) for clean border alignment and replaced -ganj town Durgaganj with the Basuhi River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ambikapur": {
+"english_name": "Rihand",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Rihand River Valley of Surguja (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern town Ambikapur with the Rihand River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_singrauli": {
+"english_name": "Gopad",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Gopad River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 18th-century/modern industrial basin Singrauli to the Gopad River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_betla": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Betla Forest Tract of Palamau (867)",
+"historical_type": "topographic",
+"notes": "Removed anachronistic church_holding on rural forest tract Betla."
+}
+},
+"c_moti_mahal": {
+"english_name": "Hiran",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Hiran River Valley near Tripuri (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1667 CE Gond palace Moti Mahal (Hriday Shah) with the Hiran River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_hoshangabad": {
+"english_name": "Tawa",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tawa River Confluence of the Narmada (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 1405 CE Malwa Sultanate eponym Hoshangabad (Hoshang Shah) to the Tawa River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_raigarh": {
+"english_name": "Kelo",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kelo River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 17th-century Gond state Raigarh with the Kelo River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_katni": {
+"english_name": "Kaimur",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kaimur Range Foothills (867)",
+"historical_type": "topographic",
+"notes": "Replaced modern colonial/railway town Katni with the ancient Kaimur Range."
+},
+"holding_867": "unsettled_holding"
+},
+"c_athgarh": {
+"english_name": "Brahmani",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Brahmani River Margin of Kodalaka Mandala (867)",
+"historical_type": "hydronym",
+"notes": "Reparented from discontiguous d_kataka to land-contiguous d_kodalaka_mandala and replaced 12th-century Athgarh with the Brahmani River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jajpur": {
+"english_name": "Baitarani",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Baitarani River Basin of Viraja (867)",
+"historical_type": "hydronym",
+"notes": "Replaced post-867 Somavamshi eponym Jajpur (Yajatinagara, Yayati I, r. c. 922-955 CE) with the ancient Baitarani River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_nayagarh": {
+"english_name": "Brutanga",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Brutanga River Valley of Khinjali Mandala (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 15th-century Baghela Rajput foundation Nayagarh with the Brutanga River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_bamur": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Bamur Forest Tract of Kodalaka Mandala (867)",
+"historical_type": "topographic",
+"notes": "Removed anachronistic church_holding on rural forest tract Bamur."
+}
+},
+"c_ghatagaon": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Ghatagaon Hill Tract of Keonjhar (867)",
+"historical_type": "topographic",
+"notes": "Removed anachronistic church_holding (Maa Tarini shrine established 1480 CE)."
+}
+},
+"c_konarak": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Konarak (Arka Kshetra) Coastal Tract (867)",
+"historical_type": "topographic",
+"notes": "Downgraded Konarak from city_holding to unsettled_holding in 867 (monumental Sun Temple built c. 1250 CE by Narasimhadeva I)."
+}
+},
+"c_bhilai": {
+"english_name": "Sheonath",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sheonath River Valley of Daksina Kosala (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1955 industrial steel city Bhilai with the Sheonath River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_ganjam": {
+"english_name": "Kongoda",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kongoda Port & Mandala Seat (867)",
+"historical_type": "city",
+"notes": "Replaced Persian/Mughal 16th-century name Ganjam (Ganj-i-Am) with ancient Kongoda (Sailodbhava/Bhauma-Kara coastal center attested by Xuanzang)."
+},
+"holding_867": "city_holding"
+},
+"c_gopalpur": {
+"english_name": "Rushikulya",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Rushikulya River Mouth (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern/colonial port Gopalpur with the Rushikulya River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_vijayanagaram": {
+"english_name": "Champavati",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Champavati River Valley of Kalinga (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed 1712 CE Pusapati foundation Vijayanagaram to the Champavati River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_kanker": {
+"holding_867": "unsettled_holding",
+"based_on": {
+"historical_entity": "Kanker Tribal Tract of Dandakaranya (867)",
+"historical_type": "tribal_territory",
+"notes": "Removed anachronistic church_holding on tribal Dandakaranya hill tract Kanker."
+}
+},
+"c_jagdalpur": {
+"english_name": "Sabari",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sabari River Basin of Bastar (867)",
+"historical_type": "hydronym",
+"notes": "Replaced late-18th-century Kakatiya foundation Jagdalpur with the Sabari River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_jeypore": {
+"english_name": "Kolab",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Kolab River Valley of Nandapur (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1649 CE foundation Jeypore (Veer Vikram Dev) with the Kolab River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_balangir": {
+"english_name": "Tel",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Tel River Valley of Suvarnapura (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 16th-century Chauhan foundation Balangir (Balaram Deo) with the ancient Tel River."
+},
+"holding_867": "unsettled_holding"
+},
+"d_yajatinagara": {
+"english_name": "Terasinga",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Terasinga (Parvatadvaraka) District of Suvarnapura (867)",
+"historical_type": "county",
+"notes": "Replaced post-867 Somavamshi eponym Yajatinagara (Yayati I, r. c. 922-955 CE) with its pre-867 capital Terasinga."
+}
+},
+"c_yajatinagara": {
+"english_name": "Ong",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ong River Valley of Western Odisha (867)",
+"historical_type": "hydronym",
+"notes": "Downgraded and renamed post-867 Yajatinagara (Yayati I, 10th c.) to the Ong River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_haripurgarh": {
+"english_name": "Budhabalanga",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Budhabalanga River Valley of Khijjinga (867)",
+"historical_type": "hydronym",
+"notes": "Replaced c. 1400 CE Bhanja foundation Haripurgarh (Harihara Bhanja) with the Budhabalanga River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_sundargarh": {
+"english_name": "Ib",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Ib River Valley (867)",
+"historical_type": "hydronym",
+"notes": "Replaced 1948 district name Sundargarh with the Ib River."
+},
+"holding_867": "unsettled_holding"
+},
+"c_rajgangpur": {
+"english_name": "Sankh",
+"cultural_names": {},
+"based_on": {
+"historical_entity": "Sankh River Valley of Gangpur (867)",
+"historical_type": "hydronym",
+"notes": "Replaced modern industrial town Rajgangpur with the Sankh River."
+},
+"holding_867": "unsettled_holding"
+}
+},
+"retire_titles": [
+"d_patkai"
+],
+"cross_file_requests": [
+{
+"title_key": "d_narmada",
+"target_file": "india/h_pratihara.json",
+"target_parent": "k_malwa",
+"rationale": "Western Narmada valley (Narmadapuram, Nimad, Handia, Harda) lies west of the Kalachuri core of Dahala and borders Malwa/Avanti in india/h_pratihara.json (c_bhojpur, c_khandwa, c_asirgarh)."
+}
+]
+}

@@ -1,0 +1,106 @@
+{
+  "status": "FAIL",
+  "mode": "mpe867",
+  "mod_dir": "/home/siarzhuk/code/personal/01_ck3/mpe_enhancement/mod/mpe867",
+  "landed_titles_files_parsed": 17,
+  "tier_counts": {
+    "h": 102,
+    "e": 323,
+    "k": 1154,
+    "d": 6041,
+    "c": 27710,
+    "b": 24709
+  },
+  "landable_provinces_total": 24709,
+  "provinces_mapped_to_baronies": 24709,
+  "orphan_landable_provinces": 0,
+  "english_loc_keys_loaded": 93680,
+  "tarraconian_867_check": {
+    "status": "SKIPPED (not found)"
+  },
+  "vanilla_ck3_check": {
+    "status": "MOUNTED",
+    "game_dir": "/mnt/windows/Program Files (x86)/Steam/steamapps/common/Crusader Kings III/game"
+  },
+  "error_count": 11,
+  "warning_count": 0,
+  "issues": [
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_kara_khitai",
+      "message": "Missing cultural name localization for cn_kara_khitai"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_stajerska",
+      "message": "Missing cultural name localization for cn_stajerska"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_spanish_galicia",
+      "message": "Missing cultural name localization for cn_spanish_galicia"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/03_mpe867_non_de_jure_titles.txt",
+      "key": "cn_castille",
+      "message": "Missing cultural name localization for cn_castille"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "common/landed_titles/07_pam_ecclesiastical_titles.txt",
+      "key": "cn_spalatum",
+      "message": "Missing cultural name localization for cn_spalatum"
+    },
+    {
+      "gate": "V-LOC",
+      "severity": "error",
+      "file": "localization/english",
+      "key": null,
+      "message": "3405 titles missing English localization"
+    }
+  ]
+}

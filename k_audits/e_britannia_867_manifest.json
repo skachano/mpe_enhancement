@@ -1,0 +1,36 @@
+{
+  "empire": "e_britannia",
+  "framework": "E1 + K2",
+  "start_date": "867-01-01",
+  "patched_at": "2026-12-24",
+  "kingdoms": {
+    "k_england": {
+      "file": "k_england_867_v1.txt",
+      "duchies": 12,
+      "counties": 75,
+      "baronies": 488
+    },
+    "k_wales": {
+      "file": "k_wales_867_v1.txt",
+      "duchies": 4,
+      "counties": 33,
+      "baronies": 103
+    },
+    "k_scotland": {
+      "file": "k_scotland_867_v1.txt",
+      "duchies": 12,
+      "counties": 54,
+      "baronies": 244
+    },
+    "k_ireland": {
+      "file": "k_ireland_867_v1.txt",
+      "duchies": 12,
+      "counties": 62,
+      "baronies": 267
+    },
+    "titular_shells": {
+      "file": "britannia_titular_shells_867.txt",
+      "count": 12
+    }
+  }
+}

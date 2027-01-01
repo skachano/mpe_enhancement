@@ -1,0 +1,20 @@
+﻿# MPE 867 override of MPE for AUH MEP_on_actions.txt
+# Disables unshifted MarketConsolidation / regional de jure mutations while preserving mpe_mod_is_loaded.
+on_game_start = {
+	on_actions = {
+		on_rus_mod_mpe_cultures_867_setup_start
+		mpe_mod_start
+	}
+}
+
+mpe_mod_start = {
+	effect = {
+		set_global_variable = {
+			name = mpe_mod_is_loaded
+			value = yes
+		}
+		if = {
+			limit = { exists = global_var:mpe_mod_is_loaded }
+		}
+	}
+}

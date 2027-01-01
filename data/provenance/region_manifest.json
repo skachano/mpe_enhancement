@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T14:26:32.205944+00:00",
+  "landable_provinces_total": 24709,
+  "macro_regions": {
+    "western_europe": {
+      "priority": 1,
+      "baseline_mpe_roots": [
+        "e_britannia",
+        "e_france",
+        "e_spain"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_britannia",
+        "h_france",
+        "h_spain"
+      ],
+      "audited_province_count": 3531
+    },
+    "central_northern_europe": {
+      "priority": 2,
+      "baseline_mpe_roots": [
+        "e_germany",
+        "e_scandinavia",
+        "e_wendish_empire",
+        "e_west_slavia"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_baltia",
+        "h_germany",
+        "h_scandinavia",
+        "h_west_slavia"
+      ],
+      "audited_province_count": 3981
+    },
+    "mediterranean_mena": {
+      "priority": 3,
+      "baseline_mpe_roots": [
+        "e_arabia",
+        "e_byzantium",
+        "e_italy",
+        "e_maghreb",
+        "e_persia"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_arabia",
+        "h_byzantium",
+        "h_italy",
+        "h_maghreb",
+        "h_persia"
+      ],
+      "audited_province_count": 6275
+    },
+    "eastern_europe_steppe": {
+      "priority": 4,
+      "baseline_mpe_roots": [
+        "e_carpathia",
+        "e_caspian-pontic_steppe",
+        "e_mongolia",
+        "e_russia",
+        "e_siberia",
+        "e_tartaria",
+        "e_turan",
+        "e_volga-ural"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_carpathia",
+        "h_caspian-pontic_steppe",
+        "h_kimakia",
+        "h_mongolia",
+        "h_russia",
+        "h_siberia",
+        "h_turan",
+        "h_volga-ural"
+      ],
+      "audited_province_count": 2781
+    },
+    "east_se_asia": {
+      "priority": 5,
+      "baseline_mpe_roots": [
+        "e_amur",
+        "e_andong",
+        "e_goryeo",
+        "e_japan",
+        "e_kambuja",
+        "e_nusantara",
+        "e_srivijaya",
+        "e_suvarnabhumi",
+        "e_tibet",
+        "h_china"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_amur",
+        "h_andong",
+        "h_china",
+        "h_japan",
+        "h_kambuja",
+        "h_lusung",
+        "h_nusantara",
+        "h_samhan",
+        "h_srivijaya",
+        "h_suvarnabhumi",
+        "h_tibet"
+      ],
+      "audited_province_count": 5057
+    },
+    "india": {
+      "priority": 6,
+      "baseline_mpe_roots": [
+        "e_bengal",
+        "e_deccan",
+        "e_rajastan"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_deccan",
+        "h_gauda",
+        "h_pratihara"
+      ],
+      "audited_province_count": 1607
+    },
+    "africa": {
+      "priority": 7,
+      "baseline_mpe_roots": [
+        "e_abyssinia",
+        "e_azania",
+        "e_guinea",
+        "e_kanem_bornu",
+        "e_mali"
+      ],
+      "status": "reviewed",
+      "audited_867_roots": [
+        "h_abyssinia",
+        "h_azania",
+        "h_guinea",
+        "h_kanem",
+        "h_wagadu"
+      ],
+      "audited_province_count": 1477
+    }
+  },
+  "audited_867_roots": {
+    "western_europe": [
+      "h_britannia",
+      "h_france",
+      "h_spain"
+    ],
+    "central_northern_europe": [
+      "h_baltia",
+      "h_germany",
+      "h_scandinavia",
+      "h_west_slavia"
+    ],
+    "mediterranean_mena": [
+      "h_arabia",
+      "h_byzantium",
+      "h_italy",
+      "h_maghreb",
+      "h_persia"
+    ],
+    "eastern_europe_steppe": [
+      "h_carpathia",
+      "h_caspian-pontic_steppe",
+      "h_kimakia",
+      "h_mongolia",
+      "h_russia",
+      "h_siberia",
+      "h_turan",
+      "h_volga-ural"
+    ],
+    "east_se_asia": [
+      "h_amur",
+      "h_andong",
+      "h_china",
+      "h_japan",
+      "h_kambuja",
+      "h_lusung",
+      "h_nusantara",
+      "h_samhan",
+      "h_srivijaya",
+      "h_suvarnabhumi",
+      "h_tibet"
+    ],
+    "india": [
+      "h_deccan",
+      "h_gauda",
+      "h_pratihara"
+    ],
+    "africa": [
+      "h_abyssinia",
+      "h_azania",
+      "h_guinea",
+      "h_kanem",
+      "h_wagadu"
+    ]
+  },
+  "audited_region_counts": {
+    "western_europe": 3531,
+    "central_northern_europe": 3981,
+    "mediterranean_mena": 6275,
+    "eastern_europe_steppe": 2781,
+    "east_se_asia": 5057,
+    "india": 1607,
+    "africa": 1477
+  }
+}

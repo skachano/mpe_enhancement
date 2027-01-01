@@ -1,0 +1,321 @@
+{
+  "target_file": "mediterranean_mena/h_arabia.json",
+  "summary": "Fixed 1 unsettled county capital (d_ikhmim -> c_ikhmin) and 8 disconnected county partitions along Nile banks, Cilicia, Antioch, and Socotra (leaving two graph-isolated Socotra archipelago outer islands c_kilmia and c_samhah in d_qalansiyah); replaced post-867 Fatimid, Ayyubid, Crusader/Outremer, and early-modern names and cleared stale cultural_names (including Cairo -> Al-Askar/Al-Fustat, Al-Qata'i -> Al-Qarafa, Qal'at al-Qahirah -> Jabal al-Muqattam, Al-Mansura -> Busir Bana, and Crusader castle names in Syro-Palestine).",
+  "create_titles": {},
+  "reparent": {
+    "c_bamha": "d_fayyum",
+    "c_busir": "d_fayyum",
+    "c_dishnah": "d_qus",
+    "c_faw": "d_qus",
+    "c_qina": "d_qus",
+    "c_basunah": "d_asyut",
+    "c_ibshaya": "d_asyut",
+    "c_girga": "d_asyut",
+    "c_ebot": "d_asyut",
+    "c_nekheb": "d_qus",
+    "c_zarnikh": "d_qus",
+    "c_aswan-west": "d_isna",
+    "c_daraw": "d_isna",
+    "c_magarsa": "d_cilicia",
+    "c_mallus": "d_cilicia",
+    "c_vaner": "d_cilicia",
+    "c_mamistra": "d_anazarbus",
+    "c_darkush": "d_orontes",
+    "c_seleucobelus": "d_orontes",
+    "c_jisr_al_hadid": "d_antiocheia",
+    "c_kalysan": "d_socotra"
+  },
+  "set_capital": {
+    "d_ikhmim": "c_ikhmin",
+    "d_cairo": "c_fustat"
+  },
+  "update_titles": {
+    "d_cairo": {
+      "english_name": "Al-Fustat",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Fustat (capital of Abbasid Egypt, 867 CE)",
+        "historical_type": "kura",
+        "notes": "Cairo (al-Qahira) was founded in 969 CE by the Fatimids; in 867 CE the provincial capital was al-Fustat."
+      }
+    },
+    "c_cairo": {
+      "english_name": "Al-Askar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Askar (Abbasid garrison capital north of al-Fustat, founded 750 CE)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces anachronistic Cairo (founded 969 CE) and clears stale cn_qahira."
+      }
+    },
+    "c_qattai": {
+      "english_name": "Al-Qarafa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Qarafa (early Islamic district east/south of al-Fustat)",
+        "historical_type": "unsettled_slot",
+        "notes": "Al-Qata'i was founded by Ahmad ibn Tulun in 870 CE, three years after the 867 start date."
+      }
+    },
+    "c_qalat-cairo": {
+      "english_name": "Jabal al-Muqattam",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jabal al-Muqattam (limestone ridge overlooking al-Fustat)",
+        "historical_type": "topographic",
+        "notes": "Saladin founded the Citadel of Cairo (Qal'at al-Qahirah) in 1176 CE."
+      }
+    },
+    "c_al_mansura": {
+      "english_name": "Busir Bana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Busir Bana (pre-867 Nile Delta settlement near Damietta branch)",
+        "historical_type": "monastery",
+        "notes": "Al-Mansura was founded in 1219 CE during the Fifth Crusade."
+      }
+    },
+    "c_rashid": {
+      "english_name": "Rashid",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rashid (early Islamic port town)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces early-modern European exonym Rosetta with the 867 Arabic name."
+      }
+    },
+    "d_qina": {
+      "english_name": "Dandara",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dandara / Tentyra (west-bank kura seat)",
+        "historical_type": "kura",
+        "notes": "Aligned with its retained west-bank capital c_tentyra after east-bank c_qina moved to d_qus."
+      }
+    },
+    "d_gibelet": {
+      "english_name": "Jubayl",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jubayl (Byblos)",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader French exonym Gibelet."
+      }
+    },
+    "c_gibeletcastle": {
+      "english_name": "Jubayl",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jubayl (Byblos)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader French exonym Gibelet."
+      }
+    },
+    "d_tortosa": {
+      "english_name": "Antartus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Antartus / Tartus",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader French exonym Tortosa."
+      }
+    },
+    "d_saone": {
+      "english_name": "Sahyun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sahyun",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader French exonym Saone."
+      }
+    },
+    "c_sahyun": {
+      "english_name": "Sahyun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sahyun",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader French exonym Saone."
+      }
+    },
+    "d_turbessel": {
+      "english_name": "Tall Bashir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tall Bashir",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader French exonym Turbessel."
+      }
+    },
+    "c_tall_bashir": {
+      "english_name": "Tall Bashir",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tall Bashir",
+        "historical_type": "monastery",
+        "notes": "Replaces Crusader French exonym Turbessel."
+      }
+    },
+    "d_toron": {
+      "english_name": "Tibnin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tibnin",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader castle name Toron (founded 1105 CE)."
+      }
+    },
+    "c_toron": {
+      "english_name": "Tibnin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tibnin",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader castle name Toron (founded 1105 CE)."
+      }
+    },
+    "d_sueth": {
+      "english_name": "Habis Jaldak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Habis Jaldak (Yarmuk gorge site)",
+        "historical_type": "kura",
+        "notes": "Replaces Crusader lordship name Sueth."
+      }
+    },
+    "c_sueth": {
+      "english_name": "Habis Jaldak",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Habis Jaldak (Yarmuk gorge site)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader lordship name Sueth."
+      }
+    },
+    "c_krakdeschevaliers": {
+      "english_name": "Hisn al-Akrad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Hisn al-Akrad (Homs Gap fortress site)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Hospitaller Crusader name Krak des Chevaliers."
+      }
+    },
+    "c_bethgibelin": {
+      "english_name": "Bayt Jibrin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Bayt Jibrin (Eleutheropolis)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader name Beth Gibelin (founded 1136 CE)."
+      }
+    },
+    "c_ibelin": {
+      "english_name": "Yubna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Yubna (Jamnia)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader castle name Ibelin (founded 1141 CE)."
+      }
+    },
+    "c_beaufort": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Outremer cultural_names (cn_beaufort); retained pre-Crusader Arabic english_name Qal'at Shaqif."
+      }
+    },
+    "c_belvoir": {
+      "english_name": "Kawkab al-Hawa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Kawkab al-Hawa",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Hospitaller Crusader castle name Belvoir (founded 1168 CE)."
+      }
+    },
+    "c_montfort2": {
+      "english_name": "Qal'at Qurayn",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Qal'at Qurayn (Upper Galilee ridge)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Teutonic Crusader castle name Montfort (founded 1226 CE)."
+      }
+    },
+    "c_mirabel": {
+      "english_name": "Majdal Yaba",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Majdal Yaba (near ancient Antipatris)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader castle name Mirabel (founded 1152 CE)."
+      }
+    },
+    "c_saphet": {
+      "english_name": "Safad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Safad",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader castle name Saphet."
+      }
+    },
+    "c_saphitha": {
+      "english_name": "Tell al-Safi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tell al-Safi (ancient Gath)",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader Blanchegarde / Saphitha name and clears stale Outremer cultural_names."
+      }
+    },
+    "c_scandelion": {
+      "english_name": "Iskandaruna",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Iskandaruna (south of Tyre)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaces Crusader castle name Scandelion (founded 1116 CE)."
+      }
+    },
+    "c_margat": {
+      "english_name": "Al-Marqab",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Marqab",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader name Margat."
+      }
+    },
+    "c_ravendel": {
+      "english_name": "Al-Rawandan",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Al-Rawandan",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaces Crusader French name Ravendel."
+      }
+    },
+    "c_caymont": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Outremer cultural_names (cn_caymont); retained Qaymun."
+      }
+    },
+    "c_shawbak": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Crusader cultural_names (cn_crac_de_montreal, cn_mons_regalis); castle founded 1115 CE."
+      }
+    },
+    "c_qalat_ar-rum": {
+      "cultural_names": {},
+      "based_on": {
+        "notes": "Cleared post-867 Crusader cultural_names (cn_ranculat)."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

@@ -1,0 +1,589 @@
+{
+  "target_kingdom": "k_bohemia",
+  "description": "867 Bohemia v1: retains d_bohemia (28c, 162b) and d_moravia (9c, 68b) as de jure sub-units inside k_bohemia.",
+  "duchies": {
+    "d_bohemia": {
+      "capital": "c_praha",
+      "color": [
+        135,
+        205,
+        185
+      ],
+      "counties": {
+        "c_praha": {
+          "color": [
+            199,
+            114,
+            15
+          ],
+          "baronies": [
+            "b_praha",
+            "b_vysehrad",
+            "b_levyhradec",
+            "b_kladno",
+            "b_zbraslav",
+            "b_budec",
+            "b_chvateruby",
+            "b_lodenice"
+          ]
+        },
+        "c_kourim": {
+          "color": [
+            140,
+            90,
+            8
+          ],
+          "baronies": [
+            "b_kourim",
+            "b_jilove",
+            "b_podebrady",
+            "b_hradek",
+            "b_kolin",
+            "b_skalitz",
+            "b_talmberg"
+          ]
+        },
+        "c_psov": {
+          "color": [
+            140,
+            90,
+            8
+          ],
+          "baronies": [
+            "b_melnik",
+            "b_duba",
+            "b_ustek"
+          ]
+        },
+        "c_slany": {
+          "color": [
+            140,
+            90,
+            8
+          ],
+          "baronies": [
+            "b_slavetin",
+            "b_slany",
+            "b_zirotin",
+            "b_lovosice",
+            "b_roudnice",
+            "b_doksany"
+          ]
+        },
+        "c_beroun": {
+          "color": [
+            140,
+            90,
+            8
+          ],
+          "baronies": [
+            "b_tetin",
+            "b_beroun",
+            "b_pribram",
+            "b_zebrak",
+            "b_veliz",
+            "b_davle"
+          ]
+        },
+        "c_vltava": {
+          "color": [
+            140,
+            90,
+            8
+          ],
+          "baronies": [
+            "b_benesov",
+            "b_sedlcany",
+            "b_vlasim",
+            "b_sazava",
+            "b_prcice",
+            "b_orlik2"
+          ]
+        },
+        "c_rakovnik": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_rakovnik",
+            "b_krivoklat",
+            "b_krakovec"
+          ]
+        },
+        "c_litomerice": {
+          "color": [
+            215,
+            110,
+            15
+          ],
+          "baronies": [
+            "b_litomerice",
+            "b_bilina",
+            "b_usti_nad_labem",
+            "b_strekov",
+            "b_teplice",
+            "b_osek",
+            "b_vlastislav",
+            "b_trebusin"
+          ]
+        },
+        "c_decin": {
+          "color": [
+            197,
+            145,
+            13
+          ],
+          "baronies": [
+            "b_decin",
+            "b_lipa",
+            "b_rumburk"
+          ]
+        },
+        "c_zatec": {
+          "color": [
+            197,
+            145,
+            13
+          ],
+          "baronies": [
+            "b_zatec",
+            "b_hnevin",
+            "b_touzim",
+            "b_louny",
+            "b_podborany",
+            "b_pravda",
+            "b_chomutov",
+            "b_most"
+          ]
+        },
+        "c_loket": {
+          "color": [
+            197,
+            145,
+            13
+          ],
+          "baronies": [
+            "b_loket",
+            "b_sedlec",
+            "b_zdar_doupov",
+            "b_kadan"
+          ]
+        },
+        "c_plzen": {
+          "color": [
+            200,
+            105,
+            5
+          ],
+          "baronies": [
+            "b_plzen",
+            "b_klatovy",
+            "b_pomuk",
+            "b_prestice",
+            "b_rokycany",
+            "b_liblin",
+            "b_klenova",
+            "b_litice_pilsen",
+            "b_homberk"
+          ]
+        },
+        "c_tuhost": {
+          "color": [
+            200,
+            105,
+            5
+          ],
+          "baronies": [
+            "b_tuhost",
+            "b_domazlice",
+            "b_postrekov",
+            "b_primda",
+            "b_kladruby",
+            "b_skvirin",
+            "b_horsovsky_tyn"
+          ]
+        },
+        "c_tachov": {
+          "color": [
+            200,
+            105,
+            5
+          ],
+          "baronies": [
+            "b_tachov",
+            "b_stribro",
+            "b_unesov",
+            "b_tepla",
+            "b_kynzvart"
+          ]
+        },
+        "c_pisek": {
+          "color": [
+            150,
+            95,
+            5
+          ],
+          "baronies": [
+            "b_orlik",
+            "b_strakonice",
+            "b_pisek",
+            "b_blatna"
+          ]
+        },
+        "c_prachen": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_prachen",
+            "b_cachrov",
+            "b_netolice",
+            "b_vimperk",
+            "b_husinec",
+            "b_prachatice",
+            "b_susice_bohemia"
+          ]
+        },
+        "c_doudleby": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_doudleby",
+            "b_budweis",
+            "b_poresin",
+            "b_jindrich",
+            "b_lomnice"
+          ]
+        },
+        "c_bechyne": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_bechyne",
+            "b_milevsko",
+            "b_jistebnice",
+            "b_sobeslav"
+          ]
+        },
+        "c_landstein": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_landstein",
+            "b_nova_bystrice",
+            "b_trebon",
+            "b_nove_hrady"
+          ]
+        },
+        "c_vitoraz": {
+          "color": [
+            149,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_vitoraz",
+            "b_litschau",
+            "b_gmund",
+            "b_kamyk"
+          ]
+        },
+        "c_chynov": {
+          "color": [
+            140,
+            90,
+            5
+          ],
+          "baronies": [
+            "b_chynov",
+            "b_zeliv",
+            "b_cechtice",
+            "b_pelhrimov",
+            "b_humpolec"
+          ]
+        },
+        "c_krumlov": {
+          "color": [
+            130,
+            95,
+            5
+          ],
+          "baronies": [
+            "b_krumlov",
+            "b_frymburk",
+            "b_rosenberg",
+            "b_borsov",
+            "b_kajov"
+          ]
+        },
+        "c_boleslav": {
+          "color": [
+            195,
+            65,
+            10
+          ],
+          "baronies": [
+            "b_boleslav",
+            "b_mladaboleslav",
+            "b_nymburk",
+            "b_bezdez",
+            "b_straz",
+            "b_turnov",
+            "b_liberec",
+            "b_kost",
+            "b_frydlant",
+            "b_liban"
+          ]
+        },
+        "c_hradec": {
+          "color": [
+            201,
+            118,
+            11
+          ],
+          "baronies": [
+            "b_hradec",
+            "b_hronov",
+            "b_jaromer",
+            "b_opocno",
+            "b_bolehost"
+          ]
+        },
+        "c_kladsko": {
+          "color": [
+            221,
+            118,
+            11
+          ],
+          "baronies": [
+            "b_kladzko",
+            "b_radkow",
+            "b_litice",
+            "b_krcin"
+          ]
+        },
+        "c_libice": {
+          "color": [
+            221,
+            118,
+            11
+          ],
+          "baronies": [
+            "b_libice",
+            "b_kunetice",
+            "b_jicin",
+            "b_upa",
+            "b_horice",
+            "b_chlumec",
+            "b_mestec",
+            "b_nechanice"
+          ]
+        },
+        "c_caslav": {
+          "color": [
+            210,
+            165,
+            40
+          ],
+          "baronies": [
+            "b_caslav",
+            "b_zruc",
+            "b_chotebor",
+            "b_pribyslav",
+            "b_kutnahora",
+            "b_rataj"
+          ]
+        },
+        "c_chrudim": {
+          "color": [
+            210,
+            165,
+            40
+          ],
+          "baronies": [
+            "b_chrudim",
+            "b_vraclav",
+            "b_pardubice",
+            "b_policka",
+            "b_landsperk",
+            "b_litomysl",
+            "b_skutec",
+            "b_prelouc"
+          ]
+        }
+      }
+    },
+    "d_moravia": {
+      "capital": "c_olomouc",
+      "color": [
+        170,
+        215,
+        145
+      ],
+      "counties": {
+        "c_olomouc": {
+          "color": [
+            163,
+            107,
+            41
+          ],
+          "baronies": [
+            "b_olomouc",
+            "b_unicov",
+            "b_letovice",
+            "b_lostice",
+            "b_sternberk",
+            "b_sumperk",
+            "b_plumlov",
+            "b_tovacov",
+            "b_zabreh",
+            "b_zerotin",
+            "b_sovinec",
+            "b_skrben"
+          ]
+        },
+        "c_opava": {
+          "color": [
+            190,
+            90,
+            38
+          ],
+          "baronies": [
+            "b_krnov",
+            "b_opava",
+            "b_bruntal",
+            "b_vitkov",
+            "b_fulnek",
+            "b_polom",
+            "b_beroun_moravia"
+          ]
+        },
+        "c_prerov": {
+          "color": [
+            155,
+            91,
+            27
+          ],
+          "baronies": [
+            "b_prerov",
+            "b_vsetin",
+            "b_hranice",
+            "b_stary_jicin",
+            "b_holesov",
+            "b_roznov",
+            "b_hulin",
+            "b_kromeriz"
+          ]
+        },
+        "c_velingrad": {
+          "color": [
+            155,
+            91,
+            27
+          ],
+          "baronies": [
+            "b_velingrad",
+            "b_kyjov",
+            "b_hodonin",
+            "b_spytihnev",
+            "b_veseli",
+            "b_zlin",
+            "b_hradiste",
+            "b_uherskebrod",
+            "b_rostin"
+          ]
+        },
+        "c_brno": {
+          "color": [
+            170,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_brno",
+            "b_ivancice",
+            "b_rajhrad",
+            "b_namest",
+            "b_opatovice",
+            "b_slavkov",
+            "b_vyskov",
+            "b_pustimir",
+            "b_blansek"
+          ]
+        },
+        "c_pernstein": {
+          "color": [
+            170,
+            125,
+            80
+          ],
+          "baronies": [
+            "b_pernstein",
+            "b_kunstat",
+            "b_zdar",
+            "b_mezirici",
+            "b_radostin"
+          ]
+        },
+        "c_jihlava": {
+          "color": [
+            168,
+            114,
+            35
+          ],
+          "baronies": [
+            "b_jihlava",
+            "b_telcz",
+            "b_slavonice",
+            "b_polna",
+            "b_merin"
+          ]
+        },
+        "c_znojmo": {
+          "color": [
+            160,
+            118,
+            40
+          ],
+          "baronies": [
+            "b_znojmo",
+            "b_bitov",
+            "b_trebic",
+            "b_miroslav",
+            "b_hrusovany",
+            "b_jevisovice",
+            "b_pohorelice"
+          ]
+        },
+        "c_mikulov": {
+          "color": [
+            160,
+            118,
+            40
+          ],
+          "baronies": [
+            "b_podivin",
+            "b_breclav",
+            "b_mikulov",
+            "b_hustopece",
+            "b_valtice",
+            "b_cejc"
+          ]
+        }
+      }
+    }
+  }
+}

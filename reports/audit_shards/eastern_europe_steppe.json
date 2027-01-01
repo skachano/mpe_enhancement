@@ -1,0 +1,2278 @@
+{
+  "schema_version": "1.0",
+  "start_date": "867-01-01",
+  "macro_region": "eastern_europe_steppe",
+  "summary": {
+    "baseline_h": 8,
+    "baseline_e": 37,
+    "revised_h": 8,
+    "revised_e": 37,
+    "landable_provinces_total": 2916
+  },
+  "baseline_titles": [
+    {
+      "baseline_key": "h_carpathia",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Carpathia",
+      "disposition": "retained",
+      "target_keys": [
+        "h_carpathia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained Carpathian Basin & Lower Danube macro-zone for 867 CE; constituent e_ titles updated to pre-Magyar and pre-Principality 867 spheres.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_dacia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_carpathia",
+      "baseline_english_name": "Transylvania",
+      "disposition": "retained",
+      "target_keys": [
+        "e_dacia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_transylvanian_alps display name 'Wallachia' -> 'Arges-Olt'."
+      ],
+      "rationale_867": "Retained Transylvanian Basin & Carpathian Passes sphere for 867 CE Slavic-Vlach-Bulgarian salt-road polities.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_hungary",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_carpathia",
+      "baseline_english_name": "Pannonia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_pannonia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Renamed to e_pannonia ('Pannonia') because in 1 January 867 CE the Magyars had not yet crossed the Carpathians (895 CE); Lower Pannonia was a Frankish-Slavic march under Kocel.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_moldavia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_carpathia",
+      "baseline_english_name": "Moldavia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_prut_dniester"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed k_moldova -> k_tivertsi ('Tivertsi') and k_bukovina display name -> 'Upper Siret'."
+      ],
+      "rationale_867": "Replaced post-1350 Principality of Moldavia with 867 Prut-Dniester East Slavic Tivertsi-Ulichi and Bulgar frontier sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_nitra",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_carpathia",
+      "baseline_english_name": "Nitra",
+      "disposition": "retained",
+      "target_keys": [
+        "e_nitra"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Scrubbed post-867 name_list_cuman from k_nyitra."
+      ],
+      "rationale_867": "Retained 867 Principality of Nitra (Svatopluk I) within shard; cross-region transfer to Great Moravia (h_west_slavia in central_northern_europe) proposed in cross_region_proposals.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_wallachia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_carpathia",
+      "baseline_english_name": "Wallachia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_lower_danube"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_transylvanian_alps display name 'Wallachia' -> 'Arges-Olt'."
+      ],
+      "rationale_867": "Replaced post-1300 Principality of Wallachia with 867 Lower Danube northern plain under First Bulgarian Empire influence.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_caspian-pontic_steppe",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Khazaria",
+      "disposition": "retained",
+      "target_keys": [
+        "h_caspian-pontic_steppe"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained Khazar Khaganate macro-zone (Itil, Sarkel, Alania, Dagestan, and Magyar Etelkoz-Levedia) for 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_caspian_steppe",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_caspian-pontic_steppe",
+      "baseline_english_name": "Caspian Steppe",
+      "disposition": "retained",
+      "target_keys": [
+        "e_caspian_steppe"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained Khazar metropolitan Itil delta and Trans-Volga Pecheneg (Kangly-Bajanak) Caspian Steppe sphere for 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_caucasus",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_caspian-pontic_steppe",
+      "baseline_english_name": "Caucasus",
+      "disposition": "retained",
+      "target_keys": [
+        "e_caucasus"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_azov -> 'Maeotis' and scrubbed post-867 name_list_cuman from k_tmutarakan/d_tmutarakan/c_tmutarakan."
+      ],
+      "rationale_867": "Retained 867 North Caucasus sphere uniting Khazar Sarkel/Samander/Tamatarkha, Kingdom of Alania, Zichia, Sarir, Simsir, and Derbent.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_pontic_steppe",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_caspian-pontic_steppe",
+      "baseline_english_name": "Zaporizhia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_pontic_steppe"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_yedisan -> 'West Etelköz', k_kizilyedisan -> 'Lower Dnieper', k_crimea -> 'Taurica', and scrubbed late Ottoman/Nogai Jedisan cultural_names."
+      ],
+      "rationale_867": "Replaced early-modern Cossack 'Zaporizhia' display name and anachronistic cultural_names (cn_zaporizhia, cn_dzikie_pola, cn_dykra, cn_new_england) with 867 Magyar Etelkoz & Levedia.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_mongolia",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Mongolia",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_mongolia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated english_name to 'Ötüken-Kyrgyz Steppe' reflecting post-840 Yenisei Kyrgyz Khaganate hegemony and Tatar-Mongolic plateau confederations in 867 CE.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_angara",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Angara",
+      "disposition": "retained",
+      "target_keys": [
+        "e_angara"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Angara-Lena taiga-river sphere of the Turkic Kurykans (Uch-Quryqan) and Tungusic Evenki.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_buryatia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Buryatia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_bargujin"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Replaced post-867 ethnonym e_buryatia with 867 Bargujin-Baikal sphere (Bargut/Bayegu, Khori-Tumed, and Kurykan).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_gobi",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Gobi",
+      "disposition": "retained",
+      "target_keys": [
+        "e_gobi"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_em_tataria -> 'Otuz-Tatar', k_em_wuguguo -> 'Wuguguo', k_gobi_dadaels -> 'Dada Tatar', k_gobi_shatuoguo -> 'Shatuo Gobi', k_gobi_ongi -> 'Ongi'."
+      ],
+      "rationale_867": "Retained 867 Gobi steppe sphere of the Nine Tatars (Otuz-Tatar), Wuguguo, and Shatuo-Ongi corridors.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_khakassia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Khakassia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_yenisei_kyrgyz"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_khakass_hollow -> 'Minusinsk' and k_blue_khakassia -> 'Abakan-Kizir'."
+      ],
+      "rationale_867": "Replaced modern Soviet-revived ethnonym e_khakassia with 867 Yenisei Kyrgyz Khaganate metropolitan heartland.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_naimania",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Naimania",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_khangai"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_ovorkhangai, k_arkhangai, k_gobi_altai, k_ubsunur_hollow, k_zavkhan, k_khovd provenance to Sekiz-Oghuz & Yenisei Kyrgyz."
+      ],
+      "rationale_867": "Replaced post-10th/11th-c. e_naimania with 867 Khangai / Sekiz-Oghuz & Yenisei Kyrgyz western Mongolian sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_otuken",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Ötüken",
+      "disposition": "retained",
+      "target_keys": [
+        "e_otuken"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Cleaned machine prefixes on k_EM_onon, k_EM_yujuelu, k_EM_wajiezi."
+      ],
+      "rationale_867": "Retained 867 Orkhon-Selenga imperial steppe sphere under Yenisei Kyrgyz control; scrubbed post-916 Khitan cn_great_liao cultural_name.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_tuva",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_mongolia",
+      "baseline_english_name": "Tuva",
+      "disposition": "retained",
+      "target_keys": [
+        "e_tuva"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Tuva (Tang-attested Dubo/Tuba) and Upper Yenisei Kyrgyz mountain-steppe sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_russia",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Russia",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_russia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated english_name from early-modern 'Russia' to 867 'Rus'' (Gardariki & Finnic-Slavic forest zone).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_bjarmaland",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_russia",
+      "baseline_english_name": "Bjarmaland",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bjarmaland"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Bjarmaland (Zavolochye Chud & Northern Dvina Finnic sphere attested in 9th-c. Norse accounts).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_novgorod",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_russia",
+      "baseline_english_name": "Novgorod",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_novgorod"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated english_name to 867 'Northern Rus'' (Ilmen Slavs, Ladoga, Ves, and Pskov-Izborsk Krivichs), avoiding duplicate 'Novgorod' with k_novgorod.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_opolye",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_russia",
+      "baseline_english_name": "Opolye",
+      "disposition": "retained",
+      "target_keys": [
+        "e_opolye"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Volga-Oka Finnic-Slavic sphere (Merya, Muroma, Oka-Pronya, and Moskva-Oka Vyatichs).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_ruthenia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_russia",
+      "baseline_english_name": "Ruthenia",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_ruthenia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated english_name from Latin exonym 'Ruthenia' to 867 'Southern Rus'' (Polians of Kyiv, Drevlians, Severians, and Upper Oka Vyatichs).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_white_rus",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_russia",
+      "baseline_english_name": "White Rus'",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_polotsk"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Replaced late-medieval 'White Rus'' (e_white_rus) with 867 Polotsk-Krivich & Dregovich East Slavic tribal confederation sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_siberia",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Siberia",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_siberia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Updated english_name from post-15th-c. 'Siberia' to 867 'Ob-Irtysh' cultural-geographic taiga-steppe sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_ob",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_siberia",
+      "baseline_english_name": "Ob",
+      "disposition": "retained",
+      "target_keys": [
+        "e_ob"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Upper Ob Samoyed-Kimek-Altai hydronym and steppe-foothill sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_sibir",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_siberia",
+      "baseline_english_name": "Sibir",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_irtysh_tobol"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed 15th-c. k_sibir -> k_tobol_irtysh ('Tobol-Irtysh')."
+      ],
+      "rationale_867": "Replaced 15th-century Siberian Khanate title e_sibir with 867 Irtysh-Tobol Kimek-Ugrian forest-steppe sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_yugra",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_siberia",
+      "baseline_english_name": "Yugra",
+      "disposition": "retained",
+      "target_keys": [
+        "e_yugra"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_ostyaki -> 'Lower Ob-Khanty'."
+      ],
+      "rationale_867": "Retained 867 Yugra Ob-Ugrian (Khanty-Mansi) sphere on the Lower Ob, Konda, Pelym, and Kazym.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_tartaria",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Tartaria",
+      "disposition": "renamed",
+      "target_keys": [
+        "h_kimakia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Replaced critical post-867 exonym fossil h_tartaria ('Tartaria') with 867 h_kimakia ('Kimäkia': Kimek Khaganate, Karluk Yabgu, and Qocho-Beiting Uyghurs).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_cuman",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Cumania",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_turgay"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed 15th-c. k_kazakh -> k_ulytau ('Ulytau')."
+      ],
+      "rationale_867": "Replaced 11th-century e_cuman ('Cumania') and scrubbed cn_cumania with 867 Western Kimek-Kipchak Turgay Steppe sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_dzungaria",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Dzungaria",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_qocho"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Renamed post-867 k_naiman_gobi -> k_barkol_gobi ('Barköl-Gobi'); scrubbed 18th-c. cn_urumqi from k_beshbalik."
+      ],
+      "rationale_867": "Replaced 17th-century Oirat fossil e_dzungaria ('Dzungaria') with 867 Kingdom of Qocho & Beshbalik (Beiting) Uyghur sphere (consolidated 866 CE).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_kipchak",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Kipchak",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_kimek"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_jinghiz -> 'Chingiztau'."
+      ],
+      "rationale_867": "Replaced post-1050 e_kipchak with 867 Kimek Khaganate metropolitan Irtysh heartland (e_kimek).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_qara_dala",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Qara Dala",
+      "disposition": "retained",
+      "target_keys": [
+        "e_qara_dala"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Kimek-Kipchak Tobol-Ishim geographic steppe sphere; scrubbed post-867 cn_black_cumania cultural_names.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_saryarka",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Saryarka",
+      "disposition": "retained",
+      "target_keys": [
+        "e_saryarka"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Central Kimek Saryarka-Betpak geographic steppe sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_zhetysu",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_tartaria",
+      "baseline_english_name": "Zhetysu",
+      "disposition": "renamed",
+      "target_keys": [
+        "e_zhetysu"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_talas_alatau (Balasaghun, Suyab, Taraz) from e_syr_darya to e_zhetysu; capital moved to c_balasaghun."
+      ],
+      "rationale_867": "Updated english_name to 'Karluk Yabgu' and united Ili-Zhetysu with the 867 Karluk Yabgu capital at Balasaghun/Suyab.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_turan",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Turan",
+      "disposition": "retained",
+      "target_keys": [
+        "h_turan"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Turan macro-zone encompassing Samanid Transoxiana, Afrighid Khwarazm, Oghuz Yabgu, and Tarim Basin oases.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_khotan",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_turan",
+      "baseline_english_name": "Khotan",
+      "disposition": "retained",
+      "target_keys": [
+        "e_khotan"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated d_sarikol notes (transferred in during M8 under k_kashgar) to eastern_europe_steppe / h_turan Qiepantuo (Sarikol) Pamir provenance."
+      ],
+      "rationale_867": "Retained 867 Tarim Basin sphere of the Vijaya Saka Kingdom of Khotan, Kashgar, Kucha/Karashar, and Lop Nur.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_oghuz_il",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_turan",
+      "baseline_english_name": "Oghuz il",
+      "disposition": "retained",
+      "target_keys": [
+        "e_oghuz_il"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Oghuz Yabgu Confederation across Mangyshlak, Emba, and Aral-Caspian steppes.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_syr_darya",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_turan",
+      "baseline_english_name": "Syr Darya",
+      "disposition": "retained",
+      "target_keys": [
+        "e_syr_darya"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Transferred k_talas_alatau from e_syr_darya to e_zhetysu (h_kimakia)."
+      ],
+      "rationale_867": "Retained 867 Syr Darya Oghuz-Samanid frontier sphere (Lower Syr Darya, Chach/Isfijab, and Muyunkum).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_transoxiana",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_turan",
+      "baseline_english_name": "Sogdia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_transoxiana"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Sogdia / Samanid Transoxiana, Afrighid Khwarazm, Ushrusana, Khuttal, and Badakhshan sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "h_volga-ural",
+      "tier": "h",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": null,
+      "baseline_english_name": "Volga-Ural",
+      "disposition": "retained",
+      "target_keys": [
+        "h_volga-ural"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Volga-Ural forest-steppe macro-zone (Volga Bulgars, Burtas-Mordvins, Great Perm, and Bashkirs).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_bashkiria",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_volga-ural",
+      "baseline_english_name": "Bashkiria",
+      "disposition": "retained",
+      "target_keys": [
+        "e_bashkiria"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Bashkir (Bashgird, attested in 9th-c. Arabic sources) and Southern Ural Ugrian sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_mordvinia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_volga-ural",
+      "baseline_english_name": "Mordvinia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_mordvinia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_chuvashia -> 'Burtasia', k_voronezh -> 'Borshevo & Upper Don' (scrubbed cn_voronej), k_tambov -> 'Tsna-Moksha', and k_saran -> 'Sura-Erzya'."
+      ],
+      "rationale_867": "Retained 867 Burtas & Mordvin (Erzya-Moksha) Middle Volga-Sura-Don sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_permia",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_volga-ural",
+      "baseline_english_name": "Permia",
+      "disposition": "retained",
+      "target_keys": [
+        "e_permia"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [],
+      "rationale_867": "Retained 867 Great Perm (Komi-Permyak and Udmurt) Upper Kama-Vyatka sphere.",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    },
+    {
+      "baseline_key": "e_volga_bulgaria",
+      "tier": "e",
+      "baseline_macro_region": "eastern_europe_steppe",
+      "baseline_parent": "h_volga-ural",
+      "baseline_english_name": "Volga Bulgaria",
+      "disposition": "retained",
+      "target_keys": [
+        "e_volga_bulgaria"
+      ],
+      "target_macro_regions": [
+        "eastern_europe_steppe"
+      ],
+      "k_boundary_adjustments": [
+        "Updated k_kazan english_name -> 'Kazanka-Mari'."
+      ],
+      "rationale_867": "Retained 867 Volga-Kama Bulgar confederation sphere (Bolghar, Suar, Kazan, Jalmat).",
+      "sources": [
+        "existing_mods/3726274827/common/landed_titles/00_landed_titles.txt",
+        "data/provenance/eastern_europe_steppe/"
+      ]
+    }
+  ],
+  "revised_titles": [
+    {
+      "key": "h_carpathia",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": null,
+      "capital": "c_visegrad_hun",
+      "english_name": "Carpathia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_carpathia"
+      ],
+      "e_children": [
+        "e_pannonia",
+        "e_nitra",
+        "e_dacia",
+        "e_lower_danube",
+        "e_prut_dniester"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 18,
+        "d": 107,
+        "c": 621
+      },
+      "rationale_867": "867 Carpathian macro-zone restructured into 5 kingdoms (Pannonia, Nitra, Transylvania, Wallachia, Moldavia) per k_audits/."
+    },
+    {
+      "key": "e_pannonia",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": "h_carpathia",
+      "capital": "c_visegrad_hun",
+      "english_name": "Pannonia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_hungary"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_visegrad",
+        "k_gyor",
+        "k_somogy",
+        "k_bacs",
+        "k_syrmia",
+        "k_bihar",
+        "k_temes"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 39,
+        "c": 260
+      },
+      "rationale_867": "Renamed from e_hungary to e_pannonia for 867 CE: Magyars have not yet crossed into the Carpathian Basin (895 CE); Lower Pannonia is a Frankish-Slavic march under Kocel while eastern Tisza belongs to Bulgarian-Slavic frontier zupy."
+    },
+    {
+      "key": "e_nitra",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": "h_carpathia",
+      "capital": "c_nyitra",
+      "english_name": "Nitra",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_nitra"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_nyitra",
+        "k_ungvar",
+        "k_transcarpathia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 20,
+        "c": 114
+      },
+      "rationale_867": "867 Carpathia restructure per k_audits/k_nitra_867_v1.txt: Great Moravian eastern principality under Svatopluk I, spanning Nyitra, Upper Tisza (Ungvar), and Transcarpathia."
+    },
+    {
+      "key": "e_dacia",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": "h_carpathia",
+      "capital": "c_feher",
+      "english_name": "Transylvania",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_dacia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_transylvania",
+        "k_szekelyfold",
+        "k_transylvanian_alps"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 19,
+        "c": 105
+      },
+      "rationale_867": "867 Carpathia restructure per k_audits/k_dacia_867_v1.txt: Slavic-Vlach-Bulgarian Transylvanian salt roads, Eastern Transylvania, and Southern Carpathian passes."
+    },
+    {
+      "key": "e_lower_danube",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": "h_carpathia",
+      "capital": "c_giurgiu",
+      "english_name": "Lower Danube",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_wallachia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_muntenia",
+        "k_oltenia"
+      ],
+      "counts": {
+        "k": 2,
+        "d": 10,
+        "c": 64
+      },
+      "rationale_867": "Replaced post-1300 Principality of Wallachia (e_wallachia) with 867 Lower Danube northern frontier under First Bulgarian Empire influence."
+    },
+    {
+      "key": "e_prut_dniester",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_carpathia.json",
+      "parent": "h_carpathia",
+      "capital": "c_suceava",
+      "english_name": "Prut-Dniester",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_moldavia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bukovina",
+        "k_tivertsi",
+        "k_bugeac"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 19,
+        "c": 78
+      },
+      "rationale_867": "Replaced post-1350 Principality of Moldavia (e_moldavia) with 867 East Slavic Tivertsi-Ulichi and Bulgar-steppe Prut-Dniester sphere."
+    },
+    {
+      "key": "e_pontic_steppe",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+      "parent": "h_caspian-pontic_steppe",
+      "capital": "c_okachiv",
+      "english_name": "Etelköz & Levedia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_pontic_steppe"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_yedisan",
+        "k_kizilyedisan",
+        "k_levedia",
+        "k_red_levedia",
+        "k_don_valley",
+        "k_tana",
+        "k_crimea"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 34,
+        "c": 119
+      },
+      "rationale_867": "Replaced early-modern Cossack 'Zaporizhia' name and anachronistic cultural_names (cn_zaporizhia, cn_dzikie_pola, cn_dykra, cn_new_england) with 867 Magyar Etelkoz-Levedia steppe confederation."
+    },
+    {
+      "key": "e_caucasus",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+      "parent": "h_caspian-pontic_steppe",
+      "capital": "c_sarkel",
+      "english_name": "Caucasus",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_caucasus"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_khazaria",
+        "k_tmutarakan",
+        "k_azov",
+        "k_alania",
+        "k_ossetia",
+        "k_zichia",
+        "k_ciscaucasia",
+        "k_sarir",
+        "k_simsir",
+        "k_derbent"
+      ],
+      "counts": {
+        "k": 10,
+        "d": 43,
+        "c": 147
+      },
+      "rationale_867": "867 R2 sphere spanning Alan confederation, Zichian/Circassian tribes, Sarir, Simsir, Bab al-Abwab (Derbent), and Khazar Ciscaucasia."
+    },
+    {
+      "key": "e_caspian_steppe",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+      "parent": "h_caspian-pontic_steppe",
+      "capital": "c_itil",
+      "english_name": "Caspian Steppe",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_caspian_steppe"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_itil",
+        "k_pecheneg",
+        "k_mugodzhar_hills",
+        "k_aqtobe",
+        "k_atyrau",
+        "k_manatau"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 26,
+        "c": 70
+      },
+      "rationale_867": "867 R2 steppe sphere: Khazar metropolitan Itil delta and the Pecheneg tribes between the Volga and Yaik (Ural) rivers."
+    },
+    {
+      "key": "h_caspian-pontic_steppe",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_caspian-pontic_steppe.json",
+      "parent": null,
+      "capital": "c_itil",
+      "english_name": "Khazaria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_caspian-pontic_steppe"
+      ],
+      "e_children": [
+        "e_pontic_steppe",
+        "e_caucasus",
+        "e_caspian_steppe"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 23,
+        "d": 103,
+        "c": 336
+      },
+      "rationale_867": "867 Khazar Khaganate macro-zone encompassing Metropolitan Itil, Sarkel-Alania-Dagestan, and Magyar Etelkoz-Levedia."
+    },
+    {
+      "key": "e_zhetysu",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_balasaghun",
+      "english_name": "Karluk Yabgu",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_zhetysu"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_zhetysu",
+        "k_alakol",
+        "k_tarbagatai",
+        "k_ili-alatau",
+        "k_talas_alatau"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 22,
+        "c": 69
+      },
+      "rationale_867": "867 Karluk Yabgu steppe realm uniting Zhetysu-Ili-Tarbagatai with Chu-Talas (Suyab/Balasaghun capital)."
+    },
+    {
+      "key": "e_turgay",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_turgay",
+      "english_name": "Turgay Steppe",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_cuman"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_turgay",
+        "k_kokturgay",
+        "k_saryarka",
+        "k_qyzylsaryarka",
+        "k_ulytau"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 46
+      },
+      "rationale_867": "Replaced post-867 11th-c. e_cuman ('Cumania') and scrubbed cn_cumania cultural_names with 867 Western Kimek-Kipchak Turgay Steppe ulus."
+    },
+    {
+      "key": "e_qara_dala",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_atbasar",
+      "english_name": "Qara Dala",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_qara_dala"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_atbasar",
+        "k_kurgan",
+        "k_kush-murun",
+        "k_tobol-ishim"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 11,
+        "c": 26
+      },
+      "rationale_867": "867 Kimek-Kipchak Tobol-Ishim steppe sphere; scrubbed post-867 cn_black_cumania cultural_names."
+    },
+    {
+      "key": "e_saryarka",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_karkaraly",
+      "english_name": "Saryarka",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_saryarka"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_karkaraly",
+        "k_tokumbay",
+        "k_karabas",
+        "k_betpa"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 14,
+        "c": 33
+      },
+      "rationale_867": "867 R2 steppe sphere across the Kazakh Uplands (Karkaraly) and Betpak-Dala seasonal corridors."
+    },
+    {
+      "key": "e_kimek",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_semey",
+      "english_name": "Kimek Heartland",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_kipchak"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_semey",
+        "k_jinghiz",
+        "k_degelen",
+        "k_kentarlau"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 14,
+        "c": 34
+      },
+      "rationale_867": "Replaced post-1050 e_kipchak with 867 Kimek Khaganate metropolitan Irtysh heartland (Kimäkia)."
+    },
+    {
+      "key": "e_qocho",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": "h_kimakia",
+      "capital": "c_kara_khoja",
+      "english_name": "Qocho-Beiting",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_dzungaria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kara_khoja",
+        "k_beshbalik",
+        "k_altay",
+        "k_akaltay",
+        "k_gurbantunggut",
+        "k_barkol_gobi"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 23,
+        "c": 64
+      },
+      "rationale_867": "Replaced 17th-century Oirat fossil e_dzungaria ('Dzungaria') with 867 Kingdom of Qocho & Beiting (Beshbalik) Uyghurs (consolidated 866 CE)."
+    },
+    {
+      "key": "h_kimakia",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_kimakia.json",
+      "parent": null,
+      "capital": "c_semey",
+      "english_name": "Kimäkia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_tartaria"
+      ],
+      "e_children": [
+        "e_zhetysu",
+        "e_turgay",
+        "e_qara_dala",
+        "e_saryarka",
+        "e_kimek",
+        "e_qocho"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 28,
+        "d": 102,
+        "c": 272
+      },
+      "rationale_867": "Replaced critical post-867 fossil h_tartaria ('Tartaria') with 867 Kimäkia (Kimek Khaganate, Karluk Yabgu, and Qocho-Beiting Uyghur sphere)."
+    },
+    {
+      "key": "e_otuken",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_karakorum",
+      "english_name": "Ötüken",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_otuken"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_orkhon",
+        "k_ogrash",
+        "k_selenga_valley",
+        "k_EM_onon",
+        "k_EM_yujuelu",
+        "k_EM_wajiezi"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 24,
+        "c": 83
+      },
+      "rationale_867": "867 imperial steppe core of the Orkhon-Selenga basins under the Yenisei Kyrgyz Khaganate; scrubbed post-916 Khitan cn_great_liao cultural_name."
+    },
+    {
+      "key": "e_khangai",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_tovkhon",
+      "english_name": "Khangai",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_naimania"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ovorkhangai",
+        "k_arkhangai",
+        "k_khovsgol",
+        "k_gobi_altai",
+        "k_ubsunur_hollow",
+        "k_zavkhan",
+        "k_khovd"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 23,
+        "c": 66
+      },
+      "rationale_867": "Replaced post-10th/11th-century e_naimania with 867 Khangai / Sekiz-Oghuz & Yenisei Kyrgyz western Mongolian sphere."
+    },
+    {
+      "key": "e_tuva",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_arzhan",
+      "english_name": "Tuva",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_tuva"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_togina",
+        "k_tannu_ola",
+        "k_katu_yaryk",
+        "k_western_sayan"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 11,
+        "c": 28
+      },
+      "rationale_867": "867 R2 Sayan-Tuva mountain-steppe sphere of the Tuba, Tozhu, and Kirghiz tribes."
+    },
+    {
+      "key": "e_yenisei_kyrgyz",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_abakan",
+      "english_name": "Yenisei Kyrgyz",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_khakassia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_khakass_hollow",
+        "k_blue_khakassia",
+        "k_shoria",
+        "k_kargassia",
+        "k_eastern_sayan"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 16,
+        "c": 48
+      },
+      "rationale_867": "Replaced modern ethnonym e_khakassia with 867 Yenisei Kyrgyz Khaganate metropolitan heartland in the Minusinsk Basin."
+    },
+    {
+      "key": "e_bargujin",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_ulan_ude",
+      "english_name": "Bargujin",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_buryatia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_uda_valley",
+        "k_dauria",
+        "k_bargujin_tukum",
+        "k_baigaluuls",
+        "k_tsagaanbaigal"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 15,
+        "c": 47
+      },
+      "rationale_867": "Replaced post-867 ethnonym e_buryatia with 867 Bargujin-Baikal sphere (Bargut/Bayegu, Khori-Tumed, and Kurykan)."
+    },
+    {
+      "key": "e_angara",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_krasnoyarsk",
+      "english_name": "Angara",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_angara"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_yenisei_kan",
+        "k_chuna_valley",
+        "k_lena",
+        "k_angara"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 15,
+        "c": 46
+      },
+      "rationale_867": "867 R2 taiga-river sphere of the Turkic Kurykans (Uch-Quryqan) and Tungusic Evenki clans along the Angara and Upper Lena."
+    },
+    {
+      "key": "e_gobi",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": "h_mongolia",
+      "capital": "c_mong_zhen",
+      "english_name": "Gobi",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_gobi"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_em_tataria",
+        "k_em_wuguguo",
+        "k_gobi_dadaels",
+        "k_gobi_shatuoguo",
+        "k_gobi_ongi"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 49
+      },
+      "rationale_867": "867 R2 eastern and southern steppe sphere of the Nine Tatars (Zubu/Dada), Wuguguo, and Shatuo-Ongi steppe corridors."
+    },
+    {
+      "key": "h_mongolia",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_mongolia.json",
+      "parent": null,
+      "capital": "c_karakorum",
+      "english_name": "Ötüken-Kyrgyz Steppe",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_mongolia"
+      ],
+      "e_children": [
+        "e_otuken",
+        "e_khangai",
+        "e_tuva",
+        "e_yenisei_kyrgyz",
+        "e_bargujin",
+        "e_angara",
+        "e_gobi"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 36,
+        "d": 122,
+        "c": 367
+      },
+      "rationale_867": "867 Mongolian plateau macro-zone under Yenisei Kyrgyz Khaganate hegemony (post-840), Nine Tatars, and Baikal-Sayan confederations."
+    },
+    {
+      "key": "e_ruthenia",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": "h_russia",
+      "capital": "c_kiev",
+      "english_name": "Southern Rus'",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_ruthenia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_kiev",
+        "k_turov",
+        "k_pereyaslavl",
+        "k_chernigov",
+        "k_karachev",
+        "k_drevlians"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 32,
+        "c": 180
+      },
+      "rationale_867": "Updated english_name from Latin exonym 'Ruthenia' to 867 'Southern Rus'' (Polian Kyiv, Drevlians, Severians, Vyatichs)."
+    },
+    {
+      "key": "e_novgorod",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": "h_russia",
+      "capital": "c_novgorod",
+      "english_name": "Northern Rus'",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_novgorod"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_novgorod",
+        "k_vepsia",
+        "k_luki",
+        "k_pskov",
+        "k_vodi"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 18,
+        "c": 86
+      },
+      "rationale_867": "Updated english_name from 'Novgorod' (shared with k_novgorod) to 867 'Northern Rus'' (Ilmen Slavs, Ladoga, Ves, Pskov-Izborsk Krivichs)."
+    },
+    {
+      "key": "e_polotsk",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": "h_russia",
+      "capital": "c_polotsk",
+      "english_name": "Polotsk-Krivichs",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_white_rus"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_grodno",
+        "k_pinsk",
+        "k_minsk",
+        "k_polotsk",
+        "k_smolensk",
+        "k_radimich"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 27,
+        "c": 140
+      },
+      "rationale_867": "Replaced late-medieval 'White Rus'' (e_white_rus) with 867 Polotsk-Krivich & Dregovich East Slavic tribal confederation sphere."
+    },
+    {
+      "key": "e_opolye",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": "h_russia",
+      "capital": "c_timerovo",
+      "english_name": "Opolye",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_opolye"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_opolye",
+        "k_ryazan",
+        "k_murom",
+        "k_nizhny_novgorod",
+        "k_moskva_oka"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 25,
+        "c": 104
+      },
+      "rationale_867": "867 R2 supra-tribal Finnic-Slavic sphere of the Merya, Muroma, and eastern Vyatichs along the Oka-Klyazma-Volga basins."
+    },
+    {
+      "key": "e_bjarmaland",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": "h_russia",
+      "capital": "c_kholmogory",
+      "english_name": "Bjarmaland",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_bjarmaland"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_biarmia",
+        "k_chudia",
+        "k_vologda",
+        "k_ustyug"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 15,
+        "c": 53
+      },
+      "rationale_867": "867 R2 supra-tribal Finnic sphere of the Zavolochye Chud, Northern Dvina Bjarmians, and Vologda-Vychegda forest tribes."
+    },
+    {
+      "key": "h_russia",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_russia.json",
+      "parent": null,
+      "capital": "c_kiev",
+      "english_name": "Rus'",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_russia"
+      ],
+      "e_children": [
+        "e_ruthenia",
+        "e_novgorod",
+        "e_polotsk",
+        "e_opolye",
+        "e_bjarmaland"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 26,
+        "d": 117,
+        "c": 563
+      },
+      "rationale_867": "867 macro-zone of the Rus' Khaganate/Rurikid-Polian spheres and neighboring Finnic peoples, replacing early-modern 'Russia' display label."
+    },
+    {
+      "key": "e_yugra",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_siberia.json",
+      "parent": "h_siberia",
+      "capital": "c_tyumen",
+      "english_name": "Yugra",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_yugra"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_ostyaki",
+        "k_konda",
+        "k_pelym",
+        "k_kazym"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 12,
+        "c": 34
+      },
+      "rationale_867": "867 R2 taiga-river sphere of the Ob-Ugrian (Khanty and Mansi) tribal confederations on the Lower Ob, Konda, and Kazym."
+    },
+    {
+      "key": "e_irtysh_tobol",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_siberia.json",
+      "parent": "h_siberia",
+      "capital": "c_sibir",
+      "english_name": "Irtysh-Tobol",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_sibir"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_tobol_irtysh",
+        "k_ishim",
+        "k_tara",
+        "k_lanikaz"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 12,
+        "c": 42
+      },
+      "rationale_867": "Replaced 15th-century Siberian Khanate title e_sibir with 867 Irtysh-Tobol Kimek-Ugrian forest-steppe sphere."
+    },
+    {
+      "key": "e_ob",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_siberia.json",
+      "parent": "h_siberia",
+      "capital": "c_ob",
+      "english_name": "Ob",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_ob"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_salair",
+        "k_aley",
+        "k_altaishan",
+        "k_ala_tau",
+        "k_vasyugan_mire",
+        "k_baraba_steppe",
+        "k_kulyndy_steppe"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 31,
+        "c": 99
+      },
+      "rationale_867": "867 R2 sphere spanning the Vasyugan taiga, Baraba and Kulunda steppes, and Upper Ob-Altai foothills."
+    },
+    {
+      "key": "h_siberia",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_siberia.json",
+      "parent": null,
+      "capital": "c_tyumen",
+      "english_name": "Ob-Irtysh",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "h_siberia"
+      ],
+      "e_children": [
+        "e_yugra",
+        "e_irtysh_tobol",
+        "e_ob"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 15,
+        "d": 55,
+        "c": 175
+      },
+      "rationale_867": "Updated english_name from post-15th-century 'Siberia' to 867 Ob-Irtysh & Yugra cultural-geographic sphere."
+    },
+    {
+      "key": "e_khotan",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_turan.json",
+      "parent": "h_turan",
+      "capital": "c_khotan",
+      "english_name": "Khotan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_khotan"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_khotan",
+        "k_kashgar",
+        "k_karashar",
+        "k_charkliq",
+        "k_loulan"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 23,
+        "c": 87
+      },
+      "rationale_867": "867 Silk Road oasis sphere encompassing the Kingdom of Khotan, Kashgar, Kucha, Karashahr, and Lop Nur."
+    },
+    {
+      "key": "e_oghuz_il",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_turan.json",
+      "parent": "h_turan",
+      "capital": "c_yangikent",
+      "english_name": "Oghuz il",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_oghuz_il"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_transcaspiana",
+        "k_garabogazkol",
+        "k_jemba",
+        "k_aral_il",
+        "k_barsuki",
+        "k_aral_karakum"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 24,
+        "c": 57
+      },
+      "rationale_867": "867 R2 steppe sphere of the Oghuz Yabgu State stretching from Mangyshlak and the Emba to the Aral Karakum."
+    },
+    {
+      "key": "e_syr_darya",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_turan.json",
+      "parent": "h_turan",
+      "capital": "c_chah",
+      "english_name": "Syr Darya",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_modified",
+      "derived_from_baseline": [
+        "e_syr_darya"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_syr_darya",
+        "k_chah",
+        "k_muyunkum"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 11,
+        "c": 38
+      },
+      "rationale_867": "867 R2 frontier sphere linking Oghuz Lower Syr Darya (Jend-Sighnaq), Samanid-Karluk Chach/Isfijab, and Muyunkum; k_talas_alatau (Balasaghun-Suyab-Taraz) transferred to Karluk Yabgu e_zhetysu."
+    },
+    {
+      "key": "e_transoxiana",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_turan.json",
+      "parent": "h_turan",
+      "capital": "c_bukhara",
+      "english_name": "Sogdia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_transoxiana"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_soghd",
+        "k_badakhshan",
+        "k_khuttal",
+        "k_osrushana",
+        "k_ferghana",
+        "k_khorezm",
+        "k_uzboy"
+      ],
+      "counts": {
+        "k": 7,
+        "d": 36,
+        "c": 190
+      },
+      "rationale_867": "867 Islamic-Iranian oasis sphere: Samanid Sogdia and Ferghana, Afrighid Khwarazm, Ushrusana, Khuttal, and Badakhshan."
+    },
+    {
+      "key": "h_turan",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_turan.json",
+      "parent": null,
+      "capital": "c_bukhara",
+      "english_name": "Turan",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_turan"
+      ],
+      "e_children": [
+        "e_khotan",
+        "e_oghuz_il",
+        "e_syr_darya",
+        "e_transoxiana"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 21,
+        "d": 94,
+        "c": 372
+      },
+      "rationale_867": "867 R2 macro-zone (Turan) reviewed with nested tribal/ulus hierarchy."
+    },
+    {
+      "key": "e_volga_bulgaria",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_volga-ural.json",
+      "parent": "h_volga-ural",
+      "capital": "c_bolghar",
+      "english_name": "Volga Bulgaria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_volga_bulgaria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_volga_bulgaria",
+        "k_kazan",
+        "k_jalmat",
+        "k_bugurslan",
+        "k_martyuba"
+      ],
+      "counts": {
+        "k": 5,
+        "d": 22,
+        "c": 66
+      },
+      "rationale_867": "867 R2 sphere of the early Volga Bulgar tribal union (Suar, Bolghar, Bilar, Barsil) and neighboring Kama peoples."
+    },
+    {
+      "key": "e_mordvinia",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_volga-ural.json",
+      "parent": "h_volga-ural",
+      "capital": "c_cheboksary",
+      "english_name": "Mordvinia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_mordvinia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_mordvinia",
+        "k_saran",
+        "k_voronezh",
+        "k_chuvashia",
+        "k_khopyor",
+        "k_tambov"
+      ],
+      "counts": {
+        "k": 6,
+        "d": 22,
+        "c": 68
+      },
+      "rationale_867": "867 R2 sphere of the Erzya, Moksha, and Burtas tribes along the Sura, Moksha, Khopyor, and Middle Don."
+    },
+    {
+      "key": "e_permia",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_volga-ural.json",
+      "parent": "h_volga-ural",
+      "capital": "c_perm",
+      "english_name": "Permia",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_permia"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_perm",
+        "k_ural",
+        "k_udmurtia"
+      ],
+      "counts": {
+        "k": 3,
+        "d": 12,
+        "c": 42
+      },
+      "rationale_867": "867 R2 Finnic-Permian sphere of the Komi-Permyaks and Udmurts across the Upper Kama, Vyatka, and Cheptsa."
+    },
+    {
+      "key": "e_bashkiria",
+      "tier": "e",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_volga-ural.json",
+      "parent": "h_volga-ural",
+      "capital": "c_ufa",
+      "english_name": "Bashkiria",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "e_bashkiria"
+      ],
+      "e_children": [],
+      "k_children": [
+        "k_bashkiria",
+        "k_sakmara",
+        "k_uraltau",
+        "k_vogulia"
+      ],
+      "counts": {
+        "k": 4,
+        "d": 12,
+        "c": 34
+      },
+      "rationale_867": "867 R2 steppe-forest sphere of the Bashkir (Bashgird) tribes and Mansi-Ugric neighbors in the Southern Urals."
+    },
+    {
+      "key": "h_volga-ural",
+      "tier": "h",
+      "macro_region": "eastern_europe_steppe",
+      "file": "eastern_europe_steppe/h_volga-ural.json",
+      "parent": null,
+      "capital": "c_bolghar",
+      "english_name": "Volga-Ural",
+      "is_titular": false,
+      "is_true_hegemony": false,
+      "origin": "baseline_retained",
+      "derived_from_baseline": [
+        "h_volga-ural"
+      ],
+      "e_children": [
+        "e_volga_bulgaria",
+        "e_mordvinia",
+        "e_permia",
+        "e_bashkiria"
+      ],
+      "k_children": [],
+      "counts": {
+        "k": 18,
+        "d": 68,
+        "c": 210
+      },
+      "rationale_867": "867 R2 macro-zone (Volga-Ural) reviewed with nested tribal/ulus hierarchy."
+    }
+  ],
+  "k_boundary_adjustments": [
+    "h_carpathia: Renamed k_moldova -> k_tivertsi ('Tivertsi'), updated k_bukovina english_name -> 'Upper Siret', updated k_transylvanian_alps english_name 'Wallachia' -> 'Argeș-Olt', updated h_carpathia notes for 4 post-M8 kingdoms, and scrubbed all post-867 name_list_cuman entries across h_carpathia.",
+    "h_caspian-pontic_steppe: Updated k_yedisan -> 'West Etelköz', k_kizilyedisan -> 'Lower Dnieper', k_azov -> 'Maeotis', and k_crimea -> 'Taurica'; scrubbed late Ottoman/Nogai Jedisan cultural_names and post-867 name_list_cuman entries.",
+    "h_mongolia: Cleaned machine prefixes and modern/post-867 labels on k_ titles: k_em_tataria -> 'Otuz-Tatar', k_em_wuguguo -> 'Wuguguo', k_khakass_hollow -> 'Minusinsk', k_blue_khakassia -> 'Abakan-Kizir', and updated Sekiz-Oghuz/Kyrgyz provenance across e_khangai k_ titles.",
+    "h_siberia: Renamed 15th-century k_sibir -> k_tobol_irtysh ('Tobol-Irtysh') and updated k_ostyaki english_name -> 'Lower Ob-Khanty'.",
+    "h_turan -> h_kimakia (intra-region): Transferred k_talas_alatau (13 counties: Balasaghun, Suyab, Taraz, Cherik) from e_syr_darya to e_zhetysu to unite the 867 Karluk Yabgu capital (Suyab/Balasaghun) with Ili-Zhetysu; updated d_sarikol notes in h_turan to reflect k_kashgar / Qiepantuo (Sarikol) under eastern_europe_steppe.",
+    "h_kimakia: Renamed 15th-c. k_kazakh -> k_ulytau ('Ulytau'), post-867 k_naiman_gobi -> k_barkol_gobi ('Barköl-Gobi'), updated k_jinghiz -> 'Chingiztau', scrubbed 18th-c. cn_urumqi from k_beshbalik, and removed all Naiman references from k_altay, k_akaltay, and d_balgun/d_kabtag/d_kara_asirgan/d_boro_burgasu notes.",
+    "h_volga-ural: Updated k_chuvashia -> 'Burtasia', k_voronezh -> 'Borshevo & Upper Don' (scrubbed cn_voronej), k_tambov -> 'Tsna-Moksha', k_saran -> 'Sura-Erzya', k_kazan -> 'Kazanka-Mari', and scrubbed post-867 name_list_cuman entries."
+  ],
+  "cross_region_proposals": [
+    {
+      "from_region": "eastern_europe_steppe",
+      "to_region": "central_northern_europe",
+      "title_keys": [
+        "e_nitra"
+      ],
+      "target_parent": "h_west_slavia",
+      "rationale_867": "In 1 January 867 CE, the Principality of Nitra (e_nitra: k_nyitra, k_ungvar, k_transcarpathia; 114 counties) under Svatopluk I was the eastern constituent realm of Great Moravia (e_moravia under h_west_slavia in central_northern_europe), prior to the 895 CE Magyar conquest of the Carpathian Basin."
+    }
+  ]
+}

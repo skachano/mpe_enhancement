@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-29T15:00:38.308760+00:00",
+  "mapWidth": 9216,
+  "mapHeight": 4608,
+  "totalProvinces": 27419,
+  "landableProvinces": 24709,
+  "mpeTitleCount": 32379,
+  "shiftedTitleCount": 31815,
+  "provenanceFilesLoaded": 43,
+  "tarraconianAuditsLoaded": 2678,
+  "tarraconianBaronyAuditsLoaded": 242,
+  "tarraconianRegisterLoaded": 2436,
+  "tarraconianMatchedProvinces": 2877
+}

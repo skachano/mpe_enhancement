@@ -1,0 +1,399 @@
+k_wallachia = {
+	color = { 195 115 65 }
+
+	capital = c_arges
+
+	d_muntenia = {
+		color = { 220 132 40 }
+		capital = c_giurgiu
+
+		c_giurgiu = {
+			color = { 210 122 50 }
+				b_giurgiu = {
+					province = 4990
+
+					color = { 220 132 40 }
+				}
+				b_comana = {
+					province = 4991
+
+					color = { 220 132 40 }
+				}
+				b_rusii_de_vede = {
+					province = 4992
+
+					color = { 220 132 40 }
+				}
+				b_glavacioc = {
+					province = 4994
+
+					color = { 220 132 40 }
+				}
+				b_calnistea = {
+					province = 20678
+
+					color = { 220 132 40 }
+				}
+				b_balaci = {
+					province = 20679
+
+					color = { 220 132 40 }
+				}
+				b_oltenica = {
+					province = 20680
+
+					color = { 220 132 40 }
+				
+					cultural_names = {
+						name_list_vlach = cn_oltenita
+					}
+				}
+				b_knjazlov = {
+					province = 20681
+
+					color = { 220 132 40 }
+				
+					cultural_names = {
+						name_list_vlach = cn_neajlov
+					}
+				}
+				b_vedea = {
+					province = 20682
+
+					color = { 220 132 40 }
+				}
+		}
+		c_turnu = {
+			color = { 241 195 72 }
+				b_turnu = {
+					province = 514
+
+					color = { 220 132 40 }
+				}
+				b_slatina_romania = {
+					province = 4988
+
+					color = { 220 132 40 }
+				}
+				b_draganesti = {
+					province = 20683
+
+					color = { 220 132 40 }
+				}
+				b_zimnicea = {
+					province = 20684
+
+					color = { 220 132 40 }
+				}
+		}
+		c_bucuresti = {
+			color = { 241 195 72 }
+				b_bucuresti = {
+					province = 4995
+
+					color = { 241 195 72 }
+				}
+				b_gaesti = {
+					province = 4996
+
+					color = { 241 195 72 }
+				}
+				b_targsor = {
+					province = 20685
+
+					color = { 241 195 72 }
+				}
+				b_budesti = {
+					province = 20686
+
+					color = { 241 195 72 }
+				}
+				b_sarulesti = {
+					province = 20687
+
+					color = { 241 195 72 }
+				}
+				b_snagov = {
+					province = 20688
+
+					color = { 241 195 72 }
+				}
+		}
+		c_calarasi = {
+			color = { 238 212 80 }
+				b_calarasi = {
+					province = 4997
+
+					color = { 238 212 80 }
+				
+					cultural_names = {
+						name_list_hungarian = cn_calarasi
+						name_list_mogyer = cn_calarasi
+						name_list_cuman = cn_calarasi
+						name_list_vlach = cn_calarasi
+					}
+				}
+				b_radovanu = {
+					province = 4998
+
+					color = { 238 212 80 }
+				}
+				b_fetesti = {
+					province = 4999
+
+					color = { 238 212 80 }
+				}
+				b_lehliu = {
+					province = 20689
+
+					color = { 238 212 80 }
+				}
+		}
+		c_buzau = {
+			color = { 230 142 50 }
+				b_buzau = {
+					province = 5000
+
+					color = { 230 142 50 }
+				}
+				b_slobozia = {
+					province = 5001
+
+					color = { 230 142 50 }
+				}
+				b_ploiesti = {
+					province = 5002
+
+					color = { 230 142 50 }
+				}
+				b_urziceni = {
+					province = 20690
+
+					color = { 230 142 50 }
+				}
+				b_bucov= {
+					province = 20691
+
+					color = { 230 142 50 }
+				}
+				b_gherghita= {
+					province = 20692
+
+					color = { 230 142 50 }
+				}
+				b_ciresu= {
+					province = 20693
+
+					color = { 230 142 50 }
+				}
+		}
+		c_braila = {
+			color = { 240 152 60 }
+				b_braila = {
+					province = 5003
+
+					color = { 240 152 60 }
+				
+					cultural_names = {
+						name_list_hungarian = cn_braila
+						name_list_mogyer = cn_braila
+						name_list_cuman = cn_braila
+						name_list_vlach = cn_braila
+					}
+				}
+				b_ramnicu_sarat = {
+					province = 5004
+
+					color = { 240 152 60 }
+				}
+				b_viziru = {
+					province = 20694
+
+					color = { 240 152 60 }
+				}
+				b_zoresti = {
+					province = 20695
+
+					color = { 240 152 60 }
+				}
+				b_dumbraveni = {
+					province = 20696
+
+					color = { 240 152 60 }
+				}
+				b_pitulati = {
+					province = 20697
+
+					color = { 240 152 60 }
+				}
+				b_ianca = {
+					province = 20698
+
+					color = { 240 152 60 }
+				}
+		}
+	}
+	d_oltenia = {
+		color = { 222 155 78 }
+		capital = c_targu_jiu
+
+		c_targu_jiu = {
+			color = { 221 170 77 }
+				b_targu_jiu = {
+					province = 4978
+
+					color = { 221 170 77 }
+				
+					cultural_names = {
+						name_list_hungarian = cn_szilvasarhely
+						name_list_mogyer = cn_szilvasarhely
+						name_list_cuman = cn_szilvasarhely
+						name_list_vlach = cn_targu_jiu
+					}
+				}
+				b_baia_de_arama = {
+					province = 4979
+
+					color = { 221 170 77 }
+				}
+				b_visina = {
+					province = 20699
+
+					color = { 221 170 77 }
+				}
+				b_topolnita = {
+					province = 20700
+
+					color = { 221 170 77 }
+				}
+				b_strehaia = {
+					province = 20701
+
+					color = { 221 170 77 }
+				}
+		}
+		c_severin = {
+			color = { 247 201 78 }
+				b_severin = {
+					province = 516
+
+					color = { 247 201 78 }
+				}
+				b_orsova = {
+					province = 4975
+
+					color = { 247 201 78 }
+				}
+				b_mehadia = {
+					province = 4976
+
+					color = { 247 201 78 }
+				}
+				b_karansebes = {
+					province = 3881
+				
+					color = { 247 201 78 }
+				}
+				b_svinita = {
+					province = 20702
+				
+					color = { 247 201 78 }
+				}
+				b_vodita = {
+					province = 20703
+				
+					color = { 247 201 78 }
+				}
+		}
+		c_calafat = {
+			color = { 255 176 76 }
+				b_bailesti = {
+					province = 4981
+
+					color = { 255 176 76 }
+				}
+				b_calafat = {
+					province = 20704
+
+					color = { 255 176 76 }
+				}
+				b_cujmir = {
+					province = 4982
+
+					color = { 255 176 76 }
+				}
+				b_bistrita = {
+					province = 4983
+
+					color = { 255 176 76 }
+				}
+				b_segarcea = {
+					province = 4984
+
+					color = { 255 176 76 }
+				}
+				b_dolj = {
+					province = 20705
+
+					color = { 255 176 76 }
+				}
+				b_pelendava = {
+					province = 20706
+
+					color = { 255 176 76 }
+				}
+				b_jiana = {
+					province = 20707
+
+					color = { 255 176 76 }
+				}
+				b_vartop = {
+					province = 20708
+
+					color = { 255 176 76 }
+				}
+		}
+		c_craiova = {
+			color = { 248 166 66 }
+				b_craiova = {
+					province = 4985
+
+					color = { 248 166 66 }
+				
+					cultural_names = {
+						name_list_vlach = cn_craiova
+					}
+				}
+				b_corabia = {
+					province = 4986
+
+					color = { 248 166 66 }
+				}
+				b_dragasani = {
+					province = 4987
+
+					color = { 248 166 66 }
+				}
+				b_caracal = {
+					province = 20709
+
+					color = { 248 166 66 }
+				}
+				b_gangiova = {
+					province = 20710
+
+					color = { 248 166 66 }
+				}
+				b_bals = {
+					province = 20711
+
+					color = { 248 166 66 }
+				}
+				b_secui = {
+					province = 20712
+
+					color = { 248 166 66 }
+				}
+		}
+	}
+}

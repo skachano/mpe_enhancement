@@ -1,0 +1,268 @@
+﻿found_kingdom_of_lower_burgundy_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:e_lower_burgundy = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:e_lower_burgundy = { set_de_jure_liege_title = title:h_france }
+	title:e_upper_burgundy = { set_de_jure_liege_title = title:h_france }
+	title:k_provence = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_dauphine = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_forcalquier = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_provence_march = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_savoie = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_upper_burgundy = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_transjurania = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_burgundy = { set_de_jure_liege_title = title:e_france }
+	title:k_nevers = { set_de_jure_liege_title = title:e_france }
+}
+found_kingdom_of_upper_burgundy_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:e_upper_burgundy = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:e_upper_burgundy = { set_de_jure_liege_title = title:h_france }
+	title:e_lower_burgundy = { set_de_jure_liege_title = title:h_france }
+	title:k_provence = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_dauphine = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_forcalquier = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_provence_march = { set_de_jure_liege_title = title:e_lower_burgundy }
+	title:k_savoie = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_upper_burgundy = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_transjurania = { set_de_jure_liege_title = title:e_upper_burgundy }
+	title:k_burgundy = { set_de_jure_liege_title = title:e_france }
+	title:k_nevers = { set_de_jure_liege_title = title:e_france }
+}
+found_kingdom_of_burgundy_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:e_provence = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:e_provence = { set_de_jure_liege_title = title:h_france }
+	title:k_provence = { set_de_jure_liege_title = title:e_provence }
+	title:k_dauphine = { set_de_jure_liege_title = title:e_provence }
+	title:k_forcalquier = { set_de_jure_liege_title = title:e_provence }
+	title:k_provence_march = { set_de_jure_liege_title = title:e_provence }
+	title:k_savoie = { set_de_jure_liege_title = title:e_provence }
+	title:k_upper_burgundy = { set_de_jure_liege_title = title:e_provence }
+	title:k_transjurania = { set_de_jure_liege_title = title:e_provence }
+	title:k_burgundy = { set_de_jure_liege_title = title:e_france }
+	title:k_nevers = { set_de_jure_liege_title = title:e_france }
+	destroy_title = title:e_upper_burgundy
+	destroy_title = title:e_lower_burgundy
+}
+
+found_kingdom_of_Sweden_decision_scripted_effect = {
+    create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_sweden = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+    
+	title:k_svealand = { set_de_jure_liege_title = title:e_sweden }
+	title:k_bergslagen = { set_de_jure_liege_title = title:e_sweden }
+	title:k_vastergotland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_ostergotland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_smaland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_norrland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_gotland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_varmland = { set_de_jure_liege_title = title:e_sweden }
+	title:k_sodermannaland = { set_de_jure_liege_title = title:e_sweden }
+	
+    resolve_title_and_vassal_change = scope:title_change
+	
+	if = {
+        limit = { exists = title:k_svear }
+        limit = { exists = title:k_geats }
+		limit = { exists = title:e_gutes }
+        destroy_title = title:k_svear
+        destroy_title = title:k_geats
+		destroy_title = title:e_gutes
+    }
+	    
+    # Prestige
+    add_prestige = 350
+
+}
+partition_kingdom_of_lotharingia_decision_scripted_effect = {
+    create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_upper_lorraine = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+    title:e_lower_lorraine = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+    
+	title:e_upper_lorraine = { set_de_jure_liege_title = title:h_hre }
+	title:e_lower_lorraine = { set_de_jure_liege_title = title:h_hre }
+	title:k_upper_lorraine = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_bar = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_luxembourg = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_trier = { set_de_jure_liege_title = title:e_upper_lorraine }
+	title:k_lower_lorraine = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_brabant = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_julich = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:k_koln = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hainaut = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_hasbania = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:d_toxandria = { set_de_jure_liege_title = title:e_lower_lorraine }
+	#title:d_gelre = { set_de_jure_liege_title = title:k_lower_lorraine }
+	#title:d_utrecht = { set_de_jure_liege_title = title:k_lower_lorraine }
+	#title:d_holland = { set_de_jure_liege_title = title:k_lower_lorraine }
+	#title:d_frisia = { set_de_jure_liege_title = title:k_lower_lorraine }
+	title:k_cleves = { set_de_jure_liege_title = title:e_lower_lorraine }
+	title:e_bavaria = { set_title_name = k_bavaria_herzog }
+	title:e_alemania = { set_title_name = k_swabia_herzog }
+	
+	if = {
+        limit = { exists = title:e_lotharingia }
+        destroy_title = title:e_lotharingia
+    }
+	
+    resolve_title_and_vassal_change = scope:title_change
+    
+    # Prestige
+    add_prestige = 350
+
+}
+found_kingdom_of_carinthia_decision_scripted_effect = {
+    create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_carinthia_herzog = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+    
+	title:k_carinthia = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_carantanian_march = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_krain = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:k_istria = { set_de_jure_liege_title = title:e_carinthia_herzog }
+	title:d_gorz = { set_de_jure_liege_title = title:k_krain }
+	title:e_carinthia_herzog = { set_de_jure_liege_title = title:h_hre }
+	title:e_bavaria = { set_title_name = k_bavaria_herzog }
+	title:e_alemania = { set_title_name = k_swabia_herzog }
+	
+    resolve_title_and_vassal_change = scope:title_change
+    
+    # Prestige
+    add_prestige = 350
+
+}
+
+found_kingdom_of_saxony_decision_scripted_effect = {
+    create_title_and_vassal_change = {
+        type = created
+        save_scope_as = title_change
+		add_claim_on_loss = no
+    }
+    
+    title:e_saxony_herzog = {
+        change_title_holder = {
+            holder = scope:founder
+            change = scope:title_change
+        }
+    }
+    
+	title:k_angria = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_westfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_ostfalen = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:k_holstein = { set_de_jure_liege_title = title:e_saxony_herzog }
+	title:e_saxony_herzog = { set_de_jure_liege_title = title:h_hre }
+	title:e_bavaria = { set_title_name = k_bavaria_herzog }
+	title:e_alemania = { set_title_name = k_swabia_herzog }
+	
+    resolve_title_and_vassal_change = scope:title_change
+    
+    # Prestige
+    add_prestige = 350
+
+}
+found_kingdom_of_albania_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:e_albania = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:e_albania = { set_de_jure_liege_title = title:h_byzantium }
+	title:k_dyrrachion = { set_de_jure_liege_title = title:e_albania }
+	title:d_arbanon = { set_de_jure_liege_title = title:e_albania }
+	title:d_buthrotum = { set_de_jure_liege_title = title:k_dyrrachion }
+}
+found_empire_of_serbia_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:h_serbia = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:title_change
+
+	title:e_serbia = { set_de_jure_liege_title = title:h_serbia }
+	title:k_prilep = { set_de_jure_liege_title = title:e_serbia }
+	title:d_arbanon = { set_de_jure_liege_title = title:e_serbia }
+	title:k_bulgaria = { set_de_jure_liege_title = title:e_serbia }
+	title:k_branicevo = { set_de_jure_liege_title = title:e_serbia }
+}

@@ -1,0 +1,81 @@
+﻿# MPE 867: Titular Super-Hegemonies & Regional Claimant Hegemonies
+
+e_chrysanthemum_throne = {
+	color = { 183 14 85 }
+	capital = c_kyo
+}
+
+e_yongson_throne = {
+	color = { 220 205 250 }
+	capital = c_Goryeo_Gaeseong_Gaeseong
+}
+
+h_carolingian = {
+	color = { 37 47 188 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_dar_al_islam = {
+	color = { 20 160 30 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_eastern_roman_empire = {
+	color = { 150 35 165 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_india = {
+	color = { 255 110 0 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_jingyang = {
+	color = { 109 130 58 }
+	can_create = { always = no }
+}
+
+h_liangyi = {
+	color = { 60 150 190 }
+	can_create = { always = no }
+}
+
+h_lingnan = {
+	color = { 232 168 71 }
+	can_create = { always = no }
+	cultural_names = {
+		name_list_vietnamese = cn_nam_viet
+	}
+}
+
+h_roman_empire = {
+	color = { 153 158 28 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_roman_republic = {
+	color = { 130 40 49 }
+	definite_form = yes
+	can_create = { always = no }
+	can_create_on_partition = { always = no }
+}
+
+h_yongliang = {
+	color = { 181 64 32 }
+	can_create = { always = no }
+}
+
+h_zhongyuan = {
+	color = { 130 123 23 }
+	can_create = { always = no }
+}

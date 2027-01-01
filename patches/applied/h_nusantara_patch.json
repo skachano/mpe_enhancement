@@ -1,0 +1,1391 @@
+{
+  "target_file": "east_se_asia/h_nusantara.json",
+  "summary": "Bottom-up 1 January 867 CE audit of h_nusantara: stripped all 309 raw MPE prefix artifacts (Phi/Bor/Sul/Suma/Mal/Ido/Taiwan); replaced post-867 colonial, Qing/ROC, Sanzan, and modern Indonesian toponyms across Luzon, Visayas, Mindanao, Taiwan, Borneo, Sulawesi, Maluku, Papua, and Ryukyu with indigenous/hydronymic 867 names; fixed all 3 land-disconnected borders (d_BOR_martapura -> d_BOR_kutai_jauh; d_SuMa_sampaga and d_lemo_lemo_sulawesi -> k_bone); settled all 4 unsettled d_ capitals (c_BOR_Sangkulirang, c_SUL_Tojo, c_soren, c_asmat); and removed anachronistic 867 church_holding and secondary city_holding slots.",
+  "create_titles": {},
+  "reparent": {
+    "c_BOR_Pemarangan": "d_BOR_kutai_jauh",
+    "c_BOR_Kutai_Loman": "d_BOR_kutai_jauh",
+    "d_SuMa_sampaga": "k_bone",
+    "d_lemo_lemo_sulawesi": "k_bone"
+  },
+  "set_capital": {},
+  "update_titles": {
+    "c_PHI_Tondo": {
+      "english_name": "Tondo"
+    },
+    "c_PHI_Kapampangan": {
+      "english_name": "Kapampangan"
+    },
+    "c_PHI_Maynila": {
+      "english_name": "Maynilad",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Maynilad / Pasig Estuary Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Phi ' prefix, restored indigenous phytotoponym Maynilad, and demoted anachronistic 867 city_holding to unsettled_holding (Tondo was the primary Manila Bay seat in 867)."
+      }
+    },
+    "c_PHI_Batangan": {
+      "english_name": "Batangan"
+    },
+    "c_PHI_Binangonan": {
+      "english_name": "Binangonan"
+    },
+    "d_PHI_tondo": {
+      "english_name": "Tondo"
+    },
+    "c_PHI_Pilila": {
+      "english_name": "Pilila"
+    },
+    "c_PHI_Bondoc": {
+      "english_name": "Bondoc"
+    },
+    "c_PHI_Pulilu": {
+      "english_name": "Pulilu"
+    },
+    "c_PHI_Malindig": {
+      "english_name": "Malindig"
+    },
+    "d_PHI_kalilayan": {
+      "english_name": "Kalilayan"
+    },
+    "c_PHI_Pinamalayan": {
+      "english_name": "Pinamalayan"
+    },
+    "c_PHI_Mamburao": {
+      "english_name": "Mamburao"
+    },
+    "c_PHI_Dongon": {
+      "english_name": "Dongon"
+    },
+    "c_PHI_Bongabong": {
+      "english_name": "Bongabong"
+    },
+    "d_PHI_ma-i": {
+      "english_name": "Ma-i",
+      "based_on": {
+        "historical_entity": "Ma-i (Mindoro) Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped MPE 'Phi ' prefix and normalized capitalization to Ma-i."
+      }
+    },
+    "c_PHI_Ibat": {
+      "english_name": "Ibat"
+    },
+    "c_PHI_Daet": {
+      "english_name": "Daet"
+    },
+    "c_PHI_Ibalon": {
+      "english_name": "Ibalon"
+    },
+    "c_PHI_Sorsogon": {
+      "english_name": "Sorsogon"
+    },
+    "c_PHI_Katanduan": {
+      "english_name": "Katanduan"
+    },
+    "d_PHI_ibalong": {
+      "english_name": "Ibalong"
+    },
+    "c_PHI_Masbate": {
+      "english_name": "Masbate"
+    },
+    "c_PHI_Ticao": {
+      "english_name": "Ticao"
+    },
+    "c_PHI_Donblon": {
+      "english_name": "Lomlon",
+      "based_on": {
+        "historical_entity": "Lomlon (Romblon) Archipelago (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped 'Phi ' prefix and used pre-Spanish indigenous island name Lomlon."
+      }
+    },
+    "d_PHI_masbate": {
+      "english_name": "Masbate"
+    },
+    "c_PHI_Binalatongan": {
+      "english_name": "Binalatongan"
+    },
+    "c_PHI_Bolinao": {
+      "english_name": "Bolinao"
+    },
+    "c_PHI_Pantabagan": {
+      "english_name": "Pantabagan"
+    },
+    "c_PHI_Sambala": {
+      "english_name": "Sambala"
+    },
+    "d_PHI_pangasinan": {
+      "english_name": "Pangasinan"
+    },
+    "c_PHI_Bigan": {
+      "english_name": "Bigan"
+    },
+    "c_PHI_Kandong": {
+      "english_name": "Kandong"
+    },
+    "c_PHI_Nagparitan": {
+      "english_name": "Nagparitan"
+    },
+    "d_PHI_samtoy": {
+      "english_name": "Samtoy"
+    },
+    "c_PHI_Babuyan": {
+      "english_name": "Babuyan"
+    },
+    "c_PHI_Calayan": {
+      "english_name": "Calayan"
+    },
+    "c_PHI_Aparri": {
+      "english_name": "Aparri"
+    },
+    "d_PHI_ivatan": {
+      "english_name": "Ivatan"
+    },
+    "c_PHI_Apayo": {
+      "english_name": "Apayo"
+    },
+    "c_PHI_Kalinga": {
+      "english_name": "Kalinga"
+    },
+    "c_PHI_Benguet": {
+      "english_name": "Benguet"
+    },
+    "d_PHI_igorot": {
+      "english_name": "Igorot"
+    },
+    "k_PHI_ilocana": {
+      "english_name": "Pangasinan-Samtoy",
+      "based_on": {
+        "historical_entity": "Pangasinan and Samtoy (Ilocano) Coastal Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced Spanish plural 'Ilocos' with pre-colonial Ilocano autonym 'Samtoy'."
+      }
+    },
+    "c_PHI_Engano": {
+      "english_name": "Palaui",
+      "based_on": {
+        "historical_entity": "Palaui Headland and Northeastern Cagayan Coast (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced Spanish colonial 'Cape Engaño' ('Phi Engano') with indigenous coastal headland name Palaui."
+      }
+    },
+    "c_PHI_Ilongot": {
+      "english_name": "Ilongot"
+    },
+    "d_PHI_cagayan_valley": {
+      "english_name": "Ibanag",
+      "based_on": {
+        "historical_entity": "Ibanag River Basin Chiefdoms (867)",
+        "historical_type": "hydronym",
+        "notes": "Aligned county name with 867 capital Ibanag Basin and removed modern 'Phi Cagayan Valley' phrasing."
+      }
+    },
+    "c_PHI_Tagalao": {
+      "english_name": "Tagalao"
+    },
+    "c_PHI_Kirino": {
+      "english_name": "Addalam",
+      "based_on": {
+        "historical_entity": "Addalam River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1971 modern eponym 'Kirino' (President Elpidio Quirino) with pre-867 Addalam River hydronym."
+      }
+    },
+    "c_PHI_Palana": {
+      "english_name": "Palana"
+    },
+    "d_PHI_kasiguranin": {
+      "english_name": "Kasiguranin"
+    },
+    "c_PHI_Taytay": {
+      "english_name": "Taytay"
+    },
+    "c_PHI_Jamayan": {
+      "english_name": "Jamayan"
+    },
+    "c_PHI_Cuyo": {
+      "english_name": "Cuyo"
+    },
+    "d_PHI_taytay": {
+      "english_name": "Taytay"
+    },
+    "c_PHI_Pala_wan": {
+      "english_name": "Palawan",
+      "based_on": {
+        "historical_entity": "Palawan Mainland Coast (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped 'Phi ' prefix and normalized spacing in Palawan."
+      }
+    },
+    "c_PHI_Balabac": {
+      "english_name": "Balabac"
+    },
+    "d_PHI_south_palawan": {
+      "english_name": "Tagbanwa",
+      "based_on": {
+        "historical_entity": "Tagbanwa and Southern Palawan Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Aligned county name with 867 capital Tagbanwa Coast and removed modern directional 'South Palawan'."
+      }
+    },
+    "c_PHI_Irong_Irong": {
+      "english_name": "Irong-Irong",
+      "based_on": {
+        "historical_entity": "Irong-Irong Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Phi ' prefix and restored proper Hiligaynon hyphenation."
+      }
+    },
+    "c_PHI_Hamtik": {
+      "english_name": "Hamtik"
+    },
+    "c_PHI_Akean": {
+      "english_name": "Akean"
+    },
+    "c_PHI_Himal-os": {
+      "english_name": "Himal-os",
+      "based_on": {
+        "historical_entity": "Himal-os (Guimaras) Island (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped 'Phi ' prefix and normalized capitalization."
+      }
+    },
+    "d_PHI_panay": {
+      "english_name": "Panay"
+    },
+    "c_PHI_Binalbagan": {
+      "english_name": "Binalbagan"
+    },
+    "c_PHI_Ilog": {
+      "english_name": "Ilog"
+    },
+    "c_PHI_Dananguet": {
+      "english_name": "Dananguet"
+    },
+    "c_PHI_Nabingkalan": {
+      "english_name": "Nabingkalan"
+    },
+    "d_PHI_buglas": {
+      "english_name": "Buglas"
+    },
+    "c_PHI_Bool": {
+      "english_name": "Bool"
+    },
+    "c_PHI_Sugbu": {
+      "english_name": "Sugbu"
+    },
+    "c_PHI_Siaro": {
+      "english_name": "Siaro"
+    },
+    "c_PHI_Katugasan": {
+      "english_name": "Katugasan"
+    },
+    "d_PHI_bool_and_cebu": {
+      "english_name": "Bool",
+      "based_on": {
+        "historical_entity": "Bool and Sugbu Visayan Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Phi ' prefix, removed Hispanized 'Cebu' and 'And', and aligned with 867 capital Bool."
+      }
+    },
+    "c_PHI_Baybay": {
+      "english_name": "Baybay"
+    },
+    "c_PHI_Kankabatok": {
+      "english_name": "Kankabatok"
+    },
+    "c_PHI_Panamao": {
+      "english_name": "Panamao"
+    },
+    "d_PHI_tandaya": {
+      "english_name": "Tandaya"
+    },
+    "c_PHI_Catarman": {
+      "english_name": "Catarman"
+    },
+    "c_PHI_Catbalogan": {
+      "english_name": "Catbalogan"
+    },
+    "c_PHI_Borongan": {
+      "english_name": "Borongan"
+    },
+    "d_PHI_samar": {
+      "english_name": "Samar"
+    },
+    "c_PHI_Tubok": {
+      "english_name": "Tubok"
+    },
+    "c_PHI_Masiu": {
+      "english_name": "Masiu"
+    },
+    "c_PHI_Marahui": {
+      "english_name": "Ranaw",
+      "based_on": {
+        "historical_entity": "Lake Ranaw (Lanao) Maranao Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced Spanish orthography 'Phi Marahui' with indigenous Maranao lake name Ranaw."
+      }
+    },
+    "c_PHI_Tagoloan": {
+      "english_name": "Tagoloan"
+    },
+    "d_PHI_lanao": {
+      "english_name": "Lanao"
+    },
+    "c_PHI_Bagua_Inged": {
+      "english_name": "Bagua-Inged",
+      "based_on": {
+        "historical_entity": "Bagua-Inged Pulangi Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Phi ' prefix and normalized hyphenation."
+      }
+    },
+    "c_PHI_Malaybalay": {
+      "english_name": "Malaybalay"
+    },
+    "c_PHI_Idalemen": {
+      "english_name": "Idalemen"
+    },
+    "d_PHI_cotabato": {
+      "english_name": "Kutawato",
+      "based_on": {
+        "historical_entity": "Lower Pulangi / Kutawato Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Phi ' prefix and restored indigenous Maguindanaon name Kutawato."
+      }
+    },
+    "c_PHI_Tukuran": {
+      "english_name": "Tukuran"
+    },
+    "c_PHI_Kumalarang": {
+      "english_name": "Kumalarang"
+    },
+    "c_PHI_Bolong": {
+      "english_name": "Bolong"
+    },
+    "d_PHI_zamboanga": {
+      "english_name": "Jambangan",
+      "based_on": {
+        "historical_entity": "Jambangan (Subanen-Sama Peninsula) Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Phi ' prefix and restored pre-Spanish indigenous name Jambangan."
+      }
+    },
+    "c_PHI_Tamontaka": {
+      "english_name": "Tamontaka"
+    },
+    "c_PHI_Lebak": {
+      "english_name": "Lebak"
+    },
+    "c_PHI_Sapakan": {
+      "english_name": "Sapakan"
+    },
+    "c_PHI_Makar": {
+      "english_name": "Makar"
+    },
+    "d_PHI_maguindanao": {
+      "english_name": "Maguindanao"
+    },
+    "c_PHI_Matangal": {
+      "english_name": "Matangal"
+    },
+    "c_PHI_Sulug": {
+      "english_name": "Sulug"
+    },
+    "c_PHI_Pangutaran": {
+      "english_name": "Pangutaran"
+    },
+    "c_PHI_Tawi_Tawi": {
+      "english_name": "Tawi-Tawi",
+      "based_on": {
+        "historical_entity": "Tawi-Tawi Archipelago (867)",
+        "historical_type": "topographic",
+        "notes": "Stripped 'Phi ' prefix and restored standard hyphenation."
+      }
+    },
+    "d_PHI_sulu": {
+      "english_name": "Sulu"
+    },
+    "c_PHI_Butuan": {
+      "english_name": "Butuan"
+    },
+    "c_PHI_Cabadbaran": {
+      "english_name": "Cabadbaran"
+    },
+    "c_PHI_Baganga": {
+      "english_name": "Baganga"
+    },
+    "c_PHI_Agusan": {
+      "english_name": "Agusan"
+    },
+    "d_PHI_butuan": {
+      "english_name": "Butuan"
+    },
+    "c_PHI_Surigao": {
+      "english_name": "Surigao"
+    },
+    "c_PHI_Dinagat": {
+      "english_name": "Dinagat"
+    },
+    "c_PHI_Siargao": {
+      "english_name": "Siargao"
+    },
+    "c_PHI_Tandag": {
+      "english_name": "Tandag"
+    },
+    "d_PHI_calagan": {
+      "english_name": "Calagan"
+    },
+    "c_PHI_Magugpo": {
+      "english_name": "Magugpo"
+    },
+    "c_PHI_Mati": {
+      "english_name": "Mati"
+    },
+    "c_PHI_Kuambog": {
+      "english_name": "Kuambog"
+    },
+    "d_PHI_mandaya": {
+      "english_name": "Mandaya"
+    },
+    "c_PHI_Malita": {
+      "english_name": "Malita"
+    },
+    "c_PHI_Glan": {
+      "english_name": "Glan"
+    },
+    "c_PHI_Sarangani": {
+      "english_name": "Sarangani"
+    },
+    "d_PHI_sarangani": {
+      "english_name": "Sarangani"
+    },
+    "e_kabisay-an": {
+      "english_name": "Kabisay-an",
+      "based_on": {
+        "historical_entity": "Visayan and Mindanao Maritime Sphere (867)",
+        "historical_type": "realm",
+        "notes": "Normalized capitalization from 'Kabisay-An' to 'Kabisay-an'."
+      }
+    },
+    "c_taiwan_taichung": {
+      "english_name": "Papora",
+      "based_on": {
+        "historical_entity": "Papora Plains Austronesian Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced Qing/Japanese-era 'Taichung' with indigenous Formosan Papora territory."
+      }
+    },
+    "c_taiwan_nantou": {
+      "english_name": "Thao",
+      "based_on": {
+        "historical_entity": "Thao Highland Lake Basin (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced Qing-era Han town 'Nantou' with indigenous Formosan Thao territory."
+      }
+    },
+    "c_taiwan_keelung": {
+      "english_name": "Kimaurri",
+      "based_on": {
+        "historical_entity": "Kimaurri (Basay/Ketagalan) Harbor Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced later Hokkien/Spanish exonym 'Keelung' with indigenous Basay/Ketagalan settlement Kimaurri."
+      }
+    },
+    "c_taiwan_tamsui": {
+      "english_name": "Kipatauw",
+      "based_on": {
+        "historical_entity": "Kipatauw (Ketagalan) Coastal Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced Hokkien 'Tamsui' with indigenous Ketagalan settlement Kipatauw (distinct from sibling Hoba)."
+      }
+    },
+    "c_taiwan_hsinchu": {
+      "english_name": "Pokal",
+      "based_on": {
+        "historical_entity": "Pokal (Taokas) Coastal Plain (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1875 Qing name 'Hsinchu' with indigenous Taokas settlement Pokal."
+      }
+    },
+    "c_taiwan_taoyuan": {
+      "english_name": "Kulon",
+      "based_on": {
+        "historical_entity": "Kulon Plateau Austronesian Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced Qing-era Han name 'Taoyuan' with indigenous Formosan Kulon territory."
+      }
+    },
+    "c_taiwan_chiayi": {
+      "english_name": "Tirosen",
+      "based_on": {
+        "historical_entity": "Tirosen (Hoanya) Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced misplaced 'Siraya' inside d_hoanya with authentic indigenous Hoanya settlement Tirosen."
+      }
+    },
+    "c_taiwan_yunlin": {
+      "english_name": "Taliwu",
+      "based_on": {
+        "historical_entity": "Taliwu (Hoanya) Plain (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1887 Qing name 'Yunlin' with indigenous Hoanya settlement Taliwu."
+      }
+    },
+    "c_taiwan_tainan": {
+      "english_name": "Sakam",
+      "based_on": {
+        "historical_entity": "Sakam (Siraya) Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced raw 'Taiwan Tainan' (1887 Qing name) with indigenous Siraya village Sakam."
+      }
+    },
+    "c_taiwan_paiwan": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Paiwan Southern Highland Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Removed anachronistic church_holding in pagan 867 Formosan Taiwan; set to unsettled_holding."
+      }
+    },
+    "c_taiwan_hualien": {
+      "english_name": "Sakizaya",
+      "based_on": {
+        "historical_entity": "Sakizaya Coastal Plain (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced Qing/ROC name 'Hualien' with indigenous Sakizaya territory (distinct from sibling Kilai)."
+      }
+    },
+    "c_taiwan_taitung": {
+      "english_name": "Puyuma",
+      "based_on": {
+        "historical_entity": "Puyuma Heartland Settlement (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 1887 Qing name 'Taitung' with indigenous Puyuma heartland aligned with d_puyuma."
+      }
+    },
+    "c_taiwan_lanyu": {
+      "english_name": "Pongso no Tao",
+      "based_on": {
+        "historical_entity": "Pongso no Tao (Tao/Yami Island) (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1947 ROC name 'Lanyu' with indigenous Tao autonym Pongso no Tao."
+      }
+    },
+    "c_taiwan_yilan": {
+      "english_name": "Karewan",
+      "based_on": {
+        "historical_entity": "Karewan (Kavalan) Lanyang Plain Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 1875 Qing name 'Yilan' with indigenous Kavalan settlement Karewan (distinct from sibling Kavalan)."
+      }
+    },
+    "c_BOR_Sambas": {
+      "english_name": "Sambas"
+    },
+    "c_BOR_Landak": {
+      "english_name": "Landak",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Landak River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped 'Bor ' prefix and demoted anachronistic 867 city_holding to unsettled_holding."
+      }
+    },
+    "c_BOR_Mempawah": {
+      "english_name": "Mempawah"
+    },
+    "c_BOR_Sanggau": {
+      "english_name": "Sanggau",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sanggau Middle Kapuas Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Stripped 'Bor ' prefix and removed anachronistic interior 867 church_holding."
+      }
+    },
+    "d_BOR_sambas": {
+      "english_name": "Sambas"
+    },
+    "c_BOR_Samedang": {
+      "english_name": "Samedang",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Samedang Coastal Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Bor ' prefix and demoted anachronistic secondary 867 city_holding to unsettled_holding."
+      }
+    },
+    "c_BOR_Sekadao": {
+      "english_name": "Sekadao"
+    },
+    "d_BOR_sukadana": {
+      "english_name": "Tanjungpura",
+      "based_on": {
+        "historical_entity": "Tanjungpura Coastal Polity (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced later successor port name 'Bor Sukadana' with 867 polity name Tanjungpura aligned with capital Tanjungpura Coast."
+      }
+    },
+    "c_BOR_Sintang": {
+      "english_name": "Sintang"
+    },
+    "c_BOR_Teinangga": {
+      "english_name": "Teinangga"
+    },
+    "d_BOR_sintang": {
+      "english_name": "Sintang"
+    },
+    "c_BOR_Kota_Waringin": {
+      "english_name": "Lamandau",
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Lamandau River Chiefdom (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century 'Bor Kota Waringin' with pre-867 Lamandau River hydronym and set holding_867 to tribal_holding."
+      }
+    },
+    "c_BOR_Warau": {
+      "english_name": "Warau",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Warau Interior Basin (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped 'Bor ' prefix and removed anachronistic 867 church_holding."
+      }
+    },
+    "c_BOR_Seruyan": {
+      "english_name": "Seruyan"
+    },
+    "d_BOR_waringin": {
+      "english_name": "Lamandau",
+      "based_on": {
+        "historical_entity": "Lamandau River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 17th-century Banjar appanage name 'Bor Waringin' (Kotawaringin) with pre-867 Lamandau River hydronym."
+      }
+    },
+    "c_BOR_Brunei": {
+      "english_name": "Brunei"
+    },
+    "c_BOR_Papar": {
+      "english_name": "Papar",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Papar Coastal Settlement (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Bor ' prefix and demoted anachronistic 867 city_holding to unsettled_holding (Po-ni/Brunei is the primary port)."
+      }
+    },
+    "c_BOR_Seria": {
+      "english_name": "Seria"
+    },
+    "c_BOR_Punan": {
+      "english_name": "Punan"
+    },
+    "d_BOR_brunei": {
+      "english_name": "Brunei"
+    },
+    "c_BOR_Marudu": {
+      "english_name": "Paitan",
+      "based_on": {
+        "historical_entity": "Paitan River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Renamed to indigenous Paitan River basin to avoid duplicate sibling name 'Marudu' with capital c_BOR_Kudat inside d_BOR_kudat."
+      }
+    },
+    "c_BOR_Kinabatangan": {
+      "english_name": "Kinabatangan"
+    },
+    "c_BOR_Ranau": {
+      "english_name": "Ranau"
+    },
+    "d_BOR_kudat": {
+      "english_name": "Marudu",
+      "based_on": {
+        "historical_entity": "Marudu Bay Coastal Chiefdoms (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1881 British North Borneo Company town 'Bor Kudat' with indigenous Marudu aligned with capital c_BOR_Kudat."
+      }
+    },
+    "c_BOR_Lahad_Datu": {
+      "english_name": "Segama",
+      "based_on": {
+        "historical_entity": "Segama Estuary Settlement (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 19th-century British colonial name 'Darvel Bay' with indigenous Segama River hydronym."
+      }
+    },
+    "c_BOR_Tawau": {
+      "english_name": "Tawau"
+    },
+    "c_BOR_Sibutu": {
+      "english_name": "Sibutu"
+    },
+    "d_BOR_lahad_datu": {
+      "english_name": "Segama",
+      "based_on": {
+        "historical_entity": "Segama Coastal Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced later Sulu-era 'Bor Lahad Datu' with pre-867 Segama River hydronym aligned with capital c_BOR_Lahad_Datu."
+      }
+    },
+    "c_BOR_Tarakan": {
+      "english_name": "Tarakan"
+    },
+    "c_BOR_Kadazan": {
+      "english_name": "Kadazan"
+    },
+    "d_BOR_menjelutung": {
+      "english_name": "Menjelutung"
+    },
+    "c_BOR_Dusun": {
+      "english_name": "Dusun"
+    },
+    "c_BOR_Selamban": {
+      "english_name": "Selamban"
+    },
+    "d_BOR_nabawan": {
+      "english_name": "Nabawan"
+    },
+    "c_BOR_Santubong": {
+      "english_name": "Santubong"
+    },
+    "c_BOR_Sedu": {
+      "english_name": "Sedu"
+    },
+    "c_BOR_Sigalang": {
+      "english_name": "Sigalang"
+    },
+    "c_BOR_Kanowit": {
+      "english_name": "Kanowit"
+    },
+    "d_BOR_santubong": {
+      "english_name": "Santubong"
+    },
+    "c_BOR_Sibu": {
+      "english_name": "Sibu"
+    },
+    "c_BOR_Melano": {
+      "english_name": "Melano"
+    },
+    "c_BOR_Bintulu": {
+      "english_name": "Bintulu"
+    },
+    "c_BOR_Miri": {
+      "english_name": "Miri"
+    },
+    "d_BOR_iban": {
+      "english_name": "Iban"
+    },
+    "c_BOR_Long": {
+      "english_name": "Long"
+    },
+    "c_BOR_Rajang_Atas": {
+      "english_name": "Rajang Atas"
+    },
+    "d_BOR_rajang": {
+      "english_name": "Rajang"
+    },
+    "c_BOR_Tanah_Taman": {
+      "english_name": "Tanah Taman"
+    },
+    "c_BOR_Malu": {
+      "english_name": "Malu"
+    },
+    "d_BOR_tanah_taman": {
+      "english_name": "Tanah Taman"
+    },
+    "c_BOR_Banjar": {
+      "english_name": "Banjar"
+    },
+    "c_BOR_Katingan": {
+      "english_name": "Katingan"
+    },
+    "c_BOR_Kota_Raden": {
+      "english_name": "Barito",
+      "based_on": {
+        "historical_entity": "Barito River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-century Javanized court name 'Bor Kota Raden' with pre-867 Barito River hydronym."
+      }
+    },
+    "c_BOR_Kapuas": {
+      "english_name": "Kapuas"
+    },
+    "d_BOR_banjar": {
+      "english_name": "Banjar"
+    },
+    "c_BOR_Pasir": {
+      "english_name": "Pasir"
+    },
+    "c_BOR_Sepunang": {
+      "english_name": "Sepunang"
+    },
+    "c_BOR_Tunkaren": {
+      "english_name": "Tunkaren"
+    },
+    "d_BOR_tabalung": {
+      "english_name": "Tabalung"
+    },
+    "c_BOR_Taiao": {
+      "english_name": "Taiao"
+    },
+    "c_BOR_Kaburo": {
+      "english_name": "Kaburo"
+    },
+    "c_BOR_Laut": {
+      "english_name": "Laut"
+    },
+    "d_BOR_taiao": {
+      "english_name": "Taiao"
+    },
+    "c_BOR_Sampit": {
+      "english_name": "Sampit"
+    },
+    "c_BOR_Pembuang": {
+      "english_name": "Pembuang"
+    },
+    "c_BOR_Sebangau": {
+      "english_name": "Sebangau"
+    },
+    "d_BOR_sampit": {
+      "english_name": "Sampit"
+    },
+    "c_BOR_Muara_Kaman": {
+      "english_name": "Muara Kaman"
+    },
+    "c_BOR_Pemarangan": {
+      "english_name": "Pemarangan",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Pemarangan Mahakam Basin (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Stripped 'Bor ' prefix, reparented to d_BOR_kutai_jauh for land contiguity, and removed anachronistic 867 church_holding."
+      }
+    },
+    "c_BOR_Kutai_Loman": {
+      "english_name": "Lower Mahakam",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Lower Mahakam Delta (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-867 Kutai Kartanegara seat 'Bor Kutai Loman' (Kutai Lama, c. 1300) with Lower Mahakam hydronym and removed anachronistic church_holding."
+      }
+    },
+    "c_BOR_Bontang": {
+      "english_name": "Bontang"
+    },
+    "d_BOR_martapura": {
+      "english_name": "Muara Kaman",
+      "based_on": {
+        "historical_entity": "Kutai Martapura / Muara Kaman Heartland (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Bor ' prefix and aligned county name with its 867 Kutai Martapura capital Muara Kaman after fixing Mahakam contiguity."
+      }
+    },
+    "c_BOR_Sangkulirang": {
+      "english_name": "Sangkulirang",
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Sangkulirang Coastal Anchorage (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Bor ' prefix and settled as tribal_holding so d_BOR_kutai_utara has a valid settled 867 capital."
+      }
+    },
+    "c_BOR_Sangkira": {
+      "english_name": "Sangkira"
+    },
+    "c_BOR_Muara_Wehea": {
+      "english_name": "Muara Wehea"
+    },
+    "d_BOR_kutai_utara": {
+      "english_name": "Sangkulirang",
+      "based_on": {
+        "historical_entity": "Sangkulirang-Mangkalihat Coastal Basin (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Indonesian directional 'Bor Kutai Utara' with indigenous Sangkulirang aligned with its settled 867 capital."
+      }
+    },
+    "c_BOR_Tapean": {
+      "english_name": "Tapean"
+    },
+    "c_BOR_Sambiliong": {
+      "english_name": "Sambiliong"
+    },
+    "c_BOR_Tanjung_Selor": {
+      "english_name": "Kayan",
+      "based_on": {
+        "historical_entity": "Kayan River Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced 18th-century Bulungan capital 'Bor Tanjung Selor' with pre-867 Kayan River hydronym."
+      }
+    },
+    "d_BOR_berau": {
+      "english_name": "Berau"
+    },
+    "c_BOR_Melak": {
+      "english_name": "Melak"
+    },
+    "d_BOR_kutai_jauh": {
+      "english_name": "Upper Mahakam",
+      "based_on": {
+        "historical_entity": "Upper Mahakam Interior Basin (867)",
+        "historical_type": "hydronym",
+        "notes": "Replaced modern Indonesian 'Bor Kutai Jauh' with Upper Mahakam aligned with capital c_BOR_Badak."
+      }
+    },
+    "c_SUL_Malangke": {
+      "english_name": "Malangke"
+    },
+    "c_baebunta_sulawesi": {
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Baebunta Luwu Interior (867)",
+        "historical_type": "unsettled_slot",
+        "notes": "Removed anachronistic church_holding in pagan 867 Sulawesi; set to unsettled_holding."
+      }
+    },
+    "d_SuMa_luwu": {
+      "english_name": "Luwu"
+    },
+    "c_SUL_Palopo": {
+      "english_name": "Palopo"
+    },
+    "c_SUL_Malili": {
+      "english_name": "Malili"
+    },
+    "c_SUL_Ussu": {
+      "english_name": "Ussu"
+    },
+    "c_SUL_Makassar": {
+      "english_name": "Makassar"
+    },
+    "c_SUL_Bungoro": {
+      "english_name": "Bungoro"
+    },
+    "d_SuMa_siang": {
+      "english_name": "Siang"
+    },
+    "c_SUL_Boni": {
+      "english_name": "Bone",
+      "based_on": {
+        "historical_entity": "Bone Bugis Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Sul ' prefix and normalized colonial spelling 'Boni' to indigenous 'Bone'."
+      }
+    },
+    "c_SUL_Bantaeg": {
+      "english_name": "Bantaeng",
+      "based_on": {
+        "historical_entity": "Bantaeng Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Sul ' prefix and corrected typo 'Bantaeg' to 'Bantaeng'."
+      }
+    },
+    "c_SUL_Amparita": {
+      "english_name": "Amparita"
+    },
+    "d_SuMa_ajatappareng": {
+      "english_name": "Ajatappareng"
+    },
+    "c_SUL_Tosora": {
+      "english_name": "Tosora"
+    },
+    "c_SUL_Tamala": {
+      "english_name": "Tamala"
+    },
+    "c_SUL_Tipor": {
+      "english_name": "Tipor"
+    },
+    "d_SuMa_sampaga": {
+      "english_name": "Sampaga"
+    },
+    "c_SUL_Lemo_Lemo": {
+      "english_name": "Lemo-Lemo",
+      "based_on": {
+        "historical_entity": "Lemo-Lemo West Sulawesi Coast (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Sul ' prefix and normalized hyphenation to match d_lemo_lemo_sulawesi."
+      }
+    },
+    "c_SUL_Rahambuu": {
+      "english_name": "Rahambuu"
+    },
+    "c_SUL_Kendari": {
+      "english_name": "Kendari"
+    },
+    "c_SUL_Kolaka": {
+      "english_name": "Kolaka"
+    },
+    "c_SUL_Wowoni": {
+      "english_name": "Wowoni"
+    },
+    "d_SuMa_konawe": {
+      "english_name": "Konawe"
+    },
+    "c_SUL_Bhauu": {
+      "english_name": "Bhauu"
+    },
+    "c_SUL_Goram": {
+      "english_name": "Goram"
+    },
+    "c_SUL_Muna": {
+      "english_name": "Muna"
+    },
+    "c_SUL_Tukangbesi": {
+      "english_name": "Tukangbesi"
+    },
+    "d_SuMa_butun": {
+      "english_name": "Butun"
+    },
+    "c_SUL_Polean": {
+      "english_name": "Polean"
+    },
+    "c_SUL_Kabaena": {
+      "english_name": "Kabaena"
+    },
+    "d_SuMa_moronene": {
+      "english_name": "Moronene"
+    },
+    "c_SUL_Tamboa": {
+      "english_name": "Tamboa"
+    },
+    "c_SUL_Pano": {
+      "english_name": "Pano"
+    },
+    "c_SUL_Towuti": {
+      "english_name": "Towuti"
+    },
+    "d_SuMa_tamboeko": {
+      "english_name": "Tamboeko"
+    },
+    "c_SUL_Suwawa": {
+      "english_name": "Suwawa"
+    },
+    "c_SUL_Bolango": {
+      "english_name": "Bolango"
+    },
+    "c_SUL_Kali": {
+      "english_name": "Kali"
+    },
+    "d_SuMa_gorontalo": {
+      "english_name": "Hulontalo",
+      "based_on": {
+        "historical_entity": "Hulontalo (Gorontalo) Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Suma ' prefix and aligned with indigenous capital name Hulontalo."
+      }
+    },
+    "c_SUL_Donda": {
+      "english_name": "Donda"
+    },
+    "c_SUL_Wenang": {
+      "english_name": "Wenang"
+    },
+    "c_SUL_Bolaang": {
+      "english_name": "Bolaang"
+    },
+    "c_SUL_Sangihe": {
+      "english_name": "Sangihe"
+    },
+    "d_SuMa_wenang": {
+      "english_name": "Wenang"
+    },
+    "c_SUL_Donggala": {
+      "english_name": "Donggala"
+    },
+    "d_SuMa_banawa": {
+      "english_name": "Banawa"
+    },
+    "c_SUL_Parigi": {
+      "english_name": "Parigi"
+    },
+    "c_SUL_Banggai": {
+      "english_name": "Banggai"
+    },
+    "c_SUL_Balantak": {
+      "english_name": "Balantak"
+    },
+    "c_SUL_Luwuk": {
+      "english_name": "Luwuk"
+    },
+    "d_SuMa_banggai": {
+      "english_name": "Banggai"
+    },
+    "c_SUL_Poso": {
+      "english_name": "Poso"
+    },
+    "c_SUL_Panga": {
+      "english_name": "Panga"
+    },
+    "c_SUL_Waya": {
+      "english_name": "Waya"
+    },
+    "d_SuMa_mori": {
+      "english_name": "Mori"
+    },
+    "c_SUL_Tojo": {
+      "english_name": "Tojo",
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Tojo Coastal Chiefdom (867)",
+        "historical_type": "settlement",
+        "notes": "Stripped 'Sul ' prefix and settled as tribal_holding so d_SuMa_banggai_utara has a valid settled 867 capital."
+      }
+    },
+    "c_SUL_Togian": {
+      "english_name": "Togian"
+    },
+    "c_SUL_Bunta": {
+      "english_name": "Bunta"
+    },
+    "d_SuMa_banggai_utara": {
+      "english_name": "Tojo",
+      "based_on": {
+        "historical_entity": "Tojo-Togian Gulf Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced modern Indonesian directional 'Suma Banggai Utara' with indigenous Tojo aligned with its settled 867 capital."
+      }
+    },
+    "c_MAL_Ternate": {
+      "english_name": "Ternate"
+    },
+    "c_MAL_Jailolo": {
+      "english_name": "Jailolo"
+    },
+    "c_MAL_Golea": {
+      "english_name": "Golea"
+    },
+    "d_SuMa_ternate": {
+      "english_name": "Ternate"
+    },
+    "c_MAL_Tidore": {
+      "english_name": "Tidore"
+    },
+    "c_MAL_Koye": {
+      "english_name": "Koye"
+    },
+    "c_MAL_Wasile": {
+      "english_name": "Wasile"
+    },
+    "d_SuMa_tidore": {
+      "english_name": "Tidore"
+    },
+    "c_MAL_Bacan": {
+      "english_name": "Bacan"
+    },
+    "c_MAL_Weda": {
+      "english_name": "Weda"
+    },
+    "c_MAL_Obi": {
+      "english_name": "Obi"
+    },
+    "d_SuMa_bacan": {
+      "english_name": "Bacan"
+    },
+    "c_MAL_Ambwan": {
+      "english_name": "Ambwan"
+    },
+    "c_MAL_Wahai": {
+      "english_name": "Wahai"
+    },
+    "c_MAL_Waru": {
+      "english_name": "Waru"
+    },
+    "d_SuMa_seram": {
+      "english_name": "Seram"
+    },
+    "c_MAL_Waisai": {
+      "english_name": "Waisai"
+    },
+    "c_MAL_Misool": {
+      "english_name": "Misool"
+    },
+    "d_SuMa_raja_ampat": {
+      "english_name": "Raja Ampat"
+    },
+    "c_MAL_Buru": {
+      "english_name": "Buru"
+    },
+    "c_MAL_Sula": {
+      "english_name": "Sula"
+    },
+    "d_SuMa_buru-sula": {
+      "english_name": "Buru-Sula"
+    },
+    "c_IDO_Galiyao": {
+      "english_name": "Galiyao"
+    },
+    "c_IDO_Lembata": {
+      "english_name": "Lembata"
+    },
+    "c_IDO_Alor": {
+      "english_name": "Alor"
+    },
+    "d_IDO_galiyao": {
+      "english_name": "Galiyao"
+    },
+    "c_IDO_Larantuka": {
+      "english_name": "Larantuka"
+    },
+    "c_IDO_Endeh": {
+      "english_name": "Endeh"
+    },
+    "c_IDO_Bajo": {
+      "english_name": "Bajo"
+    },
+    "d_IDO_nusa_nipa": {
+      "english_name": "Nusa Nipa"
+    },
+    "c_IDO_Kodi": {
+      "english_name": "Kodi"
+    },
+    "c_IDO_Melolo": {
+      "english_name": "Melolo"
+    },
+    "c_IDO_Sawu": {
+      "english_name": "Sawu"
+    },
+    "d_IDO_humba": {
+      "english_name": "Humba"
+    },
+    "c_IDO_Kupang": {
+      "english_name": "Kupang"
+    },
+    "c_IDO_Sorbian": {
+      "english_name": "Amanuban",
+      "based_on": {
+        "historical_entity": "Amanuban West Timor Interior (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced garbled MPE placeholder 'Ido Sorbian' with indigenous Atoni West Timor territory Amanuban."
+      }
+    },
+    "c_IDO_Roti": {
+      "english_name": "Roti"
+    },
+    "c_IDO_Oetune": {
+      "english_name": "Oetune"
+    },
+    "d_IDO_sonba_i": {
+      "english_name": "Sonba'i",
+      "based_on": {
+        "historical_entity": "Sonba'i West Timor Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Stripped 'Ido ' prefix and restored Atoni glottal spelling Sonba'i."
+      }
+    },
+    "c_IDO_Dili": {
+      "english_name": "Dili"
+    },
+    "c_IDO_Insana": {
+      "english_name": "Insana"
+    },
+    "c_IDO_Noimuti": {
+      "english_name": "Noimuti"
+    },
+    "c_IDO_Lahoasupala": {
+      "english_name": "Lahoasupala"
+    },
+    "d_IDO_wehale": {
+      "english_name": "Wehale"
+    },
+    "c_IDO_Wetar": {
+      "english_name": "Wetar"
+    },
+    "c_IDO_Barat_Daya": {
+      "english_name": "Kisar",
+      "based_on": {
+        "historical_entity": "Kisar and Leti Islands (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Indonesian directional 'Ido Barat Daya' with indigenous island name Kisar."
+      }
+    },
+    "c_IDO_Tanimbar": {
+      "english_name": "Tanimbar"
+    },
+    "d_IDO_barat_daya": {
+      "english_name": "Wetar",
+      "based_on": {
+        "historical_entity": "Wetar and Southwest Banda Arc Islands (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Indonesian directional 'Ido Barat Daya' with indigenous Wetar aligned with capital c_IDO_Wetar."
+      }
+    },
+    "c_soren": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Soren Coastal Anchorage (867)",
+        "historical_type": "settlement",
+        "notes": "Settled indigenous Biak-Papuan coastal anchorage Soren as tribal_holding so d_kepala_burung has a valid settled 867 capital."
+      },
+      "historicity_867": {
+        "exception_reason": "867 capital exception: settled indigenous Biak-Papuan coastal anchorage (tribal_holding) required so d_kepala_burung has a valid 867 capital; modern settlement date (1950) reflects later administration."
+      }
+    },
+    "d_kepala_burung": {
+      "english_name": "Soren",
+      "based_on": {
+        "historical_entity": "Soren (Doberai / Bird's Head) Coastal Sphere (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced modern Indonesian calque of Dutch Vogelkop ('Kepala Burung') with indigenous Soren aligned with its settled 867 capital."
+      }
+    },
+    "c_asmat": {
+      "holding_867": "tribal_holding",
+      "based_on": {
+        "historical_entity": "Asmat Riverine Chiefdoms (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Settled Asmat as tribal_holding so d_papua_selatan has a valid settled 867 capital."
+      },
+      "historicity_867": {
+        "exception_reason": "867 capital exception: settled Asmat riverine chiefdom territory (tribal_holding) required so d_papua_selatan has a valid 867 capital; 2022 date reflects modern Indonesian regency creation."
+      }
+    },
+    "d_papua_selatan": {
+      "english_name": "Asmat",
+      "based_on": {
+        "historical_entity": "Asmat Southern Papuan Riverine Territory (867)",
+        "historical_type": "tribal_territory",
+        "notes": "Replaced 2022 modern Indonesian province name 'Papua Selatan' with indigenous Asmat aligned with its settled 867 capital."
+      }
+    },
+    "c_kunjan_ucinaa": {
+      "english_name": "Kunjan",
+      "based_on": {
+        "historical_entity": "Kunjan (Northern Okinawa) Shellmidden District (867)",
+        "historical_type": "topographic",
+        "notes": "Removed redundant 'Ucinaa' suffix while preserving Yamato/Emishi cultural name cn_kunigami."
+      }
+    },
+    "c_zakimi_ucinaa": {
+      "english_name": "Yuntanza",
+      "based_on": {
+        "historical_entity": "Yuntanza (Yomitan) Coastal District (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 1420 CE gusuku name 'Zakimi' with pre-Gusuku Okinawan district name Yuntanza."
+      }
+    },
+    "c_naha_ucinaa": {
+      "english_name": "Ukishima",
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Ukishima (Pre-Reclamation Naha Bay Island) (867)",
+        "historical_type": "topographic",
+        "notes": "Replaced 14th-15th c. port town 'Naha' (and anachronistic 867 city_holding) with pre-reclamation island name Ukishima and unsettled_holding."
+      }
+    },
+    "c_nanzan_ucinaa": {
+      "english_name": "Ituman",
+      "based_on": {
+        "historical_entity": "Ituman Southern Okinawa Coast (867)",
+        "historical_type": "settlement",
+        "notes": "Replaced 14th-century Sanzan kingdom name 'Nanzan' with indigenous Okinawan southern coastal settlement Ituman."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

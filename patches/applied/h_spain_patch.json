@@ -1,0 +1,615 @@
+{
+  "target_file": "western_europe/h_spain.json",
+  "summary": "Bottom-up 1 January 867 CE audit of h_spain: resolved all 4 discontiguous counties (d_thomar, d_fraga, d_lleida, d_balaguer) and discontiguous k_larida by reparenting 8 baronies across the Tagus, Cinca, and Segre rivers; corrected 32 capitals (4 duchies, 28 counties) from minor or post-867 castles to primary 867 cities, fortresses, and episcopal seats; aligned 21 county names with their 867 capitals/entities; updated 41 baronies to replace post-867/anachronistic toponyms and typos with pre-867 Roman, Visigothic, Andalusi, or hydronymic names, demoting 6 anachronistic post-867 foundations (Tomar, Almourol, Aljubarrota, Ponferrada, Viana, Pioz) to unsettled_holding and clearing the malformed cultural_names entry on c_el_vacar.",
+  "create_titles": {},
+  "reparent": {
+    "c_coruche": "d_setubal",
+    "c_almeirim": "d_setubal",
+    "c_salvaterra": "d_setubal",
+    "c_argavieso": "d_huesca",
+    "c_monzon": "d_huesca",
+    "c_soses": "d_lleida",
+    "c_cubells": "d_tarragona",
+    "c_agramunt": "d_tarragona"
+  },
+  "set_capital": {
+    "k_almeria": "c_pechina",
+    "k_beja": "c_beja",
+    "k_huelva": "c_niebla",
+    "k_march_middle": "c_gudalajara",
+    "d_alava": "c_gasteiz",
+    "d_arcos": "c_arcos",
+    "d_bierzo": "c_compludo",
+    "d_carmona": "c_carmona",
+    "d_castelo_branco": "c_idanha",
+    "d_egea": "c_ejea",
+    "d_fraga": "c_fraga",
+    "d_guadalajara": "c_gudalajara",
+    "d_guadix": "c_guadiz",
+    "d_huelva": "c_huelva",
+    "d_iniesta": "c_ventadelmoro",
+    "d_lamego": "c_lamego",
+    "d_leiria": "c_obidos",
+    "d_logrono": "c_logrono",
+    "d_lorca": "c_lorca",
+    "d_medinaceli": "c_medinaceli",
+    "d_mertola": "c_beja",
+    "d_ocana": "c_ocana",
+    "d_purchena": "c_purchena",
+    "d_thomar": "c_santarem",
+    "d_toroleon": "c_toro",
+    "d_tortosa_spain": "c_tortosa",
+    "d_trujillo": "c_trujillo",
+    "d_tudela": "c_tudela",
+    "d_tui": "c_tui",
+    "d_ubeda": "c_ubeda",
+    "d_viana": "c_lizarra",
+    "d_zuera": "c_zuera"
+  },
+  "update_titles": {
+    "d_alarcon": {
+      "english_name": "al-Arkun",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "al-Arkun",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_alarcon (al-Arkun)."
+      }
+    },
+    "d_albarracin": {
+      "english_name": "Banu Razin",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Sahla / Banu Razin",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_albarracin (Banu Razin / Sahla)."
+      }
+    },
+    "d_alcacer_do_sal": {
+      "english_name": "Qasr Abi Danis",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Qasr Abi Danis (Salacia)",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_alcacerdosal (Qasr Abi Danis)."
+      }
+    },
+    "d_almader": {
+      "english_name": "Almodóvar",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Almodóvar del Campo (al-Mudawwar)",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_almodovardelcampo rather than unsettled Alarcos."
+      }
+    },
+    "d_aveiro": {
+      "english_name": "Lancobriga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lancobriga",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_feira (Lancobriga); Aveiro is first attested in 959."
+      }
+    },
+    "d_benavente": {
+      "english_name": "Malgrad",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Malgrad",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_benavente (Malgrad); Benavente dates to 1167."
+      }
+    },
+    "d_burgos": {
+      "english_name": "Oca",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oca (Auca)",
+        "historical_type": "diocese",
+        "notes": "Aligned shifted county name with its 867 capital c_burgos (Oca); Burgos was founded in 884."
+      }
+    },
+    "d_caravaca": {
+      "english_name": "Mula",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mula (Treaty of Tudmir, 713)",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_mula; Caravaca de la Cruz is post-13th-century."
+      }
+    },
+    "d_castellon": {
+      "english_name": "Castell Vell",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Castell Vell",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_castellon (Castell Vell); Castellón de la Plana was founded in 1251."
+      }
+    },
+    "d_castelo_branco": {
+      "english_name": "Egitania",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Egitania (Idanha-a-Velha)",
+        "historical_type": "diocese",
+        "notes": "Replaced 1213 Templar foundation Castelo Branco with ancient Roman/Visigothic episcopal seat Egitania (c_idanha)."
+      }
+    },
+    "d_ciudad_rodrigo": {
+      "english_name": "Mirobriga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mirobriga Vettonum",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1161 repopulation name Ciudad Rodrigo with Roman/early medieval Mirobriga."
+      }
+    },
+    "d_coruna": {
+      "english_name": "Farum Brigantium",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Farum Brigantium",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_corunna (Farum Brigantium); A Coruña was chartered in 1208."
+      }
+    },
+    "d_guarda": {
+      "english_name": "Lancia Oppidana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lancia Oppidana",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1199 foundation Guarda with Roman highland civitas Lancia Oppidana."
+      }
+    },
+    "d_leiria": {
+      "english_name": "Óbidos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Óbidos (Eburobrittium)",
+        "historical_type": "city",
+        "notes": "Replaced 1135 foundation Leiria with its 867 settled capital Óbidos (c_obidos)."
+      }
+    },
+    "d_maestrazgo": {
+      "english_name": "Cantavieja",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Cantavieja (Qantabiyya)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced late-medieval Military Order term Maestrazgo with its 867 capital Cantavieja (c_cantavieja)."
+      }
+    },
+    "d_mertola": {
+      "english_name": "Beja",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Beja (Pax Julia / Baja)",
+        "historical_type": "kura",
+        "notes": "Aligned shifted county name and capital with Beja (c_beja), the primary 867 seat of the Kura of Baja."
+      }
+    },
+    "d_monterrei": {
+      "english_name": "Tamega",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tâmega Valley",
+        "historical_type": "hydronym",
+        "notes": "Aligned shifted county name with its 867 capital c_monterrei (Tamega)."
+      }
+    },
+    "d_plasencia": {
+      "english_name": "Ambroz",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ambroz Valley",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_plasencia (Ambroz); Plasencia was founded in 1186."
+      }
+    },
+    "d_soria": {
+      "english_name": "Numantia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Numantia",
+        "historical_type": "fortress_seat",
+        "notes": "Aligned shifted county name with its 867 capital c_soria (Numantia); Soria dates to 1109."
+      }
+    },
+    "d_valladolid": {
+      "english_name": "Simancas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Simancas (Septimanca)",
+        "historical_type": "city",
+        "notes": "Aligned shifted county name with its 867 capital c_simancas; Valladolid is first attested in 1072."
+      }
+    },
+    "d_viana": {
+      "english_name": "Lizarra",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lizarra",
+        "historical_type": "settlement",
+        "notes": "Replaced 1219 foundation Viana with early medieval Basque seat Lizarra (c_lizarra)."
+      }
+    },
+    "c_alcala_la_real": {
+      "english_name": "Qal'at Banu Sa'id",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Qal'at Banu Sa'id",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1341 Castilian title 'Alcalá la Real' with its 9th-century Andalusi fortress name Qal'at Banu Sa'id."
+      }
+    },
+    "c_alcazar_cordoba": {
+      "english_name": "Ucubi",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Claritas Iulia Ucubi (Espejo)",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced awkward MPE name 'Alcázar Cordoba' with Roman colonia Ucubi in the Campiña de Córdoba."
+      }
+    },
+    "c_alcazardesanjuan": {
+      "english_name": "Alces",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alces",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 13th-century Hospitaller name Alcázar de San Juan with Roman mansio Alces."
+      }
+    },
+    "c_aljubarrota": {
+      "english_name": "Alcoa",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Alcoa River",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval Aljubarrota with the local Alcoa river hydronym and demoted to unsettled_holding."
+      }
+    },
+    "c_almourol": {
+      "english_name": "Zezere",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Zezere River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1171 Templar island castle Almourol with the Zezere river hydronym and demoted to unsettled_holding."
+      }
+    },
+    "c_caravacadelacruz": {
+      "english_name": "Begastri",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Begastri",
+        "historical_type": "diocese",
+        "notes": "Replaced post-13th-century Caravaca de la Cruz with the Visigothic episcopal city of Begastri."
+      }
+    },
+    "c_castell_de_ferro": {
+      "english_name": "Gualchos",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Gualchos",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced late-medieval watchtower name Castell de Ferro with pre-existing Mozarabic/Andalusi Gualchos."
+      }
+    },
+    "c_castelo_branco": {
+      "english_name": "Ponsul",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ponsul River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1213 Templar castle Castelo Branco with the local Ponsul river hydronym."
+      }
+    },
+    "c_castelorodrigo": {
+      "english_name": "Coa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Coa River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1209 Leonese foundation Castelo Rodrigo with the local Coa river hydronym."
+      }
+    },
+    "c_ciduadrodrigo": {
+      "english_name": "Mirobriga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mirobriga Vettonum",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1161 name Ciudad Rodrigo with Roman/Visigothic Mirobriga."
+      }
+    },
+    "c_ciudad_real": {
+      "english_name": "Oretum",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Oretum Germanorum",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1255 Alfonsine foundation Ciudad Real with Roman/Visigothic Oretum in Campo de Calatrava."
+      }
+    },
+    "c_el_vacar": {
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Dar al-Baqar (El Vacar)",
+        "historical_type": "settlement",
+        "notes": "Cleared malformed non-cn_ cultural_names entry 'b_dar_al_bakar'."
+      }
+    },
+    "c_guarda": {
+      "english_name": "Lancia Oppidana",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lancia Oppidana",
+        "historical_type": "fortress_seat",
+        "notes": "Replaced 1199 foundation Guarda with Roman civitas Lancia Oppidana."
+      }
+    },
+    "c_gudalajara": {
+      "english_name": "Guadalajara",
+      "based_on": {
+        "historical_entity": "Wadi al-Hijara (Guadalajara)",
+        "historical_type": "city",
+        "notes": "Fixed typo 'Gudalajara' -> 'Guadalajara' while preserving authentic Andalusi cultural_names (cn_wadialhajara)."
+      }
+    },
+    "c_guimaraes": {
+      "english_name": "Vimaranes",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Vimaranes",
+        "historical_type": "fortress_seat",
+        "notes": "Used 9th-century form Vimaranes (villa of Vímara Peres, 868) rather than later Portuguese Guimarães."
+      }
+    },
+    "c_idanha": {
+      "english_name": "Egitania",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Egitania (Civitas Igaeditanorum)",
+        "historical_type": "diocese",
+        "notes": "Renamed from generic 'Beira' to Roman/Visigothic episcopal city Egitania (capital of d_castelo_branco)."
+      }
+    },
+    "c_jerezdeloscaballeros": {
+      "english_name": "Fama Iulia",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Fama Iulia Seria",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced trailing-space post-Templar name 'Jeréz de los Caballeros ' with Roman Fama Iulia."
+      }
+    },
+    "c_lapueblademontalban": {
+      "english_name": "Montalbán",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Montalbán",
+        "historical_type": "settlement",
+        "notes": "Removed post-Reconquista 'La Puebla de' charter prefix, retaining pre-charter Montalbán."
+      }
+    },
+    "c_leiria": {
+      "english_name": "Collippo",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Collippo",
+        "historical_type": "settlement",
+        "notes": "Replaced 1135 foundation Leiria with Roman municipium Collippo at São Sebastião do Freixo."
+      }
+    },
+    "c_maestrazgo": {
+      "english_name": "Ares",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Ares",
+        "historical_type": "settlement",
+        "notes": "Replaced late-medieval Military Order term Maestrazgo with pre-867 mountain stronghold Ares."
+      }
+    },
+    "c_medina_azahara": {
+      "english_name": "Jabal al-Arus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jabal al-Arus (Sierra de Córdoba)",
+        "historical_type": "topographic",
+        "notes": "Replaced 936 CE Caliphal palace-city Medina Azahara with the pre-existing mountain ridge Jabal al-Arus."
+      }
+    },
+    "c_miranda_del_castanar": {
+      "english_name": "Alagón",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Upper Alagón River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1213 foundation Miranda del Castañar with the upper Alagón river hydronym."
+      }
+    },
+    "c_montemoronovo": {
+      "english_name": "Almansor",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Almansor River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1203 charter name Montemor-o-Novo with the local Almansor river hydronym."
+      }
+    },
+    "c_pioz": {
+      "english_name": "Henares",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Henares River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 15th-century castle Pioz with Henares river hydronym and demoted to unsettled_holding."
+      }
+    },
+    "c_ponferrada": {
+      "english_name": "Bergidum",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Bergidum Flavium",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced c. 1082 Pons Ferrata (Ponferrada) with Roman Bergidum and demoted to unsettled_holding."
+      }
+    },
+    "c_ponte_de_lima": {
+      "english_name": "Lima",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Lima River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1125 charter name Ponte de Lima with the Lima river hydronym."
+      }
+    },
+    "c_salvatierra": {
+      "english_name": "Jabalón",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Jabalón River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1198 Calatrava fortress Salvatierra with the Jabalón river hydronym."
+      }
+    },
+    "c_san_clemente": {
+      "english_name": "Rus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Rus River",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval San Clemente with the local Rus river hydronym."
+      }
+    },
+    "c_san_felices": {
+      "english_name": "Águeda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Águeda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced late-medieval frontier town San Felices with the local Águeda river hydronym."
+      }
+    },
+    "c_sanlucadebarrameda": {
+      "english_name": "Shaluqa",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Shaluqa (Baetis Estuary)",
+        "historical_type": "city",
+        "notes": "Replaced late-medieval Sanlúcar de Barrameda with its early medieval Andalusi name Shaluqa."
+      }
+    },
+    "c_santa_pola": {
+      "english_name": "Portus Ilicitanus",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Portus Ilicitanus",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 16th-century Santa Pola with Roman Portus Ilicitanus."
+      }
+    },
+    "c_santiagodocacem": {
+      "english_name": "Mirobriga Celtica",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mirobriga Celtica",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 13th-century Order of Santiago name Santiago do Cacém with Roman Mirobriga Celtica."
+      }
+    },
+    "c_tomar": {
+      "english_name": "Sellium",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Sellium",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1160 Templar foundation Tomar with Roman/Visigothic Sellium and demoted to unsettled_holding."
+      }
+    },
+    "c_torres_novas": {
+      "english_name": "Almonda",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Almonda River",
+        "historical_type": "hydronym",
+        "notes": "Replaced post-12th-century Torres Novas with the local Almonda river hydronym."
+      }
+    },
+    "c_valenca": {
+      "english_name": "Contrasta",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Contrasta",
+        "historical_type": "unsettled_slot",
+        "notes": "Replaced 1262 name Valença with its pre-1262 medieval name Contrasta."
+      }
+    },
+    "c_valladolid": {
+      "english_name": "Pisuerga",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Pisuerga River",
+        "historical_type": "hydronym",
+        "notes": "Replaced 1072 foundation Valladolid with the Pisuerga river hydronym."
+      }
+    },
+    "c_viana": {
+      "english_name": "Berrueza",
+      "cultural_names": {},
+      "holding_867": "unsettled_holding",
+      "based_on": {
+        "historical_entity": "Berrueza",
+        "historical_type": "topographic",
+        "notes": "Replaced 1219 Navarrese foundation Viana with early medieval valley Berrueza (Chronicle of Alfonso III) and demoted to unsettled_holding."
+      }
+    },
+    "c_vianadoalento": {
+      "english_name": "Alcáçovas",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Alcáçovas",
+        "historical_type": "settlement",
+        "notes": "Replaced 1313 foundation Viana do Alentejo with neighboring early Alentejo settlement Alcáçovas."
+      }
+    },
+    "c_vianadocastelo": {
+      "english_name": "Foz do Lima",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Mouth of the Lima River",
+        "historical_type": "topographic",
+        "notes": "Replaced 1258 foundation Viana do Castelo with topographic Foz do Lima."
+      }
+    },
+    "c_villa_real": {
+      "english_name": "Panóias",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Panóias",
+        "historical_type": "settlement",
+        "notes": "Replaced 1289 foundation Villa Real with the Roman/early medieval sanctuary settlement of Panóias."
+      }
+    },
+    "c_villarejo": {
+      "english_name": "Tajuña",
+      "cultural_names": {},
+      "based_on": {
+        "historical_entity": "Tajuña River",
+        "historical_type": "hydronym",
+        "notes": "Replaced misplaced/late-medieval 'Villarejo de Salvanes' in d_huete with the local Tajuña river hydronym."
+      }
+    }
+  },
+  "retire_titles": [],
+  "cross_file_requests": []
+}

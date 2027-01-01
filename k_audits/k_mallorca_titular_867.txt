@@ -1,0 +1,6 @@
+# k_mallorca titular/formable shell for 867 E1 + K2 pass (d_mallorca remains de jure in k_valencia).
+k_mallorca = {
+	color = { 215 165 55 }
+	capital = c_mallorca
+	definite_form = yes
+}
